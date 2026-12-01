@@ -82,5 +82,5 @@ The draft storyboard is `script.json`. Rows not built yet are labelled placehold
 - **Row 21 and 23:** the timeline stops at 1996. The 4% to 3% change is a two-bar chart, and the tank is the existing one (not yet extended to show growth). It is reused for five seconds in Act 3 ("built to last").
 - **Row 26:** an icon row (a phone, a tank of fuel, a little for Norway) stands in for the wall of company names, which needs NBIM's holdings list first.
 - **Row 32:** no US shot. The outro runs over the end card (outro A).
-- **Added:** four part cards (Who owns the oil? · Across the water · The fright, and the rule · What the rule built), a second photo slot in Act 2 (Norway after 1986) and one for the ministry in Act 1.
+- **Added:** a photo slot in Act 2 (Norway after 1986) and one in Act 1 (Norway's government in Oslo, 1969). Four part cards were tried in the draft and removed on 1 December at the owner's request (no chapters: the video is one continuous story); their lines now play over the neighbouring scene.
 

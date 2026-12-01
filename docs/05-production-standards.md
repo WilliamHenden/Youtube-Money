@@ -46,6 +46,8 @@ The demo's weakness was the story, not the look. Viewers said "I already knew th
 
 **Order of the opening:** hook and its question, a short pause, the intro sting, the title, then straight back into the story.
 
+**One continuous story, no chapters (owner, 1 December 2026).** An 8 to 9 minute video has no room for sections. No chapter or "part" cards, and no section titles on screen: the owner found the Norway draft's four part cards ("The fright, and the rule" and so on) broke the video up and sounded AI-written. The script reads as one straight-through story; the acts in the blueprint above are for planning only, never shown or announced. A break is allowed only where it is clearly earned (the intro sting is the one fixed break). Changes of scene come from the pictures, not from title cards.
+
 ### 2.4 Writing rules
 - **"But" and "therefore", never "and then".** Each beat must be caused by, or clash with, the one before.
 - **Every section ends on an open loop** that the next section closes.

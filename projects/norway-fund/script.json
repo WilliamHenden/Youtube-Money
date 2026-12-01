@@ -13,7 +13,7 @@
     "underVoice": 22,
     "then": {
       "track": "thinking-music",
-      "at": "a2-chapter"
+      "at": "a2-boom"
     }
   },
   "pauses": {
@@ -32,7 +32,7 @@
     "Storyboard for script draft 3 (brief.md), following storyboard-plan.md. Words match the approved script; only caption splits and cues are added.",
     "IPPR is written 'I P P R' in the spoken text so it's read as letters.",
     "Placeholders: every footage or photo slot, and every graphic not built yet (grid, document, map dots, the three custom scenes, the oil-price chart), is a dark card saying what goes there.",
-    "Changes from the plan: the hook's oil line is a North Sea map (the plan had no picture for it); the Britain section opens on the map, not the Norway-against-Britain split of row 16 (the split is kept for the IPPR payoff); four part cards were added; the company name wall (row 26) is an icon row (phone, fuel, Norway), so no company is named before NBIM's holdings list is in; the US Capitol shot before the end card is left out (outro A sits on the `end` template); the tank is the existing one, not yet extended to show growth (row 23).",
+    "Changes from the plan: the hook's oil line is a North Sea map (the plan had no picture for it); the Britain section opens on the map, not the Norway-against-Britain split of row 16 (the split is kept for the IPPR payoff); the company name wall (row 26) is an icon row (phone, fuel, Norway), so no company is named before NBIM's holdings list is in; the US Capitol shot before the end card is left out (outro A sits on the `end` template); the tank is the existing one, not yet extended to show growth (row 23).",
     "On-screen figures beyond the script, each from the fact sheet: next largest fund $1.69 trillion if SAFE is counted (row 38); UK oil revenue £7.8 billion in 1982-83 (row 10); budget share about 27% in 2026 (row 21).",
     "Dry-well positions on the map are illustrative and labelled so. The dividing line follows the 1965 agreement's eight points as recalled (point 8 checked); a schematic, not a chart.",
     "Draft 1's sample scenes, its Short and its thumbnail cut are in git history (before 24 November 2026). Thumbnails need redoing for draft 3."
@@ -515,13 +515,15 @@
       ]
     },
     {
-      "id": "a1-chapter",
-      "template": "chapter",
+      "id": "a1-oslo",
+      "template": "placeholder",
       "tone": "navy",
+      "enter": "fade",
       "props": {
-        "number": 1,
-        "kicker": "Part one",
-        "title": "Who owns the oil?"
+        "kind": "photo",
+        "label": "PHOTO: Norway's government in Oslo around 1969: the ministry buildings or the parliament (Storting)",
+        "note": "Archive photo, licence check (public domain, CC0 or CC BY only).",
+        "kicker": "Oslo, 1969"
       },
       "lines": [
         {
@@ -541,8 +543,8 @@
       "enter": "fade",
       "props": {
         "kind": "photo",
-        "label": "PHOTO: Farouk al-Kasim, only if a usable licence exists. Then a second photo for \"They hired him\": the oil ministry in Oslo around 1970",
-        "note": "Licence check needed (public domain, CC0 or CC BY only). Otherwise Oslo in the late 1960s.",
+        "label": "PHOTO: Farouk al-Kasim, only if a usable licence exists",
+        "note": "Licence check needed (public domain, CC0 or CC BY only). Otherwise the oil ministry in Oslo around 1970.",
         "kicker": "1968",
         "title": "Farouk al-Kasim",
         "titleCue": "kasim"
@@ -655,26 +657,6 @@
       ]
     },
     {
-      "id": "rehook",
-      "template": "chapter",
-      "tone": "cream",
-      "props": {
-        "number": 2,
-        "kicker": "Part two",
-        "title": "Across the water"
-      },
-      "lines": [
-        {
-          "say": "Keeping the money still doesn't explain the fund, though, | because money you collect | can just as easily be money you waste.",
-          "show": "Keeping the money still doesn't explain the fund, though, | because money you collect | can just as easily be *money you waste.*"
-        },
-        {
-          "say": "To see how easily, | you only have to look across the water.",
-          "show": "To see how easily, | you only have to look *across the water.*"
-        }
-      ]
-    },
-    {
       "id": "b-map",
       "template": "map",
       "tone": "navy",
@@ -782,6 +764,14 @@
         }
       },
       "lines": [
+        {
+          "say": "Keeping the money still doesn't explain the fund, though, | because money you collect | can just as easily be money you waste.",
+          "show": "Keeping the money still doesn't explain the fund, though, | because money you collect | can just as easily be *money you waste.*"
+        },
+        {
+          "say": "To see how easily, | you only have to look across the water.",
+          "show": "To see how easily, | you only have to look *across the water.*"
+        },
         {
           "say": "Britain was sitting on the other half of the same sea. | The two countries had {bline}split it down the middle, | and by the early nineteen eighties | Britain's side was producing | about three times as much oil as Norway's.",
           "show": "Britain was sitting on the other half of the same sea. | The two countries had split it down the middle, | and by the early *1980s* | Britain's side was producing | about *three times as much oil* as Norway's."
@@ -962,22 +952,6 @@
       ]
     },
     {
-      "id": "a2-chapter",
-      "template": "chapter",
-      "tone": "cream",
-      "props": {
-        "number": 3,
-        "kicker": "Part three",
-        "title": "The fright, and the rule"
-      },
-      "lines": [
-        {
-          "say": "Now, back to Norway, | because the awkward truth is | that for years it was doing exactly the same thing.",
-          "show": "Now, back to Norway, | because the awkward truth is | that for years it was doing *exactly the same thing.*"
-        }
-      ]
-    },
-    {
       "id": "a2-boom",
       "template": "icons",
       "tone": "navy",
@@ -1005,6 +979,10 @@
         ]
       },
       "lines": [
+        {
+          "say": "Now, back to Norway, | because the awkward truth is | that for years it was doing exactly the same thing.",
+          "show": "Now, back to Norway, | because the awkward truth is | that for years it was doing *exactly the same thing.*"
+        },
         {
           "say": "Through the nineteen seventies and into the eighties, | Norway {boom1}spent its oil money as it arrived, | and {boom2}borrowed on top of it.",
           "show": "Through the *1970s* and into the *80s,* | Norway spent its oil money as it arrived, | and borrowed on top of it."
@@ -1243,22 +1221,6 @@
       ]
     },
     {
-      "id": "a3-chapter",
-      "template": "chapter",
-      "tone": "cream",
-      "props": {
-        "number": 4,
-        "kicker": "Part four",
-        "title": "What the rule built"
-      },
-      "lines": [
-        {
-          "say": "Leave a rule like that running for thirty years, | keep adding oil money on top, | and the numbers start to look absurd.",
-          "show": "Leave a rule like that running for *30 years,* | keep adding oil money on top, | and the numbers start to look *absurd.*"
-        }
-      ]
-    },
-    {
       "id": "a3-earned",
       "template": "placeholder",
       "tone": "navy",
@@ -1271,6 +1233,10 @@
         "titleCue": "ea2"
       },
       "lines": [
+        {
+          "say": "Leave a rule like that running for thirty years, | keep adding oil money on top, | and the numbers start to look absurd.",
+          "show": "Leave a rule like that running for *30 years,* | keep adding oil money on top, | and the numbers start to look *absurd.*"
+        },
         {
           "say": "Today, about {ea2}two thirds of the fund | isn't oil money at all. | It's what the oil money has earned.",
           "show": "Today, about *two thirds* of the fund | isn't oil money at all. | It's what the oil money *has earned.*"
