@@ -1,6 +1,6 @@
 # Video 1: Norway's Oil Fund
 
-**Status: SCRIPT DRAFT v3 APPROVED for production (owner, 24 November 2026), narrated by ElevenLabs "James". Title not confirmed: use the working title.**
+**Status: SCRIPT DRAFT v3 APPROVED for production (owner, 24 November 2026), narrated by ElevenLabs "James". Title not confirmed: use the working title. Two changes after the owner watched the draft video (1 December 2026): the 1958 letter line was reworded to read straight through ("They wrote that…"), and the opening question is no longer asked again before the answer near the end.**
 
 - **Working title:** How Norway Built the Biggest Wealth Fund on Earth
 - **Other titles to consider:** Why Every Norwegian Is Worth $400,000 on Paper · How 5 Million People Built a $2.3 Trillion Fund · How Norway Became One of the Richest Countries on Earth
@@ -77,7 +77,7 @@ So how did a country of five and a half million people end up with the largest w
 
 ### Context: the last well
 
-The story starts in nineteen fifty-eight, when Norway's government asked its geologists whether there might be anything valuable under the sea off its coast. The reply was blunt. The chances of finding coal, oil or sulphur, they wrote, could be discounted.
+The story starts in nineteen fifty-eight, when Norway's government asked its geologists whether there might be anything valuable under the sea off its coast. The reply was blunt. They wrote that the chances of finding coal, oil or sulphur could be discounted.
 
 For the next ten years, that looked about right. Oil companies came anyway, and between them they drilled more than thirty wells in Norwegian waters without finding anything worth developing.
 
@@ -149,7 +149,7 @@ And because of the three percent rule, the fund is built to last for generations
 
 ### The answer, and the takeaway
 
-So how did five and a half million people end up with the largest wealth fund on earth? The oil was only the start. Britain had oil too, and so have dozens of other countries. Norway got there by making three decisions and then sticking to them for decades. It kept hold of the oil money, it put that money where it couldn't easily be spent, and it agreed to live on what the money earned.
+The oil was only the start. Britain had oil too, and so have dozens of other countries. Norway got there by making three decisions and then sticking to them for decades. It kept hold of the oil money, it put that money where it couldn't easily be spent, and it agreed to live on what the money earned.
 
 Most of us face the same choice on a smaller scale. Sooner or later some money lands in your lap that you weren't counting on, whether it's a bonus or an inheritance. You can treat it as extra spending money, and before long, it'll probably be gone. Or you can do what Norway did, and decide on the rule before the money arrives. Put it somewhere it can grow, and spend only what it earns.
 

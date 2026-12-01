@@ -238,8 +238,8 @@
           "show": "The story starts in *1958,* | when Norway's government asked its geologists | whether there might be anything valuable | under the sea off its coast."
         },
         {
-          "say": "The reply was blunt. | The chances of finding coal, oil or sulphur, they wrote, | {discount}could be discounted.",
-          "show": "The reply was blunt. | The chances of finding coal, oil or sulphur, they wrote, | *could be discounted.*"
+          "say": "The reply was blunt. | They wrote that the chances of finding coal, oil or sulphur | {discount}could be discounted.",
+          "show": "The reply was blunt. | They wrote that the chances of finding coal, oil or sulphur | *could be discounted.*"
         }
       ]
     },
@@ -1413,24 +1413,6 @@
         {
           "say": "This year, it's expected to pay for {budget}more than a quarter | of Norway's entire national budget.",
           "show": "This year, it's expected to pay for *more than a quarter* | of Norway's entire national budget."
-        }
-      ]
-    },
-    {
-      "id": "t-question",
-      "template": "question",
-      "tone": "navy",
-      "props": {
-        "kicker": "5.5 million people",
-        "text": "So how did they end up with the largest wealth fund on earth?",
-        "accent": "largest wealth fund",
-        "cue": "task"
-      },
-      "lines": [
-        {
-          "say": "{task}So how did five and a half million people | end up with the largest wealth fund on earth?",
-          "show": "So how did *5.5 million people* | end up with the largest wealth fund on earth?",
-          "beat": 1.0
         }
       ]
     },
