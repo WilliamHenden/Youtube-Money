@@ -141,6 +141,7 @@ Owner feedback: the sounds worked as emphasis, but the same few were repeated un
 - **The owner approves the real imagery (17 November 2026).** For each photo or footage slot, Claude offers two or three candidates on a picker page and the owner chooses, because a person judges better whether a clip fits the line.
 - **Real footage:** not built yet. Free stock video (Pexels, Pixabay: free for commercial use) is the first source to try; it needs a video-clip template and free API keys from the owner.
 - **Real photos:** only public domain, CC0 or CC BY, each with its credit shown on screen and collected for the description. Captions say what the photo really shows, including its date if it isn't from the time being described.
+- **More ambitious explainer graphics (owner, 1 December 2026, after the Norway draft).** The owner liked the video as a whole but wants the explanatory animations to be more adventurous and detailed in future videos. The Norway "tank" (oil money filling a jar, a tap letting 3% out) is the example: it works, but it is too simple. Plan richer, more detailed versions of these key mechanism graphics from the storyboard stage.
 - Style guide (colours, fonts, motion) stays as built in `pipeline/video/src/lib/theme.ts`.
 
 ## 7. Sources consulted for section 2
