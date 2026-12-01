@@ -19,7 +19,7 @@ I looked for research on three things: what keeps viewers watching, how to write
 4. **Every section ends on an open loop** that the next section closes.
 5. **Change something every 60 to 90 seconds:** a new person, a new place, a direct question, a detour. In the Norway script these are the last well, the geologist from Iraq, the Britain detour and the 1986 crash.
 6. **Re-hook around one third and one half of the way through.** Restate what is still unexplained.
-7. **Answer the opening question out loud** near the end, in a few sentences, then give one lesson for the viewer. The outro that follows only teases the next video.
+7. **Answer the opening question out loud** near the end, in a few sentences, then give one lesson for the viewer. **Don't ask the opening question a second time to set this up** (owner, 1 December 2026): restating it near the end sounds like a repeat. Go straight into the answer ("The oil was only the start.") and let the viewer recognise it as the answer. The outro that follows only teases the next video.
 8. **"But" and "so", not "and then".** Each beat is caused by the one before or clashes with it.
 
 ## 2. Audio first (owner's rule, 17 November 2026)
@@ -28,7 +28,7 @@ Some people will only listen. The video has to work with the screen off.
 
 - **Narration is close to continuous.** Scripted pauses are about a second. The only longer gap is the three-second intro sting, which has music.
 - **Never rely on the picture to carry a fact.** No "as you can see" or "this chart shows". Say the number.
-- **Use the question → pause → payoff device two or three times,** with short pauses.
+- **Few questions (owner, 1 December 2026).** After watching the Norway draft, the owner found the questions through the video repetitive, and the narrator's puzzled "how on earth?" delivery made it worse. Use the question → pause → payoff device **twice at most**: the hook's question, and one big reveal in the middle. Elsewhere, move the story on with statements, a surprising fact or a turn ("But…"), not another question. Don't reword the hook's question later in the video. Read the voiced questions back: if James sounds baffled, rewrite the line as a statement.
 
 ## 3. Writing for the ear
 

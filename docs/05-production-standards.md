@@ -24,7 +24,7 @@ The demo's weakness was the story, not the look. Viewers said "I already knew th
 ### 2.2 The core device: question → beat → payoff
 - Pose a real question the viewer wants answered, hold it for a moment, then deliver the answer with emphasis (a pause in the narration, the biggest visual, a reserved sound).
 - Example: "So how does Costco really earn six billion dollars a year?" … pause … "Not from anything on the shelves."
-- **Use it sparingly: 3 or 4 times per video** (the opening, and the main reveal of each act). Overused, it becomes a tic.
+- **Use it sparingly: twice per video at most** (the opening, and one big reveal in the middle). Overused, it becomes a tic. *Changed 1 December 2026: the owner found the Norway draft's questions repetitive (four of them, plus the opening question asked again at 8 minutes). The answer near the end follows straight on, without re-asking the opening question; see `13-script-playbook.md`.*
 - The pause is real: the script marks it and the pipeline inserts the silence.
 
 ### 2.3 Blueprint for an 8-minute video (about 1,400 spoken words with the channel's voice, which reads at about 190 words a minute)
