@@ -1,7 +1,7 @@
-SOUND REPORT: norway-fund (full), 538.3 seconds
+SOUND REPORT: norway-fund (full), 537.2 seconds
 
-Music: deliberate-thought, then thinking-music from 294s (scene a2-chapter), at 22 LU under the voice. The tracks are 177s and 196s long, so the first starts again 1x and the second 1x
-Effects played: 38 (one every 14s on average). Requests dropped by the rules: 11.
+Music: deliberate-thought, then thinking-music from 294s (scene a2-boom), at 22 LU under the voice. The tracks are 177s and 196s long, so the first starts again 1x and the second 1x
+Effects played: 36 (one every 15s on average). Requests dropped by the rules: 10.
 
 Played:
     time  role       file                          level  scene
@@ -15,43 +15,42 @@ Played:
     87.2  transition whoosh-slow-soft             -5.0dB  c-licence (scene change), under speech
     97.8  impact     impact-medium-soft           -3.0dB  c-drill (scene change)
    108.6  transition reverse-whoosh-medium-soft   -6.0dB  c-easy (scene change), under speech
-   125.7  transition whoosh-medium-medium         -3.0dB  a1-chapter (scene change)
+   125.7  transition whoosh-medium-medium         -3.0dB  a1-oslo (scene change)
    136.3  transition swish-soft                   -3.0dB  a1-kasim (scene change)
    161.8  transition whoosh-medium-soft           -3.0dB  a1-principles (scene change)
    170.3  transition whoosh-slow-soft             -5.0dB  a1-commandments (scene change), under speech
    178.7  transition reverse-whoosh-medium-soft   -6.0dB  a1-tax (scene change), under speech
-   197.1  transition whoosh-medium-medium         -3.0dB  rehook (scene change)
-   208.5  transition swish-soft                   -3.0dB  b-map (scene change)
-   241.9  transition whoosh-medium-soft           -3.0dB  b-budget (scene change)
-   278.2  transition whoosh-slow-soft             -5.0dB  b-ippr (scene change), under speech
-   292.2  impact     impact-medium-firm           -6.0dB  b-ippr (bnone), under speech
-   301.4  transition reverse-whoosh-medium-soft   -6.0dB  a2-boom (scene change), under speech
-   329.3  transition whoosh-medium-medium         -3.0dB  a2-law (scene change)
-   353.1  transition swish-soft                   -3.0dB  a2-abroad (scene change)
-   368.2  transition whoosh-medium-soft           -3.0dB  a2-question (scene change)
-   380.8  reveal     shimmer-medium-bright        -4.0dB  a2-answer (scene change), under speech
-   388.1  transition whoosh-slow-soft             -5.0dB  a2-change (scene change), under speech
-   409.1  transition reverse-whoosh-medium-soft   -6.0dB  a3-chapter (scene change), under speech
-   416.7  transition whoosh-medium-medium         -3.0dB  a3-earned (scene change)
-   423.6  transition swish-soft                   -3.0dB  a3-share (scene change)
-   431.7  transition whoosh-medium-soft           -3.0dB  a3-everyday (scene change)
-   438.3  transition whoosh-slow-soft             -5.0dB  a3-each (scene change), under speech
-   445.2  transition reverse-whoosh-medium-soft   -6.0dB  a3-regent (scene change), under speech
-   468.2  transition whoosh-medium-medium         -3.0dB  a3-rule (scene change)
-   479.8  reveal     boom-hit-medium              -9.0dB  t-answer (scene change), under speech
-   492.2  transition swish-soft                   -3.0dB  t-three (scene change)
-   500.9  transition whoosh-medium-soft           -3.0dB  t-choice (scene change)
-   511.7  transition whoosh-slow-soft             -5.0dB  t-split (scene change), under speech
-   526.1  transition reverse-whoosh-medium-soft   -6.0dB  end (scene change), under speech
+   197.1  transition whoosh-medium-medium         -3.0dB  b-map (scene change)
+   212.7  draw       writing-marker-draw          -4.0dB  b-map (bline), under speech
+   241.6  transition swish-soft                   -3.0dB  b-budget (scene change)
+   277.8  transition whoosh-medium-soft           -3.0dB  b-ippr (scene change)
+   291.9  impact     impact-medium-firm           -6.0dB  b-ippr (bnone), under speech
+   328.6  transition whoosh-slow-soft             -5.0dB  a2-law (scene change), under speech
+   352.4  transition reverse-whoosh-medium-soft   -6.0dB  a2-abroad (scene change), under speech
+   367.5  transition whoosh-medium-medium         -3.0dB  a2-question (scene change)
+   380.0  reveal     shimmer-medium-bright        -4.0dB  a2-answer (scene change), under speech
+   387.3  transition swish-soft                   -3.0dB  a2-change (scene change)
+   408.3  transition whoosh-medium-soft           -3.0dB  a3-earned (scene change)
+   422.5  transition whoosh-slow-soft             -5.0dB  a3-share (scene change), under speech
+   430.5  transition reverse-whoosh-medium-soft   -6.0dB  a3-everyday (scene change), under speech
+   437.2  transition whoosh-medium-medium         -3.0dB  a3-each (scene change)
+   444.1  transition swish-soft                   -3.0dB  a3-regent (scene change)
+   467.1  transition whoosh-medium-soft           -3.0dB  a3-rule (scene change)
+   478.7  reveal     boom-hit-medium              -9.0dB  t-answer (scene change), under speech
+   491.1  transition whoosh-slow-soft             -5.0dB  t-three (scene change), under speech
+   499.8  transition reverse-whoosh-medium-soft   -6.0dB  t-choice (scene change), under speech
+   510.6  transition whoosh-medium-medium         -3.0dB  t-split (scene change)
+   525.0  transition swish-soft                   -3.0dB  end (scene change)
 
 How often each file played:
-  7x  whoosh-medium-soft
-  7x  whoosh-slow-soft
-  7x  reverse-whoosh-medium-soft
+  6x  whoosh-medium-soft
+  6x  whoosh-slow-soft
+  6x  reverse-whoosh-medium-soft
   6x  whoosh-medium-medium
   6x  swish-soft
   1x  sting-warm-short
   1x  impact-medium-soft
+  1x  writing-marker-draw
   1x  impact-medium-firm
   1x  shimmer-medium-bright
   1x  boom-hit-medium
@@ -64,14 +63,13 @@ Dropped:
     93.3  pop        c-licence (rig): within 6s of the impact at 97.8s
    103.5  transition c-ekofisk (scene change): within 6s of the impact at 97.8s
    191.8  pop        subscribe (scene change): within 6s of the transition at 197.1s
-   213.1  draw       b-map (bline): within 6s of the transition at 208.5s
-   294.3  transition a2-chapter (scene change): within 6s of the impact at 292.2s
-   393.2  transition a2-tank (scene change): within 6s of the transition at 388.1s
-   473.7  transition a3-budget (scene change): within 6s of the transition at 468.2s
+   293.9  transition a2-boom (scene change): within 6s of the impact at 291.9s
+   392.5  transition a2-tank (scene change): within 6s of the transition at 387.3s
+   472.5  transition a3-budget (scene change): within 6s of the transition at 467.1s
 
 Checks:
-  PASS  No file repeated within 30 seconds (closest repeat 36s apart)
+  PASS  No file repeated within 30 seconds (closest repeat 57s apart)
   PASS  At most one sound every 6 seconds (closest two sounds 6.0s apart)
-  PASS  Reveal sounds only on major moments (3 reveal(s): ident at 45.2s, a2-answer at 380.8s, t-answer at 479.8s)
-  PASS  Silence during every scripted beat (2 beat(s): 44.0-45.2s, 379.4-380.7s)
+  PASS  Reveal sounds only on major moments (3 reveal(s): ident at 45.2s, a2-answer at 380.0s, t-answer at 478.7s)
+  PASS  Silence during every scripted beat (2 beat(s): 44.0-45.2s, 378.7-380.0s)
   PASS  Counters silent (no tick sounds were asked for)

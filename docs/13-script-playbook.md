@@ -19,6 +19,7 @@ I looked for research on three things: what keeps viewers watching, how to write
 4. **Every section ends on an open loop** that the next section closes.
 5. **Change something every 60 to 90 seconds:** a new person, a new place, a direct question, a detour. In the Norway script these are the last well, the geologist from Iraq, the Britain detour and the 1986 crash.
 6. **Re-hook around one third and one half of the way through.** Restate what is still unexplained.
+6b. **One continuous story (owner, 1 December 2026).** No chapters, part cards or section titles, and no lines that announce a new section. The acts are a planning tool only. Each paragraph should lead into the next so the viewer never feels a stop.
 7. **Answer the opening question out loud** near the end, in a few sentences, then give one lesson for the viewer. **Don't ask the opening question a second time to set this up** (owner, 1 December 2026): restating it near the end sounds like a repeat. Go straight into the answer ("The oil was only the start.") and let the viewer recognise it as the answer. The outro that follows only teases the next video.
 8. **"But" and "so", not "and then".** Each beat is caused by the one before or clashes with it.
 
