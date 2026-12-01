@@ -24,7 +24,7 @@ The demo's weakness was the story, not the look. Viewers said "I already knew th
 ### 2.2 The core device: question → beat → payoff
 - Pose a real question the viewer wants answered, hold it for a moment, then deliver the answer with emphasis (a pause in the narration, the biggest visual, a reserved sound).
 - Example: "So how does Costco really earn six billion dollars a year?" … pause … "Not from anything on the shelves."
-- **Use it sparingly: 3 or 4 times per video** (the opening, and the main reveal of each act). Overused, it becomes a tic.
+- **Use it sparingly: twice per video at most** (the opening, and one big reveal in the middle). Overused, it becomes a tic. *Changed 1 December 2026: the owner found the Norway draft's questions repetitive (four of them, plus the opening question asked again at 8 minutes). The answer near the end follows straight on, without re-asking the opening question; see `13-script-playbook.md`.*
 - The pause is real: the script marks it and the pipeline inserts the silence.
 
 ### 2.3 Blueprint for an 8-minute video (about 1,400 spoken words with the channel's voice, which reads at about 190 words a minute)
@@ -141,6 +141,7 @@ Owner feedback: the sounds worked as emphasis, but the same few were repeated un
 - **The owner approves the real imagery (17 November 2026).** For each photo or footage slot, Claude offers two or three candidates on a picker page and the owner chooses, because a person judges better whether a clip fits the line.
 - **Real footage:** not built yet. Free stock video (Pexels, Pixabay: free for commercial use) is the first source to try; it needs a video-clip template and free API keys from the owner.
 - **Real photos:** only public domain, CC0 or CC BY, each with its credit shown on screen and collected for the description. Captions say what the photo really shows, including its date if it isn't from the time being described.
+- **More ambitious explainer graphics (owner, 1 December 2026, after the Norway draft).** The owner liked the video as a whole but wants the explanatory animations to be more adventurous and detailed in future videos. The Norway "tank" (oil money filling a jar, a tap letting 3% out) is the example: it works, but it is too simple. Plan richer, more detailed versions of these key mechanism graphics from the storyboard stage.
 - Style guide (colours, fonts, motion) stays as built in `pipeline/video/src/lib/theme.ts`.
 
 ## 7. Sources consulted for section 2
