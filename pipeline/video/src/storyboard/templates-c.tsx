@@ -17,7 +17,8 @@ export const Mark: React.FC<{ size: number }> = ({ size }) => (
 export const Ident: Template = ({ s }) => {
   const l = useL();
   const { t, fps } = useT();
-  const name: string = s.props.name ?? "MONEY MECHANICS";
+  const name: string = s.props.name ?? "MONEY STORIES FOREVER";
+  const nameSize = l.tall ? 84 : Math.min(112, (l.W - 260) / (name.length * 0.86)); // long names shrink to stay on one line
   const at = s.t0 + 0.15;
   const g = pop(t, fps, at, { damping: 9, stiffness: 150 });
   const leave = prog(t, s.t1 - 0.6, 0.5, ease.inOut);
@@ -31,7 +32,7 @@ export const Ident: Template = ({ s }) => {
       <Burst at={at + 0.12} x={l.cx} y={markY} size={l.tall ? 700 : 760} />
       <div style={{ position: "absolute", left: x, top: y, transform: `translate(-50%,-50%) scale(${g}) rotate(${(1 - g) * -18}deg)` }}><Mark size={size} /></div>
       <div style={{ position: "absolute", left: 0, width: l.W, top: l.cy + (l.tall ? 40 : 60), textAlign: "center", opacity: 1 - leave, transform: `translateY(${leave * -20}px)` }}>
-        <div style={{ fontFamily: F.head, fontWeight: 900, fontSize: l.tall ? 84 : 112, letterSpacing: l.tall ? 6 : 14, color: ink(s.tone), whiteSpace: l.tall ? "normal" : "nowrap", lineHeight: 1.05 }}>
+        <div style={{ fontFamily: F.head, fontWeight: 900, fontSize: nameSize, letterSpacing: l.tall ? 6 : nameSize * 0.125, color: ink(s.tone), whiteSpace: l.tall ? "normal" : "nowrap", lineHeight: 1.05 }}>
           {name.split("").map((ch, i) => {
             const a = at + 0.35 + i * 0.035;
             return <span key={i} style={{ display: "inline-block", whiteSpace: "pre", opacity: clamp01((t - a) * 9), transform: `translateY(${(1 - prog(t, a, 0.3)) * 34}px)` }}>{ch}</span>;

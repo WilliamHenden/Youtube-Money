@@ -1,7 +1,7 @@
 {
   "id": "norway-fund",
   "title": "How Norway Built the Biggest Wealth Fund on Earth",
-  "channel": "MONEY MECHANICS",
+  "channel": "MONEY STORIES FOREVER",
   "status": "DRAFT VIDEO. Script draft v3 (approved 24 November 2026), whole video. Scenes on the `placeholder` template stand in for footage, photos and graphics not made yet.",
   "voice": {
     "engine": "elevenlabs",
@@ -202,7 +202,7 @@
       "hold": 3.0,
       "enter": "cut",
       "props": {
-        "name": "MONEY MECHANICS",
+        "name": "MONEY STORIES FOREVER",
         "tagline": "How money really works"
       }
     },
