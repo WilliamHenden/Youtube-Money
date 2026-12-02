@@ -1,6 +1,6 @@
 SOUND REPORT: norway-fund (full), 537.1 seconds
 
-Music: deliberate-thought, then thinking-music from 294s (scene a2-boom), at 22 LU under the voice. The tracks are 177s and 196s long, so the first starts again 1x and the second 1x
+Music: deliberate-thought, then dreamer from 294s (scene a2-boom), at 22 LU under the voice. The tracks are 177s and 204s long, so the first starts again 1x and the second 1x
 Effects played: 36 (one every 15s on average). Requests dropped by the rules: 10.
 
 Played:
