@@ -309,6 +309,16 @@
    "under_voice_db": -6,
    "source": "SFX Kit by Wyzowl 1.0.0",
    "licence": "CC0 1.0"
+  },
+  "channel-sting": {
+   "file": "sfx/channel-sting.wav",
+   "description": "The Money Stories Forever signature (owner's pick B4, 2 Dec 2026): felt piano and plucked strings, a four-note motif, a low brass hit and a chime. Same in every video.",
+   "duration": 3.2,
+   "sync": 0.0,
+   "lufs": -21,
+   "under_voice_db": -6,
+   "source": "ElevenLabs Music v2.5, made for this channel (design/channel/sting/)",
+   "licence": "ElevenLabs paid plan, commercial use"
   }
  },
  "roles": {
@@ -354,10 +364,7 @@
    "riser-2s-soft"
   ],
   "sting": [
-   "sting-warm-short",
-   "sting-bright-short",
-   "sting-airy-short",
-   "sting-minimal-long"
+   "channel-sting"
   ]
  }
 }

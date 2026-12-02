@@ -140,10 +140,10 @@ export const Photo: Template = ({ s }) => {
     <AbsoluteFill style={{ background: C.navy, overflow: "hidden" }}>
       {p.clip ? (
         <Sequence from={Math.round(s.t0 * fps)} layout="none">
-          <OffthreadVideo muted src={staticFile(`clips/${p.clip}.mp4`)} startFrom={Math.round((p.start ?? 0) * fps)} playbackRate={p.rate ?? 1} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", objectPosition: `${fx * 100}% ${fy * 100}%`, transform: `scale(${1 + (sc - 1) * 0.4})`, transformOrigin: `${fx * 100}% ${fy * 100}%`, filter: "saturate(0.92) contrast(1.04)" }} />
+          <OffthreadVideo muted src={staticFile(`clips/${p.clip}.mp4`)} startFrom={Math.round((p.start ?? 0) * fps)} playbackRate={p.rate ?? 1} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", objectPosition: `${fx * 100}% ${fy * 100}%`, transform: `scale(${1 + (sc - 1) * 0.4})`, transformOrigin: `${fx * 100}% ${fy * 100}%`, filter: p.old ? "grayscale(1) sepia(0.16) contrast(1.2) brightness(0.9)" : "saturate(0.92) contrast(1.04)" }} />
         </Sequence>
       ) : (
-        <Img src={staticFile(`photos/${p.photo}.jpg`)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", objectPosition: `${fx * 100}% ${fy * 100}%`, transform: `scale(${sc}) translateX(${dx}%)`, transformOrigin: `${fx * 100}% ${fy * 100}%`, filter: "saturate(0.92) contrast(1.04)" }} />
+        <Img src={staticFile(`photos/${p.photo}.jpg`)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", objectPosition: `${fx * 100}% ${fy * 100}%`, transform: `scale(${sc}) translateX(${dx}%)`, transformOrigin: `${fx * 100}% ${fy * 100}%`, filter: p.old ? "grayscale(1) sepia(0.16) contrast(1.2) brightness(0.9)" : "saturate(0.92) contrast(1.04)" }} />
       )}
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(9,18,30,0.55) 0%, rgba(9,18,30,0) 26%, rgba(9,18,30,0) 46%, rgba(9,18,30,0.88) 100%)" }} />
       <AbsoluteFill style={{ background: `radial-gradient(900px 700px at ${20 + k * 18}% ${l.tall ? 30 : 24}%, rgba(245,184,61,0.14), transparent 70%)`, mixBlendMode: "screen" }} />

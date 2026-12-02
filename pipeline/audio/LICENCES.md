@@ -24,6 +24,8 @@ Add a line whenever a file is added. Nothing goes into `library/` without one.
 
 `library/sounds.json` holds each file's length, sync point and level, copied from the kit's own data.
 
+**Channel sting: `library/sfx/channel-sting.wav`** (the only file in the `sting` role since 2 December 2026, used for the intro and end card). Made for this channel with ElevenLabs Music v2.5 on the owner's paid Starter plan; ElevenLabs' music terms allow commercial use, monetised YouTube included, on paid self-serve plans. Owner's pick B4 from `design/channel/sting/` (`options/el-b3.mp3`), cut to 3.2 s with a fade. Don't register it with Content ID. The four old Wyzowl stings stay in the folder, unused.
+
 ## Music: `library/music/`
 
 | File | Track | Author | Licence | Source |

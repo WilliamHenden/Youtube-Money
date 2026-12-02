@@ -7,5 +7,68 @@
   "credit": "Knudsens Fotosenter / DEXTRA Photo, CC BY 4.0, via Wikimedia Commons",
   "page": "https://commons.wikimedia.org/wiki/File:Ekofisk_2-4_K_(DEX_KF_000635).jpg",
   "needs_credit": true
+ },
+ "rig-old": {
+  "title": "Pixabay photo 2191711 by catmoz",
+  "author": "catmoz",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "catmoz / Pixabay",
+  "page": "https://pixabay.com/photos/oil-rig-sea-oil-gas-drill-2191711/",
+  "needs_credit": false
+ },
+ "rig-scotland": {
+  "title": "Pixabay photo 3522594 by MustangJoe",
+  "author": "MustangJoe",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "MustangJoe / Pixabay",
+  "page": "https://pixabay.com/photos/oil-rig-scotland-cromarty-firth-3522594/",
+  "needs_credit": false
+ },
+ "oslo": {
+  "title": "Pixabay photo 4075764 by Photorama",
+  "author": "Photorama",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "Photorama / Pixabay",
+  "page": "https://pixabay.com/photos/city-town-sea-view-oslo-norway-4075764/",
+  "needs_credit": false
+ },
+ "cores": {
+  "title": "Pixabay photo 1637778 by Efraimstochter",
+  "author": "Efraimstochter",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "Efraimstochter / Pixabay",
+  "page": "https://pixabay.com/photos/mining-drill-cores-boxes-stacked-1637778/",
+  "needs_credit": false
+ },
+ "foundry": {
+  "title": "Pixabay photo 687087 by wetaft",
+  "author": "wetaft",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "wetaft / Pixabay",
+  "page": "https://pixabay.com/photos/fire-molten-metal-metallurgy-687087/",
+  "needs_credit": false
+ },
+ "bank": {
+  "title": "Pixabay photo 371288 by hslergr1",
+  "author": "hslergr1",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "hslergr1 / Pixabay",
+  "page": "https://pixabay.com/photos/national-bank-swiss-national-bank-371288/",
+  "needs_credit": false
+ },
+ "regent": {
+  "title": "Pixabay photo 526246 by Ichigo121212",
+  "author": "Ichigo121212",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "Ichigo121212 / Pixabay",
+  "page": "https://pixabay.com/photos/london-regent-street-england-street-526246/",
+  "needs_credit": false
  }
 }
