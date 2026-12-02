@@ -32,6 +32,7 @@ Add a line whenever a file is added. Nothing goes into `library/` without one.
 |---|---|---|---|---|
 | deliberate-thought.mp3 | Deliberate Thought | Kevin MacLeod | CC BY 4.0 | [incompetech.com](https://incompetech.com/music/royalty-free/music.html), downloaded 13 November 2026 |
 | thinking-music.mp3 | Thinking Music | Kevin MacLeod | CC BY 4.0 | [incompetech.com](https://incompetech.com/music/royalty-free/music.html), downloaded 13 November 2026 |
+| dreamer.mp3 | Dreamer | Kevin MacLeod | CC BY 4.0 | [incompetech.com](https://incompetech.com/music/royalty-free/music.html), downloaded 2 December 2026 (owner's pick for the Norway video's second half) |
 
 - **CC BY means credit is required.** The exact credit lines are in `library/music/tracks.json`, and every build writes them into `out/<video>-credits.txt` for the YouTube description. A video using these tracks must carry that credit.
 - CC BY 4.0 allows commercial use and monetised videos. The licence is stated on the composer's site: https://incompetech.com/music/royalty-free/licenses/ (he also sells a no-credit licence, which isn't needed while the credit is given).
