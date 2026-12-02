@@ -5,6 +5,7 @@ import { feature } from "topojson-client";
 import world from "world-atlas/countries-50m.json";
 import { glide, lerp, pop, rnd, useT } from "../lib/anim";
 import { Icon } from "../components/ui";
+import { ShareRing } from "./templates-d";
 import {
   Accent, Body, C, Card, F, Head, Heading, Kicker, OilDrop, Rise, SceneCtx, Source, Stage, Template, clamp01, colour, ease, headingSpace, ink, prog, sub, useL, when,
 } from "./kit";
@@ -156,6 +157,11 @@ export const Photo: Template = ({ s }) => {
           </Rise>
         )}
       </div>
+      {p.badge && (
+        <div style={{ position: "absolute", right: l.tall ? undefined : 120, left: l.tall ? l.cx - 150 : undefined, top: l.tall ? 420 : 300 }}>
+          <ShareRing value={p.badge.value} at={when(s, p.badge.cue)} label={p.badge.label} size={l.tall ? 300 : 280} />
+        </div>
+      )}
       <div style={{ position: "absolute", right: l.tall ? undefined : 60, left: l.tall ? 0 : undefined, width: l.tall ? l.W : undefined, top: l.tall ? 200 : 50, textAlign: l.tall ? "center" : "right", opacity: prog(t, s.t0 + 0.7, 0.5) * 0.92, fontFamily: F.body, fontWeight: 600, fontSize: l.tall ? 26 : 23, color: "rgba(255,255,255,0.86)", textShadow: "0 2px 8px rgba(0,0,0,0.7)", lineHeight: 1.35 }}>
         {p.caption && <div>{p.caption}</div>}
         {credit && <div style={{ fontWeight: 500, opacity: 0.85 }}>{p.clip ? "Footage" : "Photo"}: {credit}</div>}
