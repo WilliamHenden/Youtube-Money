@@ -11,3 +11,4 @@ projects/*/build/
 out/*-raw.mp4
 projects/.media-cache/
 out/*-draft.mp4
+projects/*/clips/*.mp4

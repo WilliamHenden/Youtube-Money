@@ -103,7 +103,7 @@ Each has a 16:9 and a 9:16 layout. Code: `video/src/storyboard/`.
 | `chart` | Line or area chart over time | `title`, `points[[x, y]]`, `xTicks`, `yTicks`, `ySuffix`, `cue`, `annotations[{x, label}]` |
 | `timeline` | Events along a line | `title`, `events[{label, text, cue, highlight}]` |
 | `map` | Countries, a drawn border, labelled points, zoom | `center`, `span`, `countries[{name, label, color, labelAt}]`, `lines[{points, cue, label}]`, `points[{lon, lat, label, cue, kind}]`, `zoomTo{center, span, at or cue, dur}` |
-| `photo` | A real photo with slow movement | `photo`, `kicker`, `title`, `titleCue`, `caption`, `move`, `focus`. The credit is added automatically. |
+| `photo` | A real photo with slow movement | `photo`, `kicker`, `title`, `titleCue`, `caption`, `move`, `focus`, `old` (true: graded to old black-and-white film). The credit is added automatically. |
 | `split` | Two sides compared | `kicker`, `left{…}`, `right{…}`: `flag`, `label`, `value` or `text`, `unit`, `caption`, `cue`, `labelCue` (the heading lights up before the figure lands), `color` |
 | `icons` | 2–4 items appearing in turn | `title`, `items[{icon, label, text, cue}]` |
 | `question` | The question before a beat | `kicker`, `text`, `accent`, `cue` |
