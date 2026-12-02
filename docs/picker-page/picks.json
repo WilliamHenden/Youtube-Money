@@ -1,0 +1,259 @@
+{
+ "doc": "norway-stock-and-sting",
+ "slots": [
+  {
+   "id": "h-fund",
+   "where": "Opening shot",
+   "line": "Norway has the largest sovereign wealth fund in the entire world, currently valued at around two point three trillion dollars.",
+   "want": "Aerial over Norway's coast and fjords, slow and wide. The $2.3 trillion figure lands over it.",
+   "kind": "video",
+   "opts": [
+    [
+     277842,
+     "Lofoten peaks above a fjord, drone"
+    ],
+    [
+     112237,
+     "A small island in a still blue fjord"
+    ],
+    [
+     102481,
+     "Snowy Lofoten coastline from above (tagged Norway and Sweden)"
+    ]
+   ]
+  },
+  {
+   "id": "h-nooil",
+   "where": "Hook, 'none of it was supposed to happen'",
+   "line": "Norway's own geologists once told the government there was almost certainly no oil worth finding.",
+   "want": "1960s offshore drilling, black and white, grainy. Pixabay has no real 1960s archive, so these are modern rigs we'd grade to old black-and-white film.",
+   "kind": "photo",
+   "opts": [
+    [
+     4581167,
+     "Drilling rigs in Esbjerg harbour, already black and white"
+    ],
+    [
+     953304,
+     "A rig lit up at night in a Belfast shipyard"
+    ],
+    [
+     2191711,
+     "A lone platform on the horizon at sunset"
+    ]
+   ],
+   "alt": "Or I search Wikimedia for a real 1960s photo from the Norwegian Petroleum Museum"
+  },
+  {
+   "id": "c-phillips",
+   "where": "1969, Phillips ready to give up",
+   "line": "The American company Phillips Petroleum had had enough, and it was ready to pack up and go home.",
+   "want": "A drilling rig in rough northern waters. Modern photos; graded down to look older.",
+   "kind": "photo",
+   "opts": [
+    [
+     4699039,
+     "Rig and supply boat in a rough North Sea"
+    ],
+    [
+     3522594,
+     "Rig in the Cromarty Firth, Scotland"
+    ],
+    [
+     5232047,
+     "Platform on a flat grey sea"
+    ]
+   ],
+   "alt": "Or I search Wikimedia for a real Phillips rig photo from the period"
+  },
+  {
+   "id": "a1-oslo",
+   "where": "Who did the oil belong to?",
+   "line": "The first thing Norway had to decide was who the oil belonged to.",
+   "want": "Norway's government in Oslo. Today's photos of the old buildings.",
+   "kind": "photo",
+   "opts": [
+    [
+     4902502,
+     "The Storting (parliament), its round brick front"
+    ],
+    [
+     2413682,
+     "University of Oslo on Karl Johans gate (not a government building)"
+    ],
+    [
+     4075764,
+     "Oslo and its harbour from the hills, today"
+    ]
+   ]
+  },
+  {
+   "id": "a1-kasim",
+   "where": "Farouk al-Kasim arrives",
+   "line": "In 1968, an Iraqi geologist called Farouk al-Kasim moved to Norway with his Norwegian wife.",
+   "want": "Pixabay has no photo of him. These are stand-ins about geology.",
+   "kind": "photo",
+   "opts": [
+    [
+     1637778,
+     "Boxes of drill-core rock samples"
+    ],
+    [
+     2750965,
+     "Geologists' hands and hammers on rock"
+    ],
+    [
+     10572441,
+     "Eroded rock layers from above"
+    ]
+   ],
+   "alt": "Or I look for a real photo of him with a licence we can use"
+  },
+  {
+   "id": "b-fair",
+   "where": "Britain in the early 1980s",
+   "line": "Britain had fourteen times as many people to share its oil between, and it was deep in a recession.",
+   "want": "Britain's recession: closed factories. Calm and dark.",
+   "kind": "photo",
+   "opts": [
+    [
+     164196,
+     "Old works and chimney, Dudley, England"
+    ],
+    [
+     6619511,
+     "Abandoned brickworks chimney, Bedfordshire, from above"
+    ],
+    [
+     1356004,
+     "Offshore platforms at dusk (Gulf of Mexico, not Britain)"
+    ]
+   ]
+  },
+  {
+   "id": "a2-banks",
+   "where": "Norway's bank crisis after 1986",
+   "line": "The state ended up having to rescue its biggest banks.",
+   "want": "A downturn: shut shops or a bank. None of these are in Norway.",
+   "kind": "photo",
+   "opts": [
+    [
+     4489926,
+     "Boarded-up old shopfront (Germany)"
+    ],
+    [
+     5276146,
+     "Closed shop shutters (New York)"
+    ],
+    [
+     371288,
+     "A grand bank building (the Swiss National Bank)"
+    ]
+   ]
+  },
+  {
+   "id": "a3-regent",
+   "where": "The fund buys into Regent Street",
+   "line": "When the fund made its first ever property purchase, in 2011...",
+   "want": "Regent Street, London. A quarter of the street gets highlighted on top.",
+   "kind": "photo",
+   "opts": [
+    [
+     526246,
+     "Regent Street's curve with a red bus"
+    ],
+    [
+     2586539,
+     "Regent Street shopfronts (looks like it; not labelled)"
+    ],
+    [
+     598182,
+     "A London street at sunset (general)"
+    ]
+   ]
+  },
+  {
+   "id": "t-choice",
+   "where": "Closing, the personal lesson",
+   "line": "Most of us face the same choice on a smaller scale.",
+   "want": "Quiet Norway: a town, people, then the fjords. Reflective, slow.",
+   "kind": "video",
+   "opts": [
+    [
+     89372,
+     "Bergen city square, people relaxing by the water"
+    ],
+    [
+     104209,
+     "Lofoten fishing village in snow, drone (tagged Norway and Sweden)"
+    ],
+    [
+     130866,
+     "Sunrise over a fjord, drone"
+    ]
+   ]
+  }
+ ],
+ "stings": [
+  [
+   "code-c-rising-coin",
+   "C1",
+   "Composed in code: 'Rising coin'",
+   "Piano climbs three notes, a bell doubles the top note over a warm chord. 3.6 s."
+  ],
+  [
+   "code-d-ledger",
+   "C2",
+   "Composed in code: 'Ledger'",
+   "A swell into a deep hit, then a four-note mallet tune and a bell. 3.8 s."
+  ],
+  [
+   "el-a2",
+   "A1",
+   "ElevenLabs, piano style, take 1",
+   "4 s"
+  ],
+  [
+   "el-a3",
+   "A2",
+   "ElevenLabs, piano style, take 2",
+   "4 s"
+  ],
+  [
+   "el-a1",
+   "A3",
+   "ElevenLabs, piano style, take 3",
+   "6 s (would be trimmed)"
+  ],
+  [
+   "el-a4",
+   "A4",
+   "ElevenLabs, piano style, take 4",
+   "6 s (would be trimmed)"
+  ],
+  [
+   "el-b1",
+   "B1",
+   "ElevenLabs, piano and brass style, take 1",
+   "4 s"
+  ],
+  [
+   "el-b4",
+   "B2",
+   "ElevenLabs, piano and brass style, take 2",
+   "4 s"
+  ],
+  [
+   "el-b2",
+   "B3",
+   "ElevenLabs, piano and brass style, take 3",
+   "6 s (would be trimmed)"
+  ],
+  [
+   "el-b3",
+   "B4",
+   "ElevenLabs, piano and brass style, take 4",
+   "6 s (would be trimmed)"
+  ]
+ ]
+}

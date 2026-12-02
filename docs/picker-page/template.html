@@ -1,0 +1,236 @@
+<title>Norway Footage Picker</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+/* Layout: one column of decisions, each a row of picture cards you tap like a contact sheet; a save bar stays at the bottom.
+   Colours and type are the channel's own (navy, cream, gold; Montserrat headings, Inter body, a serif for narration lines). */
+:root {
+  --bg: #F4EFE6; --surface: #FFFDF8; --ink: #0E1A2B; --soft: #55627A; --line: #D9CFBB;
+  --accent: #A86F0E; --pick: #F5B83D; --pick-ink: #0E1A2B; --chip: #ECE4D3; --ok: #1E8C55; --frame: #0E1A2B;
+  --head: Montserrat, "Arial Black", Arial, sans-serif; --body: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; --read: "Source Serif 4", Georgia, serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0E1A2B; --surface: #15243A; --ink: #F4EFE6; --soft: #9FAEC4; --line: #2B405F;
+  --accent: #F5B83D; --pick: #F5B83D; --pick-ink: #0E1A2B; --chip: #22385A; --ok: #45C987; --frame: #060D17; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0E1A2B; --surface: #15243A; --ink: #F4EFE6; --soft: #9FAEC4; --line: #2B405F;
+  --accent: #F5B83D; --pick: #F5B83D; --pick-ink: #0E1A2B; --chip: #22385A; --ok: #45C987; --frame: #060D17; color-scheme: dark }
+
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 28px 140px; }
+.col { max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px; }
+h1, h2 { font-family: var(--head); margin: 0; text-wrap: balance; letter-spacing: -0.01em; }
+h1 { font-size: clamp(30px, 7vw, 44px); font-weight: 900; line-height: 1.05; }
+h2 { font-size: 24px; font-weight: 800; line-height: 1.15; }
+p { margin: 0; }
+header { display: flex; flex-direction: column; gap: 12px; max-width: 700px; }
+.eyebrow { font-weight: 700; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); }
+.lede, .help { color: var(--soft); max-width: 62ch; }
+.todo { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 4px 0 0; list-style: none; }
+.todo a { display: inline-flex; align-items: center; gap: 7px; text-decoration: none; color: var(--ink); background: var(--chip); border-radius: 999px; padding: 6px 13px 6px 7px; font-weight: 600; font-size: 13px; }
+.dot { width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--soft); flex: none; display: inline-flex; align-items: center; justify-content: center; font-size: 11px; color: #fff; }
+.done .dot { background: var(--ok); border-color: var(--ok); }
+
+section { display: flex; flex-direction: column; gap: 16px; scroll-margin-top: 16px; }
+.sec-head { display: flex; flex-direction: column; gap: 8px; border-top: 3px solid var(--ink); padding-top: 14px; }
+.line { font-family: var(--read); font-size: 20px; line-height: 1.4; max-width: 60ch; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.opt { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.card { position: relative; display: flex; flex-direction: column; gap: 8px; cursor: pointer; border-radius: 12px; padding: 6px; border: 3px solid transparent; background: var(--surface); }
+.card input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+.card:has(input:checked) { border-color: var(--pick); background: var(--chip); }
+.card:has(input:focus-visible) { outline: 3px solid var(--pick); outline-offset: 2px; }
+.frame { position: relative; display: block; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; background: var(--frame); max-width: 100%; }
+.frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tag { position: absolute; left: 8px; top: 8px; background: rgba(6,13,23,.78); color: #fff; font: 700 11px/1 var(--body); letter-spacing: .12em; padding: 5px 7px; border-radius: 4px; }
+.card:has(input:checked) .frame::after { content: "✓ Picked"; position: absolute; right: 8px; top: 8px; background: var(--pick); color: var(--pick-ink); font: 700 12px/1 var(--body); padding: 6px 9px; border-radius: 999px; }
+.cap { font-size: 15px; font-weight: 600; padding: 0 4px 4px; }
+.under { padding: 0 10px; }
+.ext { font-size: 14px; color: var(--accent); font-weight: 600; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { position: relative; cursor: pointer; }
+.chip input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+.chip span { display: inline-block; padding: 9px 15px; border-radius: 999px; background: var(--chip); font-weight: 600; font-size: 14px; border: 2px solid transparent; }
+.chip input:checked + span { background: var(--pick); color: var(--pick-ink); border-color: var(--pick-ink); }
+.chip input:focus-visible + span { outline: 3px solid var(--pick); outline-offset: 2px; }
+input[type="text"], textarea { font: inherit; font-size: 15px; color: var(--ink); background: var(--surface); border: 2px solid var(--line); border-radius: 12px; padding: 10px 13px; width: 100%; box-sizing: border-box; max-width: 700px; }
+input[type="text"]:focus-visible, textarea:focus-visible, button:focus-visible, a:focus-visible { outline: 3px solid var(--pick); outline-offset: 2px; }
+
+.stings { display: flex; flex-direction: column; gap: 8px; max-width: 700px; }
+.group { font-weight: 700; font-size: 13px; color: var(--soft); margin-top: 10px; letter-spacing: .06em; text-transform: uppercase; }
+.sting { display: flex; align-items: center; gap: 12px; background: var(--surface); border-radius: 12px; padding: 8px 10px; border: 3px solid transparent; }
+.sting:has(input:checked) { border-color: var(--pick); background: var(--chip); }
+.play { flex: none; width: 46px; height: 46px; border-radius: 50%; border: 0; background: var(--ink); color: var(--bg); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
+.play svg { width: 22px; height: 22px; fill: currentColor; }
+.play.on { background: var(--pick); color: var(--pick-ink); }
+.sting-pick { position: relative; display: flex; align-items: center; gap: 12px; flex: 1; min-width: 0; cursor: pointer; }
+.sting-pick input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+.code { font-family: var(--head); font-weight: 800; font-size: 18px; width: 30px; flex: none; }
+.st { display: flex; flex-direction: column; min-width: 0; }
+.st small { color: var(--soft); font-size: 13px; }
+.sting:has(input:focus-visible) { outline: 3px solid var(--pick); outline-offset: 2px; }
+
+.bar { position: fixed; left: 0; right: 0; bottom: 0; background: var(--surface); border-top: 2px solid var(--line); z-index: 5;
+  padding: 12px max(16px, env(safe-area-inset-right, 0px)) calc(12px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
+.bar-in { max-width: 980px; margin: 0 auto; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+#status { flex: 1; min-width: 180px; font-size: 14px; color: var(--soft); }
+#status b { color: var(--ink); }
+.btn { font: 700 16px var(--body); border: 0; border-radius: 999px; padding: 12px 22px; cursor: pointer; background: var(--pick); color: var(--pick-ink); }
+.btn.alt { background: var(--chip); color: var(--ink); font-size: 14px; padding: 10px 16px; }
+#copy textarea { min-height: 160px; }
+.note-list { margin: 0; padding-left: 20px; color: var(--soft); font-size: 15px; display: flex; flex-direction: column; gap: 4px; max-width: 62ch; }
+@media (prefers-reduced-motion: no-preference) { .card, .sting, .chip span { transition: border-color .15s, background-color .15s; } }
+</style>
+
+<div class="col">
+<header>
+  <span class="eyebrow">Money Stories Forever · Norway video</span>
+  <h1>Pick the footage and the intro sting</h1>
+  <p class="lede">Tap one picture per slot. Tap “Watch the clip” to see a video move. At the top, play the ten intro stings and pick your favourite. Then press Save at the bottom.</p>
+  <ul class="todo" id="todo"></ul>
+</header>
+
+<section id="sting">
+  <div class="sec-head"><span class="eyebrow">Channel intro · the same in every video</span>
+  <h2>Which sting sticks in your head?</h2>
+  <p class="help">About 3 seconds, played under the Money Stories Forever title card. All ten are set to the same loudness. Headphones help.</p></div>
+  <div class="stings">
+    <div class="group">Composed in code (we own them outright)</div>
+    {{STINGS}}
+  </div>
+  <div class="chips"><label class="chip"><input type="radio" name="sting" id="sting-none" value="none"><span>None yet: make more like…</span></label></div>
+  <input type="text" id="sting-note" data-note="sting" placeholder="What you liked or didn't, e.g. “like B2 but shorter”">
+</section>
+
+<section id="music">
+  <div class="sec-head"><span class="eyebrow">One quick question</span>
+  <h2>The second-half music</h2>
+  <p class="help">From “Now, back to Norway”, the draft plays the track “Thinking Music”. You mentioned it might be music we didn’t like. Keep it?</p></div>
+  <div class="chips">
+    <label class="chip"><input type="radio" name="music2" id="music2-keep" value="keep"><span>Keep it</span></label>
+    <label class="chip"><input type="radio" name="music2" id="music2-swap" value="swap"><span>Swap it for something calmer</span></label>
+  </div>
+</section>
+
+{{SLOTS}}
+
+<section id="later">
+  <div class="sec-head"><span class="eyebrow">Nothing to pick here</span>
+  <h2>Built in code later</h2></div>
+  <ul class="note-list">
+    <li>The scale moment (world map lighting up), the 1958 letter, the last-well drill, the tax and budget grids, the oil price crash chart, the fund growth chart and the Regent Street highlight are all graphics I build once you’ve picked.</li>
+    <li>Only the clips and photos you pick here get downloaded. Licence: Pixabay Content License, free for monetised videos; credits go in the description anyway.</li>
+  </ul>
+  <label for="general" class="eyebrow">Anything else?</label>
+  <textarea id="general" data-note="general" placeholder="Optional"></textarea>
+</section>
+
+<section id="copy" hidden>
+  <h2>Your picks as text</h2>
+  <textarea id="copybox" readonly></textarea>
+</section>
+</div>
+
+<div class="bar"><div class="bar-in">
+  <span id="status">Loading…</span>
+  <button type="button" class="btn alt" id="copybtn">Copy picks</button>
+  <button type="button" class="btn" id="savebtn">Save</button>
+</div></div>
+
+<script>
+(function () {
+  var DOC = "{{DOC}}", DRAFT = "picker-draft-" + DOC;
+  var SLOTS = {{SLOTIDS}}, TODO = {{TODO}};
+  var ALL = ["sting", "music2"].concat(SLOTS);
+  var db = null, dirty = false;
+  var $ = function (id) { return document.getElementById(id); };
+  var status = $("status");
+
+  // Stings: one plays at a time; tapping a playing one stops it.
+  var playing = null;
+  document.querySelectorAll(".play").forEach(function (b) {
+    var a = $(b.getAttribute("data-a"));
+    a.addEventListener("ended", function () { b.classList.remove("on"); playing = null; });
+    b.addEventListener("click", function () {
+      if (playing && playing !== a) { playing.pause(); playing.currentTime = 0; document.querySelector('[data-a="' + playing.id + '"]').classList.remove("on"); }
+      if (!a.paused) { a.pause(); a.currentTime = 0; b.classList.remove("on"); playing = null; return; }
+      a.currentTime = 0; var pr = a.play(); if (pr && pr.catch) pr.catch(function () {});
+      b.classList.add("on"); playing = a;
+    });
+  });
+
+  function collect() {
+    var a = {};
+    ALL.forEach(function (k) { var c = document.querySelector('input[name="' + k + '"]:checked'); a[k] = c ? c.value : ""; });
+    document.querySelectorAll("[data-note]").forEach(function (el) { var v = el.value.trim(); if (v) a[el.getAttribute("data-note") + "_note"] = v; });
+    return a;
+  }
+  function apply(a) {
+    if (!a) return;
+    ALL.forEach(function (k) { if (!a[k]) return; var el = document.querySelector('input[name="' + k + '"][value="' + CSS.escape(String(a[k])) + '"]'); if (el) el.checked = true; });
+    document.querySelectorAll("[data-note]").forEach(function (el) { var v = a[el.getAttribute("data-note") + "_note"]; if (typeof v === "string") el.value = v; });
+    progress();
+  }
+  function asText(a) {
+    var lines = ["Norway picks:"];
+    ALL.forEach(function (k) { lines.push(k + ": " + (a[k] || "(not picked)") + (a[k + "_note"] ? " — " + a[k + "_note"] : "")); });
+    if (a.general_note) lines.push("Other: " + a.general_note);
+    return lines.join("\n");
+  }
+  function progress() {
+    var a = collect(), left = 0, todo = $("todo");
+    todo.textContent = "";
+    [["sting", "Intro sting"], ["music2", "Second-half music"]].concat(TODO).forEach(function (s) {
+      var ok = !!a[s[0]]; if (!ok) left++;
+      var li = document.createElement("li"); li.className = ok ? "done" : "";
+      var link = document.createElement("a"); link.href = "#" + s[0];
+      var dot = document.createElement("span"); dot.className = "dot"; dot.textContent = ok ? "✓" : "";
+      link.appendChild(dot); link.appendChild(document.createTextNode(s[1])); li.appendChild(link); todo.appendChild(li);
+    });
+    return left;
+  }
+  function say(h) { status.innerHTML = h; }
+  function draft() { try { localStorage.setItem(DRAFT, JSON.stringify(collect())); } catch (e) {} }
+  var N = ALL.length;
+  document.addEventListener("change", function () { dirty = true; var left = progress(); draft(); say(left ? "<b>" + left + " of " + N + "</b> still to pick. Not saved yet." : "<b>All picked.</b> Press Save."); });
+  document.addEventListener("input", function (e) { if (e.target.hasAttribute("data-note")) { dirty = true; draft(); } });
+
+  function showCopy(a) { $("copy").hidden = false; $("copybox").value = asText(a); }
+  $("savebtn").addEventListener("click", async function () {
+    var a = collect(); draft();
+    if (!db) { showCopy(a); $("copy").scrollIntoView({ block: "center" }); say("Saving isn't available in this view. Your picks are at the bottom as text: paste them into the chat."); return; }
+    say("Saving…");
+    try {
+      a.savedAt = new Date().toISOString();
+      await db.doc("decisions/" + DOC).set(a);
+      dirty = false; var left = progress();
+      say("<b>Saved.</b> " + (left ? left + " still to pick. " : "") + "Tell Claude “I've picked”.");
+    } catch (e) { showCopy(a); say("<b>Couldn't save</b> (" + ((e && e.code) || "error") + "). Your picks are at the bottom as text: paste them into the chat."); }
+  });
+  $("copybtn").addEventListener("click", function () {
+    var a = collect(), text = asText(a); showCopy(a);
+    var fallback = function () { $("copybox").focus(); $("copybox").select(); say("Text selected at the bottom. Copy it and paste it into the chat."); };
+    try { navigator.clipboard.writeText(text).then(function () { say("<b>Copied.</b> Paste it into the chat."); }, fallback); } catch (e) { fallback(); }
+  });
+
+  progress();
+  (async function load() {
+    var local = null;
+    try { local = JSON.parse(localStorage.getItem(DRAFT) || "null"); } catch (e) {}
+    try { db = window.claude && window.claude.use ? await window.claude.use("db") : null; } catch (e) { db = null; }
+    var saved = null;
+    if (db) {
+      try {
+        var snap = await Promise.race([db.doc("decisions/" + DOC).get(), new Promise(function (_, rej) { setTimeout(function () { rej({ code: "timeout" }); }, 10000); })]);
+        if (snap && snap.exists) saved = snap.data();
+      } catch (e) {}
+    }
+    if (!dirty) apply(saved || local);
+    if (saved && saved.savedAt) say("Showing the picks you saved on <b>" + new Date(saved.savedAt).toLocaleString([], { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) + "</b>.");
+    else if (db) say("Nothing saved yet. Tap your picks, then Save.");
+    else say("Tap your picks, then Copy picks and paste them into the chat.");
+  })();
+})();
+</script>
