@@ -2,7 +2,7 @@ import React from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
 import { glide, lerp, pop, useT } from "../lib/anim";
 import { Burst, Rays } from "../components/ui";
-import { C, F, Flag, Heading, Kicker, Template, clamp01, ease, headingSpace, ink, prog, sub, useL, when } from "./kit";
+import { C, F, Flag, Heading, Kicker, Template, clamp01, colour, ease, headingSpace, ink, prog, sub, useL, when } from "./kit";
 import { MapScene } from "./templates-b";
 
 /* The channel's mark: the yellow tile with a dollar sign, at any size. */
@@ -62,11 +62,11 @@ export const Thumb: Template = ({ s }) => {
         <div style={{ position: "absolute", left: "49.2%", top: -40, width: 26, height: 1200, background: C.yellow, transform: "rotate(7.5deg)", boxShadow: "0 0 40px rgba(0,0,0,0.5)" }} />
         <div style={{ position: "absolute", left: 90, top: 110, display: "flex", flexDirection: "column", gap: 50 }}>
           <Flag country="norway" w={360} />
-          <div><Huge size={250} color={C.yellow}>{p.left ?? "$2.3"}</Huge><Huge size={150} color={C.white}>{p.leftUnit ?? "TRILLION"}</Huge></div>
+          <div><Huge size={p.leftSize ?? 250} color={C.yellow}>{p.left ?? "$2.3"}</Huge>{p.leftUnit !== "" && <Huge size={150} color={C.white}>{p.leftUnit ?? "TRILLION"}</Huge>}</div>
         </div>
         <div style={{ position: "absolute", right: 110, top: 110, display: "flex", flexDirection: "column", alignItems: "flex-end", gap: 50 }}>
           <Flag country="uk" w={360} />
-          <Huge size={400} color={C.white}>{p.right ?? "£0"}</Huge>
+          <Huge size={p.rightSize ?? 400} color={p.rightColor ? colour(p.rightColor) : C.white}>{p.right ?? "£0"}</Huge>
         </div>
         {p.top && <div style={{ position: "absolute", left: 0, right: 0, top: 26, textAlign: "center" }}><span style={{ fontFamily: F.head, fontWeight: 900, fontSize: 64, color: C.navy, background: C.yellow, padding: "8px 34px", borderRadius: 16, letterSpacing: 4 }}>{p.top}</span></div>}
       </AbsoluteFill>
@@ -77,11 +77,12 @@ export const Thumb: Template = ({ s }) => {
         <Img src={staticFile(`photos/${p.photo}.jpg`)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", objectPosition: "38% 45%", transform: "scale(1.28) translateX(12%)", filter: "saturate(1.05) contrast(1.1)" }} />
         <AbsoluteFill style={{ background: "linear-gradient(90deg, rgba(9,18,30,0.94) 0%, rgba(9,18,30,0.8) 40%, rgba(9,18,30,0.05) 72%)" }} />
         <div style={{ position: "absolute", left: 90, top: 150, display: "flex", flexDirection: "column", gap: 34 }}>
-          <Huge size={130} color={C.white}>{p.line1 ?? "THEY SAVED"}</Huge>
-          <Huge size={290} color={C.yellow}>{p.big ?? "$2.3T"}</Huge>
-          <div style={{ display: "flex", alignItems: "center", gap: 30, marginTop: 20 }}>
-            <Flag country="uk" w={170} /><Huge size={118} color={C.white}>{p.line2 ?? "SAVED £0"}</Huge>
-          </div>
+          {p.flag && <Flag country={p.flag} w={230} />}
+          {p.line1 !== "" && <Huge size={130} color={C.white}>{p.line1 ?? "THEY SAVED"}</Huge>}
+          <Huge size={p.bigSize ?? 290} color={C.yellow}>{p.big ?? "$2.3T"}</Huge>
+          {p.line2 !== "" && <div style={{ display: "flex", alignItems: "center", gap: 30, marginTop: 20 }}>
+            {p.line2Flag !== "" && <Flag country={p.line2Flag ?? "uk"} w={170} />}<Huge size={118} color={C.white}>{p.line2 ?? "SAVED £0"}</Huge>
+          </div>}
         </div>
       </AbsoluteFill>
     );
@@ -89,9 +90,9 @@ export const Thumb: Template = ({ s }) => {
     <AbsoluteFill>
       <MapScene s={{ ...s, t0: s.t0 - 20, props: p.map }} />
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, transparent 40%, rgba(5,10,18,0.55) 100%)" }} />
-      <div style={{ position: "absolute", left: 120, top: 400 }}><Huge size={300} color={C.white}>{p.left ?? "£0"}</Huge></div>
-      <div style={{ position: "absolute", right: 70, top: 250, textAlign: "right" }}><Huge size={250} color={C.yellow}>{p.right ?? "$2.3T"}</Huge></div>
-      <div style={{ position: "absolute", left: 0, right: 0, bottom: 50, textAlign: "center" }}><span style={{ fontFamily: F.head, fontWeight: 900, fontSize: 104, color: C.navy, background: C.yellow, padding: "10px 44px", borderRadius: 22, letterSpacing: 2 }}>{p.bottom ?? "SAME OIL"}</span></div>
+      <div style={{ position: "absolute", left: p.leftAt?.[0] ?? 120, top: p.leftAt?.[1] ?? 400 }}><Huge size={p.leftSize ?? 300} color={p.leftColor ? colour(p.leftColor) : C.white}>{p.left ?? "£0"}</Huge></div>
+      <div style={{ position: "absolute", right: p.rightAt?.[0] ?? 70, top: p.rightAt?.[1] ?? 250, textAlign: "right" }}><Huge size={p.rightSize ?? 250} color={C.yellow}>{p.right ?? "$2.3T"}</Huge></div>
+      {p.bottom !== "" && <div style={{ position: "absolute", left: 0, right: 0, bottom: 50, textAlign: "center" }}><span style={{ fontFamily: F.head, fontWeight: 900, fontSize: 104, color: C.navy, background: C.yellow, padding: "10px 44px", borderRadius: 22, letterSpacing: 2 }}>{p.bottom ?? "SAME OIL"}</span></div>}
     </AbsoluteFill>
   );
 };

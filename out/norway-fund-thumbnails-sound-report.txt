@@ -1,0 +1,16 @@
+SOUND REPORT: norway-fund (thumbnails), 6.3 seconds
+
+Music: none (no track chosen)
+Effects played: 0 (one every 6s on average). Requests dropped by the rules: 0.
+
+Played:
+    time  role       file                          level  scene
+
+How often each file played:
+
+Checks:
+  PASS  No file repeated within 30 seconds (no file played twice)
+  PASS  At most one sound every 6 seconds (fewer than two sounds)
+  PASS  Reveal sounds only on major moments (0 reveal(s): none)
+  PASS  Silence during every scripted beat (0 beat(s): none)
+  PASS  Counters silent (no tick sounds were asked for)
