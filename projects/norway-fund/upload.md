@@ -19,7 +19,7 @@
    - **Language:** English. **Captions:** let YouTube make them automatically, then check the spelling of "Ekofisk" and "al-Kasim".
    - **Category:** Education.
    - **Chapters:** none (the video is one continuous story, by the owner's choice).
-7. **Video elements → End screen:** the end card is on screen for the last 15 seconds (from 8:45). Add a **video** element over the big "Next video" box (choose "Best for viewer" until the America video exists) and a **Subscribe** element over the round "Subscribe" box. Drag each to sit on its box.
+7. **Video elements → End screen:** the end card is on screen for the last 15 seconds (from 8:45). Choose the "1 video, 1 subscribe" layout with both in the middle, but for now add only the **Subscribe** element, over the round "Subscribe" box, from about 8:47 to the end. "Best for viewer" can only pick this channel's own videos, so with one video it is useless. **When the America video is published:** edit this video's end screen and add a video element → "Choose specific video" → the America video, over the big "Next video" box.
 8. **Visibility:** **Unlisted** (or Schedule). Wait until the checks finish and the HD version is ready (allow a couple of hours), then publish, or let the schedule publish it.
 
 ## After publishing
