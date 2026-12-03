@@ -1,5 +1,7 @@
 # Norway video: titles and thumbnails
 
+**Chosen by the owner (3 December 2026): title 2 and thumbnail D.** Upload steps: `upload.md`.
+
 *Redone 3 December 2026, after the owner approved the final video. The draft-1 options from 13 November are replaced.*
 
 ## What the research showed (YouTube search, 3 December 2026)
