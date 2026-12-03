@@ -1,26 +1,36 @@
 # Norway video: titles and thumbnails
 
-*Options for the owner, 13 November 2026. Pick one of each, or mix them. YouTube lets you test up to three thumbnails against each other once the channel is live.*
+*Redone 3 December 2026, after the owner approved the final video. The draft-1 options from 13 November are replaced.*
+
+## What the research showed (YouTube search, 3 December 2026)
+
+Compared the thumbnails and titles of about 40 Norway oil-fund videos (from 8 million views down to under 100).
+
+- **The winners use 1 to 3 words and one strong picture**: a map with one country lit up ("RICH" / "POOR" on two maps, 3.0M views), a dramatic oil-platform photo ("THE DARK SIDE OF NORWAY", 1.0M), a flag ("THE PERFECT ECONOMY", 2.7M).
+- **The flops are busy**: pipelines, arrows, money bags, a flag and four lines of text that repeat the title. Most of them are small new channels, so part of the gap is channel size, not the thumbnail.
+- **"How Norway Built the World's Largest Sovereign Wealth Fund" is a flop title**: two near-identical videos got 998 and 271 views. Our working title was almost the same, so it is dropped.
+- **The Britain angle works**: "What Happened To The UK's Oil Wealth? Norway's Opposite" (Union Jack, Big Ben, rigs) got 532,000 views. Our video is built on that comparison, so the title should lead with it.
+- The title and thumbnail should do different jobs: the title says the story, the thumbnail gives one striking idea, without repeating the title's words.
 
 ## Titles
 
-1. **How Norway Saved $2.3 Trillion and Britain Saved Nothing** (the working title: blunt, and the script earns it)
-2. **Why Norway Refuses to Spend Its $2.3 Trillion** (curiosity about the rule, less about Britain)
-3. **Same Sea, Same Oil: Why Norway Got Rich and Britain Didn't** (the comparison first, no number)
+1. **Norway Saved Its Oil Money. Britain Spent It.** (recommended: the contrast the whole video is built on, in seven plain words)
+2. **Why Norway Has a $2.3 Trillion Fund and Britain Doesn't**
+3. **How Norway Turned Its Oil Into $2.3 Trillion** (the plainest, most searchable one)
 
-Check the fund's value on publish day and change the figure if it has moved.
+Check the fund's value on publish day and change the figure if it has moved (fact sheet rows 1 and 41).
 
 ## Thumbnails
 
-Files are in `out/norway-fund-thumbnails/`, 1280×720.
+Files in `out/norway-fund-thumbnails/` (1280×720), with all three side by side and at phone size in `options.jpg`. They are the `thumbnails` cut in `script.json`; to remake them, see `pipeline/README.md`.
 
-| File | Idea | Words on it |
-|---|---|---|
-| `thumbnail-A-flags.jpg` | The two flags side by side, split by a yellow line | SAME OIL · $2.3 TRILLION · £0 |
-| `thumbnail-B-photo.jpg` | The Ekofisk oil platform photo | NORWAY SAVED $2.3T · SAVED £0 |
-| `thumbnail-C-map.jpg` | The North Sea map with the dividing line | £0 · $2.3T · SAME OIL |
+| File | Idea | Words | Goes best with |
+|---|---|---|---|
+| `thumbnail-A-map.jpg` | North Sea map: Norway lit gold, Britain grey, the dividing line between them | SPENT · SAVED | Title 2 or 3 |
+| `thumbnail-B-rig.jpg` | Real North Sea rig photo, Norwegian flag | $2.3T · OIL FUND | Title 1 (recommended pair) |
+| `thumbnail-C-flags.jpg` | The two flags, split by a yellow line | SAVED · SPENT | Title 2 or 3 |
 
-Notes:
-- "£0" means Britain has no oil fund (fact sheet row 23). It is a thumbnail shorthand, not a claim that Britain earned nothing.
-- Thumbnail B uses a photo that needs a credit in the description (Knudsens Fotosenter / DEXTRA Photo, CC BY 4.0).
-- To change the words or remake them: they are the `thumbnails` cut in `script.json`. See `pipeline/README.md`.
+- Upload the chosen one, then use YouTube Studio's **Test & Compare** with the other two: it shows each to a share of viewers and keeps the winner.
+- "SPENT" matches the script's own line about Britain: "the money was spent as it came in." The old "£0" was dropped because it could read as "Britain earned nothing".
+- "$2.3T · OIL FUND" rather than "from oil", because about two thirds of the fund is investment earnings, not oil money paid in.
+- The rig photo is Pixabay 4688726 (West Elara, North Sea); Pixabay needs no credit, and the build's credits file names Pixabay anyway.
