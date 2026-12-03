@@ -14,7 +14,7 @@
 5. **Audience:** "No, it's not made for kids."
 6. **Show more:**
    - **Paid promotion:** leave unticked (no sponsor).
-   - **Altered or synthetic content:** **No.** Every picture in the video is real footage, real photos or our own graphics. YouTube's label is for realistic AI-made people, places or events that viewers could mistake for real. An AI voice reading our own script isn't that. The description says plainly that the voice is AI, so nothing is hidden. If you'd rather be extra safe, ticking "Yes" is allowed; YouTube says the label on its own doesn't reduce reach.
+   - **Altered or synthetic content:** **No.** Every picture in the video is real footage, real photos or our own graphics. YouTube's label is for realistic AI-made people, places or events that viewers could mistake for real. An AI voice reading our own script isn't that. The description doesn't mention the AI voice (owner, 3 December): YouTube doesn't require it, and nothing in the video claims a human narrator. If you'd rather be extra safe, ticking "Yes" is allowed; YouTube says the label on its own doesn't reduce reach.
    - **Tags:** Norway, sovereign wealth fund, oil fund, North Sea oil, Britain, economics, money (tags matter little; the title and description do the work).
    - **Language:** English. **Captions:** let YouTube make them automatically, then check the spelling of "Ekofisk" and "al-Kasim".
    - **Category:** Education.
