@@ -2,7 +2,7 @@
  "id": "norway-fund",
  "title": "How Norway Built the Biggest Wealth Fund on Earth",
  "channel": "MONEY STORIES FOREVER",
- "status": "DRAFT VIDEO. Script draft v3 (approved 24 November 2026), whole video. Scenes on the `placeholder` template stand in for footage, photos and graphics not made yet.",
+ "status": "Script draft v3 (approved 24 November 2026), whole video. All footage, photos and graphics are real; owner's feedback of 3 December (long stills, outro break) applied.",
  "voice": {
   "engine": "elevenlabs",
   "voice": "GrVxA7Ub86nJH91Viyiv",
@@ -689,20 +689,35 @@
     "kicker": "1968",
     "title": "Farouk al-Kasim",
     "titleCue": "kasim",
-    "photo": "cores",
-    "move": "in"
+    "shots": [
+     {
+      "photo": "cores"
+     },
+     {
+      "clip": "snow-walk",
+      "cue": "kmove"
+     },
+     {
+      "clip": "refinery",
+      "cue": "kiraq"
+     },
+     {
+      "clip": "ink-pen",
+      "cue": "kplan"
+     }
+    ]
    },
    "lines": [
     {
-     "say": "In nineteen sixty-eight, | an Iraqi geologist called {kasim}Farouk al-Kasim | moved to Norway with his Norwegian wife, | so that their youngest son | could get the medical care he needed.",
+     "say": "In nineteen sixty-eight, | an Iraqi geologist called {kasim}Farouk al-Kasim | {kmove}moved to Norway with his Norwegian wife, | so that their youngest son | could get the medical care he needed.",
      "show": "In *1968,* | an Iraqi geologist called *Farouk al-Kasim* | moved to Norway with his Norwegian wife, | so that their youngest son | could get the medical care he needed."
     },
     {
-     "say": "He'd spent years working in Iraq's oil industry, | and with a family to support, | he went to the ministry in Oslo looking for work.",
+     "say": "{kiraq}He'd spent years working in Iraq's oil industry, | and with a family to support, | he went to the ministry in Oslo looking for work.",
      "show": "He'd spent years working in Iraq's oil industry, | and with a family to support, | he went to the ministry in Oslo looking for work."
     },
     {
-     "say": "They hired him, | and he went on to help write the plan | for how Norway would run its oil. | The principles were simple.",
+     "say": "{kplan}They hired him, | and he went on to help write the plan | for how Norway would run its oil. | The principles were simple.",
      "show": "They hired him, | and he went on to help write *the plan* | for how Norway would run its oil. | The principles were simple."
     }
    ]
@@ -1033,16 +1048,27 @@
    "sound": "none",
    "props": {
     "kicker": "Britain, early 1980s",
-    "photo": "foundry",
-    "move": "in"
+    "shots": [
+     {
+      "photo": "foundry"
+     },
+     {
+      "clip": "chimney",
+      "cue": "frec"
+     },
+     {
+      "clip": "big-ben",
+      "cue": "fgov"
+     }
+    ]
    },
    "lines": [
     {
-     "say": "It's only fair to say why. | Britain had fourteen times as many people | to share its oil between, | and it was deep in a recession, | with more than three million of them out of work.",
+     "say": "It's only fair to say why. | Britain had fourteen times as many people | to share its oil between, | and it was {frec}deep in a recession, | with more than three million of them out of work.",
      "show": "It's only fair to say why. | Britain had *14 times as many people* | to share its oil between, | and it was deep in a recession, | with more than *3 million* of them out of work."
     },
     {
-     "say": "Plenty of governments would have done the same.",
+     "say": "{fgov}Plenty of governments would have done the same.",
      "show": "Plenty of governments would have done the same."
     },
     {
@@ -1548,13 +1574,29 @@
     "kicker": "London, 2011",
     "title": "Regent Street",
     "titleCue": "regent",
-    "photo": "regent",
-    "move": "in",
     "badge": {
      "value": 0.25,
      "cue": "quarter",
      "label": "A quarter-share"
-    }
+    },
+    "shots": [
+     {
+      "clip": "london-air"
+     },
+     {
+      "photo": "regent",
+      "cue": "regent"
+     },
+     {
+      "clip": "london-street",
+      "cue": "rrent"
+     },
+     {
+      "photo": "rig-scotland",
+      "cue": "roil"
+     }
+    ],
+    "overlayUntil": "rrent"
    },
    "lines": [
     {
@@ -1566,7 +1608,7 @@
      "show": "When the fund made its first ever property purchase, | in *2011,* | it chose London, | and it bought *a quarter-share of Regent Street.*"
     },
     {
-     "say": "So rent from one of Britain's most famous shopping streets | began flowing into Norway's fund, | paid for with money first earned from oil | beneath the same sea.",
+     "say": "{rrent}So rent from one of Britain's most famous shopping streets | began flowing into Norway's fund, | {roil}paid for with money first earned from oil | beneath the same sea.",
      "show": "So rent from one of Britain's most famous shopping streets | began flowing into Norway's fund, | paid for with money first earned from oil | beneath *the same sea.*"
     }
    ]
@@ -1729,12 +1771,19 @@
    "tone": "navy",
    "props": {
     "kicker": "Next",
-    "title": "America owes over $40 trillion. How does it get away with it?"
+    "title": "America owes over $40 trillion. How does it get away with it?",
+    "thanks": "Thanks for watching",
+    "titleCue": "next"
    },
    "lines": [
     {
-     "say": "America owes more than forty trillion dollars, | and it's still the biggest economy on earth. | So how does it get away with it? | Watch the next video to find out.",
-     "show": "America owes more than *$40 trillion,* | and it's still the biggest economy on earth. | So how does it get away with it? | Watch the next video to find out."
+     "say": "Thanks for watching.",
+     "show": "Thanks for watching.",
+     "beat": 0.9
+    },
+    {
+     "say": "{next}Next time on Money Stories Forever: | America owes more than forty trillion dollars, | and it's still the biggest economy on earth. | So how does it get away with it?",
+     "show": "Next time on Money Stories Forever: | America owes more than *$40 trillion,* | and it's still the biggest economy on earth. | So how does it get away with it?"
     }
    ]
   }
@@ -1745,6 +1794,27 @@
   },
   "bergen": {
    "pixabay": 89372
+  },
+  "snow-walk": {
+   "pixabay": 188778
+  },
+  "refinery": {
+   "pixabay": 67364
+  },
+  "ink-pen": {
+   "pixabay": 107240
+  },
+  "london-air": {
+   "pixabay": 7898
+  },
+  "london-street": {
+   "pixabay": 27023
+  },
+  "chimney": {
+   "pixabay": 91333
+  },
+  "big-ben": {
+   "pixabay": 18792
   }
  }
 }

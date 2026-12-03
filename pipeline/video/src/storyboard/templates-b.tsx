@@ -122,6 +122,9 @@ export const MapScene: Template = ({ s }) => {
    7. PHOTO or CLIP     props: photo (key from the script's "photos") or clip (key from "clips", with start and rate),
                                kicker, title, titleCue, caption,
                                move "in" | "out" | "left" | "right", focus [x, y] 0..1
+                               overlayUntil (cue: the title and badge fade out there), badge { value, cue, label }
+                               shots: [{ photo | clip, cue, move, focus, old, start, rate }, ...] to move through several
+                               photos or clips in one scene (each from its cue word, cross-faded; the first from the start)
    The photo drifts slowly; the title and a soft foreground haze move at a different rate, which gives depth.
    The credit comes from the photo's licence record automatically.
    ===================================================================================== */
@@ -135,11 +138,39 @@ export const Photo: Template = ({ s }) => {
   const move = p.move ?? "in";
   const sc = move === "in" ? lerp(1.06, 1.2, k) : move === "out" ? lerp(1.2, 1.06, k) : 1.14;
   const dx = move === "left" ? lerp(3, -3, k) : move === "right" ? lerp(-3, 3, k) : 0;
-  const credit = s.photos[p.clip ?? p.photo]?.credit;
   const titleAt = p.titleCue ? when(s, p.titleCue) : s.t0 + 0.5;
+  const overlayOp = p.overlayUntil ? 1 - prog(t, when(s, p.overlayUntil) - 0.35, 0.4) : 1;
+  // "shots": several photos or clips in turn, each starting on its cue, with a short cross-fade.
+  const shots: any[] | undefined = p.shots;
+  const starts = shots?.map((sh, i) => (i === 0 ? s.t0 : (sh.cue && s.cues[sh.cue] !== undefined ? s.cues[sh.cue] - 0.25 : s.t0 + (dur * i) / shots.length)));
+  const cur = shots ? Math.max(0, starts!.filter((a) => t >= a).length - 1) : 0;
+  const credit = shots ? s.photos[shots[cur].clip ?? shots[cur].photo]?.credit : s.photos[p.clip ?? p.photo]?.credit;
+  const isClip = shots ? !!shots[cur].clip : !!p.clip;
   return (
     <AbsoluteFill style={{ background: C.navy, overflow: "hidden" }}>
-      {p.clip ? (
+      {shots ? shots.map((sh, i) => {
+        const a = starts![i], b = i + 1 < shots.length ? starts![i + 1] + 0.6 : s.t1 + 1;
+        if (t < a - 0.05 || t > b) return null;
+        const kk = clamp01((t - a + 0.3) / (b - a + 0.6));
+        const mv = sh.move ?? (i % 2 ? "out" : "in");
+        const ssc = mv === "in" ? lerp(1.06, 1.16, kk) : mv === "out" ? lerp(1.16, 1.06, kk) : 1.12;
+        const sdx = mv === "left" ? lerp(3, -3, kk) : mv === "right" ? lerp(-3, 3, kk) : 0;
+        const [gx, gy] = sh.focus ?? [0.5, 0.5];
+        const op = i === 0 ? 1 : prog(t, a, 0.6);
+        const filter = sh.old ? "grayscale(1) sepia(0.16) contrast(1.2) brightness(0.9)" : "saturate(0.92) contrast(1.04)";
+        const style = { position: "absolute" as const, width: "100%", height: "100%", objectFit: "cover" as const, objectPosition: `${gx * 100}% ${gy * 100}%`, transformOrigin: `${gx * 100}% ${gy * 100}%`, filter };
+        return (
+          <AbsoluteFill key={i} style={{ opacity: op }}>
+            {sh.clip ? (
+              <Sequence from={Math.round(a * fps)} layout="none">
+                <OffthreadVideo muted src={staticFile(`clips/${sh.clip}.mp4`)} startFrom={Math.round((sh.start ?? 0) * fps)} playbackRate={sh.rate ?? 1} style={{ ...style, transform: `scale(${1 + (ssc - 1) * 0.4})` }} />
+              </Sequence>
+            ) : (
+              <Img src={staticFile(`photos/${sh.photo}.jpg`)} style={{ ...style, transform: `scale(${ssc}) translateX(${sdx}%)` }} />
+            )}
+          </AbsoluteFill>
+        );
+      }) : p.clip ? (
         <Sequence from={Math.round(s.t0 * fps)} layout="none">
           <OffthreadVideo muted src={staticFile(`clips/${p.clip}.mp4`)} startFrom={Math.round((p.start ?? 0) * fps)} playbackRate={p.rate ?? 1} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", objectPosition: `${fx * 100}% ${fy * 100}%`, transform: `scale(${1 + (sc - 1) * 0.4})`, transformOrigin: `${fx * 100}% ${fy * 100}%`, filter: p.old ? "grayscale(1) sepia(0.16) contrast(1.2) brightness(0.9)" : "saturate(0.92) contrast(1.04)" }} />
         </Sequence>
@@ -151,20 +182,20 @@ export const Photo: Template = ({ s }) => {
       <AbsoluteFill style={{ boxShadow: "inset 0 0 260px rgba(0,0,0,0.55)" }} />
       <div style={{ position: "absolute", left: l.x0, width: l.w, bottom: l.tall ? l.H - l.y1 + 20 : 230, transform: `translateX(${lerp(-14, 14, k)}px)`, textAlign: l.tall ? "center" : "left" }}>
         {p.kicker && <Rise at={s.t0 + 0.4} from="down" dist={20}><Kicker size={l.tall ? 38 : 34}>{p.kicker}</Kicker></Rise>}
-        {p.title && (
+        {p.title && overlayOp > 0 && (
           <Rise at={titleAt} style={{ marginTop: 14 }}>
-            <div style={{ fontFamily: F.head, fontWeight: 900, fontSize: p.title.length > 14 ? (l.tall ? 78 : 92) : (l.tall ? 150 : 170), lineHeight: 1.04, letterSpacing: -2, color: C.white, textShadow: "0 6px 30px rgba(0,0,0,0.6)" }}>{p.title}</div>
+            <div style={{ opacity: overlayOp, fontFamily: F.head, fontWeight: 900, fontSize: p.title.length > 14 ? (l.tall ? 78 : 92) : (l.tall ? 150 : 170), lineHeight: 1.04, letterSpacing: -2, color: C.white, textShadow: "0 6px 30px rgba(0,0,0,0.6)" }}>{p.title}</div>
           </Rise>
         )}
       </div>
       {p.badge && (
-        <div style={{ position: "absolute", right: l.tall ? undefined : 120, left: l.tall ? l.cx - 150 : undefined, top: l.tall ? 420 : 300 }}>
+        <div style={{ opacity: overlayOp, position: "absolute", right: l.tall ? undefined : 120, left: l.tall ? l.cx - 150 : undefined, top: l.tall ? 420 : 300 }}>
           <ShareRing value={p.badge.value} at={when(s, p.badge.cue)} label={p.badge.label} size={l.tall ? 300 : 280} />
         </div>
       )}
       <div style={{ position: "absolute", right: l.tall ? undefined : 60, left: l.tall ? 0 : undefined, width: l.tall ? l.W : undefined, top: l.tall ? 200 : 50, textAlign: l.tall ? "center" : "right", opacity: prog(t, s.t0 + 0.7, 0.5) * 0.92, fontFamily: F.body, fontWeight: 600, fontSize: l.tall ? 26 : 23, color: "rgba(255,255,255,0.86)", textShadow: "0 2px 8px rgba(0,0,0,0.7)", lineHeight: 1.35 }}>
         {p.caption && <div>{p.caption}</div>}
-        {credit && <div style={{ fontWeight: 500, opacity: 0.85 }}>{p.clip ? "Footage" : "Photo"}: {credit}</div>}
+        {credit && <div style={{ fontWeight: 500, opacity: 0.85 }}>{isClip ? "Footage" : "Photo"}: {credit}</div>}
       </div>
     </AbsoluteFill>
   );
@@ -351,15 +382,23 @@ export const EndCard: Template = ({ s }) => {
       </div>
     </Rise>
   );
+  // "thanks": a sign-off shown on its own first; the "Next" card arrives on titleCue, so the two don't run together.
+  const t0 = s.props.titleCue ? when(s, s.props.titleCue) - 0.2 : s.t0;
+  const thanksOut = s.props.thanks ? 1 - prog(t, t0 - 0.5, 0.45) : 0;
   return (
     <AbsoluteFill>
+      {s.props.thanks && thanksOut > 0 && (
+        <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", opacity: thanksOut }}>
+          <Rise at={s.t0 + 0.15} from="scale"><Head tone={s.tone} size={l.tall ? 96 : 110}>{s.props.thanks}</Head></Rise>
+        </AbsoluteFill>
+      )}
       <div style={{ position: "absolute", left: l.x0, width: l.w, top: l.y0 - (l.tall ? 0 : 30), textAlign: "center" }}>
-        <Rise at={s.t0 + 0.2} from="down"><Kicker color={C.red}>{s.props.kicker ?? "Next"}</Kicker></Rise>
-        <Rise at={s.t0 + 0.35} style={{ marginTop: 14 }}><Head tone={s.tone} size={l.tall ? 64 : 66}>{s.props.title}</Head></Rise>
+        <Rise at={t0 + 0.2} from="down"><Kicker color={C.red}>{s.props.kicker ?? "Next"}</Kicker></Rise>
+        <Rise at={t0 + 0.35} style={{ marginTop: 14 }}><Head tone={s.tone} size={l.tall ? 64 : 66}>{s.props.title}</Head></Rise>
       </div>
       <div style={{ position: "absolute", left: l.x0, width: l.w, top: l.y0 + (l.tall ? 260 : 150), height: l.h - (l.tall ? 260 : 150), display: "flex", flexDirection: l.tall ? "column" : "row", alignItems: "center", justifyContent: "center", gap: l.tall ? 60 : 130 }}>
-        {slot(vw, vh, false, "Next video", s.t0 + 0.6)}
-        {slot(cw, cw, true, "Subscribe", s.t0 + 0.85)}
+        {slot(vw, vh, false, "Next video", t0 + 0.6)}
+        {slot(cw, cw, true, "Subscribe", t0 + 0.85)}
       </div>
     </AbsoluteFill>
   );

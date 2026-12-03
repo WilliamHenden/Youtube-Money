@@ -17,7 +17,12 @@ def main():
     pdir = os.path.join(ROOT, "projects", project)
     tm = json.load(open(os.path.join(pdir, "build", cut, "timings.json")))
     script = json.load(open(os.path.join(pdir, "script.json")))
-    used = [s["props"].get("clip") or s["props"]["photo"] for s in tm["scenes"] if s.get("template") in ("photo", "clip")]
+    used = []
+    for s in tm["scenes"]:
+        if s.get("template") not in ("photo", "clip"):
+            continue
+        shots = s["props"].get("shots") or [s["props"]]
+        used += [sh.get("clip") or sh["photo"] for sh in shots]
     L = []
     if used:
         L.append("Photos and footage:")
