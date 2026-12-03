@@ -1,5 +1,7 @@
 # Norway video: titles and thumbnails
 
+**Chosen by the owner (3 December 2026): title 2 and thumbnail D.** Upload steps: `upload.md`.
+
 *Redone 3 December 2026, after the owner approved the final video. The draft-1 options from 13 November are replaced.*
 
 ## What the research showed (YouTube search, 3 December 2026)
@@ -29,6 +31,7 @@ Files in `out/norway-fund-thumbnails/` (1280×720), with all three side by side 
 | `thumbnail-A-map.jpg` | North Sea map: Norway lit gold, Britain grey, the dividing line between them | SPENT · SAVED | Title 2 or 3 |
 | `thumbnail-B-rig.jpg` | Real North Sea rig photo, Norwegian flag | $2.3T · OIL FUND | Title 1 (recommended pair) |
 | `thumbnail-C-flags.jpg` | The two flags, split by a yellow line | SAVED · SPENT | Title 2 or 3 |
+| `thumbnail-D-chatgpt.jpg` | Made by the owner with ChatGPT (3 December): sunny Norway with a rig and mountains against grey Britain with Big Ben, flags on both sides | SAVED · SPENT | Title 2 (it says the number the thumbnail leaves out). The strongest of the four: the colour contrast tells the story before the words do |
 
 - Upload the chosen one, then use YouTube Studio's **Test & Compare** with the other two: it shows each to a share of viewers and keeps the winner.
 - "SPENT" matches the script's own line about Britain: "the money was spent as it came in." The old "£0" was dropped because it could read as "Britain earned nothing".
