@@ -155,7 +155,13 @@ Most of us face the same choice on a smaller scale. Sooner or later some money l
 
 ### Outro
 
-America owes more than forty trillion dollars, and it's still the biggest economy on earth. So how does it get away with it? Watch the next video to find out.
+Thanks for watching.
+
+[beat]
+
+Next time on Money Stories Forever: America owes more than forty trillion dollars, and it's still the biggest economy on earth. So how does it get away with it?
+
+*(Changed 3 December 2026 at the owner's request, so the outro sounds separate from the story.)*
 
 ## 4. Notes for the owner
 

@@ -1,4 +1,4 @@
-SOUND REPORT: norway-fund (full), 537.1 seconds
+SOUND REPORT: norway-fund (full), 539.9 seconds
 
 Music: deliberate-thought, then dreamer from 294s (scene a2-boom), at 22 LU under the voice. The tracks are 177s and 204s long, so the first starts again 1x and the second 1x
 Effects played: 36 (one every 15s on average). Requests dropped by the rules: 10.
@@ -71,5 +71,5 @@ Checks:
   PASS  No file repeated within 30 seconds (closest repeat 57s apart)
   PASS  At most one sound every 6 seconds (closest two sounds 6.0s apart)
   PASS  Reveal sounds only on major moments (3 reveal(s): ident at 45.2s, a2-answer at 380.0s, t-answer at 478.7s)
-  PASS  Silence during every scripted beat (2 beat(s): 44.0-45.2s, 378.6-379.9s)
+  PASS  Silence during every scripted beat (3 beat(s): 44.0-45.2s, 378.6-379.9s, 526.4-527.3s)
   PASS  Counters silent (no tick sounds were asked for)
