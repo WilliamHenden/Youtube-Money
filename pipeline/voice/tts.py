@@ -303,6 +303,7 @@ def main():
     scenes_in, fmt = resolve_scenes(script, a.cut)
     cut_spec = script.get("cuts", {}).get(a.cut, {})
     tail = cut_spec.get("tail", tail)
+    lead_in = cut_spec.get("leadIn", lead_in)  # a looping Short starts on its first word: leadIn 0.05, tail 0.05
 
     legacy = a.cut == "full" and not any("template" in s for s in scenes_in)
     out = os.path.join(pdir, "build") if legacy else os.path.join(pdir, "build", a.cut)
