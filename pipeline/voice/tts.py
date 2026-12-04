@@ -446,6 +446,9 @@ def main():
     timings = {"project": a.project, "cut": a.cut, "title": script["title"], "channel": script.get("channel", ""),
                "voice": v, "fps": 30, "format": fmt, "width": w, "height": h, "duration": round(total, 3),
                "scenes": scenes, "lines": lines, "cues": all_cues, "beats": beats, "photos": photos}
+    for k in ("loop", "hook"):  # Shorts: "loop" (no fade at the end, so it plays round seamlessly), "hook" (big opening text)
+        if k in cut_spec:
+            timings[k] = cut_spec[k]
     json.dump(timings, open(os.path.join(out, "timings.json"), "w"), indent=1)
     words_n = sum(len(l["text"].split()) for l in lines)
     wpm = words_n / max(sum(l["end"] - l["start"] for l in lines), 1) * 60

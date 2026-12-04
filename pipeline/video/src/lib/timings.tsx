@@ -16,6 +16,8 @@ export type Timings = {
   width?: number;
   height?: number;
   beats?: { start: number; end: number }[];
+  loop?: boolean;
+  hook?: { text: string; accent?: string; until?: number };
   photos?: Record<string, { credit: string; title: string }>;
 };
 

@@ -2011,6 +2011,12 @@
     "track": "deliberate-thought",
     "underVoice": 20,
     "then": null
+   },
+   "loop": true,
+   "hook": {
+    "text": "Norway was told there was no oil",
+    "accent": "no oil",
+    "until": 3.2
    }
   },
   "short-same-sea": {
@@ -2233,6 +2239,12 @@
     "track": "dreamer",
     "underVoice": 20,
     "then": null
+   },
+   "loop": true,
+   "hook": {
+    "text": "Same oil. Only one kept the money",
+    "accent": "kept money",
+    "until": 3.4
    }
   }
  }

@@ -42,6 +42,26 @@ const SceneView: React.FC<{ sc: SceneT; timings: Timings; opacity?: number }> = 
   );
 };
 
+/** A Short's opening line, huge, over a dimmed first scene for the first seconds: the reason to stop scrolling. */
+const HookText: React.FC<{ hook: { text: string; accent?: string; until?: number } }> = ({ hook }) => {
+  const { t } = useT();
+  const until = hook.until ?? 2.6;
+  const out = 1 - prog(t, until, 0.35);
+  const words = hook.text.split(" ");
+  return (
+    <AbsoluteFill style={{ zIndex: 35, opacity: out, alignItems: "center", justifyContent: "center", background: "rgba(7,13,22,0.62)" }}>
+      <div style={{ width: 960, textAlign: "center", fontFamily: F.head, fontWeight: 900, fontSize: 118, lineHeight: 1.02, letterSpacing: -3, textTransform: "uppercase" }}>
+        {words.map((w, k) => {
+          const at = 0.02 + k * 0.09;
+          const g = Math.min(1, Math.max(0, (t - at) / 0.16));
+          const hot = hook.accent && hook.accent.toUpperCase().split(" ").includes(w.toUpperCase().replace(/[^A-Z0-9$.%']/g, ""));
+          return <span key={k} style={{ display: "inline-block", marginRight: 26, opacity: g, transform: `translateY(${(1 - g) * 40}px)`, color: hot ? C.yellow : C.white, textShadow: "0 8px 0 #0E1A2B, 0 14px 40px rgba(0,0,0,0.6)" }}>{w}</span>;
+        })}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 /** Plays a whole video from timings.json alone: the scenes, their templates, captions and the mixed soundtrack. */
 export const Storyboard: React.FC<{ timings: Timings }> = ({ timings }) => {
   loadFonts();
@@ -52,7 +72,7 @@ export const Storyboard: React.FC<{ timings: Timings }> = ({ timings }) => {
   const prev = i > 0 ? scenes[i - 1] : undefined;
   const FADE = 0.55;
   const fading = cur.enter === "fade" && prev && t < cur.start + FADE;
-  const fadeOut = prog(t, timings.duration - 0.7, 0.6);
+  const fadeOut = timings.loop ? 0 : prog(t, timings.duration - 0.7, 0.6);
   const tone: Tone = cur.tone ?? "navy";
   const l = useL();
   // "bugIn": the channel mark starts large in the middle and travels to its corner as the scene opens
@@ -75,6 +95,7 @@ export const Storyboard: React.FC<{ timings: Timings }> = ({ timings }) => {
             <span style={{ fontFamily: F.body, fontWeight: 800, fontSize: 30, color: C.navy, background: C.cream, border: `3px solid ${C.navy}`, borderRadius: 14, padding: "8px 20px" }}>{cur.tag}</span>
           </div>
         )}
+        {timings.hook && t < (timings.hook.until ?? 2.6) + 0.4 && <HookText hook={timings.hook} />}
         <Captions />
         <Grain />
         <AbsoluteFill style={{ background: C.navy, opacity: fadeOut, zIndex: 60 }} />
