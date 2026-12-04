@@ -92,7 +92,7 @@ The channel's narrator is ElevenLabs "James - English Story Teller" (`GrVxA7Ub86
 3. Outline the sections with a word budget (about 1,400 in total).
 4. Write the hook three ways and pick one.
 5. Write the body section by section, ending each on an open loop.
-6. Run the checks: section 5's list, sentence lengths, numbers per sentence, and every claim against the fact sheet.
+6. Run the checks: `pipeline/check.py <id>` (section 5's list, sentence lengths, questions, the outro, word count), numbers per sentence, and every claim against the fact sheet. Then run the `fact-checker` agent (`.claude/agents/fact-checker.md`) and fix what it finds before the owner sees the script.
 7. Read it aloud. Then make the hook in the channel's voice and listen before the owner sees it. (Claude can't listen, so the owner's ear is the test.)
 8. Offer the owner hook and outro options, and say where the script is being careful with the truth.
 

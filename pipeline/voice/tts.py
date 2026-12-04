@@ -173,7 +173,12 @@ def hear(x, sr):
         try:
             from faster_whisper import WhisperModel
             local = os.path.join(os.path.dirname(os.path.abspath(__file__)), "models", "whisper-base.en")
-            _whisper = WhisperModel(local if os.path.exists(os.path.join(local, "model.bin")) else "base.en", device="cpu", compute_type="int8")
+            mb = os.path.join(local, "model.bin")
+            if not (os.path.exists(mb) and os.path.getsize(mb) > 100_000_000):
+                # Don't let faster-whisper fetch it from Hugging Face itself: that download can hang
+                # for ever on this network (4 Dec 2026). setup.sh fetches it with curl instead.
+                raise RuntimeError("model missing: run pipeline/setup.sh")
+            _whisper = WhisperModel(local, device="cpu", compute_type="int8")
         except Exception as e:
             print(f"  (listening check unavailable: {str(e)[:80]})")
             _whisper = False
@@ -303,6 +308,7 @@ def main():
     scenes_in, fmt = resolve_scenes(script, a.cut)
     cut_spec = script.get("cuts", {}).get(a.cut, {})
     tail = cut_spec.get("tail", tail)
+    lead_in = cut_spec.get("leadIn", lead_in)  # a looping Short starts on its first word: leadIn 0.05, tail 0.05
 
     legacy = a.cut == "full" and not any("template" in s for s in scenes_in)
     out = os.path.join(pdir, "build") if legacy else os.path.join(pdir, "build", a.cut)
@@ -445,6 +451,9 @@ def main():
     timings = {"project": a.project, "cut": a.cut, "title": script["title"], "channel": script.get("channel", ""),
                "voice": v, "fps": 30, "format": fmt, "width": w, "height": h, "duration": round(total, 3),
                "scenes": scenes, "lines": lines, "cues": all_cues, "beats": beats, "photos": photos}
+    for k in ("loop", "hook"):  # Shorts: "loop" (no fade at the end, so it plays round seamlessly), "hook" (big opening text)
+        if k in cut_spec:
+            timings[k] = cut_spec[k]
     json.dump(timings, open(os.path.join(out, "timings.json"), "w"), indent=1)
     words_n = sum(len(l["text"].split()) for l in lines)
     wpm = words_n / max(sum(l["end"] - l["start"] for l in lines), 1) * 60

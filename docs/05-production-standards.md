@@ -6,6 +6,7 @@
 
 - **Theme:** business explainers. Self-improvement comes in as the takeaway of each video ("what this teaches you about money, work or decisions"), not as standalone motivation videos.
 - **Format:** long-form videos of 8+ minutes, each also producing vertical Shorts.
+- **Shorts per long video (owner, 3 December 2026):** 2 or 3 when the video has enough strong, self-contained moments; 1 is fine when it doesn't. Quality over count. Each Short is a complete mini-story (its own hook in the first second, one payoff, under 60 seconds), uses the long video's cached voice where it can, and links to the long video with YouTube's "related video" setting so it funnels viewers to it. Pick the Short moments when the script is written, not after.
 - **Name: Money Stories Forever** (@MoneyStoriesForever), chosen by the owner on 2 December 2026. Earlier shortlists and handle checks are in `09-roadmap-and-decisions.md`.
 - **Mascot: parked.** The owner didn't like the three sketches in `design/mascots/` (too clunky). No mascot runs through the videos. If one returns later, with a better design, it is only for the intro, the outro and the short subscribe moment. The first 8-minute video is made without one.
 - **AI-generated cinematic clips:** not for now. Revisit only if the first 8-minute video feels flat.

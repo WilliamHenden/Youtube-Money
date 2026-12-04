@@ -13,11 +13,12 @@ brief, out = sys.argv[1], sys.argv[2]
 voice = sys.argv[3] if len(sys.argv) > 3 else "bm_george"
 speed = float(sys.argv[4]) if len(sys.argv) > 4 else 1.1
 s = open(brief, encoding="utf-8").read()
-body = s[s.index("### Hook"): s.index("## 4. Notes for the owner")]
+start = s.index("### Hook")
+body = s[start: s.index("\n## ", start)]  # up to the next top-level section
 eng = engines.make("kokoro", voice=voice, speed=speed)
 SR = 24000
 sil = lambda sec: np.zeros(int(SR * sec), dtype=np.float32)
-sting, _ = sf.read("pipeline/audio/library/sfx/sting-warm-short.wav", dtype="float32", always_2d=True)
+sting, _ = sf.read("pipeline/audio/library/sfx/channel-sting.wav", dtype="float32", always_2d=True)
 from scipy.signal import resample_poly
 sting = resample_poly(sting.mean(axis=1), SR, 48000).astype(np.float32) * 0.6
 parts = [sil(0.4)]

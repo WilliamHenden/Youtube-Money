@@ -1943,6 +1943,309 @@
      }
     }
    ]
+  },
+  "short-no-oil": {
+   "format": "tall",
+   "about": "Short 1: Norway was told there was no oil. Loops: the last line ('…considering') runs into the first ('Norway was told…').",
+   "leadIn": 0.05,
+   "tail": 0.05,
+   "scenes": [
+    {
+     "id": "s1-open",
+     "template": "document",
+     "tone": "cream",
+     "enter": "cut",
+     "sound": "none",
+     "props": {
+      "org": "NORGES GEOLOGISKE UNDERSØKELSE",
+      "orgSub": "Geological Survey of Norway",
+      "to": "To: the Ministry of Foreign Affairs",
+      "date": "1958",
+      "dateCue": "o1958",
+      "quote": "…the chances of finding coal, oil or sulphur on the continental shelf … can be discounted.",
+      "highlight": "can be discounted",
+      "cue": "owrote",
+      "highlightCue": "odisc",
+      "before": 3,
+      "after": 2,
+      "note": "Extract, in English. The rest of the letter is blurred."
+     },
+     "lines": [
+      {
+       "say": "Norway was told | there was almost certainly no oil worth finding.",
+       "show": "Norway was told | there was almost certainly *no oil* worth finding."
+      },
+      {
+       "say": "In {o1958}nineteen fifty-eight, | {owrote}its own geologists wrote | that the chances of finding oil | {odisc}could be discounted.",
+       "show": "In *1958,* | its own geologists wrote | that the chances of finding oil | *could be discounted.*"
+      }
+     ]
+    },
+    "c-wells",
+    "c-phillips",
+    "c-licence",
+    "c-drill",
+    {
+     "id": "s1-end",
+     "template": "number",
+     "tone": "navy",
+     "sound": "impact",
+     "props": {
+      "label": "Norway's oil fund today",
+      "value": 2.3,
+      "prefix": "$",
+      "decimals": 1,
+      "unit": "trillion",
+      "cue": "s1fund",
+      "source": "Fund value, mid-2026"
+     },
+     "lines": [
+      {
+       "say": "Today, Norway's oil fund is worth around {s1fund}two point three trillion dollars. | Which isn't bad, considering",
+       "show": "Today, Norway's oil fund is worth around *$2.3 trillion.* | Which isn't bad, considering…"
+      }
+     ]
+    }
+   ],
+   "music": {
+    "track": "deliberate-thought",
+    "underVoice": 20,
+    "then": null
+   },
+   "loop": true,
+   "hook": {
+    "text": "Norway was told there was no oil",
+    "accent": "no oil",
+    "until": 3.2
+   }
+  },
+  "short-same-sea": {
+   "format": "tall",
+   "about": "Short 2: same sea, different choice. Loops on 'the same sea': the last line ends on it and the first line says it.",
+   "leadIn": 0.05,
+   "tail": 0.05,
+   "scenes": [
+    {
+     "id": "s2-open",
+     "template": "map",
+     "tone": "navy",
+     "enter": "cut",
+     "sound": "none",
+     "props": {
+      "kicker": "The North Sea",
+      "center": [
+       3.0,
+       57.9
+      ],
+      "span": 34,
+      "countries": [
+       {
+        "name": "United Kingdom",
+        "label": "BRITAIN",
+        "color": "blue",
+        "labelAt": [
+         -3.6,
+         56.6
+        ]
+       },
+       {
+        "name": "Norway",
+        "label": "NORWAY",
+        "color": "red",
+        "labelAt": [
+         8.9,
+         60.9
+        ]
+       }
+      ],
+      "lines": [
+       {
+        "cue": "s2line",
+        "label": "The dividing line",
+        "labelAt": 0.6,
+        "points": [
+         [
+          3.25,
+          56.087
+         ],
+         [
+          2.613,
+          56.595
+         ],
+         [
+          1.965,
+          57.905
+         ],
+         [
+          1.483,
+          58.43
+         ],
+         [
+          1.712,
+          59.29
+         ],
+         [
+          2.077,
+          59.897
+         ],
+         [
+          1.79,
+          61.357
+         ],
+         [
+          1.56,
+          61.737
+         ]
+        ]
+       }
+      ],
+      "tall": {
+       "center": [
+        2.4,
+        58.4
+       ],
+       "span": 16,
+       "countries": [
+        {
+         "name": "United Kingdom",
+         "label": "BRITAIN",
+         "color": "blue",
+         "labelAt": [
+          -2.9,
+          54.4
+         ]
+        },
+        {
+         "name": "Norway",
+         "label": "NORWAY",
+         "color": "red",
+         "labelAt": [
+          8.0,
+          61.2
+         ]
+        }
+       ]
+      }
+     },
+     "lines": [
+      {
+       "say": "Norway and Britain struck oil | in the same sea. | Only one of them kept the money.",
+       "show": "Norway and Britain struck oil | in *the same sea.* | Only one of them *kept the money.*"
+      },
+      {
+       "say": "They'd {s2line}split it down the middle, | and by the early nineteen eighties, | Britain's side was producing | about three times as much oil as Norway's.",
+       "show": "They'd split it down the middle, | and by the early 1980s, | Britain's side was producing | about *three times as much oil* as Norway's."
+      }
+     ]
+    },
+    {
+     "id": "s2-choice",
+     "template": "split",
+     "tone": "cream",
+     "props": {
+      "kicker": "The oil money",
+      "left": {
+       "flag": "uk",
+       "label": "Britain",
+       "text": "Spent",
+       "caption": "as it came in",
+       "cue": "s2b",
+       "color": "muted"
+      },
+      "right": {
+       "flag": "norway",
+       "label": "Norway",
+       "text": "Saved",
+       "caption": "in a fund",
+       "cue": "s2n",
+       "color": "green"
+      }
+     },
+     "lines": [
+      {
+       "say": "{s2n}Norway ended up putting its oil money into a fund. | {s2b}Britain spent its share as it came in.",
+       "show": "Norway ended up putting its oil money *into a fund.* | Britain spent its share *as it came in.*"
+      },
+      {
+       "say": "Plenty of governments would have done the same.",
+       "show": "Plenty of governments would have done the same."
+      }
+     ]
+    },
+    "b-ippr",
+    {
+     "id": "s2-fund",
+     "template": "number",
+     "tone": "navy",
+     "sound": "impact",
+     "props": {
+      "label": "Norway's fund today",
+      "value": 2.3,
+      "prefix": "$",
+      "decimals": 1,
+      "unit": "trillion",
+      "cue": "s2fund",
+      "source": "Fund value, mid-2026"
+     },
+     "lines": [
+      {
+       "say": "Norway's is worth around {s2fund}two point three trillion dollars.",
+       "show": "Norway's is worth around *$2.3 trillion.*"
+      }
+     ]
+    },
+    {
+     "id": "s2-regent",
+     "template": "photo",
+     "tone": "navy",
+     "enter": "fade",
+     "props": {
+      "kicker": "London, 2011",
+      "title": "Regent Street",
+      "titleCue": "s2reg",
+      "badge": {
+       "value": 0.25,
+       "cue": "s2q",
+       "label": "A quarter-share"
+      },
+      "overlayUntil": "rrent",
+      "shots": [
+       {
+        "photo": "regent"
+       },
+       {
+        "clip": "london-street",
+        "cue": "rrent"
+       },
+       {
+        "photo": "rig-scotland",
+        "cue": "roil"
+       }
+      ]
+     },
+     "lines": [
+      {
+       "say": "And in {s2reg}twenty eleven, | it bought {s2q}a quarter-share | of London's Regent Street.",
+       "show": "And in *2011,* | it bought *a quarter-share* | of London's Regent Street."
+      },
+      {
+       "say": "{rrent}So rent from one of Britain's most famous shopping streets | began flowing into Norway's fund, | {roil}paid for with money first earned from oil | beneath the same sea.",
+       "show": "So rent from one of Britain's most famous shopping streets | began flowing into Norway's fund, | paid for with money first earned from oil | beneath *the same sea.*"
+      }
+     ]
+    }
+   ],
+   "music": {
+    "track": "dreamer",
+    "underVoice": 20,
+    "then": null
+   },
+   "loop": true,
+   "hook": {
+    "text": "Same oil. Only one kept the money",
+    "accent": "kept money",
+    "until": 3.4
+   }
   }
  }
 }

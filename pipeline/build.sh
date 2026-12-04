@@ -34,6 +34,7 @@ echo "== 2/5 narration";  $PY pipeline/voice/tts.py "$ID" --cut "$CUT" "${TTS[@]
 echo "== 3/5 sound";      $PY pipeline/audio/director.py "$ID" --cut "$CUT"
 cp "projects/$ID/build/$CUT/sound-report.txt" "out/$NAME-sound-report.txt"
 $PY pipeline/media/credits.py "$ID" --cut "$CUT"
+echo "== standards check (docs/05, docs/13)"; $PY pipeline/check.py "$ID" --built --cut "$CUT" | tee "out/$NAME-standards.txt" || true
 [ "$RENDER" = 1 ] || { echo "stopped before rendering (--no-render). Check stills with: cd pipeline/video && node scripts/render.mjs $ID --cut $CUT --sheet 2"; exit 0; }
 echo "== 4/5 render";     (cd pipeline/video && node scripts/render.mjs "$ID" --cut "$CUT" 2>&1 | grep -v -i "memory\|docker\|^$")
 echo "== 5/5 master";     pipeline/master.sh "$NAME"
