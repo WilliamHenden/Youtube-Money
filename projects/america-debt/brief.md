@@ -9,6 +9,15 @@
 - **"Already knew that" test:** most viewers would guess "China". That guess being wrong is the hook.
 - **Avoid:** the word "thrives" (owner's note), and any prediction of collapse. The honest position is "it works until the interest bill bites".
 
+
+## Title research (YouTube search, 4 December 2026)
+
+- "Who does America owe $40 trillion" is in demand right now (1.16M views in a month, 494K in two weeks), but those two videos have the same title word for word, and a third copy ("…(It's Not China)") got 7 views. Crowded.
+- "America can't go bankrupt / why the US can't go broke" works: 1.1M (a month old) and 636K.
+- "How did America pay off the national debt last time?" (the 1835 story) got 1.2M two months ago, so the angle is proven but recently done.
+- "Interest now costs more than the military" is flooded with tiny channels, all under 250 views. Don't lead with it; keep it as a fact inside the video.
+- The Norway video's outro promises this video as "America owes more than forty trillion dollars… So how does it get away with it?" The title should keep that promise.
+
 ## Title options
 
 1. Who Does America Owe $40 Trillion To?
