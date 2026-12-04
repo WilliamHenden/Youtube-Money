@@ -173,7 +173,12 @@ def hear(x, sr):
         try:
             from faster_whisper import WhisperModel
             local = os.path.join(os.path.dirname(os.path.abspath(__file__)), "models", "whisper-base.en")
-            _whisper = WhisperModel(local if os.path.exists(os.path.join(local, "model.bin")) else "base.en", device="cpu", compute_type="int8")
+            mb = os.path.join(local, "model.bin")
+            if not (os.path.exists(mb) and os.path.getsize(mb) > 100_000_000):
+                # Don't let faster-whisper fetch it from Hugging Face itself: that download can hang
+                # for ever on this network (4 Dec 2026). setup.sh fetches it with curl instead.
+                raise RuntimeError("model missing: run pipeline/setup.sh")
+            _whisper = WhisperModel(local, device="cpu", compute_type="int8")
         except Exception as e:
             print(f"  (listening check unavailable: {str(e)[:80]})")
             _whisper = False
