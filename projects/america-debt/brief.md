@@ -7,7 +7,8 @@
 - **The question the video answers:** America owes more than forty trillion dollars, has been downgraded three times and spends more on interest than on its military, yet the world keeps lending it more. How does it get away with it?
 - **The answer, in two sentences:** Most of the debt is owed to Americans, it is borrowed in a currency only America can create, and since 1944 the rest of the world has needed somewhere safe to keep its dollars. The glitch isn't free, though: the bill arrives as interest, now over a trillion dollars a year.
 - **Promise kept from the Norway outro:** "America owes more than forty trillion dollars, and it's still the biggest economy on earth. So how does it get away with it?" The hook asks exactly that question.
-- **Length:** about 1,400 words, about 8½ minutes with James.
+- **Length:** 1,352 words. The Norway video ran 162 words a minute with James once pauses were in, so this should run about 8¼ minutes, just over the 8 minutes needed for mid-video adverts. If the first narration comes in under 8:00, one sentence gets added.
+- **Free read-through:** `out/america-script-v1-read-through.mp3` (free voice, not James, to judge the words by ear).
 
 ## 1. What this draft does differently (lessons from the Norway video)
 
@@ -60,7 +61,7 @@ So forty trillion dollars of debt is really forty trillion dollars of those prom
 
 Borrowing was part of the plan from the very beginning. In seventeen eighty-one, in the middle of the War of Independence, a young officer called Alexander Hamilton wrote a letter to Robert Morris. Morris had just been chosen to run the new country's finances. "A national debt," Hamilton wrote, "if it is not excessive, will be to us a national blessing." Eight years later, Hamilton became America's first Treasury Secretary.
 
-Only once has America tried living without debt at all. On the first of January eighteen thirty-five, under President Andrew Jackson, the national debt reached zero. It's the only time it has ever happened. It lasted about a year, and then the government started borrowing again. It hasn't stopped since.
+Only once has America tried living without debt at all. On the first of January eighteen thirty-five, under President Andrew Jackson, America paid off its national debt. It's the only time it has ever happened. It lasted about a year, and then the government started borrowing again. It hasn't stopped since.
 
 ### Who holds it
 
@@ -70,7 +71,7 @@ And all the foreign lenders put together, every government, bank and investor ou
 
 The other three quarters is owed at home. About seven point eight trillion dollars is owed by the government to itself. Over the years it has borrowed the spare cash in its own trust funds. The biggest of those is Social Security, the pension American workers pay into from their wages.
 
-Another four and a half trillion dollars sits with the Federal Reserve, America's central bank. Most of what's left belongs to American banks, pension funds, companies and savers.
+Another four and a half trillion dollars sits with the Federal Reserve, America's central bank. Most of the rest is held by American banks, pension funds, state and local governments, companies and savers.
 
 So the honest answer to who America owes forty trillion dollars to is mostly, Americans. And that's the first part of the glitch. A lender who is also your own pension fund, or your own central bank, isn't going to walk away.
 
@@ -86,13 +87,13 @@ The reason goes back to nineteen forty-four. With the Second World War nearly ov
 
 That part didn't last. By nineteen seventy-one there were more dollars held abroad than America had gold to swap them for, and that August, President Nixon closed what was called the gold window. Foreign governments could no longer trade their dollars for gold.
 
-You might expect that to have been the end of the dollar's special role. It wasn't. Countries carried on keeping their savings in dollars, and they still do. Today, about fifty-seven percent of all the foreign currency reserves held by the world's central banks are in dollars.
+You might expect that to have been the end of the dollar's special role. It wasn't. Countries carried on keeping their savings in dollars, and they still do. Today, of all the foreign currency reserves that central banks report, about fifty-seven percent are in dollars.
 
-A central bank doesn't keep those dollars under the mattress. It wants something safe that pays a little interest, and the usual choice is an American government bond. So every time the world needs more dollars, it ends up lending to America.
+A central bank doesn't keep those dollars under the mattress. It wants something safe that pays a little interest, and the usual choice is an American government bond. So much of the world's demand for dollars ends up as lending to America.
 
-The French spotted this long ago. In nineteen sixty-five, France's finance minister, Valéry Giscard d'Estaing, called it America's exorbitant privilege. The phrase is often credited to President de Gaulle, but it was Giscard's.
+The French spotted this long ago. In the nineteen sixties, France's finance minister, Valéry Giscard d'Estaing, called it America's exorbitant privilege. The phrase is often credited to President de Gaulle, but it was Giscard's.
 
-And there's a second half to the glitch. America borrows in dollars, and only America can create dollars. A country that borrows in someone else's currency can run out of it, and over the years plenty have. America can't run out of the money it owes. In twenty twenty, when markets panicked at the start of the pandemic, the Federal Reserve created new money and bought trillions of dollars of government bonds. No country that borrows in someone else's currency can do that.
+And there's a second half to the glitch. America borrows in dollars, and only America can create dollars. A country that borrows in someone else's currency can run short of it. America can't run out of the money it owes. In twenty twenty, when markets panicked at the start of the pandemic, the Federal Reserve created new money and bought trillions of dollars of government bonds. No country that borrows in someone else's currency can do that.
 
 ### The catch
 
@@ -190,20 +191,20 @@ Checked 4 December 2026. Every figure moves: re-check rows 1, 4, 5, 6 and 13 on 
 | 9 | Treasury securities can be bought online by individuals from $100 | Verified (TreasuryDirect states a $100 minimum for marketable securities) | [TreasuryDirect](https://www.treasurydirect.gov/marketable-securities/). ⚠ Re-check the page at production |
 | 10 | Hamilton to Robert Morris, 30 April 1781: "A national debt, if it is not excessive, will be to us a national blessing" | ⚠ Letter and date confirmed; the wording matches every quotation source, but the original page (founders.archives.gov) is blocked from this machine. **Owner or Claude to open the link and confirm the exact words before production** | [Founders Online](https://founders.archives.gov/documents/Hamilton/01-02-02-1167) |
 | 11 | Morris had just been chosen to run the country's finances (appointed Superintendent of Finance in 1781); Hamilton first Treasury Secretary in 1789 | Widely documented. ⚠ Add a source (Treasury's history page) at production | |
-| 12 | Debt reached zero on 1 January 1835 under Jackson, the only time; it lasted about a year | Verified | [History.com](https://history.com/this-day-in-history/January-1/andrew-jackson-national-debt-reaches-zero-dollars), [NPR](https://www.npr.org/transcripts/1027198534) |
+| 12 | The debt was paid off on 1 January 1835 under Jackson, the only time; it lasted about a year | Verified (press). ⚠ The fact checker notes Treasury's figure for that date may be about $33,700 rather than exactly zero, and borrowing resumed around 1837: the script now says "paid off"; confirm "about a year" on TreasuryDirect at production | [History.com](https://history.com/this-day-in-history/January-1/andrew-jackson-national-debt-reaches-zero-dollars), [NPR](https://www.npr.org/transcripts/1027198534) |
 | 13 | Largest foreign holders: Japan (just over $1 trillion, $1,063 billion in September 2026), then the UK, then mainland China | Verified | [Treasury TIC, Major Foreign Holders (table 5)](https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.html). Note: Britain's figure includes bonds held through London banks for investors elsewhere. The script only gives the order, so this doesn't change any line |
 | 14 | Foreign holders own about a quarter: 23.9%, $9.35 trillion (March 2026) | Verified | [USAFacts](https://usafacts.org/answers/how-much-us-government-debt-is-owned-by-other-countries/country/united-states/) |
 | 15 | "The other three quarters is owed at home" | Verified (100% − 23.9%, row 14) | As row 14 |
 | 16 | About $7.8 trillion owed by the government to its own funds ($7.85 trillion, October 2026); Social Security's fund is the biggest | Verified (secondary) | [govspending.org](https://govspending.org/who-owns-the-debt/), [Peterson Foundation](https://www.pgpf.org/article/the-federal-government-has-borrowed-trillions-but-who-owns-all-that-debt/) |
+| 16b | The rest is held by American banks, pension funds, state and local governments, companies and savers | Verified (secondary). ⚠ Confirm the categories in the Peterson breakdown at production | [Peterson Foundation](https://www.pgpf.org/article/the-federal-government-has-borrowed-trillions-but-who-owns-all-that-debt/) |
 | 17 | The Federal Reserve holds about $4.5 trillion ($4.59 trillion of Treasuries, 25 November 2026) | Verified | [Federal Reserve H.4.1, 27 Nov 2026](https://www.federalreserve.gov/releases/h41/20261127/), [FRED TREAST](https://fred.stlouisfed.org/graph/?g=Vg5X) |
 | 18 | Bretton Woods 1944: currencies fixed to the dollar, the dollar to gold at $35 an ounce | Verified | [Federal Reserve History](https://www.federalreservehistory.org/essays/gold-convertibility-ends) |
 | 18b | The conference ran about three weeks (1 to 22 July 1944) with delegates from 44 countries | ⚠ Widely documented; confirm on Federal Reserve History's Bretton Woods essay at production | [Federal Reserve History: Creation of the Bretton Woods System](https://www.federalreservehistory.org/essays/bretton-woods-created) |
 | 19 | By 1971 more dollars abroad than US gold; Nixon closed the gold window in August 1971 (15 August); foreign governments could no longer swap dollars for gold | Verified | [Federal Reserve History](https://www.federalreservehistory.org/essays/gold-convertibility-ends), [Bordo, Hoover Institution](https://www.hoover.org/sites/default/files/research/docs/16116-bordo.pdf) |
-| 20 | About 57% of the world's foreign currency reserves are in dollars (56.7%, Q2 2026) | Verified | [IMF COFER data brief, 30 Sept 2026](https://data.imf.org/en/news/imf-data-brief-september-30) |
+| 20 | About 57% of the reserves central banks report by currency ("allocated reserves") are in dollars (56.7%, Q2 2026) | Verified | [IMF COFER data brief, 30 Sept 2026](https://data.imf.org/en/news/imf-data-brief-september-30) |
 | 21 | Central banks hold their dollar reserves mostly in US government bonds | Verified (economist source) | [CEPR/VoxEU: the dollar's status through the lens of reserves](https://cepr.org/index.php/voxeu/columns/dollars-status-through-lens-foreign-exchange-reserves) |
-| 22 | "Exorbitant privilege": Valéry Giscard d'Estaing, French finance minister, 1965; often credited to de Gaulle | Verified | [CEPR DP13714](https://repec.cepr.org/repec/cpr/ceprdp/DP13714.pdf), [Wikipedia](https://en.wikipedia.org/wiki/Exorbitant_privilege), [Carnegie](https://carnegieendowment.org/posts/2011/09/an-exorbitant-burden) |
+| 22 | "Exorbitant privilege": Valéry Giscard d'Estaing, French finance minister, in the 1960s (the script no longer gives the exact year; no dated primary citation found); often credited to de Gaulle | Verified | [CEPR DP13714](https://repec.cepr.org/repec/cpr/ceprdp/DP13714.pdf), [Wikipedia](https://en.wikipedia.org/wiki/Exorbitant_privilege), [Carnegie](https://carnegieendowment.org/posts/2011/09/an-exorbitant-burden) |
 | 23 | Borrowing in your own currency vs someone else's; reserve status lets the US carry more debt; the risks (trust in the dollar, inflation) | Verified (economist sources, both sides) | [CEPR/VoxEU: exorbitant privilege and the sustainability of US public debt](https://cepr.org/index.php/voxeu/columns/exorbitant-privilege-and-sustainability-us-public-debt), [CFR: How dangerous is US government debt?](https://www.cfr.org/reports/how-dangerous-us-government-debt) |
-| 24 | "Over the years plenty [of countries] have [run out]" of foreign currency to repay debts | ⚠ Needs one named source (for example the IMF or Reinhart and Rogoff's history of defaults) before production | |
 | 25b | "No country that borrows in someone else's currency can do that": a central bank can only create its own currency | Follows from row 23 | As row 23 |
 | 25 | In 2020 the Fed created money and bought trillions of dollars of government bonds | ⚠ Widely documented; confirm the size on FRED TREAST (2020 to 2022) at production | [FRED TREAST](https://fred.stlouisfed.org/graph/?g=Vg5X) |
 | 26 | The Fed began raising rates quickly in 2022 to fight inflation | ⚠ Widely documented; add the Fed's March 2022 statement as the source | |
@@ -216,7 +217,15 @@ Checked 4 December 2026. Every figure moves: re-check rows 1, 4, 5, 6 and 13 on 
 - **The outro tease** names video 3 (how the very rich spend without selling). That topic isn't approved yet; change the line if you'd rather tease something else.
 - **Alternative hook (if you want a sharper start):** "Every day, America spends close to three billion dollars on interest alone. It owes more than forty trillion dollars, and it's been downgraded three times. Yet the world keeps lending it more." It works, but the chosen one keeps the Norway outro's promise more directly.
 
-## 9. Title research (YouTube search, 4 December 2026)
+## 9. Independent fact check (4 December 2026)
+
+The `fact-checker` agent (a separate Claude that didn't write the script) checked draft 1. Several source sites are blocked from this machine, so it confirmed most claims by search rather than on the page.
+
+- **Fixed in the script:** "every time the world needs more dollars, it ends up lending to America" overstated the source (now "much of the world's demand for dollars ends up as lending to America"); "plenty [of countries] have [run out]" had no source (cut); "most of what's left belongs to…" had no row (now row 16b, with state and local governments added); "In 1965" for Giscard's phrase had no dated source (now "in the nineteen sixties"); "the debt reached zero" in 1835 (now "paid off"); the 57% now says "of the reserves central banks report", which is how the IMF counts it.
+- **Confirmed by search:** interest $1,052 billion against defence $965 billion (the claim holds under either definition of defence), close to $3 billion a day, Hamilton's letter and date, Giscard as the phrase's author, Bretton Woods' dates and 44 countries.
+- **Still to confirm at production (marked ⚠ in the sheet):** Hamilton's exact words on Founders Online, $35 an ounce on the Fed's essay, the 1835 "about a year", the downgrades unchanged since May 2025, and rows 11, 25 and 26.
+
+## 10. Title research (YouTube search, 4 December 2026)
 
 - "Who does America owe $40 trillion" is in demand right now (1.16M views in a month, 494K in two weeks), but those two videos have the same title word for word, and a third copy ("…(It's Not China)") got 7 views. Crowded.
 - "America can't go bankrupt / why the US can't go broke" works: 1.1M (a month old) and 636K.

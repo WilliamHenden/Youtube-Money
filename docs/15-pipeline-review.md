@@ -28,7 +28,7 @@ Everything else on the "agents" list would cost usage and add risk without makin
 
 Why this one earns its cost: the writer checking their own facts is the weakest link in any newsroom, and a wrong figure is the one mistake that can hurt the channel publicly. A second reader with fresh eyes catches the claims the writer "knows" are true. It runs once per script (a few minutes of usage), and it never edits anything; it only reports.
 
-It was run on the America script draft 1; its findings are in that project's brief (section 10).
+It was run on the America script draft 1; its findings and the fixes are in that project's brief (section 9).
 
 ## 3. Smaller fixes made tonight
 
