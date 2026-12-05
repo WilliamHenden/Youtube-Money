@@ -22,6 +22,7 @@
 | 5 Dec | Mid-video subscribe line: new words every video, or it gives away that it's automated | docs/05 | eye (compare with earlier videos) |
 | 5 Dec | Hard parts need help on screen (didn't follow the credit-rating part) | Picture or labelled graphic for every idea a viewer could lose; name cards, not logos (docs/05) | eye |
 | 5 Dec | Explain technical words, or use plain ones | docs/13 §4; jargon list | auto (lists jargon) + eye |
+| 5 Dec | Footage is judged by watching the draft, not from a picks sheet | Skip the veto sheet; pick footage and show it in the draft (docs/05) | n/a |
 | 5 Dec | A "first-time listener" agent wouldn't beat a real person | Not built. Real listeners and YouTube's retention graph instead (docs/15) | n/a |
 
 ## Earlier decisions that still apply

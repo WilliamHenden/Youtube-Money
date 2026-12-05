@@ -1,0 +1,2971 @@
+{
+ "id": "america-debt",
+ "title": "America's Infinite Money Glitch",
+ "channel": "MONEY STORIES FOREVER",
+ "status": "Script draft 3 (approved 5 December 2026), whole video. Storyboard first pass: placeholders for footage, archive photos and the new graphics.",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice": "GrVxA7Ub86nJH91Viyiv",
+  "model": "eleven_v4"
+ },
+ "music": {
+  "track": "deliberate-thought",
+  "underVoice": 22,
+  "then": {
+   "track": "dreamer",
+   "at": "g-quarter"
+  }
+ },
+ "pauses": {
+  "line": 0.38,
+  "scene": 0.75,
+  "beat": 1.2
+ },
+ "leadIn": 0.6,
+ "tail": 2.4,
+ "photos": {
+  "hamilton": {
+   "file": "File:Alexander Hamilton portrait by John Trumbull 1806.jpg"
+  },
+  "morris": {
+   "file": "File:Gilbert Stuart - Robert Morris - Park 559 (page 87 crop).jpg"
+  },
+  "ten-dollar": {
+   "file": "File:US10dollarbill-Series 2004A.jpg"
+  },
+  "jackson": {
+   "file": "File:Ralph Eleaser Whiteside Earl - Portrait of Andrew Jackson - B.68.22 - Museum of Fine Arts.jpg"
+  },
+  "eccles": {
+   "file": "File:Eccles Building (26088200676).jpg"
+  },
+  "bw-hotel": {
+   "file": "File:Mt. Washington Hotel, Bretton Woods, N. H (NYPL b12647398-74005).tiff"
+  },
+  "bw-opening": {
+   "file": "File:Morgenthau Bretton Woods opening 1944.jpg"
+  },
+  "nixon": {
+   "file": "File:Richard Nixon presidential portrait.jpg"
+  },
+  "gold": {
+   "pixabay": 163519
+  }
+ },
+ "clips": {
+  "calc-man": {
+   "pixabay": 209854
+  },
+  "locked-door": {
+   "pixabay": 20459
+  },
+  "handing-cash": {
+   "pixabay": 20857
+  },
+  "capitol": {
+   "pixabay": 239278
+  },
+  "white-house": {
+   "pixabay": 239282
+  },
+  "signing": {
+   "pixabay": 198890
+  },
+  "nursery": {
+   "pixabay": 567
+  },
+  "quill": {
+   "pixabay": 107243
+  },
+  "piggy": {
+   "pixabay": 93550
+  },
+  "cash-pile": {
+   "pixabay": 120177
+  },
+  "shanghai": {
+   "pixabay": 390431
+  },
+  "counting-wages": {
+   "pixabay": 50622
+  },
+  "older-couple": {
+   "pixabay": 151194
+  },
+  "dollar-notes": {
+   "pixabay": 46922
+  },
+  "broadway": {
+   "pixabay": 10836
+  },
+  "nyc-crossing": {
+   "pixabay": 1044
+  },
+  "port": {
+   "pixabay": 23008
+  },
+  "ship": {
+   "pixabay": 23215
+  },
+  "wall-street": {
+   "pixabay": 124287
+  },
+  "cafe": {
+   "pixabay": 6409
+  },
+  "new-hampshire": {
+   "pixabay": 122916
+  },
+  "bakery": {
+   "pixabay": 191429
+  },
+  "hundreds": {
+   "pixabay": 153460
+  },
+  "printing": {
+   "pixabay": 112403
+  },
+  "printing-2": {
+   "pixabay": 112397
+  },
+  "flag": {
+   "pixabay": 3415
+  },
+  "keys": {
+   "pixabay": 125777
+  },
+  "counting-cash": {
+   "pixabay": 174007
+  },
+  "newspaper": {
+   "pixabay": 2241
+  },
+  "budget": {
+   "pixabay": 138317
+  },
+  "paris": {
+   "pixabay": 215421
+  }
+ },
+ "notes": [
+  "Storyboard for script draft 3 (brief.md section 3), following the visual plan (section 4). Words match the approved script; only caption splits and cues are added.",
+  "Placeholders: every footage and archive slot, and every graphic not built yet (debtclock, ratings, glitch, debtline, peg, daycounter, the grouped grid, the charts needing data, the holders bars).",
+  "Music switches to the second track at g-quarter (after the subscribe moment), as in the Norway video.",
+  "Changes from the plan: 'every year since 2002' is a number card (25 years in a row) rather than a deficit bar chart, so two charts don't sit back to back; the lending-to-America line is a flow diagram (central banks, bonds, America) rather than arrows on a world map; Giscard is a quote card with his name, no archive photo; 'economists can't agree' opens on footage before the two-sided card."
+ ],
+ "scenes": [
+  {
+   "id": "h-clock",
+   "template": "debtclock",
+   "tone": "navy",
+   "sound": "none",
+   "props": {
+    "kicker": "The US national debt",
+    "value": 40809295870885,
+    "date": "3 December 2026",
+    "cue": null,
+    "dur": 2.4,
+    "big": "$40 trillion+",
+    "bigCue": "h40",
+    "source": "Source: US Treasury, Debt to the Penny"
+   },
+   "lines": [
+    {
+     "say": "America owes more than {h40}forty trillion dollars.",
+     "show": "America owes more than *$40 trillion.*"
+    }
+   ]
+  },
+  {
+   "id": "h-double",
+   "template": "chart",
+   "tone": "navy",
+   "props": {
+    "kicker": "Doubled in under a decade",
+    "points": [
+     [
+      2017.0,
+      19.94
+     ],
+     [
+      2017.25,
+      19.85
+     ],
+     [
+      2017.5,
+      19.84
+     ],
+     [
+      2017.75,
+      20.35
+     ],
+     [
+      2018.0,
+      20.49
+     ],
+     [
+      2018.25,
+      21.12
+     ],
+     [
+      2018.5,
+      21.21
+     ],
+     [
+      2018.75,
+      21.61
+     ],
+     [
+      2019.0,
+      21.94
+     ],
+     [
+      2019.25,
+      22.03
+     ],
+     [
+      2019.5,
+      22.02
+     ],
+     [
+      2019.75,
+      22.8
+     ],
+     [
+      2020.0,
+      23.17
+     ],
+     [
+      2020.25,
+      23.7
+     ],
+     [
+      2020.5,
+      26.43
+     ],
+     [
+      2020.75,
+      27.03
+     ],
+     [
+      2021.0,
+      27.68
+     ],
+     [
+      2021.25,
+      28.08
+     ],
+     [
+      2021.5,
+      28.49
+     ],
+     [
+      2021.75,
+      28.43
+     ],
+     [
+      2022.0,
+      29.56
+     ],
+     [
+      2022.25,
+      30.34
+     ],
+     [
+      2022.5,
+      30.49
+     ],
+     [
+      2022.75,
+      31.12
+     ],
+     [
+      2023.0,
+      31.35
+     ],
+     [
+      2023.25,
+      31.46
+     ],
+     [
+      2023.5,
+      32.32
+     ],
+     [
+      2023.75,
+      33.44
+     ],
+     [
+      2024.0,
+      33.99
+     ],
+     [
+      2024.25,
+      34.63
+     ],
+     [
+      2024.5,
+      34.84
+     ],
+     [
+      2024.75,
+      35.67
+     ],
+     [
+      2025.0,
+      36.17
+     ],
+     [
+      2025.25,
+      36.22
+     ],
+     [
+      2025.5,
+      36.21
+     ],
+     [
+      2025.75,
+      37.86
+     ],
+     [
+      2026.0,
+      38.42
+     ],
+     [
+      2026.25,
+      39.02
+     ],
+     [
+      2026.5,
+      39.39
+     ],
+     [
+      2026.75,
+      40.26
+     ],
+     [
+      2026.92,
+      40.81
+     ]
+    ],
+    "xTicks": [
+     2017,
+     2020,
+     2023,
+     2026
+    ],
+    "yTicks": [
+     10,
+     20,
+     30,
+     40
+    ],
+    "yPrefix": "$",
+    "ySuffix": "T",
+    "yMax": 44,
+    "color": "red",
+    "cue": "h20",
+    "drawDur": 3.2,
+    "annotations": [
+     {
+      "x": 2017.0,
+      "label": "$20 trillion",
+      "anchor": "start",
+      "cue": "h20"
+     },
+     {
+      "x": 2026.92,
+      "label": "$40 trillion",
+      "anchor": "end",
+      "cue": "hdbl",
+      "below": true
+     }
+    ],
+    "source": "Source: US Treasury, Debt to the Penny"
+   },
+   "lines": [
+    {
+     "say": "{h20}Less than ten years ago, it was twenty trillion. | So in under a decade, {hdbl}it's doubled.",
+     "show": "Less than ten years ago, it was *$20 trillion.* | So in under a decade, it's *doubled.*"
+    }
+   ]
+  },
+  {
+   "id": "h-years",
+   "template": "number",
+   "tone": "navy",
+   "props": {
+    "label": "A deficit every year since 2002",
+    "value": 25,
+    "unit": "years in a row",
+    "caption": "The government has spent more than it collected in tax",
+    "cue": "h2002"
+   },
+   "lines": [
+    {
+     "say": "And it isn't a one-off. | Every single year since {h2002}two thousand and two, | the government has spent more than it collected in tax.",
+     "show": "And it isn't a one-off. | Every single year since *2002,* | the government has spent *more than it collected* in tax."
+    }
+   ]
+  },
+  {
+   "id": "h-bank",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "shots": [
+     {
+      "clip": "calc-man"
+     },
+     {
+      "clip": "locked-door",
+      "cue": "hknock"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Now, if you or I borrowed like that, | the bank would stop lending, | and before long {hknock}the debt collectors would be knocking at the door.",
+     "show": "Now, if you or I borrowed like that, | the bank would *stop lending,* | and before long the debt collectors would be knocking at the door."
+    }
+   ]
+  },
+  {
+   "id": "h-ratings",
+   "template": "ratings",
+   "tone": "navy",
+   "props": {
+    "kicker": "Credit rating agencies",
+    "sub": "They grade how safe a borrower is",
+    "agencies": [
+     {
+      "name": "S&P Global",
+      "from": "AAA",
+      "to": "AA+",
+      "year": "2011"
+     },
+     {
+      "name": "Fitch Ratings",
+      "from": "AAA",
+      "to": "AA+",
+      "year": "2023"
+     },
+     {
+      "name": "Moody's",
+      "from": "Aaa",
+      "to": "Aa1",
+      "year": "2025"
+     }
+    ],
+    "cue": "hdown",
+    "gap": 0.4
+   },
+   "lines": [
+    {
+     "say": "But America has been {hdown}downgraded | by all three of the big credit rating agencies.",
+     "show": "But America has been *downgraded* | by all three of the big credit rating agencies."
+    }
+   ]
+  },
+  {
+   "id": "h-interest",
+   "template": "bars",
+   "tone": "navy",
+   "props": {
+    "title": "What America spent in a year",
+    "bars": [
+     {
+      "label": "Interest",
+      "value": 1052,
+      "display": "$1.05T",
+      "highlight": true,
+      "cue": "hint"
+     },
+     {
+      "label": "Military",
+      "value": 965,
+      "display": "$965B",
+      "cue": "hmil"
+     }
+    ],
+    "note": "Fiscal year to September 2026. Source: Monthly Treasury Statement"
+   },
+   "lines": [
+    {
+     "say": "It now spends more on {hint}interest | than on its entire {hmil}military.",
+     "show": "It now spends more on *interest* | than on its entire military."
+    }
+   ]
+  },
+  {
+   "id": "h-lenders",
+   "template": "clip",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "clip": "handing-cash",
+    "move": "in"
+   },
+   "lines": [
+    {
+     "say": "And lenders from all over the world | still keep handing it more.",
+     "show": "And lenders from all over the world | still keep *handing it more.*"
+    }
+   ]
+  },
+  {
+   "id": "h-glitch",
+   "template": "glitch",
+   "tone": "navy",
+   "sound": "impact",
+   "props": {
+    "cue": "glitch",
+    "dur": 0.9
+   },
+   "lines": [
+    {
+     "say": "It's almost as if the world's biggest economy | has found a {glitch}glitch in the rules of money.",
+     "show": "It's almost as if the world's biggest economy | has found a *glitch* in the rules of money."
+    }
+   ]
+  },
+  {
+   "id": "h-question",
+   "template": "question",
+   "tone": "cream",
+   "props": {
+    "kicker": "$40 trillion of debt",
+    "text": "So how does it get away with it?",
+    "accent": "get away with it",
+    "cue": "hask"
+   },
+   "lines": [
+    {
+     "say": "{hask}So how does it get away with it?",
+     "show": "So how does it *get away with it?*",
+     "beat": 1.2
+    }
+   ]
+  },
+  {
+   "id": "ident",
+   "template": "ident",
+   "tone": "navy",
+   "major": true,
+   "sound": "sting",
+   "hold": 3.0,
+   "enter": "cut",
+   "props": {
+    "name": "MONEY STORIES FOREVER",
+    "tagline": "How money really works"
+   }
+  },
+  {
+   "id": "title",
+   "template": "title",
+   "tone": "navy",
+   "major": true,
+   "sound": "reveal",
+   "hold": 2.0,
+   "props": {
+    "lines": [
+     "America's",
+     "infinite money",
+     "glitch"
+    ],
+    "accent": 1
+   }
+  },
+  {
+   "id": "d-what",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "kicker": "Treasury bonds",
+    "title": "IOUs from the government",
+    "titleCue": "dbond",
+    "shots": [
+     {
+      "clip": "capitol"
+     },
+     {
+      "clip": "white-house",
+      "cue": "dgov"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "To understand how, | it helps to know what this debt actually is, | because it isn't one giant loan from one giant bank.",
+     "show": "To understand how, | it helps to know what this debt actually is, | because it isn't *one giant loan* from one giant bank."
+    },
+    {
+     "say": "{dgov}When the American government spends more than it collects, | it makes up the difference | by selling IOUs called {dbond}Treasury bonds.",
+     "show": "When the American government spends more than it collects, | it makes up the difference | by selling IOUs called *Treasury bonds.*"
+    }
+   ]
+  },
+  {
+   "id": "d-iou",
+   "template": "flow",
+   "tone": "navy",
+   "props": {
+    "title": "How a Treasury bond works",
+    "links": [
+     "promises to pay back",
+     "later"
+    ],
+    "nodes": [
+     {
+      "icon": "dollar-banknote",
+      "label": "You lend",
+      "sub": "some money today",
+      "cue": "dlend",
+      "color": "green"
+     },
+     {
+      "icon": "classical-building",
+      "label": "The government",
+      "sub": "gives you an IOU",
+      "cue": "dprom",
+      "color": "blue"
+     },
+     {
+      "icon": "money-bag",
+      "label": "You get it back",
+      "sub": "with interest",
+      "cue": "dint",
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "{dlend}You lend the government some money today, | and it {dprom}promises to pay you back later, | {dint}with interest.",
+     "show": "You lend the government some money today, | and it *promises to pay you back* later, | with interest."
+    }
+   ]
+  },
+  {
+   "id": "d-buyers",
+   "template": "icons",
+   "tone": "navy",
+   "props": {
+    "title": "Who buys Treasury bonds",
+    "items": [
+     {
+      "icon": "draw:bank",
+      "label": "Banks",
+      "cue": "db1"
+     },
+     {
+      "icon": "draw:people",
+      "label": "Pension funds",
+      "cue": "db2"
+     },
+     {
+      "icon": "globe-showing-europe-africa",
+      "label": "Foreign governments",
+      "cue": "db3"
+     },
+     {
+      "icon": "laptop",
+      "label": "You",
+      "text": "online, from $100",
+      "cue": "db4"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "{db1}Banks buy them, | {db2}pension funds buy them, | {db3}foreign governments buy them, | and {db4}you could buy one yourself, online, | for as little as a hundred dollars.",
+     "show": "Banks buy them, | pension funds buy them, | foreign governments buy them, | and you could buy one yourself, online, | for as little as *$100.*"
+    }
+   ]
+  },
+  {
+   "id": "d-promises",
+   "template": "clip",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "clip": "signing",
+    "move": "in"
+   },
+   "lines": [
+    {
+     "say": "So forty trillion dollars of debt | is really forty trillion dollars of those promises, | still waiting to be paid back.",
+     "show": "So *$40 trillion* of debt | is really $40 trillion of *those promises,* | still waiting to be paid back."
+    }
+   ]
+  },
+  {
+   "id": "d-each",
+   "template": "number",
+   "tone": "navy",
+   "props": {
+    "label": "Shared out across everyone in America",
+    "value": 118000,
+    "prefix": "$",
+    "unit": "each",
+    "size": 250,
+    "caption": "Children included",
+    "cue": "deach",
+    "source": "$40.55 trillion ÷ about 342 million people"
+   },
+   "lines": [
+    {
+     "say": "Shared out across everyone in the country, | that's roughly {deach}a hundred and eighteen thousand dollars each, | children included.",
+     "show": "Shared out across everyone in the country, | that's roughly *$118,000 each,* | children included."
+    }
+   ]
+  },
+  {
+   "id": "d-baby",
+   "template": "clip",
+   "tone": "navy",
+   "props": {
+    "clip": "nursery",
+    "move": "out"
+   },
+   "lines": [
+    {
+     "say": "Which isn't the best start in life.",
+     "show": "Which isn't the best start in life."
+    }
+   ]
+  },
+  {
+   "id": "d-hamilton",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "kicker": "1781",
+    "title": "Alexander Hamilton",
+    "titleCue": "dham",
+    "overlayUntil": "dmorris",
+    "shots": [
+     {
+      "clip": "quill"
+     },
+     {
+      "photo": "hamilton",
+      "cue": "dham",
+      "old": true,
+      "focus": [
+       0.5,
+       0.25
+      ]
+     },
+     {
+      "photo": "morris",
+      "cue": "dmorris",
+      "old": true,
+      "focus": [
+       0.5,
+       0.3
+      ]
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Borrowing was part of the plan from the very beginning.",
+     "show": "Borrowing was part of the plan from the *very beginning.*"
+    },
+    {
+     "say": "In {d1781}seventeen eighty-one, | in the middle of the War of Independence, | a young officer called {dham}Alexander Hamilton | wrote a letter to {dmorris}Robert Morris.",
+     "show": "In *1781,* | in the middle of the War of Independence, | a young officer called *Alexander Hamilton* | wrote a letter to *Robert Morris.*"
+    },
+    {
+     "say": "Morris had just been chosen | to run the new country's finances.",
+     "show": "Morris had just been chosen | to run the new country's finances."
+    }
+   ]
+  },
+  {
+   "id": "d-letter",
+   "template": "document",
+   "tone": "cream",
+   "props": {
+    "org": "ALEXANDER HAMILTON",
+    "orgSub": "Letter to Robert Morris",
+    "to": "To: Robert Morris",
+    "date": "30 April 1781",
+    "quote": "A national debt if it is not excessive will be to us a national blessing",
+    "highlight": "a national blessing",
+    "cue": "dquote",
+    "highlightCue": "dbless",
+    "before": 3,
+    "after": 2,
+    "note": "Extract. The rest of the letter is blurred. Source: Founders Online"
+   },
+   "lines": [
+    {
+     "say": "{dquote}\"A national debt,\" Hamilton wrote, | \"if it is not excessive, | will be to us {dbless}a national blessing.\"",
+     "show": "\"A national debt,\" Hamilton wrote, | \"if it is not excessive, | will be to us *a national blessing.*\""
+    }
+   ]
+  },
+  {
+   "id": "d-treasury",
+   "template": "photo",
+   "tone": "navy",
+   "props": {
+    "kicker": "1789",
+    "title": "America's first Treasury Secretary",
+    "titleCue": "dsec",
+    "overlayUntil": "dfair",
+    "shots": [
+     {
+      "photo": "ten-dollar",
+      "focus": [
+       0.5,
+       0.45
+      ]
+     },
+     {
+      "clip": "cash-pile",
+      "cue": "dfair"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Eight years later, | Hamilton became {dsec}America's first Treasury Secretary.",
+     "show": "Eight years later, | Hamilton became *America's first Treasury Secretary.*"
+    },
+    {
+     "say": "{dfair}It's fair to say forty trillion dollars | probably isn't what he had in mind.",
+     "show": "It's fair to say *$40 trillion* | probably isn't what he had in mind."
+    }
+   ]
+  },
+  {
+   "id": "d-jackson",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "kicker": "1835",
+    "title": "Andrew Jackson",
+    "titleCue": "djack",
+    "shots": [
+     {
+      "clip": "piggy"
+     },
+     {
+      "photo": "jackson",
+      "cue": "d1835",
+      "old": true,
+      "focus": [
+       0.5,
+       0.3
+      ]
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Only once has America tried living without debt at all.",
+     "show": "Only once has America tried living *without debt* at all."
+    },
+    {
+     "say": "In {d1835}eighteen thirty-five, | under President {djack}Andrew Jackson, | America briefly paid off its national debt.",
+     "show": "In *1835,* | under President Andrew Jackson, | America briefly *paid off* its national debt."
+    }
+   ]
+  },
+  {
+   "id": "d-debtline",
+   "template": "debtline",
+   "tone": "navy",
+   "major": true,
+   "props": {
+    "kicker": "The national debt, 1790 onwards",
+    "points": [
+     [
+      1790,
+      71.06
+     ],
+     [
+      1791,
+      75.46
+     ],
+     [
+      1792,
+      77.23
+     ],
+     [
+      1793,
+      80.36
+     ],
+     [
+      1794,
+      78.43
+     ],
+     [
+      1795,
+      80.75
+     ],
+     [
+      1796,
+      83.76
+     ],
+     [
+      1797,
+      82.06
+     ],
+     [
+      1798,
+      79.23
+     ],
+     [
+      1799,
+      78.41
+     ],
+     [
+      1800,
+      82.98
+     ],
+     [
+      1801,
+      83.04
+     ],
+     [
+      1802,
+      80.71
+     ],
+     [
+      1803,
+      77.05
+     ],
+     [
+      1804,
+      86.43
+     ],
+     [
+      1805,
+      82.31
+     ],
+     [
+      1806,
+      75.72
+     ],
+     [
+      1807,
+      69.22
+     ],
+     [
+      1808,
+      65.2
+     ],
+     [
+      1809,
+      57.02
+     ],
+     [
+      1810,
+      53.17
+     ],
+     [
+      1811,
+      48.01
+     ],
+     [
+      1812,
+      45.21
+     ],
+     [
+      1813,
+      55.96
+     ],
+     [
+      1814,
+      81.49
+     ],
+     [
+      1815,
+      99.83
+     ],
+     [
+      1816,
+      127.33
+     ],
+     [
+      1817,
+      123.49
+     ],
+     [
+      1818,
+      103.47
+     ],
+     [
+      1819,
+      95.53
+     ],
+     [
+      1820,
+      91.02
+     ],
+     [
+      1821,
+      89.99
+     ],
+     [
+      1822,
+      93.55
+     ],
+     [
+      1823,
+      90.88
+     ],
+     [
+      1824,
+      90.27
+     ],
+     [
+      1825,
+      83.79
+     ],
+     [
+      1826,
+      81.05
+     ],
+     [
+      1827,
+      73.99
+     ],
+     [
+      1828,
+      67.48
+     ],
+     [
+      1829,
+      58.42
+     ],
+     [
+      1830,
+      48.57
+     ],
+     [
+      1831,
+      39.12
+     ],
+     [
+      1832,
+      24.32
+     ],
+     [
+      1833,
+      7.0
+     ],
+     [
+      1834,
+      4.76
+     ],
+     [
+      1835,
+      0.03
+     ],
+     [
+      1836,
+      0.04
+     ],
+     [
+      1837,
+      0.34
+     ],
+     [
+      1838,
+      3.31
+     ],
+     [
+      1839,
+      10.43
+     ],
+     [
+      1840,
+      3.57
+     ],
+     [
+      1841,
+      5.25
+     ],
+     [
+      1842,
+      13.59
+     ],
+     [
+      1843,
+      32.74
+     ],
+     [
+      1844,
+      23.46
+     ],
+     [
+      1845,
+      15.93
+     ],
+     [
+      1846,
+      15.55
+     ],
+     [
+      1847,
+      38.83
+     ],
+     [
+      1848,
+      47.04
+     ],
+     [
+      1849,
+      63.06
+     ],
+     [
+      1850,
+      63.45
+     ],
+     [
+      1851,
+      68.3
+     ],
+     [
+      1852,
+      66.2
+     ],
+     [
+      1853,
+      59.8
+     ],
+     [
+      1854,
+      42.24
+     ],
+     [
+      1855,
+      35.59
+     ],
+     [
+      1856,
+      31.97
+     ],
+     [
+      1857,
+      28.7
+     ],
+     [
+      1858,
+      44.91
+     ],
+     [
+      1859,
+      58.5
+     ],
+     [
+      1860,
+      64.84
+     ],
+     [
+      1861,
+      90.58
+     ],
+     [
+      1862,
+      524.18
+     ],
+     [
+      1863,
+      1119.77
+     ],
+     [
+      1864,
+      1815.78
+     ],
+     [
+      1865,
+      2680.65
+     ],
+     [
+      1866,
+      2773.24
+     ],
+     [
+      1867,
+      2678.13
+     ],
+     [
+      1868,
+      2611.69
+     ],
+     [
+      1869,
+      2588.45
+     ],
+     [
+      1870,
+      2480.67
+     ]
+    ],
+    "xEnd": 1870,
+    "yMax": 160,
+    "xTicks": [
+     1790,
+     1812,
+     1860
+    ],
+    "pin": {
+     "x": 1835,
+     "label": "1835: paid off",
+     "cue": "dzero"
+    },
+    "rocketCue": "dagain",
+    "topLabel": "$40 trillion today",
+    "topSub": "off the top of this chart",
+    "topCue": "dsince",
+    "scaleNote": "Drawn to scale for the first 70 years: the Civil War alone takes the line twenty times higher",
+    "source": "Source: US Treasury, Historical Debt Outstanding"
+   },
+   "lines": [
+    {
+     "say": "It's the {dzero}only time the debt has ever been wiped out.",
+     "show": "It's the *only time* the debt has ever been wiped out."
+    },
+    {
+     "say": "It didn't last long.",
+     "show": "It didn't last long."
+    },
+    {
+     "say": "The government was soon {dagain}borrowing again, | and {dsince}it hasn't stopped since.",
+     "show": "The government was soon borrowing again, | and it *hasn't stopped since.*"
+    }
+   ]
+  },
+  {
+   "id": "w-china",
+   "template": "clip",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "clip": "shanghai",
+    "move": "in"
+   },
+   "lines": [
+    {
+     "say": "Now, if you had to guess who America owes all this money to, | you'd probably say China.",
+     "show": "Now, if you had to guess who America owes all this money to, | you'd probably say *China.*"
+    },
+    {
+     "say": "Most of us would.",
+     "show": "Most of us would."
+    }
+   ]
+  },
+  {
+   "id": "w-holders",
+   "template": "bars",
+   "tone": "navy",
+   "props": {
+    "title": "America's biggest foreign lenders",
+    "bars": [
+     {
+      "label": "Japan",
+      "value": 1063.1,
+      "display": "$1.06T",
+      "highlight": true,
+      "cue": "wjapan"
+     },
+     {
+      "label": "Britain",
+      "value": 985.8,
+      "display": "$986B",
+      "cue": "wuk"
+     },
+     {
+      "label": "China",
+      "value": 563.9,
+      "display": "$564B",
+      "cue": "wchina"
+     }
+    ],
+    "note": "US government bonds held, September 2026. Source: US Treasury (TIC). Britain's figure includes bonds held in London for investors elsewhere"
+   },
+   "lines": [
+    {
+     "say": "But China isn't even America's biggest foreign lender.",
+     "show": "But China isn't even America's *biggest foreign lender.*"
+    },
+    {
+     "say": "{wjapan}Japan is, | with just over a trillion dollars of American government bonds.",
+     "show": "*Japan* is, | with just over *$1 trillion* of American government bonds."
+    },
+    {
+     "say": "{wuk}Britain comes second. | Yes, Britain. | {wchina}China is only third.",
+     "show": "*Britain* comes second. | Yes, Britain. | China is only *third.*"
+    }
+   ]
+  },
+  {
+   "id": "w-grid",
+   "template": "groupgrid",
+   "tone": "cream",
+   "props": {
+    "kicker": "Who America owes: every square is 1% of the debt",
+    "groups": [
+     {
+      "value": 24,
+      "color": "red",
+      "label": "Lenders abroad",
+      "cue": "wabroad"
+     },
+     {
+      "value": 19,
+      "color": "blue",
+      "label": "The government's own funds",
+      "cue": "whome"
+     },
+     {
+      "value": 11,
+      "color": "amber",
+      "label": "The Federal Reserve",
+      "dur": 0.6
+     },
+     {
+      "value": 46,
+      "color": "green",
+      "label": "American banks, funds and savers",
+      "dur": 1.0
+     }
+    ],
+    "source": "Approximate shares, 2026: USAFacts, Treasury, Federal Reserve"
+   },
+   "lines": [
+    {
+     "say": "The bigger surprise is how little is owed abroad at all.",
+     "show": "The bigger surprise is how little is owed *abroad* at all."
+    },
+    {
+     "say": "Put every foreign lender together, | every government, bank and investor outside America, | and they hold only {wabroad}about a quarter of the debt.",
+     "show": "Put every foreign lender together, | every government, bank and investor outside America, | and they hold only *about a quarter* of the debt."
+    },
+    {
+     "say": "{whome}The other three quarters is owed at home.",
+     "show": "The other *three quarters* is owed *at home.*"
+    }
+   ]
+  },
+  {
+   "id": "w-self",
+   "template": "flow",
+   "tone": "navy",
+   "props": {
+    "title": "The government owing itself",
+    "links": [
+     "lends its spare cash to"
+    ],
+    "nodes": [
+     {
+      "icon": "money-bag",
+      "label": "Its own trust funds",
+      "sub": "biggest: Social Security",
+      "cue": "wtrust",
+      "color": "green"
+     },
+     {
+      "icon": "classical-building",
+      "label": "The government",
+      "sub": "owes them $7.8 trillion",
+      "cue": "wself",
+      "color": "blue"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "About {wself}seven point eight trillion dollars | is owed by the government to itself.",
+     "show": "About *$7.8 trillion* | is owed by the government *to itself.*"
+    },
+    {
+     "say": "Over the years it has borrowed the spare cash | in its own {wtrust}trust funds.",
+     "show": "Over the years it has borrowed the spare cash | in its own *trust funds.*"
+    }
+   ]
+  },
+  {
+   "id": "w-pension",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "kicker": "Social Security",
+    "title": "America's state pension",
+    "titleCue": "wss",
+    "overlayUntil": "wfuture",
+    "shots": [
+     {
+      "clip": "counting-wages"
+     },
+     {
+      "clip": "older-couple",
+      "cue": "wfuture"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "The biggest of those is {wss}Social Security, | the pension American workers pay into from their wages.",
+     "show": "The biggest of those is *Social Security,* | the pension American workers pay into from their wages."
+    },
+    {
+     "say": "{wfuture}So in a way, if you work in America, | some of that debt is tied up in your future pension.",
+     "show": "So in a way, if you work in America, | some of that debt is tied up in *your future pension.*"
+    }
+   ]
+  },
+  {
+   "id": "w-fed",
+   "template": "photo",
+   "tone": "navy",
+   "props": {
+    "kicker": "The Federal Reserve",
+    "title": "America's central bank",
+    "titleCue": "wfed",
+    "shots": [
+     {
+      "photo": "eccles"
+     },
+     {
+      "clip": "dollar-notes",
+      "cue": "wdollar"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Another {wfedn}four and a half trillion dollars | sits with the {wfed}Federal Reserve, | America's central bank, | {wdollar}the bank in charge of the dollar itself.",
+     "show": "Another *$4.5 trillion* | sits with the *Federal Reserve,* | America's central bank, | the bank in charge of the dollar itself."
+    }
+   ]
+  },
+  {
+   "id": "w-rest",
+   "template": "icons",
+   "tone": "navy",
+   "props": {
+    "title": "Most of the rest",
+    "items": [
+     {
+      "icon": "draw:bank",
+      "label": "Banks",
+      "cue": "wr1"
+     },
+     {
+      "icon": "draw:people",
+      "label": "Pension funds",
+      "cue": "wr2"
+     },
+     {
+      "icon": "office-building",
+      "label": "State and local governments",
+      "cue": "wr3"
+     },
+     {
+      "icon": "draw:house",
+      "label": "Companies and savers",
+      "cue": "wr4"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Most of the rest is held by American {wr1}banks, | {wr2}pension funds, | {wr3}state and local governments, | {wr4}companies and savers.",
+     "show": "Most of the rest is held by American banks, | pension funds, | state and local governments, | companies and savers."
+    }
+   ]
+  },
+  {
+   "id": "w-answer",
+   "template": "answer",
+   "tone": "navy",
+   "major": true,
+   "sound": "reveal",
+   "props": {
+    "kicker": "Who America owes",
+    "text": "Mostly, Americans",
+    "sub": "The first part of the answer",
+    "cue": "wmost"
+   },
+   "lines": [
+    {
+     "say": "So the honest answer | to who America owes forty trillion dollars to | is {wmost}mostly, Americans.",
+     "show": "So the honest answer | to who America owes *$40 trillion* to | is *mostly, Americans.*"
+    },
+    {
+     "say": "And that's the first part of the answer.",
+     "show": "And that's the *first part* of the answer."
+    }
+   ]
+  },
+  {
+   "id": "w-inside",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "shots": [
+     {
+      "clip": "broadway"
+     },
+     {
+      "clip": "nyc-crossing",
+      "cue": "wnot"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Most of America's lenders sit inside its own system: | its own trust funds, its own central bank, | its own banks and savers.",
+     "show": "Most of America's lenders sit *inside its own system:* | its own trust funds, its own central bank, | its own banks and savers."
+    },
+    {
+     "say": "{wnot}They're not foreign lenders | who might suddenly decide they've had enough.",
+     "show": "They're not foreign lenders | who might suddenly decide they've had enough."
+    }
+   ]
+  },
+  {
+   "id": "subscribe",
+   "template": "subscribe",
+   "tone": "navy",
+   "sound": "pop",
+   "props": {
+    "line": "Enjoying the video?",
+    "sub": "Consider subscribing. It really does make a difference.",
+    "cue": "sub"
+   },
+   "lines": [
+    {
+     "say": "If you're enjoying the video, | {sub}consider subscribing. | It really does make a difference.",
+     "show": "If you're enjoying the video, | consider subscribing. | It really does make a difference."
+    },
+    {
+     "say": "Now, where were we?",
+     "show": "Now, where were we?"
+    }
+   ]
+  },
+  {
+   "id": "g-quarter",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "sound": "none",
+   "props": {
+    "shots": [
+     {
+      "clip": "port"
+     },
+     {
+      "clip": "ship",
+      "cue": "gjapan"
+     },
+     {
+      "clip": "wall-street",
+      "cue": "gyet"
+     },
+     {
+      "clip": "cafe",
+      "cue": "gfriend"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "But owing money at home doesn't explain the other quarter.",
+     "show": "But owing money at home doesn't explain *the other quarter.*"
+    },
+    {
+     "say": "{gjapan}Japan, Britain and every other foreign lender | could put their savings almost anywhere.",
+     "show": "Japan, Britain and every other foreign lender | could put their savings *almost anywhere.*"
+    },
+    {
+     "say": "{gyet}And yet they keep choosing a country | that's been downgraded three times | and hasn't balanced its books in twenty-five years.",
+     "show": "And yet they keep choosing a country | that's been *downgraded three times* | and hasn't balanced its books in *25 years.*"
+    },
+    {
+     "say": "{gfriend}If a friend asked to borrow money with that record, | you'd probably find a polite excuse.",
+     "show": "If a friend asked to borrow money with that record, | you'd probably find a *polite excuse.*"
+    }
+   ]
+  },
+  {
+   "id": "g-1944",
+   "template": "photo",
+   "tone": "navy",
+   "props": {
+    "kicker": "July 1944",
+    "title": "Bretton Woods, New Hampshire",
+    "titleCue": "gbw",
+    "shots": [
+     {
+      "clip": "new-hampshire"
+     },
+     {
+      "photo": "bw-hotel",
+      "cue": "gbw",
+      "old": true
+     },
+     {
+      "photo": "bw-opening",
+      "cue": "g44",
+      "old": true
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "The reason goes back to {g1944}nineteen forty-four.",
+     "show": "The reason goes back to *1944.*"
+    },
+    {
+     "say": "With the Second World War nearly over, | the Allies met at a hotel in {gbw}Bretton Woods, New Hampshire.",
+     "show": "With the Second World War nearly over, | the Allies met at a hotel in *Bretton Woods, New Hampshire.*"
+    },
+    {
+     "say": "There, delegates from {g44}forty-four countries | worked out how the world's money would run | once the fighting stopped.",
+     "show": "There, delegates from *44 countries* | worked out how the world's money would run | once the fighting stopped."
+    }
+   ]
+  },
+  {
+   "id": "g-peg",
+   "template": "peg",
+   "tone": "cream",
+   "props": {
+    "kicker": "Bretton Woods, 1944",
+    "currencies": [
+     "£",
+     "₣",
+     "kr",
+     "¥"
+    ],
+    "pinCue": "gpin",
+    "goldCue": "ggold",
+    "goldLabel": "$35 an ounce",
+    "centreCue": "gcentre",
+    "centreText": "The dollar: the centre of the world's money"
+   },
+   "lines": [
+    {
+     "say": "They agreed that other currencies | would be {gpin}pinned to the dollar, | and the dollar would be pinned to {ggold}gold, | at thirty-five dollars an ounce.",
+     "show": "They agreed that other currencies | would be *pinned to the dollar,* | and the dollar would be pinned to *gold,* | at *$35 an ounce.*"
+    },
+    {
+     "say": "From then on, | the dollar sat at {gcentre}the centre of the world's money.",
+     "show": "From then on, | the dollar sat at *the centre of the world's money.*"
+    }
+   ]
+  },
+  {
+   "id": "g-nixon",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "kicker": "August 1971",
+    "title": "President Nixon",
+    "titleCue": "gnixon",
+    "shots": [
+     {
+      "clip": "dollar-notes",
+      "start": 8
+     },
+     {
+      "photo": "gold",
+      "cue": "g1971"
+     },
+     {
+      "photo": "nixon",
+      "cue": "gnixon",
+      "focus": [
+       0.5,
+       0.3
+      ]
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "That part didn't last.",
+     "show": "That part didn't last."
+    },
+    {
+     "say": "By {g1971}nineteen seventy-one | there were more dollars held abroad | than America had gold to swap them for.",
+     "show": "By *1971* | there were *more dollars held abroad* | than America had gold to swap them for."
+    },
+    {
+     "say": "That August, | {gnixon}President Nixon went on television on a Sunday evening | to close what was called the gold window.",
+     "show": "That August, | President Nixon went on television on a Sunday evening | to close what was called *the gold window.*"
+    }
+   ]
+  },
+  {
+   "id": "g-snap",
+   "template": "peg",
+   "tone": "cream",
+   "sound": "impact",
+   "props": {
+    "kicker": "August 1971: the gold window closes",
+    "currencies": [
+     "£",
+     "₣",
+     "kr",
+     "¥"
+    ],
+    "snap": true,
+    "snapCue": "gsnap",
+    "goldLabel": "$35 an ounce",
+    "snapText": "No more swapping dollars for gold"
+   },
+   "lines": [
+    {
+     "say": "Foreign governments could {gsnap}no longer trade their dollars for gold.",
+     "show": "Foreign governments could *no longer trade their dollars for gold.*"
+    },
+    {
+     "say": "You'd think that would have been the end | of the dollar's special role. | It wasn't.",
+     "show": "You'd think that would have been the end | of the dollar's special role. | *It wasn't.*"
+    }
+   ]
+  },
+  {
+   "id": "g-reserves",
+   "template": "grid",
+   "tone": "navy",
+   "props": {
+    "kicker": "Central banks' foreign currency reserves",
+    "value": 57,
+    "color": "green",
+    "cue": "gres",
+    "big": "57%",
+    "text": "of the reserves central banks report are held in US dollars",
+    "source": "Source: IMF COFER, second quarter of 2026"
+   },
+   "lines": [
+    {
+     "say": "Countries carried on keeping their savings in dollars, | and they still do.",
+     "show": "Countries carried on keeping their savings in dollars, | and they *still do.*"
+    },
+    {
+     "say": "Today, of all the foreign currency reserves | that central banks report, | about {gres}fifty-seven percent are in dollars.",
+     "show": "Today, of all the foreign currency reserves | that central banks report, | about *57%* are in dollars."
+    }
+   ]
+  },
+  {
+   "id": "g-bonds",
+   "template": "flow",
+   "tone": "navy",
+   "props": {
+    "title": "Where the world's dollars go",
+    "links": [
+     "buy",
+     "which lends to"
+    ],
+    "nodes": [
+     {
+      "icon": "bank",
+      "label": "Central banks abroad",
+      "sub": "keep savings in dollars",
+      "cue": "gcb",
+      "color": "green"
+     },
+     {
+      "icon": "page-facing-up",
+      "label": "US government bonds",
+      "sub": "safe, and pay a little interest",
+      "cue": "gbond",
+      "color": "amber"
+     },
+     {
+      "icon": "classical-building",
+      "label": "America",
+      "sub": "the borrower",
+      "cue": "glend",
+      "color": "blue"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "And a {gcb}central bank doesn't keep those dollars under the mattress.",
+     "show": "And a central bank doesn't keep those dollars *under the mattress.*"
+    },
+    {
+     "say": "It wants something safe that pays a little interest, | and a favourite is {gbond}an American government bond.",
+     "show": "It wants something safe that pays a little interest, | and a favourite is *an American government bond.*"
+    },
+    {
+     "say": "So much of the world's demand for dollars | ends up as {glend}lending to America.",
+     "show": "So much of the world's demand for dollars | ends up as *lending to America.*"
+    }
+   ]
+  },
+  {
+   "id": "g-vouchers",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "shots": [
+     {
+      "clip": "bakery"
+     },
+     {
+      "clip": "hundreds",
+      "cue": "gnever"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Imagine if everyone in your town | kept their savings in your shop's gift vouchers.",
+     "show": "Imagine if everyone in your town | kept their savings in *your shop's gift vouchers.*"
+    },
+    {
+     "say": "{gnever}You'd never be short of people willing to lend to you.",
+     "show": "You'd never be short of people *willing to lend to you.*"
+    }
+   ]
+  },
+  {
+   "id": "g-paris",
+   "template": "clip",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "clip": "paris",
+    "move": "in"
+   },
+   "lines": [
+    {
+     "say": "The French spotted this long ago.",
+     "show": "The French spotted this long ago."
+    }
+   ]
+  },
+  {
+   "id": "g-privilege",
+   "template": "quote",
+   "tone": "navy",
+   "props": {
+    "kicker": "France, the 1960s",
+    "text": "Exorbitant privilege",
+    "accent": "Exorbitant privilege",
+    "by": "Valéry Giscard d'Estaing, France's finance minister",
+    "cue": "gpriv"
+   },
+   "lines": [
+    {
+     "say": "{gpriv}In the nineteen sixties, France's finance minister, | Valéry Giscard d'Estaing, | called it America's exorbitant privilege, | and he didn't mean it as a compliment.",
+     "show": "In the *1960s,* France's finance minister, | *Valéry Giscard d'Estaing,* | called it America's *exorbitant privilege,* | and he didn't mean it as a compliment."
+    },
+    {
+     "say": "The phrase is often credited to President de Gaulle, | but it was Giscard's.",
+     "show": "The phrase is often credited to President de Gaulle, | but it was *Giscard's.*"
+    }
+   ]
+  },
+  {
+   "id": "g-own",
+   "template": "split",
+   "tone": "navy",
+   "props": {
+    "kicker": "Borrowing in your own currency",
+    "left": {
+     "flag": "usa",
+     "label": "Borrows in its own currency",
+     "text": "Can't run out",
+     "caption": "its central bank creates dollars",
+     "cue": "gown",
+     "color": "green"
+    },
+    "right": {
+     "label": "Borrows in someone else's",
+     "text": "Can run short",
+     "caption": "it can't create that money",
+     "cue": "gelse",
+     "color": "muted"
+    }
+   },
+   "lines": [
+    {
+     "say": "And America has a second advantage.",
+     "show": "And America has a *second advantage.*"
+    },
+    {
+     "say": "{gown}It borrows in dollars, | and its own central bank, the Federal Reserve, | is the only one that can create them.",
+     "show": "It borrows in *dollars,* | and its own central bank, the Federal Reserve, | is the only one that can *create them.*"
+    },
+    {
+     "say": "A country that borrows in {gelse}someone else's currency | can run short of it.",
+     "show": "A country that borrows in someone else's currency | can *run short of it.*"
+    },
+    {
+     "say": "America can't end up unable to pay | simply because it's run out of dollars.",
+     "show": "America can't end up unable to pay | simply because it's *run out of dollars.*"
+    }
+   ]
+  },
+  {
+   "id": "g-2020",
+   "template": "chart",
+   "tone": "navy",
+   "props": {
+    "kicker": "2020",
+    "title": "Government bonds held by the Federal Reserve",
+    "points": [
+     [
+      2018.0,
+      2.45
+     ],
+     [
+      2018.08,
+      2.43
+     ],
+     [
+      2018.17,
+      2.42
+     ],
+     [
+      2018.25,
+      2.41
+     ],
+     [
+      2018.33,
+      2.39
+     ],
+     [
+      2018.42,
+      2.38
+     ],
+     [
+      2018.5,
+      2.36
+     ],
+     [
+      2018.58,
+      2.33
+     ],
+     [
+      2018.67,
+      2.31
+     ],
+     [
+      2018.75,
+      2.29
+     ],
+     [
+      2018.83,
+      2.26
+     ],
+     [
+      2018.92,
+      2.24
+     ],
+     [
+      2019.0,
+      2.22
+     ],
+     [
+      2019.08,
+      2.19
+     ],
+     [
+      2019.17,
+      2.18
+     ],
+     [
+      2019.25,
+      2.15
+     ],
+     [
+      2019.33,
+      2.12
+     ],
+     [
+      2019.42,
+      2.11
+     ],
+     [
+      2019.5,
+      2.09
+     ],
+     [
+      2019.58,
+      2.09
+     ],
+     [
+      2019.67,
+      2.1
+     ],
+     [
+      2019.75,
+      2.14
+     ],
+     [
+      2019.83,
+      2.22
+     ],
+     [
+      2019.92,
+      2.29
+     ],
+     [
+      2020.0,
+      2.37
+     ],
+     [
+      2020.08,
+      2.45
+     ],
+     [
+      2020.17,
+      2.66
+     ],
+     [
+      2020.25,
+      3.73
+     ],
+     [
+      2020.33,
+      4.07
+     ],
+     [
+      2020.42,
+      4.16
+     ],
+     [
+      2020.5,
+      4.25
+     ],
+     [
+      2020.58,
+      4.33
+     ],
+     [
+      2020.67,
+      4.41
+     ],
+     [
+      2020.75,
+      4.5
+     ],
+     [
+      2020.83,
+      4.57
+     ],
+     [
+      2020.92,
+      4.66
+     ],
+     [
+      2021.0,
+      4.73
+     ],
+     [
+      2021.08,
+      4.81
+     ],
+     [
+      2021.17,
+      4.91
+     ],
+     [
+      2021.25,
+      4.99
+     ],
+     [
+      2021.33,
+      5.06
+     ],
+     [
+      2021.42,
+      5.15
+     ],
+     [
+      2021.5,
+      5.23
+     ],
+     [
+      2021.58,
+      5.31
+     ],
+     [
+      2021.67,
+      5.39
+     ],
+     [
+      2021.75,
+      5.48
+     ],
+     [
+      2021.83,
+      5.56
+     ],
+     [
+      2021.92,
+      5.63
+     ],
+     [
+      2022.0,
+      5.69
+     ],
+     [
+      2022.08,
+      5.74
+     ],
+     [
+      2022.17,
+      5.76
+     ],
+     [
+      2022.25,
+      5.76
+     ],
+     [
+      2022.33,
+      5.77
+     ],
+     [
+      2022.42,
+      5.77
+     ],
+     [
+      2022.5,
+      5.74
+     ],
+     [
+      2022.58,
+      5.71
+     ],
+     [
+      2022.67,
+      5.68
+     ],
+     [
+      2022.75,
+      5.62
+     ],
+     [
+      2022.83,
+      5.55
+     ],
+     [
+      2022.92,
+      5.51
+     ],
+     [
+      2023.0,
+      5.45
+     ]
+    ],
+    "xTicks": [
+     2018,
+     2020,
+     2022
+    ],
+    "yTicks": [
+     2,
+     4,
+     6
+    ],
+    "yPrefix": "$",
+    "ySuffix": "T",
+    "yMax": 6.4,
+    "color": "green",
+    "cue": "g2020",
+    "drawDur": 4.0,
+    "annotations": [
+     {
+      "x": 2020.25,
+      "label": "March 2020",
+      "anchor": "end",
+      "cue": "gqe"
+     }
+    ],
+    "source": "Source: Federal Reserve (FRED, TREAST)"
+   },
+   "lines": [
+    {
+     "say": "In {g2020}twenty twenty, | when markets panicked at the start of the pandemic, | the Federal Reserve {gqe}created new money | and bought trillions of dollars of government bonds | to calm things down.",
+     "show": "In *2020,* | when markets panicked at the start of the pandemic, | the Federal Reserve *created new money* | and bought *trillions of dollars* of government bonds | to calm things down."
+    },
+    {
+     "say": "No country that borrows in someone else's currency | can do that.",
+     "show": "No country that borrows in someone else's currency | *can do that.*"
+    }
+   ]
+  },
+  {
+   "id": "c-toogood",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "shots": [
+     {
+      "clip": "printing"
+     },
+     {
+      "clip": "flag",
+      "cue": "ctoo"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "So you've got a country that can't run out of money, | and a world that keeps lending it more.",
+     "show": "So you've got a country that *can't run out of money,* | and a world that *keeps lending it more.*"
+    },
+    {
+     "say": "{ctoo}It sounds too good to be true, | and in a way, it is.",
+     "show": "It sounds too good to be true, | and in a way, *it is.*"
+    }
+   ]
+  },
+  {
+   "id": "c-interest",
+   "template": "quote",
+   "tone": "cream",
+   "props": {
+    "text": "Every one of those bonds pays interest.",
+    "accent": "pays interest",
+    "cue": "cpays"
+   },
+   "lines": [
+    {
+     "say": "Because being able to keep borrowing | isn't the same as borrowing for free.",
+     "show": "Because being able to keep borrowing | isn't the same as *borrowing for free.*"
+    },
+    {
+     "say": "{cpays}Every one of those bonds pays interest.",
+     "show": "Every one of those bonds *pays interest.*"
+    }
+   ]
+  },
+  {
+   "id": "c-rates",
+   "template": "chart",
+   "tone": "navy",
+   "props": {
+    "kicker": "The Federal Reserve's interest rate",
+    "points": [
+     [
+      2015.0,
+      0.11
+     ],
+     [
+      2015.17,
+      0.11
+     ],
+     [
+      2015.33,
+      0.12
+     ],
+     [
+      2015.5,
+      0.13
+     ],
+     [
+      2015.67,
+      0.14
+     ],
+     [
+      2015.83,
+      0.12
+     ],
+     [
+      2016.0,
+      0.34
+     ],
+     [
+      2016.17,
+      0.36
+     ],
+     [
+      2016.33,
+      0.37
+     ],
+     [
+      2016.5,
+      0.39
+     ],
+     [
+      2016.67,
+      0.4
+     ],
+     [
+      2016.83,
+      0.41
+     ],
+     [
+      2017.0,
+      0.65
+     ],
+     [
+      2017.17,
+      0.79
+     ],
+     [
+      2017.33,
+      0.91
+     ],
+     [
+      2017.5,
+      1.15
+     ],
+     [
+      2017.67,
+      1.15
+     ],
+     [
+      2017.83,
+      1.16
+     ],
+     [
+      2018.0,
+      1.41
+     ],
+     [
+      2018.17,
+      1.51
+     ],
+     [
+      2018.33,
+      1.7
+     ],
+     [
+      2018.5,
+      1.91
+     ],
+     [
+      2018.67,
+      1.95
+     ],
+     [
+      2018.83,
+      2.2
+     ],
+     [
+      2019.0,
+      2.4
+     ],
+     [
+      2019.17,
+      2.41
+     ],
+     [
+      2019.33,
+      2.39
+     ],
+     [
+      2019.5,
+      2.4
+     ],
+     [
+      2019.67,
+      2.04
+     ],
+     [
+      2019.83,
+      1.55
+     ],
+     [
+      2020.0,
+      1.55
+     ],
+     [
+      2020.17,
+      0.65
+     ],
+     [
+      2020.33,
+      0.05
+     ],
+     [
+      2020.5,
+      0.09
+     ],
+     [
+      2020.67,
+      0.09
+     ],
+     [
+      2020.83,
+      0.09
+     ],
+     [
+      2021.0,
+      0.09
+     ],
+     [
+      2021.17,
+      0.07
+     ],
+     [
+      2021.33,
+      0.06
+     ],
+     [
+      2021.5,
+      0.1
+     ],
+     [
+      2021.67,
+      0.08
+     ],
+     [
+      2021.83,
+      0.08
+     ],
+     [
+      2022.0,
+      0.08
+     ],
+     [
+      2022.17,
+      0.2
+     ],
+     [
+      2022.33,
+      0.77
+     ],
+     [
+      2022.5,
+      1.68
+     ],
+     [
+      2022.67,
+      2.56
+     ],
+     [
+      2022.83,
+      3.78
+     ],
+     [
+      2023.0,
+      4.33
+     ],
+     [
+      2023.17,
+      4.65
+     ],
+     [
+      2023.33,
+      5.06
+     ],
+     [
+      2023.5,
+      5.12
+     ],
+     [
+      2023.67,
+      5.33
+     ],
+     [
+      2023.83,
+      5.33
+     ],
+     [
+      2024.0,
+      5.33
+     ],
+     [
+      2024.17,
+      5.33
+     ],
+     [
+      2024.33,
+      5.33
+     ],
+     [
+      2024.5,
+      5.33
+     ],
+     [
+      2024.67,
+      5.13
+     ],
+     [
+      2024.83,
+      4.64
+     ],
+     [
+      2025.0,
+      4.33
+     ],
+     [
+      2025.17,
+      4.33
+     ],
+     [
+      2025.33,
+      4.33
+     ],
+     [
+      2025.5,
+      4.33
+     ],
+     [
+      2025.67,
+      4.22
+     ],
+     [
+      2025.83,
+      3.88
+     ],
+     [
+      2026.0,
+      3.64
+     ],
+     [
+      2026.17,
+      3.64
+     ],
+     [
+      2026.33,
+      3.63
+     ],
+     [
+      2026.5,
+      3.63
+     ],
+     [
+      2026.67,
+      3.75
+     ],
+     [
+      2026.83,
+      3.88
+     ]
+    ],
+    "xTicks": [
+     2015,
+     2018,
+     2021,
+     2024
+    ],
+    "yTicks": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "ySuffix": "%",
+    "yMax": 6,
+    "color": "red",
+    "drawDur": 4.5,
+    "annotations": [
+     {
+      "x": 2022.17,
+      "label": "2022: rates start rising",
+      "anchor": "end",
+      "cue": "c2022"
+     }
+    ],
+    "source": "Federal funds rate. Source: FRED"
+   },
+   "lines": [
+    {
+     "say": "For years, interest rates were so low | that it hardly mattered.",
+     "show": "For years, interest rates were so low | that it *hardly mattered.*"
+    },
+    {
+     "say": "Then in {c2022}twenty twenty-two, | the Federal Reserve began raising rates quickly | to fight inflation.",
+     "show": "Then in *2022,* | the Federal Reserve began *raising rates quickly* | to fight inflation."
+    }
+   ]
+  },
+  {
+   "id": "c-mortgage",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "shots": [
+     {
+      "clip": "keys"
+     },
+     {
+      "clip": "counting-cash",
+      "cue": "cmortf"
+     },
+     {
+      "clip": "cash-pile",
+      "cue": "cmort"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "As old, cheap debt fell due, | America had to replace it with new, expensive debt.",
+     "show": "As old, *cheap* debt fell due, | America had to replace it with new, *expensive* debt."
+    },
+    {
+     "say": "{cmortf}If you've ever come off a cheap fixed-rate mortgage, | you'll know the feeling.",
+     "show": "If you've ever come off a cheap fixed-rate mortgage, | you'll know the feeling."
+    },
+    {
+     "say": "Only this one is {cmort}forty trillion dollars.",
+     "show": "Only this one is *$40 trillion.*"
+    }
+   ]
+  },
+  {
+   "id": "c-vsmil",
+   "template": "split",
+   "tone": "navy",
+   "props": {
+    "kicker": "The year to September 2026",
+    "left": {
+     "label": "Interest",
+     "value": 1.05,
+     "decimals": 2,
+     "prefix": "$",
+     "unit": "trillion",
+     "caption": "paid on the debt",
+     "cue": "cint",
+     "color": "red"
+    },
+    "right": {
+     "label": "The military",
+     "value": 965,
+     "prefix": "$",
+     "unit": "billion",
+     "caption": "the entire defence budget",
+     "cue": "cmil",
+     "color": "muted"
+    }
+   },
+   "lines": [
+    {
+     "say": "In the year to September twenty twenty-six, | America paid {cint}one point zero five trillion dollars in interest.",
+     "show": "In the year to September *2026,* | America paid *$1.05 trillion* in interest."
+    },
+    {
+     "say": "That's more than it spent on its entire military, | which came to about {cmil}nine hundred and sixty-five billion.",
+     "show": "That's more than it spent on its entire military, | which came to about *$965 billion.*"
+    }
+   ]
+  },
+  {
+   "id": "c-day",
+   "template": "daycounter",
+   "tone": "navy",
+   "props": {
+    "kicker": "Interest on the debt",
+    "value": 2880000000.0,
+    "valueText": "2.9bn",
+    "cue": "cday",
+    "dur": 2.8,
+    "text": "in interest, every single day",
+    "items": [
+     {
+      "icon": "motorway",
+      "label": "a road",
+      "cue": "croad"
+     },
+     {
+      "icon": "military-helmet",
+      "label": "a soldier",
+      "cue": "csoldier"
+     }
+    ],
+    "source": "$1,052 billion a year ÷ 365. Source: Monthly Treasury Statement"
+   },
+   "lines": [
+    {
+     "say": "It works out at close to {cday}three billion dollars a day, | before the government has {croad}paved a single road | or {csoldier}paid a single soldier.",
+     "show": "It works out at close to *$3 billion a day,* | before the government has paved a single road | or paid a single soldier."
+    }
+   ]
+  },
+  {
+   "id": "c-cbo",
+   "template": "bars",
+   "tone": "navy",
+   "props": {
+    "title": "Interest on the debt, per year",
+    "max": 2400,
+    "bars": [
+     {
+      "label": "2026",
+      "value": 1052,
+      "display": "$1.05T"
+     },
+     {
+      "label": "2036 (forecast)",
+      "value": 2000,
+      "display": "$2T",
+      "highlight": true,
+      "cue": "ccbo"
+     }
+    ],
+    "note": "2026: Monthly Treasury Statement. 2036: Congressional Budget Office projection, February 2026"
+   },
+   "lines": [
+    {
+     "say": "And the bill is still climbing.",
+     "show": "And the bill is *still climbing.*"
+    },
+    {
+     "say": "The Congressional Budget Office, | which does the sums for Congress, | expects interest to reach | about {ccbo}two trillion dollars a year | by twenty thirty-six.",
+     "show": "The Congressional Budget Office, | which does the sums for Congress, | expects interest to reach | about *$2 trillion a year* | by *2036.*"
+    }
+   ]
+  },
+  {
+   "id": "c-ratings",
+   "template": "ratings",
+   "tone": "cream",
+   "props": {
+    "kicker": "Credit rating agencies",
+    "sub": "They grade how safe it is to lend to someone",
+    "dial": {
+     "label": "Your credit score",
+     "cue": "cscore",
+     "label2": "A country's credit score",
+     "cue2": "ccountry"
+    },
+    "cardsCue": "csp",
+    "stampDelay": 0.9,
+    "agencies": [
+     {
+      "name": "S&P Global",
+      "from": "AAA",
+      "to": "AA+",
+      "year": "2011",
+      "cue": "csp"
+     },
+     {
+      "name": "Fitch Ratings",
+      "from": "AAA",
+      "to": "AA+",
+      "year": "2023",
+      "cue": "cfitch"
+     },
+     {
+      "name": "Moody's",
+      "from": "Aaa",
+      "to": "Aa1",
+      "year": "2025",
+      "cue": "cmoody"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "The rating agencies have noticed.",
+     "show": "The rating agencies have noticed."
+    },
+    {
+     "say": "These are the firms that grade | how safe it is to lend to someone, | a bit like {cscore}your own credit score, | only for {ccountry}countries and big companies.",
+     "show": "These are the firms that grade | how safe it is to lend to someone, | a bit like *your own credit score,* | only for countries and big companies."
+    },
+    {
+     "say": "{csp}Standard and Poor's took away America's top credit score | in twenty eleven.",
+     "show": "*Standard and Poor's* took away America's top credit score | in *2011.*"
+    },
+    {
+     "say": "{cfitch}Fitch followed in twenty twenty-three, | and {cmoody}Moody's, the last of the three, | in May twenty twenty-five.",
+     "show": "*Fitch* followed in *2023,* | and *Moody's,* the last of the three, | in May *2025.*"
+    }
+   ]
+  },
+  {
+   "id": "c-economists",
+   "template": "clip",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "clip": "newspaper",
+    "move": "in"
+   },
+   "lines": [
+    {
+     "say": "As for how worried we should be, | honestly, economists can't agree.",
+     "show": "As for how worried we should be, | honestly, *economists can't agree.*"
+    }
+   ]
+  },
+  {
+   "id": "c-debate",
+   "template": "split",
+   "tone": "navy",
+   "props": {
+    "kicker": "How worried should we be?",
+    "left": {
+     "label": "Some argue",
+     "text": "It can carry more",
+     "caption": "debt in its own currency, the world's favourite",
+     "cue": "ccarry",
+     "color": "green"
+    },
+    "right": {
+     "label": "Others say",
+     "text": "Only while trusted",
+     "caption": "and creating money can bring inflation",
+     "cue": "ctrust",
+     "color": "red"
+    }
+   },
+   "lines": [
+    {
+     "say": "Some argue that a country borrowing in its own currency | can {ccarry}carry far more debt than anyone else, | especially when it's the world's favourite currency.",
+     "show": "Some argue that a country borrowing in its own currency | can *carry far more debt* than anyone else, | especially when it's the world's favourite currency."
+    },
+    {
+     "say": "They point out that warnings of an American debt crisis | have come and gone for decades, | and the crisis hasn't arrived.",
+     "show": "They point out that warnings of an American debt crisis | have come and gone for decades, | and the crisis *hasn't arrived.*"
+    },
+    {
+     "say": "Others say the whole arrangement only works | for as long as the world {ctrust}trusts the dollar.",
+     "show": "Others say the whole arrangement only works | for as long as the world *trusts the dollar.*"
+    },
+    {
+     "say": "And a government that leans on creating money to pay its way | can still hurt its own people, | {cinfl}through inflation.",
+     "show": "And a government that leans on creating money to pay its way | can still hurt its own people, | through *inflation.*"
+    }
+   ]
+  },
+  {
+   "id": "a-three",
+   "template": "icons",
+   "tone": "navy",
+   "major": true,
+   "sound": "reveal",
+   "props": {
+    "title": "How America gets away with it",
+    "items": [
+     {
+      "icon": "draw:people",
+      "label": "Owed at home",
+      "text": "Most of it is owed to Americans",
+      "cue": "a1"
+     },
+     {
+      "icon": "dollar-banknote",
+      "label": "Its own currency",
+      "text": "Only America can create dollars",
+      "cue": "a2"
+     },
+     {
+      "icon": "globe-showing-europe-africa",
+      "label": "The world's safe place",
+      "text": "Somewhere to keep its dollars, since 1944",
+      "cue": "a3"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "So America gets away with it for three reasons.",
+     "show": "So America gets away with it for *three reasons.*"
+    },
+    {
+     "say": "{a1}Most of America's debt is owed to Americans.",
+     "show": "Most of America's debt is *owed to Americans.*"
+    },
+    {
+     "say": "{a2}It's borrowed in a currency that only America can create.",
+     "show": "It's borrowed in a currency that *only America can create.*"
+    },
+    {
+     "say": "And {a3}ever since nineteen forty-four, | the rest of the world has needed | somewhere safe to keep its dollars.",
+     "show": "And ever since *1944,* | the rest of the world has needed | *somewhere safe to keep its dollars.*"
+    }
+   ]
+  },
+  {
+   "id": "a-bill",
+   "template": "answer",
+   "tone": "navy",
+   "props": {
+    "kicker": "But it isn't free",
+    "text": "The bill comes as interest",
+    "sub": "Close to $3 billion a day",
+    "cue": "abill"
+   },
+   "lines": [
+    {
+     "say": "But none of that makes the debt free. | It only changes {abill}how the bill arrives.",
+     "show": "But none of that makes the debt *free.* | It only changes *how the bill arrives.*"
+    },
+    {
+     "say": "It comes as interest, | close to three billion dollars a day, | and every one of those dollars | is a dollar that can't be spent on anything else.",
+     "show": "It comes as *interest,* | close to *$3 billion a day,* | and every one of those dollars | is a dollar that *can't be spent on anything else.*"
+    }
+   ]
+  },
+  {
+   "id": "a-you",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "shots": [
+     {
+      "clip": "budget"
+     },
+     {
+      "clip": "printing-2",
+      "cue": "aprint"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "And that's worth remembering with your own money too.",
+     "show": "And that's worth remembering with *your own money* too."
+    },
+    {
+     "say": "How much you owe matters less | than what it costs you every month, | and whether the people lending to you | will still want to tomorrow.",
+     "show": "How much you owe matters less | than *what it costs you every month,* | and whether the people lending to you | will still want to *tomorrow.*"
+    },
+    {
+     "say": "{aprint}Sadly, the rest of us don't get to print our own currency.",
+     "show": "Sadly, the rest of us don't get to *print our own currency.*"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "template": "end",
+   "tone": "navy",
+   "props": {
+    "kicker": "Money Stories Forever",
+    "title": "Subscribe to keep up with the latest money stories",
+    "thanks": "Thanks for watching",
+    "titleCue": "esub"
+   },
+   "lines": [
+    {
+     "say": "Thanks for watching.",
+     "show": "Thanks for watching.",
+     "beat": 0.9
+    },
+    {
+     "say": "{esub}Subscribe to keep up with the latest money stories.",
+     "show": "Subscribe to keep up with the latest money stories."
+    }
+   ]
+  }
+ ]
+}

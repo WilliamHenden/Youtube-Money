@@ -1,4 +1,4 @@
-SOUND REPORT: norway-fund (short-same-sea), 57.3 seconds
+SOUND REPORT: norway-fund (short-same-sea), 54.6 seconds
 
 Music: dreamer at 20 LU under the voice
 Effects played: 4 (one every 14s on average). Requests dropped by the rules: 1.
@@ -6,9 +6,9 @@ Effects played: 4 (one every 14s on average). Requests dropped by the rules: 1.
 Played:
     time  role       file                          level  scene
     13.6  transition whoosh-medium-soft           -3.0dB  s2-choice (scene change)
-    22.7  transition whoosh-slow-soft             -5.0dB  b-ippr (scene change), under speech
-    36.8  impact     impact-medium-soft           -6.0dB  b-ippr (bnone), under speech
-    43.3  transition reverse-whoosh-medium-soft   -6.0dB  s2-regent (scene change), under speech
+    20.0  transition whoosh-slow-soft             -5.0dB  b-ippr (scene change), under speech
+    34.1  impact     impact-medium-soft           -6.0dB  b-ippr (bnone), under speech
+    40.6  transition reverse-whoosh-medium-soft   -6.0dB  s2-regent (scene change), under speech
 
 How often each file played:
   1x  whoosh-medium-soft
@@ -17,11 +17,11 @@ How often each file played:
   1x  reverse-whoosh-medium-soft
 
 Dropped:
-    38.8  impact     s2-fund (scene change): within 6s of the impact at 36.8s
+    36.1  impact     s2-fund (scene change): within 6s of the impact at 34.1s
 
 Checks:
   PASS  No file repeated within 30 seconds (no file played twice)
-  PASS  At most one sound every 6 seconds (closest two sounds 6.5s apart)
+  PASS  At most one sound every 6 seconds (closest two sounds 6.4s apart)
   PASS  Reveal sounds only on major moments (0 reveal(s): none)
   PASS  Silence during every scripted beat (0 beat(s): none)
   PASS  Counters silent (no tick sounds were asked for)

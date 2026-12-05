@@ -103,7 +103,11 @@ def lookup(title):
 
 
 def download(info, dest, original=False, max_side=2560):
-    with _open(info["original"] if original else info["url"]) as r, open(dest, "wb") as f:
+    url = info["original"] if original else info["url"]
+    # Commons now hands out thumbnails on thumb.wikimedia.org, which this machine's network doesn't allow;
+    # the same file is served from upload.wikimedia.org.
+    url = url.replace("//thumb.wikimedia.org/", "//upload.wikimedia.org/")
+    with _open(url) as r, open(dest, "wb") as f:
         f.write(r.read())
     if not original and info.get("mime", "").startswith("image/"):
         try:  # keep photos a sensible size for the repo and the renderer

@@ -24,13 +24,14 @@ Files (not in the repo; sent in the chat): `out/norway-fund-short-no-oil.mp4` an
 - **On screen in the first second:** "SAME OIL. ONLY ONE KEPT THE MONEY"
 - **Story:** Norway and Britain split the North Sea; Britain pumped three times as much; Britain spent its share as it came in, Norway saved it; IPPR's estimate of what Britain could have had; Norway's $2.3 trillion; the fund buying a quarter of Regent Street.
 - **The loop:** it ends "…beneath the same sea", and starts again with "Norway and Britain struck oil in the same sea."
+- **Tightened 5 December (the owner picked this as the one Short):** cut "Plenty of governments would have done the same" (fair in the long video, but it stalled the Short), and the shopping-street line now shows shoppers with bags instead of an office building. Now 54.6 s.
 - **Title:** Same Sea, Same Oil. Only Norway Kept the Money.
 - **Description:**
   ```
   Norway and Britain struck oil in the same sea. One saved it, one spent it. Full story: Norway's $2.3 Trillion Vs Britain's Nothing.
 
   Music: "Dreamer" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/
-  Photos and footage: Ichigo121212, davide_giordani, MustangJoe / Pixabay.
+  Photos and footage: Ichigo121212, FlorenceCdeM, MustangJoe / Pixabay.
   #shorts #norway #britain #oil #money
   ```
 

@@ -73,7 +73,7 @@ export const BigNumber: Template = ({ s }) => {
   const dur = p.countDur ?? 1.6;
   const v = lerp(p.from ?? 0, p.value, prog(t, at, dur, ease.out5));
   const done = t >= at + dur;
-  const size = l.tall ? 250 : 330;
+  const size = p.size ?? (l.tall ? 250 : 330); // "size": smaller for long numbers like $118,000
   const col = colour(p.color, C.yellow);
   return (
     <AbsoluteFill>
@@ -103,7 +103,7 @@ export const Bars: Template = ({ s }) => {
   const l = useL();
   const { t, fps } = useT();
   const bars: any[] = s.props.bars;
-  const max = Math.max(...bars.map((b) => b.value));
+  const max = s.props.max ?? Math.max(...bars.map((b) => b.value)); // "max": headroom so the tallest label clears the title
   const top = headingSpace(s, l);
   const areaH = l.h - top - (s.props.note ? 70 : 20);
   return (
