@@ -71,8 +71,10 @@ def check_words(paras, label, long_form=True):
     if not outro_rule:
         return
     outro = " ".join(t for sec, t in paras if sec.lower().startswith("outro"))
-    ok = outro.startswith("Thanks for watching.") and "Next time on Money Stories Forever:" in outro
-    out("PASS" if ok else "FAIL", "Outro: \"Thanks for watching.\", a beat, then \"Next time on Money Stories Forever:\"")
+    # The channel's fixed ending (owner, 5 Dec 2026). The Norway video, made before, used "Next time on…".
+    ok = outro.startswith("Thanks for watching.") and ("Subscribe to keep up with the latest money stories." in outro
+                                                      or "Next time on Money Stories Forever:" in outro)
+    out("PASS" if ok else "FAIL", "Outro: \"Thanks for watching.\", a beat, then \"Subscribe to keep up with the latest money stories.\"")
 
 
 def brief_paras(path):
