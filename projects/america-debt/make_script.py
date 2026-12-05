@@ -234,7 +234,7 @@ CLIPS = {
     "counting-wages": 50622, "older-couple": 151194, "dollar-notes": 46922, "broadway": 10836, "nyc-crossing": 1044,
     "port": 23008, "ship": 23215, "wall-street": 124287, "cafe": 6409, "new-hampshire": 122916, "bakery": 191429,
     "hundreds": 153460, "printing": 112403, "printing-2": 112397, "flag": 3415, "keys": 125777, "counting-cash": 174007,
-    "newspaper": 2241, "budget": 59139,
+    "newspaper": 2241, "budget": 138317,
 }
 PHOTOS = {
     "hamilton": {"file": "File:Alexander Hamilton portrait by John Trumbull 1806.jpg"},
@@ -284,7 +284,7 @@ use("g-quarter", "photo", {"shots": [C("port"), C("ship", "gjapan"), C("wall-str
 use("g-1944", "photo", {"kicker": "July 1944", "title": "Bretton Woods, New Hampshire", "titleCue": "gbw",
     "shots": [C("new-hampshire"), P("bw-hotel", "gbw", old=True), P("bw-opening", "g44", old=True)]})
 use("g-nixon", "photo", {"kicker": "August 1971", "title": "President Nixon", "titleCue": "gnixon",
-    "shots": [C("dollar-notes"), P("gold", "g1971"), P("nixon", "gnixon", focus=[0.5, 0.3])]})
+    "shots": [C("dollar-notes", start=8), P("gold", "g1971"), P("nixon", "gnixon", focus=[0.5, 0.3])]})
 use("g-vouchers", "photo", {"shots": [C("bakery"), C("hundreds", "gnever")]}, [("You'd never be short", "{gnever}You'd never be short")])
 use("c-toogood", "photo", {"shots": [C("printing"), C("flag", "ctoo")]}, [("It sounds too good", "{ctoo}It sounds too good")])
 use("c-mortgage", "photo", {"shots": [C("keys"), C("counting-cash", "cmortf"), C("cash-pile", "cmort")]}, [("If you've ever come", "{cmortf}If you've ever come")])

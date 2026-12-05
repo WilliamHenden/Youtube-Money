@@ -141,7 +141,7 @@
    "pixabay": 2241
   },
   "budget": {
-   "pixabay": 59139
+   "pixabay": 138317
   }
  },
  "notes": [
@@ -1061,7 +1061,8 @@
     "titleCue": "gnixon",
     "shots": [
      {
-      "clip": "dollar-notes"
+      "clip": "dollar-notes",
+      "start": 8
      },
      {
       "photo": "gold",

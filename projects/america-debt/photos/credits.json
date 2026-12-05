@@ -1,0 +1,83 @@
+{
+ "gold": {
+  "title": "Pixabay photo 163519 by PublicDomainPictures",
+  "author": "PublicDomainPictures",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "PublicDomainPictures / Pixabay",
+  "page": "https://pixabay.com/photos/gold-bars-wealth-finance-gold-bars-163519/",
+  "needs_credit": false
+ },
+ "hamilton": {
+  "title": "File:Alexander Hamilton portrait by John Trumbull 1806.jpg",
+  "author": "John Trumbull",
+  "licence": "Public domain",
+  "licence_url": "",
+  "credit": "John Trumbull, public domain, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Alexander_Hamilton_portrait_by_John_Trumbull_1806.jpg",
+  "needs_credit": false
+ },
+ "bw-opening": {
+  "title": "File:Morgenthau Bretton Woods opening 1944.jpg",
+  "author": "National Archives and Records Administration",
+  "licence": "Public domain",
+  "licence_url": "",
+  "credit": "National Archives and Records Administration, public domain, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Morgenthau_Bretton_Woods_opening_1944.jpg",
+  "needs_credit": false
+ },
+ "morris": {
+  "title": "File:Gilbert Stuart - Robert Morris - Park 559 (page 87 crop).jpg",
+  "author": "Gilbert Stuart",
+  "licence": "Public domain",
+  "licence_url": "",
+  "credit": "Gilbert Stuart, public domain, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_-_Robert_Morris_-_Park_559_(page_87_crop).jpg",
+  "needs_credit": false
+ },
+ "ten-dollar": {
+  "title": "File:US10dollarbill-Series 2004A.jpg",
+  "author": "Bureau of Engraving and Printing",
+  "licence": "Public domain",
+  "licence_url": "",
+  "credit": "Bureau of Engraving and Printing, public domain, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:US10dollarbill-Series_2004A.jpg",
+  "needs_credit": false
+ },
+ "jackson": {
+  "title": "File:Ralph Eleaser Whiteside Earl - Portrait of Andrew Jackson - B.68.22 - Museum of Fine Arts.jpg",
+  "author": "Ralph Eleaser Whiteside Earl",
+  "licence": "Public domain",
+  "licence_url": "",
+  "credit": "Ralph Eleaser Whiteside Earl, public domain, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Ralph_Eleaser_Whiteside_Earl_-_Portrait_of_Andrew_Jackson_-_B.68.22_-_Museum_of_Fine_Arts.jpg",
+  "needs_credit": false
+ },
+ "eccles": {
+  "title": "File:Eccles Building (26088200676).jpg",
+  "author": "Federal Reserve",
+  "licence": "Public domain",
+  "licence_url": "",
+  "credit": "Federal Reserve, public domain, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
+  "needs_credit": false
+ },
+ "bw-hotel": {
+  "title": "File:Mt. Washington Hotel, Bretton Woods, N. H (NYPL b12647398-74005).tiff",
+  "author": "New York Public Library",
+  "licence": "Public domain",
+  "licence_url": "",
+  "credit": "New York Public Library, public domain, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Mt._Washington_Hotel,_Bretton_Woods,_N._H_(NYPL_b12647398-74005).tiff",
+  "needs_credit": false
+ },
+ "nixon": {
+  "title": "File:Richard Nixon presidential portrait.jpg",
+  "author": "White House",
+  "licence": "Public domain",
+  "licence_url": "",
+  "credit": "White House, public domain, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Richard_Nixon_presidential_portrait.jpg",
+  "needs_credit": false
+ }
+}
