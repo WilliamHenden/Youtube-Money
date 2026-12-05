@@ -46,3 +46,5 @@ The twelve files in `pipeline/audio/sfx/` were synthesised by `make_audio.py` fo
 
 - Photos are fetched per project by `pipeline/media/commons.py`, which records each one's licence and credit in `projects/<id>/photos/credits.json`. It only accepts public domain, CC0 and CC BY.
 - Map shapes come from Natural Earth (public domain) through the `world-atlas` package.
+
+**Music test, 5 December 2026:** `library/music/el-us-hook.mp3` and `el-us-explain.mp3` were made for this channel with ElevenLabs Music v2.5 on the owner's paid Starter plan, under the same terms as the channel sting (commercial use, monetised YouTube included). They are for the "music by part" test in the America video (`out/america-music-test-*.mp4`). No credit is needed. Don't register them with Content ID.
