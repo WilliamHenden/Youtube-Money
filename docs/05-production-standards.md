@@ -117,7 +117,7 @@ Owner feedback: the sounds worked as emphasis, but the same few were repeated un
 ## 5. Calls to action and the outro
 
 - **No ask in the first 30 seconds.**
-- **One subscribe moment per video,** under five seconds, after the first payoff (about a third of the way in). The same short line and the same look every time. A different voice is fine here, including the owner's own. A mascot could deliver it later if a design the owner likes is found.
+- **One subscribe moment per video,** under five seconds, after the first payoff (about a third of the way in). The same look every time, but **new words every video (owner, 5 December 2026)**: the same line in every video gives away that the channel is automated. Write a fresh, natural one each time in James's calm voice (for example "If you're enjoying the video, consider subscribing. It really does make a difference. Now, where were we?"), and never repeat a recent one. It costs about 100 credits. A different voice is fine here, including the owner's own. A mascot could deliver it later if a design the owner likes is found.
 - **No "press the bell".**
 - **Intro: B, the channel sting (owner, 17 November 2026).** Order: the hook and its question, the pause, then a short, clear channel sting (about three seconds), then the title. Keep it simple, but the owner wants it more polished, with more effects. Demo: `out/intro-outro.mp4` at 0:11 to 0:18.
 - **Subscribe moment: approved as demoed (17 November).** Same line and look every time. Demo at 0:25 to 0:30.

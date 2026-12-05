@@ -1,13 +1,13 @@
 # Video 2: America's Infinite Money Glitch
 
-**Status: SCRIPT DRAFT 2 (5 December 2026).** The owner approved draft 1, then asked for it to sound more like someone talking to the viewer than a documentary. Draft 2 keeps the same facts and story, with the narrator reacting and relating things to the viewer at key moments. The owner listens to the new read-through, then production starts.
+**Status: SCRIPT DRAFT 3 (5 December 2026).** Draft 2 (talking to the viewer) plus the owner's notes: "glitch" only once, in the hook, and a new subscribe line for this video. Also the fixes from ChatGPT's review that held up (section 9). Waiting on the owner's go-ahead for production.
 
 - **Title (owner, 4 December 2026):** America's Infinite Money Glitch
 - **Thumbnail idea:** "$40 TRILLION" as the only words (owner's idea), over one strong picture (see section 5).
 - **The question the video answers:** America owes more than forty trillion dollars, has been downgraded three times and spends more on interest than on its military, yet the world keeps lending it more. How does it get away with it?
 - **The answer, in two sentences:** Most of the debt is owed to Americans, it is borrowed in a currency only America can create, and since 1944 the rest of the world has needed somewhere safe to keep its dollars. The glitch isn't free, though: the bill arrives as interest, now over a trillion dollars a year.
 - **Promise kept from the Norway outro:** "America owes more than forty trillion dollars, and it's still the biggest economy on earth. So how does it get away with it?" The hook asks exactly that question.
-- **Length (draft 2):** 1,519 words (draft 1 was 1,317). The Norway video ran 162 words a minute with James once pauses were in, so this should run about 9 minutes 20 seconds, comfortably over the 8 minutes needed for mid-video adverts.
+- **Length (draft 3):** 1,546 words (draft 1 was 1,317). The Norway video ran 162 words a minute with James once pauses were in, so this should run about 9½ minutes, comfortably over the 8 minutes needed for mid-video adverts.
 - **Free read-through:** `out/america-script-v2-read-through.mp3` (free voice, not James, to judge the words by ear).
 
 ## 1. What this draft does differently (lessons from the Norway video)
@@ -35,7 +35,7 @@
 | 6:50 | The answer and the takeaway | Three parts of the glitch. The bill comes as interest. Lesson for any borrower. | 130 |
 | 7:35 | Outro | Thanks for watching, beat, subscribe line | 12 |
 
-## 3. Script draft 2 (5 December 2026: rewritten to talk to the viewer)
+## 3. Script draft 3 (5 December 2026)
 
 *`[beat]` marks a pause of about a second. Numbers are written as they will be spoken. Every fact is in the fact sheet (section 7). Draft 1, the more documentary version the owner approved first, is in `archive/script-draft-1.md`.*
 
@@ -43,7 +43,7 @@
 
 America owes more than forty trillion dollars. Less than ten years ago, it was twenty trillion. So in under a decade, it's doubled.
 
-And it isn't a one-off. Every single year since two thousand and one, the government has spent more than it collected in tax.
+And it isn't a one-off. Every single year since two thousand and two, the government has spent more than it collected in tax.
 
 Now, if you or I borrowed like that, the bank would stop lending, and before long the debt collectors would be knocking at the door.
 
@@ -57,13 +57,13 @@ It's almost as if the world's biggest economy has found a glitch in the rules of
 
 ### What the debt is
 
-To understand the glitch, it helps to know what this debt actually is, because it isn't one giant loan from one giant bank. When the American government spends more than it collects, it makes up the difference by selling IOUs called Treasury bonds. You lend the government some money today, and it promises to pay you back later, with interest. Banks buy them, pension funds buy them, foreign governments buy them, and you could buy one yourself, online, for as little as a hundred dollars.
+To understand how, it helps to know what this debt actually is, because it isn't one giant loan from one giant bank. When the American government spends more than it collects, it makes up the difference by selling IOUs called Treasury bonds. You lend the government some money today, and it promises to pay you back later, with interest. Banks buy them, pension funds buy them, foreign governments buy them, and you could buy one yourself, online, for as little as a hundred dollars.
 
 So forty trillion dollars of debt is really forty trillion dollars of those promises, still waiting to be paid back. Shared out across everyone in the country, that's roughly a hundred and eighteen thousand dollars each, children included. Which isn't the best start in life.
 
 Borrowing was part of the plan from the very beginning. In seventeen eighty-one, in the middle of the War of Independence, a young officer called Alexander Hamilton wrote a letter to Robert Morris. Morris had just been chosen to run the new country's finances. "A national debt," Hamilton wrote, "if it is not excessive, will be to us a national blessing." Eight years later, Hamilton became America's first Treasury Secretary. It's fair to say forty trillion dollars probably isn't what he had in mind.
 
-Only once has America tried living without debt at all. On the first of January eighteen thirty-five, under President Andrew Jackson, America paid off its national debt. It's the only time it has ever happened. It lasted about a year, and then the government started borrowing again. It hasn't stopped since.
+Only once has America tried living without debt at all. In eighteen thirty-five, under President Andrew Jackson, America briefly paid off its national debt. It's the only time the debt has ever been wiped out. It didn't last long. The government was soon borrowing again, and it hasn't stopped since.
 
 ### Who holds it
 
@@ -71,17 +71,17 @@ Now, if you had to guess who America owes all this money to, you'd probably say 
 
 The bigger surprise is how little is owed abroad at all. Put every foreign lender together, every government, bank and investor outside America, and they hold only about a quarter of the debt.
 
-The other three quarters is owed at home. About seven point eight trillion dollars is owed by the government to itself. Over the years it has borrowed the spare cash in its own trust funds. The biggest of those is Social Security, the pension American workers pay into from their wages. So in a way, if you work in America, some of that debt is owed to you.
+The other three quarters is owed at home. About seven point eight trillion dollars is owed by the government to itself. Over the years it has borrowed the spare cash in its own trust funds. The biggest of those is Social Security, the pension American workers pay into from their wages. So in a way, if you work in America, some of that debt is tied up in your future pension.
 
 Another four and a half trillion dollars sits with the Federal Reserve, America's central bank. Most of the rest is held by American banks, pension funds, state and local governments, companies and savers.
 
-So the honest answer to who America owes forty trillion dollars to is mostly, Americans. And that's the first part of the glitch. A lender who is also your own pension fund, or your own central bank, isn't going to walk away.
+So the honest answer to who America owes forty trillion dollars to is mostly, Americans. And that's the first part of the answer. Most of America's lenders sit inside its own system: its own trust funds, its own central bank, its own banks and savers. They're not foreign lenders who might suddenly decide they've had enough.
 
 ### Subscribe moment
 
-If you're enjoying this, subscribing is free, and it really helps the channel.
+If you're enjoying the video, consider subscribing. It really does make a difference. Now, where were we?
 
-### The glitch
+### Why the world keeps lending
 
 But owing money at home doesn't explain the other quarter. Japan, Britain and every other foreign lender could put their savings almost anywhere. And yet they keep choosing a country that's been downgraded three times and hasn't balanced its books in twenty-five years. If a friend asked to borrow money with that record, you'd probably find a polite excuse.
 
@@ -91,15 +91,15 @@ That part didn't last. By nineteen seventy-one there were more dollars held abro
 
 You'd think that would have been the end of the dollar's special role. It wasn't. Countries carried on keeping their savings in dollars, and they still do. Today, of all the foreign currency reserves that central banks report, about fifty-seven percent are in dollars.
 
-And a central bank doesn't keep those dollars under the mattress. It wants something safe that pays a little interest, and the usual choice is an American government bond. So much of the world's demand for dollars ends up as lending to America. Imagine if everyone in your town kept their savings in your shop's gift vouchers. You'd never be short of people willing to lend to you.
+And a central bank doesn't keep those dollars under the mattress. It wants something safe that pays a little interest, and a favourite is an American government bond. So much of the world's demand for dollars ends up as lending to America. Imagine if everyone in your town kept their savings in your shop's gift vouchers. You'd never be short of people willing to lend to you.
 
 The French spotted this long ago. In the nineteen sixties, France's finance minister, Valéry Giscard d'Estaing, called it America's exorbitant privilege, and he didn't mean it as a compliment. The phrase is often credited to President de Gaulle, but it was Giscard's.
 
-And there's a second half to the glitch. America borrows in dollars, and only America can create dollars. A country that borrows in someone else's currency can run short of it. America can't run out of the money it owes. In twenty twenty, when markets panicked at the start of the pandemic, the Federal Reserve created new money and bought trillions of dollars of government bonds. No country that borrows in someone else's currency can do that.
+And America has a second advantage. It borrows in dollars, and its own central bank, the Federal Reserve, is the only one that can create them. A country that borrows in someone else's currency can run short of it. America can't be forced to default simply because it's run out of dollars. In twenty twenty, when markets panicked at the start of the pandemic, the Federal Reserve created new money and bought trillions of dollars of government bonds to calm things down. No country that borrows in someone else's currency can do that.
 
 ### The catch
 
-So you've got a country that can't run out of money, and a world that keeps lending it more. It sounds too good to be true, and in a way, it is. Because a glitch that lets you keep borrowing doesn't let you borrow for free. Every one of those bonds pays interest.
+So you've got a country that can't run out of money, and a world that keeps lending it more. It sounds too good to be true, and in a way, it is. Because being able to keep borrowing isn't the same as borrowing for free. Every one of those bonds pays interest.
 
 For years, interest rates were so low that it hardly mattered. Then in twenty twenty-two, the Federal Reserve began raising rates quickly to fight inflation. As old, cheap debt fell due, America had to replace it with new, expensive debt. If you've ever come off a cheap fixed-rate mortgage, you'll know the feeling. Only this one is forty trillion dollars.
 
@@ -109,13 +109,13 @@ And the bill is still climbing. The Congressional Budget Office, which does the 
 
 The rating agencies have noticed. Standard and Poor's took away America's top credit score in twenty eleven. Fitch followed in twenty twenty-three, and Moody's, the last of the three, in May twenty twenty-five.
 
-As for how worried we should be, honestly, economists can't agree. Some argue that a country borrowing in its own currency can carry far more debt than anyone else, especially when it's the world's favourite currency. They point out that warnings of an American debt crisis have come and gone for decades, and the crisis hasn't arrived. Others say the glitch only works for as long as the world trusts the dollar. And a government that leans on creating money to pay its way can still hurt its own people, through inflation.
+As for how worried we should be, honestly, economists can't agree. Some argue that a country borrowing in its own currency can carry far more debt than anyone else, especially when it's the world's favourite currency. They point out that warnings of an American debt crisis have come and gone for decades, and the crisis hasn't arrived. Others say the whole arrangement only works for as long as the world trusts the dollar. And a government that leans on creating money to pay its way can still hurt its own people, through inflation.
 
 ### The answer, and the takeaway
 
-So the glitch is real, and it comes in three parts. Most of America's debt is owed to Americans. It's borrowed in a currency that only America can create. And ever since nineteen forty-four, the rest of the world has needed somewhere safe to keep its dollars.
+So America gets away with it for three reasons. Most of America's debt is owed to Americans. It's borrowed in a currency that only America can create. And ever since nineteen forty-four, the rest of the world has needed somewhere safe to keep its dollars.
 
-But the glitch doesn't make the debt free. It only changes how the bill arrives. It comes as interest, close to three billion dollars a day, and every one of those dollars is a dollar that can't be spent on anything else.
+But none of that makes the debt free. It only changes how the bill arrives. It comes as interest, close to three billion dollars a day, and every one of those dollars is a dollar that can't be spent on anything else.
 
 And that's worth remembering with your own money too. How much you owe matters less than what it costs you every month, and whether the people lending to you will still want to tomorrow. Sadly, the rest of us don't get to print our own currency.
 
@@ -184,7 +184,7 @@ Checked 4 December 2026. Every figure moves: re-check rows 1, 4, 5, 6 and 13 on 
 | 1 | Debt is more than $40 trillion ($40.55 trillion on 4 November 2026); passed $40 trillion in August 2026 | Verified | [Joint Economic Committee, Monthly Debt Update](https://www.jec.senate.gov/public/vendor/_accounts/JEC-R/debt/Monthly%20Debt%20Update.html), [Al Jazeera, 19 Aug 2026](https://www.aljazeera.com/economy/2026/8/19/us-national-debt-passes-record-40-trillion) |
 | 2 | Twice what it owed in 2017: $19.95 trillion in January 2017 | Verified (press, citing Treasury data) | [NBC, Aug 2026](https://www.nbcnewyork.com/news/national-international/us-national-debt-40-trillion-double-since-2017/6538513/), [NPR, 20 Aug 2026](https://www.npr.org/2026/08/20/nx-s1-5939473/40-trillion-federal-debt) |
 | 2b | About $118,000 per person ($40.55 trillion ÷ about 342 million people) | ⚠ Arithmetic; confirm the population on the Census Bureau's population clock at production | [Census population clock](https://www.census.gov/popclock/) |
-| 3 | A deficit every year since 2001 (last surplus FY2001); "hasn't balanced its books in twenty-five years" | Verified | [Treasury Fiscal Data, national deficit](https://fiscaldata.treasury.gov/national-deficit/), [FRED, Federal Surplus or Deficit](https://fred.stlouisfed.org/data/FYFSD), [Washington Examiner: 25 years since the last balanced budget](https://www.washingtonexaminer.com/?p=4602544) |
+| 3 | A deficit every year since 2002 (last surplus FY2001); "hasn't balanced its books in twenty-five years" | Verified | [Treasury Fiscal Data, national deficit](https://fiscaldata.treasury.gov/national-deficit/), [FRED, Federal Surplus or Deficit](https://fred.stlouisfed.org/data/FYFSD), [Washington Examiner: 25 years since the last balanced budget](https://www.washingtonexaminer.com/?p=4602544) |
 | 4 | Net interest $1,052 billion in fiscal 2026 (year to 30 September), above defence at $965 billion | Verified | Monthly Treasury Statement, September 2026, reported by [Fortune, 17 Oct 2026](https://fortune.com/2026/10/17/us-debt-interest-payments-fiscal-2026-1-trillion-federal-spending-revenue-gdp-growth-treasury-yields/) |
 | 5 | "Close to three billion dollars a day" ($1,052bn ÷ 365 = $2.9bn) | Verified (arithmetic from row 4); Fortune reported "$3 billion a day" in May | [Fortune, 11 May 2026](https://fortune.com/2026/05/11/us-treasury-debt-3-billion-daily-interest-39-trillion/) |
 | 6 | Interest projected at about $2 trillion a year by 2036 | Verified (CBO projection) | [CBO](https://www.cbo.gov/publication/62207), [Fortune, 11 Feb 2026](https://fortune.com/2026/02/11/national-debt-interest-payments-2-trillion-per-year-by-2036-cbo/) |
@@ -225,6 +225,11 @@ The `fact-checker` agent (a separate Claude that didn't write the script) checke
 - **Fixed in the script:** "every time the world needs more dollars, it ends up lending to America" overstated the source (now "much of the world's demand for dollars ends up as lending to America"); "plenty [of countries] have [run out]" had no source (cut); "most of what's left belongs to…" had no row (now row 16b, with state and local governments added); "In 1965" for Giscard's phrase had no dated source (now "in the nineteen sixties"); "the debt reached zero" in 1835 (now "paid off"); the 57% now says "of the reserves central banks report", which is how the IMF counts it.
 - **Confirmed by search:** interest $1,052 billion against defence $965 billion (the claim holds under either definition of defence), close to $3 billion a day, Hamilton's letter and date, Giscard as the phrase's author, Bretton Woods' dates and 44 countries.
 - **Still to confirm at production (marked ⚠ in the sheet):** Hamilton's exact words on Founders Online, $35 an ounce on the Fed's essay, the 1835 "about a year", the downgrades unchanged since May 2025, and rows 11, 25 and 26.
+
+## 9b. ChatGPT review (owner ran it, 5 December 2026)
+
+- **Taken:** "since two thousand and two" (2001 was the last surplus year, so "since 2001" could be heard as including it); the Social Security line now says the debt is "tied up in your future pension" instead of "owed to you"; "a favourite" instead of "the usual choice" for central banks' reserves; the Federal Reserve, not "America", creates dollars, and the line now says America "can't be forced to default simply because it's run out of dollars"; the 2020 purchases were "to calm things down"; Jackson "briefly" paid off the debt and "it didn't last long" (no exact length); "a lender who is your own pension fund isn't going to walk away" overstated it and is replaced.
+- **Not taken:** "Treasury securities" instead of "Treasury bonds" (technically more precise, but "bonds" is the everyday word and the meaning is the same for the viewer); exact Britain and China dollar figures (the script gives only the order); GAO's $1.1 trillion interest figure (a different measure, gross interest on debt held by the public; the script compares net interest with national defence, both from the same Monthly Treasury Statement, which is like with like).
 
 ## 10. Title research (YouTube search, 4 December 2026)
 
