@@ -120,7 +120,7 @@ export const Ratings: Template = ({ s }) => {
   const cardsAt = dial ? when(s, p.cardsCue) : s.t0 + 0.3;
   const dialOut = dial ? prog(t, cardsAt - 0.5, 0.5) : 1;
   const base = p.cue ? when(s, p.cue) : cardsAt + 0.8;
-  const cw = l.tall ? 300 : 430, ch = l.tall ? 420 : 400, gap = l.tall ? 24 : 60;
+  const cw = l.tall ? 300 : 430, ch = l.tall ? 520 : 520, gap = l.tall ? 24 : 60;
   return (
     <AbsoluteFill>
       <KickerRow s={s} text={p.kicker} sub={p.sub} />
@@ -140,12 +140,12 @@ export const Ratings: Template = ({ s }) => {
             <div key={i} style={{ width: cw, height: ch, transform: `scale(${g})`, background: panel(s.tone), border: `3px solid ${line(s.tone)}`, borderRadius: 26, display: "flex", flexDirection: "column", alignItems: "center", paddingTop: 34, position: "relative", boxShadow: s.tone === "navy" ? "0 18px 50px rgba(0,0,0,0.35)" : "0 18px 40px rgba(14,26,43,0.12)" }}>
               <div style={{ fontFamily: F.head, fontWeight: 900, fontSize: l.tall ? 40 : 46, color: ink(s.tone), letterSpacing: -0.5 }}>{a.name}</div>
               <div style={{ fontFamily: F.body, fontWeight: 700, fontSize: 24, letterSpacing: 4, color: sub(s.tone), marginTop: 8, textTransform: "uppercase" }}>America's grade</div>
-              <div style={{ position: "relative", marginTop: 30, fontFamily: F.head, fontWeight: 900, fontSize: l.tall ? 110 : 128, color: stamped ? sub(s.tone) : C.green, opacity: stamped ? 0.55 : 1 }}>
+              <div style={{ position: "relative", marginTop: 22, lineHeight: 1, fontFamily: F.head, fontWeight: 900, fontSize: l.tall ? 96 : 108, color: stamped ? sub(s.tone) : C.green, opacity: stamped ? 0.55 : 1 }}>
                 {a.from}
                 {stamped && <div style={{ position: "absolute", left: -10, right: -10, top: "52%", height: 10, background: C.red, transform: `scaleX(${clamp01((t - st) * 5)}) rotate(-8deg)`, borderRadius: 5 }} />}
               </div>
               {stamped && (
-                <div style={{ position: "absolute", bottom: 40, display: "flex", flexDirection: "column", alignItems: "center", transform: `scale(${lerp(2.2, 1, k)}) rotate(-6deg)`, opacity: clamp01((t - st) * 8) }}>
+                <div style={{ position: "absolute", bottom: 26, display: "flex", flexDirection: "column", alignItems: "center", transform: `scale(${lerp(2.2, 1, k)}) rotate(-6deg)`, opacity: clamp01((t - st) * 8) }}>
                   <div style={{ border: `7px solid ${C.red}`, borderRadius: 14, padding: "4px 26px", fontFamily: F.head, fontWeight: 900, fontSize: l.tall ? 64 : 76, color: C.red }}>{a.to}</div>
                   <div style={{ marginTop: 10, fontFamily: F.head, fontWeight: 900, fontSize: 40, color: C.red }}>{a.year}</div>
                 </div>
@@ -237,6 +237,8 @@ export const DebtLine: Template = ({ s }) => {
   const path = [...vis, [xNow, yAt(xNow)] as [number, number]].map((q, i) => `${i ? "L" : "M"}${X(q[0]).toFixed(1)},${Math.max(Y(q[1]), -400).toFixed(1)}`).join(" ");
   const axis = line(s.tone);
   const topAt = when(s, p.topCue);
+  // the label sits just left of where the line leaves the top of the chart, so the line doesn't run through it
+  const xExit = (pts.find((q) => q[1] > yMax) ?? [xEnd])[0];
   const ticks: number[] = p.xTicks ?? [1790, 1810, 1835, 1860];
   const shake = d2 > 0.6 && d2 < 1 ? (rnd(`${s.id}${Math.floor(t * fps)}`) - 0.5) * 6 : 0;
   return (
@@ -258,12 +260,12 @@ export const DebtLine: Template = ({ s }) => {
         )}
       </svg>
       {p.topLabel && t >= topAt && (
-        <div style={{ position: "absolute", left: X(xEnd) - 520, width: 520, top: l.y0 + 30, textAlign: "right", opacity: clamp01((t - topAt) * 4) }}>
+        <div style={{ position: "absolute", left: X(xExit) - 544, width: 520, top: l.y0 + 30, textAlign: "right", opacity: clamp01((t - topAt) * 4) }}>
           <div style={{ fontFamily: F.head, fontWeight: 900, fontSize: 64, color: C.red, transform: `translateY(${(1 - pop(t, fps, topAt)) * 30}px)` }}>↑ {p.topLabel}</div>
           {p.topSub && <Body tone={s.tone} size={30} style={{ color: sub(s.tone), fontWeight: 700 }}>{p.topSub}</Body>}
         </div>
       )}
-      {p.scaleNote && <div style={{ position: "absolute", left: l.x0, top: l.y1 + 40, fontFamily: F.body, fontWeight: 600, fontSize: 24, color: sub(s.tone), opacity: 0.85 }}>{p.scaleNote}</div>}
+      {p.scaleNote && <div style={{ position: "absolute", left: l.x0, top: l.y0 + 30, maxWidth: 760, fontFamily: F.body, fontWeight: 600, fontSize: 24, color: sub(s.tone), opacity: 0.85 }}>{p.scaleNote}</div>}
       <Source s={s} />
     </AbsoluteFill>
   );
@@ -427,10 +429,12 @@ export const GroupGrid: Template = ({ s }) => {
   const size = l.tall ? 600 : 620;
   const g = size * 0.012, cell = (size - g * 9) / 10;
   const off = s.tone === "navy" ? "rgba(244,239,230,0.10)" : "rgba(14,26,43,0.09)";
-  let start = 0;
+  let start = 0, prevEnd = -1;
   const spans = groups.map((gr, i) => {
-    const at = when(s, gr.cue, i, groups.length);
     const dur = gr.dur ?? Math.min(1.6, Math.max(0.5, gr.value / 30));
+    // a group with no cue follows the one before it; only the first falls back to the scene start
+    const at = gr.cue || prevEnd < 0 ? when(s, gr.cue, i, groups.length) : prevEnd + 0.15;
+    prevEnd = at + dur;
     const sp = { from: start, to: start + gr.value, at, dur, col: colour(gr.color) };
     start += gr.value;
     return sp;

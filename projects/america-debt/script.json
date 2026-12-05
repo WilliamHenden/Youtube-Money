@@ -142,6 +142,9 @@
   },
   "budget": {
    "pixabay": 138317
+  },
+  "paris": {
+   "pixabay": 215421
   }
  },
  "notes": [
@@ -707,6 +710,7 @@
     "value": 118000,
     "prefix": "$",
     "unit": "each",
+    "size": 250,
     "caption": "Children included",
     "cue": "deach",
     "source": "$40.55 trillion ÷ about 342 million people"
@@ -1213,7 +1217,6 @@
     "xTicks": [
      1790,
      1812,
-     1835,
      1860
     ],
     "pin": {
@@ -1841,6 +1844,22 @@
    ]
   },
   {
+   "id": "g-paris",
+   "template": "clip",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "clip": "paris",
+    "move": "in"
+   },
+   "lines": [
+    {
+     "say": "The French spotted this long ago.",
+     "show": "The French spotted this long ago."
+    }
+   ]
+  },
+  {
    "id": "g-privilege",
    "template": "quote",
    "tone": "navy",
@@ -1853,11 +1872,7 @@
    },
    "lines": [
     {
-     "say": "The French spotted this long ago.",
-     "show": "The French spotted this long ago."
-    },
-    {
-     "say": "In the nineteen sixties, France's finance minister, | Valéry Giscard d'Estaing, | called it America's {gpriv}exorbitant privilege, | and he didn't mean it as a compliment.",
+     "say": "{gpriv}In the nineteen sixties, France's finance minister, | Valéry Giscard d'Estaing, | called it America's exorbitant privilege, | and he didn't mean it as a compliment.",
      "show": "In the *1960s,* France's finance minister, | *Valéry Giscard d'Estaing,* | called it America's *exorbitant privilege,* | and he didn't mean it as a compliment."
     },
     {
@@ -2688,6 +2703,7 @@
    "tone": "navy",
    "props": {
     "title": "Interest on the debt, per year",
+    "max": 2400,
     "bars": [
      {
       "label": "2026",
@@ -2697,7 +2713,7 @@
      {
       "label": "2036 (forecast)",
       "value": 2000,
-      "display": "about $2T",
+      "display": "$2T",
       "highlight": true,
       "cue": "ccbo"
      }
@@ -2889,11 +2905,11 @@
    },
    "lines": [
     {
-     "say": "But none of that makes the debt free. | It only changes how the bill arrives.",
+     "say": "But none of that makes the debt free. | It only changes {abill}how the bill arrives.",
      "show": "But none of that makes the debt *free.* | It only changes *how the bill arrives.*"
     },
     {
-     "say": "{abill}It comes as interest, | close to three billion dollars a day, | and every one of those dollars | is a dollar that can't be spent on anything else.",
+     "say": "It comes as interest, | close to three billion dollars a day, | and every one of those dollars | is a dollar that can't be spent on anything else.",
      "show": "It comes as *interest,* | close to *$3 billion a day,* | and every one of those dollars | is a dollar that *can't be spent on anything else.*"
     }
    ]

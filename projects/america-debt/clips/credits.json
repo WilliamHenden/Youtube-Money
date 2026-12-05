@@ -268,5 +268,14 @@
   "credit": "NickyPe / Pixabay",
   "page": "https://pixabay.com/videos/id-138317/",
   "needs_credit": false
+ },
+ "paris": {
+  "title": "Pixabay video 215421 by Yago_Trillo",
+  "author": "Yago_Trillo",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "Yago_Trillo / Pixabay",
+  "page": "https://pixabay.com/videos/id-215421/",
+  "needs_credit": false
  }
 }

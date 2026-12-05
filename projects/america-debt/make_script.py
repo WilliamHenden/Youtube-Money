@@ -61,7 +61,7 @@ sc("d-buyers", "icons", props={"title": "Who buys Treasury bonds", "items": [
     L("{db1}Banks buy them, | {db2}pension funds buy them, | {db3}foreign governments buy them, | and {db4}you could buy one yourself, online, | for as little as a hundred dollars.", "Banks buy them, | pension funds buy them, | foreign governments buy them, | and you could buy one yourself, online, | for as little as *$100.*")])
 sc("d-promises", "placeholder", enter="fade", props=ph("footage", "FOOTAGE: stacks of paper / documents being signed"), lines=[
     L("So forty trillion dollars of debt | is really forty trillion dollars of those promises, | still waiting to be paid back.", "So *$40 trillion* of debt | is really $40 trillion of *those promises,* | still waiting to be paid back.")])
-sc("d-each", "number", props={"label": "Shared out across everyone in America", "value": 118000, "prefix": "$", "unit": "each", "caption": "Children included", "cue": "deach", "source": "$40.55 trillion ÷ about 342 million people"}, lines=[
+sc("d-each", "number", props={"label": "Shared out across everyone in America", "value": 118000, "prefix": "$", "unit": "each", "size": 250, "caption": "Children included", "cue": "deach", "source": "$40.55 trillion ÷ about 342 million people"}, lines=[
     L("Shared out across everyone in the country, | that's roughly {deach}a hundred and eighteen thousand dollars each, | children included.", "Shared out across everyone in the country, | that's roughly *$118,000 each,* | children included.")])
 sc("d-baby", "placeholder", props=ph("footage", "FOOTAGE: a newborn baby / a baby asleep"), lines=[
     L("Which isn't the best start in life.", "Which isn't the best start in life.")])
@@ -156,9 +156,10 @@ sc("g-bonds", "flow", props={"title": "Where the world's dollars go", "links": [
 sc("g-vouchers", "placeholder", enter="fade", props=ph("footage", "FOOTAGE: a small-town shop counter / gift vouchers changing hands"), lines=[
     L("Imagine if everyone in your town | kept their savings in your shop's gift vouchers.", "Imagine if everyone in your town | kept their savings in *your shop's gift vouchers.*"),
     L("You'd never be short of people willing to lend to you.", "You'd never be short of people *willing to lend to you.*")])
+sc("g-paris", "placeholder", enter="fade", props=ph("footage", "FOOTAGE: Paris, the Eiffel Tower"), lines=[
+    L("The French spotted this long ago.", "The French spotted this long ago.")])
 sc("g-privilege", "quote", props={"kicker": "France, the 1960s", "text": "Exorbitant privilege", "accent": "Exorbitant privilege", "by": "Valéry Giscard d'Estaing, France's finance minister", "cue": "gpriv"}, lines=[
-    L("The French spotted this long ago.", "The French spotted this long ago."),
-    L("In the nineteen sixties, France's finance minister, | Valéry Giscard d'Estaing, | called it America's {gpriv}exorbitant privilege, | and he didn't mean it as a compliment.", "In the *1960s,* France's finance minister, | *Valéry Giscard d'Estaing,* | called it America's *exorbitant privilege,* | and he didn't mean it as a compliment."),
+    L("{gpriv}In the nineteen sixties, France's finance minister, | Valéry Giscard d'Estaing, | called it America's exorbitant privilege, | and he didn't mean it as a compliment.", "In the *1960s,* France's finance minister, | *Valéry Giscard d'Estaing,* | called it America's *exorbitant privilege,* | and he didn't mean it as a compliment."),
     L("The phrase is often credited to President de Gaulle, | but it was Giscard's.", "The phrase is often credited to President de Gaulle, | but it was *Giscard's.*")])
 sc("g-own", "split", props={"kicker": "Borrowing in your own currency", "left": {"flag": "usa", "label": "Borrows in its own currency", "text": "Can't run out", "caption": "its central bank creates dollars", "cue": "gown", "color": "green"},
         "right": {"label": "Borrows in someone else's", "text": "Can run short", "caption": "it can't create that money", "cue": "gelse", "color": "muted"}}, lines=[
@@ -217,8 +218,8 @@ sc("a-three", "icons", major=True, sound="reveal", props={"title": "How America 
     L("{a2}It's borrowed in a currency that only America can create.", "It's borrowed in a currency that *only America can create.*"),
     L("And {a3}ever since nineteen forty-four, | the rest of the world has needed | somewhere safe to keep its dollars.", "And ever since *1944,* | the rest of the world has needed | *somewhere safe to keep its dollars.*")])
 sc("a-bill", "answer", props={"kicker": "But it isn't free", "text": "The bill comes as interest", "sub": "Close to $3 billion a day", "cue": "abill"}, lines=[
-    L("But none of that makes the debt free. | It only changes how the bill arrives.", "But none of that makes the debt *free.* | It only changes *how the bill arrives.*"),
-    L("{abill}It comes as interest, | close to three billion dollars a day, | and every one of those dollars | is a dollar that can't be spent on anything else.", "It comes as *interest,* | close to *$3 billion a day,* | and every one of those dollars | is a dollar that *can't be spent on anything else.*")])
+    L("But none of that makes the debt free. | It only changes {abill}how the bill arrives.", "But none of that makes the debt *free.* | It only changes *how the bill arrives.*"),
+    L("It comes as interest, | close to three billion dollars a day, | and every one of those dollars | is a dollar that can't be spent on anything else.", "It comes as *interest,* | close to *$3 billion a day,* | and every one of those dollars | is a dollar that *can't be spent on anything else.*")])
 sc("a-you", "placeholder", enter="fade", props=ph("footage", "FOOTAGE: someone checking bills at a kitchen table; then banknotes being printed (on 'print our own currency')"), lines=[
     L("And that's worth remembering with your own money too.", "And that's worth remembering with *your own money* too."),
     L("How much you owe matters less | than what it costs you every month, | and whether the people lending to you | will still want to tomorrow.", "How much you owe matters less | than *what it costs you every month,* | and whether the people lending to you | will still want to *tomorrow.*"),
@@ -234,7 +235,7 @@ CLIPS = {
     "counting-wages": 50622, "older-couple": 151194, "dollar-notes": 46922, "broadway": 10836, "nyc-crossing": 1044,
     "port": 23008, "ship": 23215, "wall-street": 124287, "cafe": 6409, "new-hampshire": 122916, "bakery": 191429,
     "hundreds": 153460, "printing": 112403, "printing-2": 112397, "flag": 3415, "keys": 125777, "counting-cash": 174007,
-    "newspaper": 2241, "budget": 138317,
+    "newspaper": 2241, "budget": 138317, "paris": 215421,
 }
 PHOTOS = {
     "hamilton": {"file": "File:Alexander Hamilton portrait by John Trumbull 1806.jpg"},
@@ -285,6 +286,7 @@ use("g-1944", "photo", {"kicker": "July 1944", "title": "Bretton Woods, New Hamp
     "shots": [C("new-hampshire"), P("bw-hotel", "gbw", old=True), P("bw-opening", "g44", old=True)]})
 use("g-nixon", "photo", {"kicker": "August 1971", "title": "President Nixon", "titleCue": "gnixon",
     "shots": [C("dollar-notes", start=8), P("gold", "g1971"), P("nixon", "gnixon", focus=[0.5, 0.3])]})
+use("g-paris", "clip", {"clip": "paris", "move": "in"})
 use("g-vouchers", "photo", {"shots": [C("bakery"), C("hundreds", "gnever")]}, [("You'd never be short", "{gnever}You'd never be short")])
 use("c-toogood", "photo", {"shots": [C("printing"), C("flag", "ctoo")]}, [("It sounds too good", "{ctoo}It sounds too good")])
 use("c-mortgage", "photo", {"shots": [C("keys"), C("counting-cash", "cmortf"), C("cash-pile", "cmort")]}, [("If you've ever come", "{cmortf}If you've ever come")])
@@ -307,7 +309,7 @@ use("h-double", "chart", {"kicker": "Doubled in under a decade", "points": DATA[
 use("h-ratings", "ratings", {"kicker": "Credit rating agencies", "sub": "They grade how safe a borrower is", "agencies": AGENCIES, "cue": "hdown", "gap": 0.4})
 use("h-glitch", "glitch", {"cue": "glitch", "dur": 0.9})
 use("d-debtline", "debtline", {"kicker": "The national debt, 1790 onwards", "points": DATA["debt_early_millions"], "xEnd": 1870, "yMax": 160,
-    "xTicks": [1790, 1812, 1835, 1860], "pin": {"x": 1835, "label": "1835: paid off", "cue": "dzero"},
+    "xTicks": [1790, 1812, 1860], "pin": {"x": 1835, "label": "1835: paid off", "cue": "dzero"},
     "rocketCue": "dagain", "topLabel": "$40 trillion today", "topSub": "off the top of this chart", "topCue": "dsince",
     "scaleNote": "Drawn to scale for the first 70 years: the Civil War alone takes the line twenty times higher",
     "source": "Source: US Treasury, Historical Debt Outstanding"})
@@ -337,9 +339,9 @@ use("c-rates", "chart", {"kicker": "The Federal Reserve's interest rate", "point
 use("c-day", "daycounter", {"kicker": "Interest on the debt", "value": 2.88e9, "valueText": "2.9bn", "cue": "cday", "dur": 2.8,
     "text": "in interest, every single day", "items": [{"icon": "motorway", "label": "a road", "cue": "croad"}, {"icon": "military-helmet", "label": "a soldier", "cue": "csoldier"}],
     "source": "$1,052 billion a year ÷ 365. Source: Monthly Treasury Statement"})
-use("c-cbo", "bars", {"title": "Interest on the debt, per year", "bars": [
+use("c-cbo", "bars", {"title": "Interest on the debt, per year", "max": 2400, "bars": [
         {"label": "2026", "value": 1052, "display": "$1.05T"},
-        {"label": "2036 (forecast)", "value": 2000, "display": "about $2T", "highlight": True, "cue": "ccbo"}],
+        {"label": "2036 (forecast)", "value": 2000, "display": "$2T", "highlight": True, "cue": "ccbo"}],
     "note": "2026: Monthly Treasury Statement. 2036: Congressional Budget Office projection, February 2026"})
 use("c-ratings", "ratings", {"kicker": "Credit rating agencies", "sub": "They grade how safe it is to lend to someone",
     "dial": {"label": "Your credit score", "cue": "cscore", "label2": "A country's credit score", "cue2": "ccountry"}, "cardsCue": "csp", "stampDelay": 0.9,
