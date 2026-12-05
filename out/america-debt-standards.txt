@@ -1,0 +1,24 @@
+Built check: america-debt / full  (621.6 s, 57 scenes)
+  PASS  No still held over about 7 s (use 'shots', footage first)
+  WARN  No scene over 20 s without a change of picture
+          > g-quarter (placeholder): 23.0 s on one picture
+          > c-ratings (placeholder): 22.1 s on one picture
+          > c-debate (split): 28.1 s on one picture
+  PASS  Footage over photos: 0 scenes with footage, 0 with stills only
+  PASS  No part cards
+  PASS  Captions show numbers as digits (0 to check)
+  WARN  No placeholder scenes left: h-clock, h-double, h-bank, h-ratings, h-lenders, h-glitch, d-what, d-promises, d-baby, d-hamilton, d-treasury, d-jackson, d-debtline, w-china, w-holders, w-grid, w-pension, w-fed, w-inside, g-quarter, g-1944, g-peg, g-nixon, g-snap, g-vouchers, g-2020, c-toogood, c-rates, c-mortgage, c-day, c-cbo, c-ratings, c-economists, a-you
+  PASS  Long enough for mid-video adverts (10.4 min, 8 at least)
+  WARN  Length: 1597 words (aim 1330 to 1550, about 8 to 9 minutes)
+  PASS  Sentence length: average 13.6 words, 0 over 30
+  PASS  Banned phrases (docs/13 section 5): none
+  PASS  Dashes used as pauses: 0
+  WARN  Jargon: check each is explained the first time it's said: security, central bank, reserves, bond, treasury, trust fund, inflation, interest rate, credit rating
+  PASS  One-word rhetorical questions: none
+  PASS  Questions in the story: 2 (2 at most)
+          > So how does it get away with it?
+          > Now, where were we?
+  PASS  The opening question is never asked again
+  PASS  No chapter announcements
+  PASS  Outro: "Thanks for watching.", a beat, then "Subscribe to keep up with the latest money stories."
+standards check: 13 passed, 4 to look at, 0 failed
