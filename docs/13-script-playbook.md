@@ -44,6 +44,7 @@ Some people will only listen. The video has to work with the screen off.
 
 ## 4. Sounding like a person who knows the subject
 
+- **Don't overuse the title's hook word (owner, 5 December 2026).** "Glitch" worked in the America title but sounded forced every time the narrator said it. Say the title's hook word once, in the hook, and explain the idea in plain words after that.
 - **Talk to the viewer, not past them (owner, 5 December 2026).** The first America draft read like a documentary: one fact after another, told from a distance. At the opening and at key moments through the video, the narrator reacts to a fact ("So in under a decade, it's doubled."), relates it to the viewer's own life ("if you or I borrowed like that, the bank would stop lending, and before long the debt collectors would be knocking at the door"), or uses an everyday comparison (coming off a cheap fixed-rate mortgage). Not after every fact: a few well-placed moments, so it feels like someone explaining it to you. Do it with statements and asides, not extra questions. Draft 2 of the America script is the model.
 
 - **Tell it through people and decisions.** Who did what, why, and what happened next. Figures come second.
