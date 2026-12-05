@@ -1,4 +1,4 @@
-SOUND REPORT: america-debt (full), 621.6 seconds
+SOUND REPORT: america-debt (full), 621.7 seconds
 
 Music: deliberate-thought, then dreamer from 269s (scene g-quarter), at 22 LU under the voice. The tracks are 177s and 204s long, so the first starts again 1x and the second 1x
 Effects played: 48 (one every 13s on average). Requests dropped by the rules: 7.
@@ -12,9 +12,9 @@ Played:
     42.1  impact     impact-medium-soft           -3.0dB  h-glitch (scene change)
     51.8  sting      channel-sting                -1.0dB  ident (scene change)
     72.8  transition swish-soft                   -3.0dB  d-iou (scene change)
-    78.9  transition whoosh-medium-soft           -3.0dB  d-buyers (scene change)
+    79.0  transition whoosh-medium-soft           -3.0dB  d-buyers (scene change)
     88.0  transition whoosh-slow-soft             -5.0dB  d-promises (scene change), under speech
-    96.8  transition reverse-whoosh-medium-soft   -6.0dB  d-each (scene change), under speech
+    96.9  transition reverse-whoosh-medium-soft   -6.0dB  d-each (scene change), under speech
    104.7  transition whoosh-medium-medium         -3.0dB  d-baby (scene change)
    124.1  transition swish-soft                   -3.0dB  d-letter (scene change)
    131.5  transition whoosh-medium-soft           -3.0dB  d-treasury (scene change)
@@ -38,21 +38,21 @@ Played:
    357.5  transition whoosh-medium-soft           -3.0dB  g-bonds (scene change)
    372.5  transition whoosh-slow-soft             -5.0dB  g-vouchers (scene change), under speech
    381.4  transition reverse-whoosh-medium-soft   -6.0dB  g-privilege (scene change), under speech
-   398.8  transition whoosh-medium-medium         -3.0dB  g-own (scene change)
+   398.9  transition whoosh-medium-medium         -3.0dB  g-own (scene change)
    417.9  transition swish-soft                   -3.0dB  g-2020 (scene change)
-   432.7  transition whoosh-medium-soft           -3.0dB  c-toogood (scene change)
+   432.8  transition whoosh-medium-soft           -3.0dB  c-toogood (scene change)
    443.1  transition whoosh-slow-soft             -5.0dB  c-interest (scene change), under speech
-   451.2  transition reverse-whoosh-medium-soft   -6.0dB  c-rates (scene change), under speech
+   451.3  transition reverse-whoosh-medium-soft   -6.0dB  c-rates (scene change), under speech
    462.0  transition whoosh-medium-medium         -3.0dB  c-mortgage (scene change)
    476.8  transition swish-soft                   -3.0dB  c-vsmil (scene change)
-   490.8  transition whoosh-medium-soft           -3.0dB  c-day (scene change)
+   490.9  transition whoosh-medium-soft           -3.0dB  c-day (scene change)
    499.3  transition whoosh-slow-soft             -5.0dB  c-cbo (scene change), under speech
-   511.3  transition reverse-whoosh-medium-soft   -6.0dB  c-ratings (scene change), under speech
-   533.4  transition whoosh-medium-medium         -3.0dB  c-economists (scene change)
+   511.4  transition reverse-whoosh-medium-soft   -6.0dB  c-ratings (scene change), under speech
+   533.5  transition whoosh-medium-medium         -3.0dB  c-economists (scene change)
    566.8  reveal     boom-hit-medium              -9.0dB  a-three (scene change), under speech
-   584.1  transition swish-soft                   -3.0dB  a-bill (scene change)
-   598.8  transition whoosh-medium-soft           -3.0dB  a-you (scene change)
-   614.0  transition whoosh-slow-soft             -5.0dB  end (scene change), under speech
+   584.2  transition swish-soft                   -3.0dB  a-bill (scene change)
+   598.9  transition whoosh-medium-soft           -3.0dB  a-you (scene change)
+   614.1  transition whoosh-slow-soft             -5.0dB  end (scene change), under speech
 
 How often each file played:
   9x  whoosh-medium-soft
@@ -74,11 +74,11 @@ Dropped:
     54.9  reveal     title (scene change): within 6s of the sting at 51.8s
     57.3  transition d-what (scene change): within 6s of the sting at 51.8s
    107.8  transition d-hamilton (scene change): within 6s of the transition at 104.7s
-   538.7  transition c-debate (scene change): within 6s of the transition at 533.4s
+   538.7  transition c-debate (scene change): within 6s of the transition at 533.5s
 
 Checks:
   PASS  No file repeated within 30 seconds (closest repeat 47s apart)
   PASS  At most one sound every 6 seconds (closest two sounds 6.2s apart)
   PASS  Reveal sounds only on major moments (3 reveal(s): ident at 51.8s, w-answer at 239.9s, a-three at 566.8s)
-  PASS  Silence during every scripted beat (2 beat(s): 50.5-51.7s, 615.5-616.4s)
+  PASS  Silence during every scripted beat (2 beat(s): 50.5-51.7s, 615.6-616.5s)
   PASS  Counters silent (no tick sounds were asked for)

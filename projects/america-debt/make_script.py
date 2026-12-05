@@ -291,6 +291,60 @@ use("c-mortgage", "photo", {"shots": [C("keys"), C("counting-cash", "cmortf"), C
 use("c-economists", "clip", {"clip": "newspaper", "move": "in"})
 use("a-you", "photo", {"shots": [C("budget"), C("printing-2", "aprint")]})
 
+# ---------------- Graphics (step 4) ----------------
+import os as _os
+DATA = json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "data", "charts.json")))
+AGENCIES = [{"name": "S&P Global", "from": "AAA", "to": "AA+", "year": "2011"},
+            {"name": "Fitch Ratings", "from": "AAA", "to": "AA+", "year": "2023"},
+            {"name": "Moody's", "from": "Aaa", "to": "Aa1", "year": "2025"}]
+
+use("h-clock", "debtclock", {"kicker": "The US national debt", "value": 40809295870885, "date": "3 December 2026", "cue": None, "dur": 2.4,
+    "big": "$40 trillion+", "bigCue": "h40", "source": "Source: US Treasury, Debt to the Penny"})
+use("h-double", "chart", {"kicker": "Doubled in under a decade", "points": DATA["debt_quarterly_trillions"], "xTicks": [2017, 2020, 2023, 2026],
+    "yTicks": [10, 20, 30, 40], "yPrefix": "$", "ySuffix": "T", "yMax": 44, "color": "red", "cue": "h20", "drawDur": 3.2,
+    "annotations": [{"x": 2017.0, "label": "$20 trillion", "anchor": "start", "cue": "h20"}, {"x": 2026.92, "label": "$40 trillion", "anchor": "end", "cue": "hdbl", "below": True}],
+    "source": "Source: US Treasury, Debt to the Penny"})
+use("h-ratings", "ratings", {"kicker": "Credit rating agencies", "sub": "They grade how safe a borrower is", "agencies": AGENCIES, "cue": "hdown", "gap": 0.4})
+use("h-glitch", "glitch", {"cue": "glitch", "dur": 0.9})
+use("d-debtline", "debtline", {"kicker": "The national debt, 1790 onwards", "points": DATA["debt_early_millions"], "xEnd": 1870, "yMax": 160,
+    "xTicks": [1790, 1812, 1835, 1860], "pin": {"x": 1835, "label": "1835: paid off", "cue": "dzero"},
+    "rocketCue": "dagain", "topLabel": "$40 trillion today", "topSub": "off the top of this chart", "topCue": "dsince",
+    "scaleNote": "Drawn to scale for the first 70 years: the Civil War alone takes the line twenty times higher",
+    "source": "Source: US Treasury, Historical Debt Outstanding"})
+use("w-holders", "bars", {"title": "America's biggest foreign lenders", "bars": [
+        {"label": "Japan", "value": 1063.1, "display": "$1.06T", "highlight": True, "cue": "wjapan"},
+        {"label": "Britain", "value": 985.8, "display": "$986B", "cue": "wuk"},
+        {"label": "China", "value": 563.9, "display": "$564B", "cue": "wchina"}],
+    "note": "US government bonds held, September 2026. Source: US Treasury (TIC). Britain's figure includes bonds held in London for investors elsewhere"})
+use("w-grid", "groupgrid", {"kicker": "Who America owes: every square is 1% of the debt", "groups": [
+        {"value": 24, "color": "red", "label": "Lenders abroad", "cue": "wabroad"},
+        {"value": 19, "color": "blue", "label": "The government's own funds", "cue": "whome"},
+        {"value": 11, "color": "amber", "label": "The Federal Reserve", "dur": 0.6},
+        {"value": 46, "color": "green", "label": "American banks, funds and savers", "dur": 1.0}],
+    "source": "Approximate shares, 2026: USAFacts, Treasury, Federal Reserve"})
+use("g-peg", "peg", {"kicker": "Bretton Woods, 1944", "currencies": ["£", "₣", "kr", "¥"], "pinCue": "gpin", "goldCue": "ggold",
+    "goldLabel": "$35 an ounce", "centreCue": "gcentre", "centreText": "The dollar: the centre of the world's money"})
+use("g-snap", "peg", {"kicker": "August 1971: the gold window closes", "currencies": ["£", "₣", "kr", "¥"], "snap": True, "snapCue": "gsnap",
+    "goldLabel": "$35 an ounce", "snapText": "No more swapping dollars for gold"})
+use("g-2020", "chart", {"kicker": "2020", "title": "Government bonds held by the Federal Reserve", "points": DATA["fed_treasuries_trillions"],
+    "xTicks": [2018, 2020, 2022], "yTicks": [2, 4, 6], "yPrefix": "$", "ySuffix": "T", "yMax": 6.4, "color": "green", "cue": "g2020", "drawDur": 4.0,
+    "annotations": [{"x": 2020.25, "label": "March 2020", "anchor": "end", "cue": "gqe"}],
+    "source": "Source: Federal Reserve (FRED, TREAST)"})
+use("c-rates", "chart", {"kicker": "The Federal Reserve's interest rate", "points": DATA["fedfunds_pct"], "xTicks": [2015, 2018, 2021, 2024],
+    "yTicks": [1, 2, 3, 4, 5], "ySuffix": "%", "yMax": 6, "color": "red", "drawDur": 4.5,
+    "annotations": [{"x": 2022.17, "label": "2022: rates start rising", "anchor": "end", "cue": "c2022"}],
+    "source": "Federal funds rate. Source: FRED"})
+use("c-day", "daycounter", {"kicker": "Interest on the debt", "value": 2.88e9, "valueText": "2.9bn", "cue": "cday", "dur": 2.8,
+    "text": "in interest, every single day", "items": [{"icon": "motorway", "label": "a road", "cue": "croad"}, {"icon": "military-helmet", "label": "a soldier", "cue": "csoldier"}],
+    "source": "$1,052 billion a year ÷ 365. Source: Monthly Treasury Statement"})
+use("c-cbo", "bars", {"title": "Interest on the debt, per year", "bars": [
+        {"label": "2026", "value": 1052, "display": "$1.05T"},
+        {"label": "2036 (forecast)", "value": 2000, "display": "about $2T", "highlight": True, "cue": "ccbo"}],
+    "note": "2026: Monthly Treasury Statement. 2036: Congressional Budget Office projection, February 2026"})
+use("c-ratings", "ratings", {"kicker": "Credit rating agencies", "sub": "They grade how safe it is to lend to someone",
+    "dial": {"label": "Your credit score", "cue": "cscore", "label2": "A country's credit score", "cue2": "ccountry"}, "cardsCue": "csp", "stampDelay": 0.9,
+    "agencies": [dict(AGENCIES[0], cue="csp"), dict(AGENCIES[1], cue="cfitch"), dict(AGENCIES[2], cue="cmoody")]})
+
 script = {
     "id": "america-debt",
     "title": "America's Infinite Money Glitch",

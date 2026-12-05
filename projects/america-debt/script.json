@@ -153,15 +153,18 @@
  "scenes": [
   {
    "id": "h-clock",
-   "template": "placeholder",
+   "template": "debtclock",
    "tone": "navy",
    "sound": "none",
    "props": {
-    "kind": "graphic",
-    "label": "NEW debtclock: digits race up to 40,000,000,000,000, settle on \"$40 trillion\"",
     "kicker": "The US national debt",
-    "title": "$40 trillion",
-    "titleCue": "h40"
+    "value": 40809295870885,
+    "date": "3 December 2026",
+    "cue": null,
+    "dur": 2.4,
+    "big": "$40 trillion+",
+    "bigCue": "h40",
+    "source": "Source: US Treasury, Debt to the Penny"
    },
    "lines": [
     {
@@ -172,12 +175,210 @@
   },
   {
    "id": "h-double",
-   "template": "placeholder",
+   "template": "chart",
    "tone": "navy",
    "props": {
-    "kind": "graphic",
-    "label": "CHART: the debt, 2017 to 2026, doubling from $20 trillion to $40 trillion",
-    "kicker": "Doubled in under a decade"
+    "kicker": "Doubled in under a decade",
+    "points": [
+     [
+      2017.0,
+      19.94
+     ],
+     [
+      2017.25,
+      19.85
+     ],
+     [
+      2017.5,
+      19.84
+     ],
+     [
+      2017.75,
+      20.35
+     ],
+     [
+      2018.0,
+      20.49
+     ],
+     [
+      2018.25,
+      21.12
+     ],
+     [
+      2018.5,
+      21.21
+     ],
+     [
+      2018.75,
+      21.61
+     ],
+     [
+      2019.0,
+      21.94
+     ],
+     [
+      2019.25,
+      22.03
+     ],
+     [
+      2019.5,
+      22.02
+     ],
+     [
+      2019.75,
+      22.8
+     ],
+     [
+      2020.0,
+      23.17
+     ],
+     [
+      2020.25,
+      23.7
+     ],
+     [
+      2020.5,
+      26.43
+     ],
+     [
+      2020.75,
+      27.03
+     ],
+     [
+      2021.0,
+      27.68
+     ],
+     [
+      2021.25,
+      28.08
+     ],
+     [
+      2021.5,
+      28.49
+     ],
+     [
+      2021.75,
+      28.43
+     ],
+     [
+      2022.0,
+      29.56
+     ],
+     [
+      2022.25,
+      30.34
+     ],
+     [
+      2022.5,
+      30.49
+     ],
+     [
+      2022.75,
+      31.12
+     ],
+     [
+      2023.0,
+      31.35
+     ],
+     [
+      2023.25,
+      31.46
+     ],
+     [
+      2023.5,
+      32.32
+     ],
+     [
+      2023.75,
+      33.44
+     ],
+     [
+      2024.0,
+      33.99
+     ],
+     [
+      2024.25,
+      34.63
+     ],
+     [
+      2024.5,
+      34.84
+     ],
+     [
+      2024.75,
+      35.67
+     ],
+     [
+      2025.0,
+      36.17
+     ],
+     [
+      2025.25,
+      36.22
+     ],
+     [
+      2025.5,
+      36.21
+     ],
+     [
+      2025.75,
+      37.86
+     ],
+     [
+      2026.0,
+      38.42
+     ],
+     [
+      2026.25,
+      39.02
+     ],
+     [
+      2026.5,
+      39.39
+     ],
+     [
+      2026.75,
+      40.26
+     ],
+     [
+      2026.92,
+      40.81
+     ]
+    ],
+    "xTicks": [
+     2017,
+     2020,
+     2023,
+     2026
+    ],
+    "yTicks": [
+     10,
+     20,
+     30,
+     40
+    ],
+    "yPrefix": "$",
+    "ySuffix": "T",
+    "yMax": 44,
+    "color": "red",
+    "cue": "h20",
+    "drawDur": 3.2,
+    "annotations": [
+     {
+      "x": 2017.0,
+      "label": "$20 trillion",
+      "anchor": "start",
+      "cue": "h20"
+     },
+     {
+      "x": 2026.92,
+      "label": "$40 trillion",
+      "anchor": "end",
+      "cue": "hdbl",
+      "below": true
+     }
+    ],
+    "source": "Source: US Treasury, Debt to the Penny"
    },
    "lines": [
     {
@@ -229,13 +430,33 @@
   },
   {
    "id": "h-ratings",
-   "template": "placeholder",
+   "template": "ratings",
    "tone": "navy",
    "props": {
-    "kind": "graphic",
-    "label": "NEW ratings (quick): three name cards S&P Global, Fitch Ratings, Moody's; AAA stamped down on each",
-    "note": "They grade how safe a borrower is",
-    "kicker": "Credit rating agencies"
+    "kicker": "Credit rating agencies",
+    "sub": "They grade how safe a borrower is",
+    "agencies": [
+     {
+      "name": "S&P Global",
+      "from": "AAA",
+      "to": "AA+",
+      "year": "2011"
+     },
+     {
+      "name": "Fitch Ratings",
+      "from": "AAA",
+      "to": "AA+",
+      "year": "2023"
+     },
+     {
+      "name": "Moody's",
+      "from": "Aaa",
+      "to": "Aa1",
+      "year": "2025"
+     }
+    ],
+    "cue": "hdown",
+    "gap": 0.4
    },
    "lines": [
     {
@@ -292,12 +513,12 @@
   },
   {
    "id": "h-glitch",
-   "template": "placeholder",
+   "template": "glitch",
    "tone": "navy",
    "sound": "impact",
    "props": {
-    "kind": "graphic",
-    "label": "NEW glitch: a dollar sign flickers like a video-game glitch (used once)"
+    "cue": "glitch",
+    "dur": 0.9
    },
    "lines": [
     {
@@ -656,13 +877,356 @@
   },
   {
    "id": "d-debtline",
-   "template": "placeholder",
+   "template": "debtline",
    "tone": "navy",
    "major": true,
    "props": {
-    "kind": "graphic",
-    "label": "NEW debtline: the debt 1790 to today on one line; drops to zero in 1835 (a pin), then rockets off the top of the screen",
-    "kicker": "The national debt, 1790 to today"
+    "kicker": "The national debt, 1790 onwards",
+    "points": [
+     [
+      1790,
+      71.06
+     ],
+     [
+      1791,
+      75.46
+     ],
+     [
+      1792,
+      77.23
+     ],
+     [
+      1793,
+      80.36
+     ],
+     [
+      1794,
+      78.43
+     ],
+     [
+      1795,
+      80.75
+     ],
+     [
+      1796,
+      83.76
+     ],
+     [
+      1797,
+      82.06
+     ],
+     [
+      1798,
+      79.23
+     ],
+     [
+      1799,
+      78.41
+     ],
+     [
+      1800,
+      82.98
+     ],
+     [
+      1801,
+      83.04
+     ],
+     [
+      1802,
+      80.71
+     ],
+     [
+      1803,
+      77.05
+     ],
+     [
+      1804,
+      86.43
+     ],
+     [
+      1805,
+      82.31
+     ],
+     [
+      1806,
+      75.72
+     ],
+     [
+      1807,
+      69.22
+     ],
+     [
+      1808,
+      65.2
+     ],
+     [
+      1809,
+      57.02
+     ],
+     [
+      1810,
+      53.17
+     ],
+     [
+      1811,
+      48.01
+     ],
+     [
+      1812,
+      45.21
+     ],
+     [
+      1813,
+      55.96
+     ],
+     [
+      1814,
+      81.49
+     ],
+     [
+      1815,
+      99.83
+     ],
+     [
+      1816,
+      127.33
+     ],
+     [
+      1817,
+      123.49
+     ],
+     [
+      1818,
+      103.47
+     ],
+     [
+      1819,
+      95.53
+     ],
+     [
+      1820,
+      91.02
+     ],
+     [
+      1821,
+      89.99
+     ],
+     [
+      1822,
+      93.55
+     ],
+     [
+      1823,
+      90.88
+     ],
+     [
+      1824,
+      90.27
+     ],
+     [
+      1825,
+      83.79
+     ],
+     [
+      1826,
+      81.05
+     ],
+     [
+      1827,
+      73.99
+     ],
+     [
+      1828,
+      67.48
+     ],
+     [
+      1829,
+      58.42
+     ],
+     [
+      1830,
+      48.57
+     ],
+     [
+      1831,
+      39.12
+     ],
+     [
+      1832,
+      24.32
+     ],
+     [
+      1833,
+      7.0
+     ],
+     [
+      1834,
+      4.76
+     ],
+     [
+      1835,
+      0.03
+     ],
+     [
+      1836,
+      0.04
+     ],
+     [
+      1837,
+      0.34
+     ],
+     [
+      1838,
+      3.31
+     ],
+     [
+      1839,
+      10.43
+     ],
+     [
+      1840,
+      3.57
+     ],
+     [
+      1841,
+      5.25
+     ],
+     [
+      1842,
+      13.59
+     ],
+     [
+      1843,
+      32.74
+     ],
+     [
+      1844,
+      23.46
+     ],
+     [
+      1845,
+      15.93
+     ],
+     [
+      1846,
+      15.55
+     ],
+     [
+      1847,
+      38.83
+     ],
+     [
+      1848,
+      47.04
+     ],
+     [
+      1849,
+      63.06
+     ],
+     [
+      1850,
+      63.45
+     ],
+     [
+      1851,
+      68.3
+     ],
+     [
+      1852,
+      66.2
+     ],
+     [
+      1853,
+      59.8
+     ],
+     [
+      1854,
+      42.24
+     ],
+     [
+      1855,
+      35.59
+     ],
+     [
+      1856,
+      31.97
+     ],
+     [
+      1857,
+      28.7
+     ],
+     [
+      1858,
+      44.91
+     ],
+     [
+      1859,
+      58.5
+     ],
+     [
+      1860,
+      64.84
+     ],
+     [
+      1861,
+      90.58
+     ],
+     [
+      1862,
+      524.18
+     ],
+     [
+      1863,
+      1119.77
+     ],
+     [
+      1864,
+      1815.78
+     ],
+     [
+      1865,
+      2680.65
+     ],
+     [
+      1866,
+      2773.24
+     ],
+     [
+      1867,
+      2678.13
+     ],
+     [
+      1868,
+      2611.69
+     ],
+     [
+      1869,
+      2588.45
+     ],
+     [
+      1870,
+      2480.67
+     ]
+    ],
+    "xEnd": 1870,
+    "yMax": 160,
+    "xTicks": [
+     1790,
+     1812,
+     1835,
+     1860
+    ],
+    "pin": {
+     "x": 1835,
+     "label": "1835: paid off",
+     "cue": "dzero"
+    },
+    "rocketCue": "dagain",
+    "topLabel": "$40 trillion today",
+    "topSub": "off the top of this chart",
+    "topCue": "dsince",
+    "scaleNote": "Drawn to scale for the first 70 years: the Civil War alone takes the line twenty times higher",
+    "source": "Source: US Treasury, Historical Debt Outstanding"
    },
    "lines": [
     {
@@ -701,12 +1265,32 @@
   },
   {
    "id": "w-holders",
-   "template": "placeholder",
+   "template": "bars",
    "tone": "navy",
    "props": {
-    "kind": "graphic",
-    "label": "BARS: Japan $1.06T, Britain, China (needs TIC table 5 figures)",
-    "kicker": "America's biggest foreign lenders"
+    "title": "America's biggest foreign lenders",
+    "bars": [
+     {
+      "label": "Japan",
+      "value": 1063.1,
+      "display": "$1.06T",
+      "highlight": true,
+      "cue": "wjapan"
+     },
+     {
+      "label": "Britain",
+      "value": 985.8,
+      "display": "$986B",
+      "cue": "wuk"
+     },
+     {
+      "label": "China",
+      "value": 563.9,
+      "display": "$564B",
+      "cue": "wchina"
+     }
+    ],
+    "note": "US government bonds held, September 2026. Source: US Treasury (TIC). Britain's figure includes bonds held in London for investors elsewhere"
    },
    "lines": [
     {
@@ -725,12 +1309,37 @@
   },
   {
    "id": "w-grid",
-   "template": "placeholder",
+   "template": "groupgrid",
    "tone": "cream",
    "props": {
-    "kind": "graphic",
-    "label": "GRID (groups): 100 squares = $40 trillion; 24 light up 'abroad', then 19 'government's own funds', 11 'Federal Reserve', the rest 'Americans'",
-    "kicker": "Who America owes"
+    "kicker": "Who America owes: every square is 1% of the debt",
+    "groups": [
+     {
+      "value": 24,
+      "color": "red",
+      "label": "Lenders abroad",
+      "cue": "wabroad"
+     },
+     {
+      "value": 19,
+      "color": "blue",
+      "label": "The government's own funds",
+      "cue": "whome"
+     },
+     {
+      "value": 11,
+      "color": "amber",
+      "label": "The Federal Reserve",
+      "dur": 0.6
+     },
+     {
+      "value": 46,
+      "color": "green",
+      "label": "American banks, funds and savers",
+      "dur": 1.0
+     }
+    ],
+    "source": "Approximate shares, 2026: USAFacts, Treasury, Federal Reserve"
    },
    "lines": [
     {
@@ -1032,12 +1641,21 @@
   },
   {
    "id": "g-peg",
-   "template": "placeholder",
+   "template": "peg",
    "tone": "cream",
    "props": {
-    "kind": "graphic",
-    "label": "NEW peg: currency symbols tied by lines to \"$\", then \"$\" tied to a gold bar marked \"$35 an ounce\"",
-    "kicker": "The Bretton Woods system"
+    "kicker": "Bretton Woods, 1944",
+    "currencies": [
+     "£",
+     "₣",
+     "kr",
+     "¥"
+    ],
+    "pinCue": "gpin",
+    "goldCue": "ggold",
+    "goldLabel": "$35 an ounce",
+    "centreCue": "gcentre",
+    "centreText": "The dollar: the centre of the world's money"
    },
    "lines": [
     {
@@ -1095,13 +1713,21 @@
   },
   {
    "id": "g-snap",
-   "template": "placeholder",
+   "template": "peg",
    "tone": "cream",
    "sound": "impact",
    "props": {
-    "kind": "graphic",
-    "label": "peg again: the line from \"$\" to gold SNAPS",
-    "kicker": "The gold window closes"
+    "kicker": "August 1971: the gold window closes",
+    "currencies": [
+     "£",
+     "₣",
+     "kr",
+     "¥"
+    ],
+    "snap": true,
+    "snapCue": "gsnap",
+    "goldLabel": "$35 an ounce",
+    "snapText": "No more swapping dollars for gold"
    },
    "lines": [
     {
@@ -1283,12 +1909,282 @@
   },
   {
    "id": "g-2020",
-   "template": "placeholder",
+   "template": "chart",
    "tone": "navy",
    "props": {
-    "kind": "graphic",
-    "label": "CHART: the Fed's holdings of government bonds, jumping in 2020 (FRED TREAST); opens on banknote-printing footage",
-    "kicker": "2020"
+    "kicker": "2020",
+    "title": "Government bonds held by the Federal Reserve",
+    "points": [
+     [
+      2018.0,
+      2.45
+     ],
+     [
+      2018.08,
+      2.43
+     ],
+     [
+      2018.17,
+      2.42
+     ],
+     [
+      2018.25,
+      2.41
+     ],
+     [
+      2018.33,
+      2.39
+     ],
+     [
+      2018.42,
+      2.38
+     ],
+     [
+      2018.5,
+      2.36
+     ],
+     [
+      2018.58,
+      2.33
+     ],
+     [
+      2018.67,
+      2.31
+     ],
+     [
+      2018.75,
+      2.29
+     ],
+     [
+      2018.83,
+      2.26
+     ],
+     [
+      2018.92,
+      2.24
+     ],
+     [
+      2019.0,
+      2.22
+     ],
+     [
+      2019.08,
+      2.19
+     ],
+     [
+      2019.17,
+      2.18
+     ],
+     [
+      2019.25,
+      2.15
+     ],
+     [
+      2019.33,
+      2.12
+     ],
+     [
+      2019.42,
+      2.11
+     ],
+     [
+      2019.5,
+      2.09
+     ],
+     [
+      2019.58,
+      2.09
+     ],
+     [
+      2019.67,
+      2.1
+     ],
+     [
+      2019.75,
+      2.14
+     ],
+     [
+      2019.83,
+      2.22
+     ],
+     [
+      2019.92,
+      2.29
+     ],
+     [
+      2020.0,
+      2.37
+     ],
+     [
+      2020.08,
+      2.45
+     ],
+     [
+      2020.17,
+      2.66
+     ],
+     [
+      2020.25,
+      3.73
+     ],
+     [
+      2020.33,
+      4.07
+     ],
+     [
+      2020.42,
+      4.16
+     ],
+     [
+      2020.5,
+      4.25
+     ],
+     [
+      2020.58,
+      4.33
+     ],
+     [
+      2020.67,
+      4.41
+     ],
+     [
+      2020.75,
+      4.5
+     ],
+     [
+      2020.83,
+      4.57
+     ],
+     [
+      2020.92,
+      4.66
+     ],
+     [
+      2021.0,
+      4.73
+     ],
+     [
+      2021.08,
+      4.81
+     ],
+     [
+      2021.17,
+      4.91
+     ],
+     [
+      2021.25,
+      4.99
+     ],
+     [
+      2021.33,
+      5.06
+     ],
+     [
+      2021.42,
+      5.15
+     ],
+     [
+      2021.5,
+      5.23
+     ],
+     [
+      2021.58,
+      5.31
+     ],
+     [
+      2021.67,
+      5.39
+     ],
+     [
+      2021.75,
+      5.48
+     ],
+     [
+      2021.83,
+      5.56
+     ],
+     [
+      2021.92,
+      5.63
+     ],
+     [
+      2022.0,
+      5.69
+     ],
+     [
+      2022.08,
+      5.74
+     ],
+     [
+      2022.17,
+      5.76
+     ],
+     [
+      2022.25,
+      5.76
+     ],
+     [
+      2022.33,
+      5.77
+     ],
+     [
+      2022.42,
+      5.77
+     ],
+     [
+      2022.5,
+      5.74
+     ],
+     [
+      2022.58,
+      5.71
+     ],
+     [
+      2022.67,
+      5.68
+     ],
+     [
+      2022.75,
+      5.62
+     ],
+     [
+      2022.83,
+      5.55
+     ],
+     [
+      2022.92,
+      5.51
+     ],
+     [
+      2023.0,
+      5.45
+     ]
+    ],
+    "xTicks": [
+     2018,
+     2020,
+     2022
+    ],
+    "yTicks": [
+     2,
+     4,
+     6
+    ],
+    "yPrefix": "$",
+    "ySuffix": "T",
+    "yMax": 6.4,
+    "color": "green",
+    "cue": "g2020",
+    "drawDur": 4.0,
+    "annotations": [
+     {
+      "x": 2020.25,
+      "label": "March 2020",
+      "anchor": "end",
+      "cue": "gqe"
+     }
+    ],
+    "source": "Source: Federal Reserve (FRED, TREAST)"
    },
    "lines": [
     {
@@ -1350,12 +2246,326 @@
   },
   {
    "id": "c-rates",
-   "template": "placeholder",
+   "template": "chart",
    "tone": "navy",
    "props": {
-    "kind": "graphic",
-    "label": "CHART: the Fed's interest rate, near zero, then rising fast from 2022",
-    "kicker": "Interest rates"
+    "kicker": "The Federal Reserve's interest rate",
+    "points": [
+     [
+      2015.0,
+      0.11
+     ],
+     [
+      2015.17,
+      0.11
+     ],
+     [
+      2015.33,
+      0.12
+     ],
+     [
+      2015.5,
+      0.13
+     ],
+     [
+      2015.67,
+      0.14
+     ],
+     [
+      2015.83,
+      0.12
+     ],
+     [
+      2016.0,
+      0.34
+     ],
+     [
+      2016.17,
+      0.36
+     ],
+     [
+      2016.33,
+      0.37
+     ],
+     [
+      2016.5,
+      0.39
+     ],
+     [
+      2016.67,
+      0.4
+     ],
+     [
+      2016.83,
+      0.41
+     ],
+     [
+      2017.0,
+      0.65
+     ],
+     [
+      2017.17,
+      0.79
+     ],
+     [
+      2017.33,
+      0.91
+     ],
+     [
+      2017.5,
+      1.15
+     ],
+     [
+      2017.67,
+      1.15
+     ],
+     [
+      2017.83,
+      1.16
+     ],
+     [
+      2018.0,
+      1.41
+     ],
+     [
+      2018.17,
+      1.51
+     ],
+     [
+      2018.33,
+      1.7
+     ],
+     [
+      2018.5,
+      1.91
+     ],
+     [
+      2018.67,
+      1.95
+     ],
+     [
+      2018.83,
+      2.2
+     ],
+     [
+      2019.0,
+      2.4
+     ],
+     [
+      2019.17,
+      2.41
+     ],
+     [
+      2019.33,
+      2.39
+     ],
+     [
+      2019.5,
+      2.4
+     ],
+     [
+      2019.67,
+      2.04
+     ],
+     [
+      2019.83,
+      1.55
+     ],
+     [
+      2020.0,
+      1.55
+     ],
+     [
+      2020.17,
+      0.65
+     ],
+     [
+      2020.33,
+      0.05
+     ],
+     [
+      2020.5,
+      0.09
+     ],
+     [
+      2020.67,
+      0.09
+     ],
+     [
+      2020.83,
+      0.09
+     ],
+     [
+      2021.0,
+      0.09
+     ],
+     [
+      2021.17,
+      0.07
+     ],
+     [
+      2021.33,
+      0.06
+     ],
+     [
+      2021.5,
+      0.1
+     ],
+     [
+      2021.67,
+      0.08
+     ],
+     [
+      2021.83,
+      0.08
+     ],
+     [
+      2022.0,
+      0.08
+     ],
+     [
+      2022.17,
+      0.2
+     ],
+     [
+      2022.33,
+      0.77
+     ],
+     [
+      2022.5,
+      1.68
+     ],
+     [
+      2022.67,
+      2.56
+     ],
+     [
+      2022.83,
+      3.78
+     ],
+     [
+      2023.0,
+      4.33
+     ],
+     [
+      2023.17,
+      4.65
+     ],
+     [
+      2023.33,
+      5.06
+     ],
+     [
+      2023.5,
+      5.12
+     ],
+     [
+      2023.67,
+      5.33
+     ],
+     [
+      2023.83,
+      5.33
+     ],
+     [
+      2024.0,
+      5.33
+     ],
+     [
+      2024.17,
+      5.33
+     ],
+     [
+      2024.33,
+      5.33
+     ],
+     [
+      2024.5,
+      5.33
+     ],
+     [
+      2024.67,
+      5.13
+     ],
+     [
+      2024.83,
+      4.64
+     ],
+     [
+      2025.0,
+      4.33
+     ],
+     [
+      2025.17,
+      4.33
+     ],
+     [
+      2025.33,
+      4.33
+     ],
+     [
+      2025.5,
+      4.33
+     ],
+     [
+      2025.67,
+      4.22
+     ],
+     [
+      2025.83,
+      3.88
+     ],
+     [
+      2026.0,
+      3.64
+     ],
+     [
+      2026.17,
+      3.64
+     ],
+     [
+      2026.33,
+      3.63
+     ],
+     [
+      2026.5,
+      3.63
+     ],
+     [
+      2026.67,
+      3.75
+     ],
+     [
+      2026.83,
+      3.88
+     ]
+    ],
+    "xTicks": [
+     2015,
+     2018,
+     2021,
+     2024
+    ],
+    "yTicks": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "ySuffix": "%",
+    "yMax": 6,
+    "color": "red",
+    "drawDur": 4.5,
+    "annotations": [
+     {
+      "x": 2022.17,
+      "label": "2022: rates start rising",
+      "anchor": "end",
+      "cue": "c2022"
+     }
+    ],
+    "source": "Federal funds rate. Source: FRED"
    },
    "lines": [
     {
@@ -1442,12 +2652,28 @@
   },
   {
    "id": "c-day",
-   "template": "placeholder",
+   "template": "daycounter",
    "tone": "navy",
    "props": {
-    "kind": "graphic",
-    "label": "NEW daycounter: a clock spins through one day while a counter climbs to $2.9 billion; a road and a soldier icon appear",
-    "kicker": "Interest, every day"
+    "kicker": "Interest on the debt",
+    "value": 2880000000.0,
+    "valueText": "2.9bn",
+    "cue": "cday",
+    "dur": 2.8,
+    "text": "in interest, every single day",
+    "items": [
+     {
+      "icon": "motorway",
+      "label": "a road",
+      "cue": "croad"
+     },
+     {
+      "icon": "military-helmet",
+      "label": "a soldier",
+      "cue": "csoldier"
+     }
+    ],
+    "source": "$1,052 billion a year ÷ 365. Source: Monthly Treasury Statement"
    },
    "lines": [
     {
@@ -1458,12 +2684,25 @@
   },
   {
    "id": "c-cbo",
-   "template": "placeholder",
+   "template": "bars",
    "tone": "navy",
    "props": {
-    "kind": "graphic",
-    "label": "CHART: interest bill rising to about $2 trillion a year by 2036 (CBO)",
-    "kicker": "Interest, projected"
+    "title": "Interest on the debt, per year",
+    "bars": [
+     {
+      "label": "2026",
+      "value": 1052,
+      "display": "$1.05T"
+     },
+     {
+      "label": "2036 (forecast)",
+      "value": 2000,
+      "display": "about $2T",
+      "highlight": true,
+      "cue": "ccbo"
+     }
+    ],
+    "note": "2026: Monthly Treasury Statement. 2036: Congressional Budget Office projection, February 2026"
    },
    "lines": [
     {
@@ -1478,12 +2717,42 @@
   },
   {
    "id": "c-ratings",
-   "template": "placeholder",
+   "template": "ratings",
    "tone": "cream",
    "props": {
-    "kind": "graphic",
-    "label": "NEW ratings (full): a credit-score dial ('your credit score') becomes 'a country's credit score', then the three cards stamped down on each name and year",
-    "kicker": "Credit rating agencies"
+    "kicker": "Credit rating agencies",
+    "sub": "They grade how safe it is to lend to someone",
+    "dial": {
+     "label": "Your credit score",
+     "cue": "cscore",
+     "label2": "A country's credit score",
+     "cue2": "ccountry"
+    },
+    "cardsCue": "csp",
+    "stampDelay": 0.9,
+    "agencies": [
+     {
+      "name": "S&P Global",
+      "from": "AAA",
+      "to": "AA+",
+      "year": "2011",
+      "cue": "csp"
+     },
+     {
+      "name": "Fitch Ratings",
+      "from": "AAA",
+      "to": "AA+",
+      "year": "2023",
+      "cue": "cfitch"
+     },
+     {
+      "name": "Moody's",
+      "from": "Aaa",
+      "to": "Aa1",
+      "year": "2025",
+      "cue": "cmoody"
+     }
+    ]
    },
    "lines": [
     {
