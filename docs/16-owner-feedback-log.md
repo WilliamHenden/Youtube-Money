@@ -1,0 +1,31 @@
+# Owner's feedback log
+
+*Every note the owner has given on a script or video, in one place, with where the rule now lives and how it is checked. Before anything goes to the owner, Claude goes through this list. Add a row every time the owner gives a new note, so the same note never has to be given twice.*
+
+**How it's checked:** **auto** = `pipeline/check.py` flags it (scripts and every build); **facts** = the `fact-checker` agent; **eye** = Claude checks stills or the contact sheet by eye before sending; **ear** = the owner's read-through or a real listener.
+
+| Date | The owner's note | Rule now | Checked |
+|---|---|---|---|
+| 17 Nov | Some people only listen: the video must work with the screen off | docs/13 §2 | eye |
+| 1 Dec | Too many questions, and the puzzled "how on earth?" delivery | Question → pause at most twice; statements instead (docs/13 §2) | auto |
+| 1 Dec | Don't ask the opening question again before the answer | docs/13 §1.7 | auto |
+| 1 Dec | No chapters or part cards: one continuous story | docs/13 §1.6b | auto |
+| 1 Dec | More ambitious explainer graphics | docs/05 | eye |
+| 3 Dec | Stills held too long (15–25 s); lean towards footage; 3–4 images in sequence | No photo over about 7 s; footage first; `shots` (docs/05) | auto |
+| 3 Dec | The outro ran into the story | "Thanks for watching." alone, a beat, then the sign-off (docs/05, docs/13 §1.7) | auto |
+| 3 Dec | Thumbnails: research what works; 1–3 words, one strong picture | docs/05 thumbnail rule | eye |
+| 3 Dec | Don't mention the AI voice in the description | `upload.md` | eye |
+| 4 Dec | Shorts: 1–3 per long video, only if the material is good; they should funnel viewers to the long video; catchy, looping | docs/05 Shorts rule | auto (under 60 s) + eye |
+| 5 Dec | Fixed sign-off: "Subscribe to keep up with the latest money stories." | docs/05, docs/13 §1.7 | auto |
+| 5 Dec | Talk to the viewer, not like a documentary: react, relate it to their life, at the start and key moments | docs/13 §4 | ear |
+| 5 Dec | Don't overuse the title's hook word ("glitch") | Say it once, in the hook (docs/13 §4) | ear (count it) |
+| 5 Dec | Mid-video subscribe line: new words every video, or it gives away that it's automated | docs/05 | eye (compare with earlier videos) |
+| 5 Dec | Hard parts need help on screen (didn't follow the credit-rating part) | Picture or labelled graphic for every idea a viewer could lose; name cards, not logos (docs/05) | eye |
+| 5 Dec | Explain technical words, or use plain ones | docs/13 §4; jargon list | auto (lists jargon) + eye |
+| 5 Dec | A "first-time listener" agent wouldn't beat a real person | Not built. Real listeners and YouTube's retention graph instead (docs/15) | n/a |
+
+## Earlier decisions that still apply
+- Narrator: ElevenLabs "James", calm British storyteller (owner's pick).
+- Channel: Money Stories Forever; the B4 intro sting; quiet music bed.
+- Every fact sourced in the project's fact sheet; no false endorsements.
+- The owner approves the topic, the script and the finished video.
