@@ -227,6 +227,70 @@ sc("end", "end", props={"kicker": "Money Stories Forever", "title": "Subscribe t
     L("Thanks for watching.", "Thanks for watching.", beat=0.9),
     L("{esub}Subscribe to keep up with the latest money stories.", "Subscribe to keep up with the latest money stories.")])
 
+# ---------------- Footage and archive photos (step 3) ----------------
+CLIPS = {
+    "calc-man": 209854, "locked-door": 20459, "handing-cash": 20857, "capitol": 239278, "white-house": 239282,
+    "signing": 198890, "nursery": 567, "quill": 107243, "piggy": 93550, "cash-pile": 120177, "shanghai": 390431,
+    "counting-wages": 50622, "older-couple": 151194, "dollar-notes": 46922, "broadway": 10836, "nyc-crossing": 1044,
+    "port": 23008, "ship": 23215, "wall-street": 124287, "cafe": 6409, "new-hampshire": 122916, "bakery": 191429,
+    "hundreds": 153460, "printing": 112403, "printing-2": 112397, "flag": 3415, "keys": 125777, "counting-cash": 174007,
+    "newspaper": 2241, "budget": 59139,
+}
+PHOTOS = {
+    "hamilton": {"file": "File:Alexander Hamilton portrait by John Trumbull 1806.jpg"},
+    "morris": {"file": "File:Gilbert Stuart - Robert Morris - Park 559 (page 87 crop).jpg"},
+    "ten-dollar": {"file": "File:US10dollarbill-Series 2004A.jpg"},
+    "jackson": {"file": "File:Ralph Eleaser Whiteside Earl - Portrait of Andrew Jackson - B.68.22 - Museum of Fine Arts.jpg"},
+    "eccles": {"file": "File:Eccles Building (26088200676).jpg"},
+    "bw-hotel": {"file": "File:Mt. Washington Hotel, Bretton Woods, N. H (NYPL b12647398-74005).tiff"},
+    "bw-opening": {"file": "File:Morgenthau Bretton Woods opening 1944.jpg"},
+    "nixon": {"file": "File:Richard Nixon presidential portrait.jpg"},
+    "gold": {"pixabay": 163519},
+}
+BY_ID = {x["id"]: x for x in S}
+
+def use(id, template, props, cues=()):
+    x = BY_ID[id]
+    x["template"] = template
+    x["props"] = props
+    for old, new in cues:
+        hits = [l for l in x["lines"] if old in l["say"]]
+        assert len(hits) == 1, (id, old)
+        hits[0]["say"] = hits[0]["say"].replace(old, new, 1)
+
+C = lambda k, cue=None, **kw: dict({"clip": k}, **({"cue": cue} if cue else {}), **kw)
+P = lambda k, cue=None, **kw: dict({"photo": k}, **({"cue": cue} if cue else {}), **kw)
+
+use("h-bank", "photo", {"shots": [C("calc-man"), C("locked-door", "hknock")]}, [("before long the debt", "before long {hknock}the debt")])
+use("h-lenders", "clip", {"clip": "handing-cash", "move": "in"})
+use("d-what", "photo", {"kicker": "Treasury bonds", "title": "IOUs from the government", "titleCue": "dbond", "shots": [C("capitol"), C("white-house", "dgov")]},
+    [("When the American government", "{dgov}When the American government")])
+use("d-promises", "clip", {"clip": "signing", "move": "in"})
+use("d-baby", "clip", {"clip": "nursery", "move": "out"})
+use("d-hamilton", "photo", {"kicker": "1781", "title": "Alexander Hamilton", "titleCue": "dham", "overlayUntil": "dmorris",
+    "shots": [C("quill"), P("hamilton", "dham", old=True, focus=[0.5, 0.25]), P("morris", "dmorris", old=True, focus=[0.5, 0.3])]})
+use("d-treasury", "photo", {"kicker": "1789", "title": "America's first Treasury Secretary", "titleCue": "dsec", "overlayUntil": "dfair",
+    "shots": [P("ten-dollar", focus=[0.5, 0.45]), C("cash-pile", "dfair")]}, [("It's fair to say", "{dfair}It's fair to say")])
+use("d-jackson", "photo", {"kicker": "1835", "title": "Andrew Jackson", "titleCue": "djack",
+    "shots": [C("piggy"), P("jackson", "d1835", old=True, focus=[0.5, 0.3])]})
+use("w-china", "clip", {"clip": "shanghai", "move": "in"})
+use("w-pension", "photo", {"kicker": "Social Security", "title": "America's state pension", "titleCue": "wss", "overlayUntil": "wfuture",
+    "shots": [C("counting-wages"), C("older-couple", "wfuture")]}, [("So in a way", "{wfuture}So in a way")])
+use("w-fed", "photo", {"kicker": "The Federal Reserve", "title": "America's central bank", "titleCue": "wfed",
+    "shots": [P("eccles"), C("dollar-notes", "wdollar")]}, [("the bank in charge", "{wdollar}the bank in charge")])
+use("w-inside", "photo", {"shots": [C("broadway"), C("nyc-crossing", "wnot")]}, [("They're not foreign", "{wnot}They're not foreign")])
+use("g-quarter", "photo", {"shots": [C("port"), C("ship", "gjapan"), C("wall-street", "gyet"), C("cafe", "gfriend")]},
+    [("Japan, Britain and every", "{gjapan}Japan, Britain and every"), ("And yet they keep", "{gyet}And yet they keep")])
+use("g-1944", "photo", {"kicker": "July 1944", "title": "Bretton Woods, New Hampshire", "titleCue": "gbw",
+    "shots": [C("new-hampshire"), P("bw-hotel", "gbw", old=True), P("bw-opening", "g44", old=True)]})
+use("g-nixon", "photo", {"kicker": "August 1971", "title": "President Nixon", "titleCue": "gnixon",
+    "shots": [C("dollar-notes"), P("gold", "g1971"), P("nixon", "gnixon", focus=[0.5, 0.3])]})
+use("g-vouchers", "photo", {"shots": [C("bakery"), C("hundreds", "gnever")]}, [("You'd never be short", "{gnever}You'd never be short")])
+use("c-toogood", "photo", {"shots": [C("printing"), C("flag", "ctoo")]}, [("It sounds too good", "{ctoo}It sounds too good")])
+use("c-mortgage", "photo", {"shots": [C("keys"), C("counting-cash", "cmortf"), C("cash-pile", "cmort")]}, [("If you've ever come", "{cmortf}If you've ever come")])
+use("c-economists", "clip", {"clip": "newspaper", "move": "in"})
+use("a-you", "photo", {"shots": [C("budget"), C("printing-2", "aprint")]})
+
 script = {
     "id": "america-debt",
     "title": "America's Infinite Money Glitch",
@@ -237,8 +301,8 @@ script = {
     "pauses": {"line": 0.38, "scene": 0.75, "beat": 1.2},
     "leadIn": 0.6,
     "tail": 2.4,
-    "photos": {},
-    "clips": {},
+    "photos": PHOTOS,
+    "clips": {k: {"pixabay": v} for k, v in CLIPS.items()},
     "notes": [
         "Storyboard for script draft 3 (brief.md section 3), following the visual plan (section 4). Words match the approved script; only caption splits and cues are added.",
         "Placeholders: every footage and archive slot, and every graphic not built yet (debtclock, ratings, glitch, debtline, peg, daycounter, the grouped grid, the charts needing data, the holders bars).",

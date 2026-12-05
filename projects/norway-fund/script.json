@@ -1818,6 +1818,9 @@
   },
   "big-ben": {
    "pixabay": 18792
+  },
+  "shoppers": {
+   "pixabay": 44860
   }
  },
  "cuts": {
@@ -2021,7 +2024,7 @@
   },
   "short-same-sea": {
    "format": "tall",
-   "about": "Short 2: same sea, different choice. Loops on 'the same sea': the last line ends on it and the first line says it.",
+   "about": "Short 2: same sea, different choice. Loops on 'the same sea': the last line ends on it and the first line says it. 5 December: cut 'Plenty of governments would have done the same' (slowed the Short) and swapped the office-building clip for shoppers on the shopping-street line.",
    "leadIn": 0.05,
    "tail": 0.05,
    "scenes": [
@@ -2165,10 +2168,6 @@
       {
        "say": "{s2n}Norway ended up putting its oil money into a fund. | {s2b}Britain spent its share as it came in.",
        "show": "Norway ended up putting its oil money *into a fund.* | Britain spent its share *as it came in.*"
-      },
-      {
-       "say": "Plenty of governments would have done the same.",
-       "show": "Plenty of governments would have done the same."
       }
      ]
     },
@@ -2214,7 +2213,7 @@
         "photo": "regent"
        },
        {
-        "clip": "london-street",
+        "clip": "shoppers",
         "cue": "rrent"
        },
        {
