@@ -107,7 +107,7 @@ In the year to September twenty twenty-six, America paid one point zero five tri
 
 And the bill is still climbing. The Congressional Budget Office, which does the sums for Congress, expects interest to reach about two trillion dollars a year by twenty thirty-six.
 
-The rating agencies have noticed. Standard and Poor's took away America's top credit score in twenty eleven. Fitch followed in twenty twenty-three, and Moody's, the last of the three, in May twenty twenty-five.
+The rating agencies have noticed. These are the firms that grade how safe it is to lend to someone, a bit like your own credit score, only for countries and big companies. Standard and Poor's took away America's top credit score in twenty eleven. Fitch followed in twenty twenty-three, and Moody's, the last of the three, in May twenty twenty-five.
 
 As for how worried we should be, honestly, economists can't agree. Some argue that a country borrowing in its own currency can carry far more debt than anyone else, especially when it's the world's favourite currency. They point out that warnings of an American debt crisis have come and gone for decades, and the crisis hasn't arrived. Others say the whole arrangement only works for as long as the world trusts the dollar. And a government that leans on creating money to pay its way can still hurt its own people, through inflation.
 
@@ -129,6 +129,8 @@ Subscribe to keep up with the latest money stories.
 
 ## 4. Visual plan (footage first, ambitious graphics)
 
+**Rule for this plan (owner, 5 December 2026): the hardest ideas get the most help on screen.** Listening to the script, the owner didn't follow the credit-rating part. Every idea a viewer could lose (credit rating agencies, Treasury bonds as IOUs, the government owing itself, the Federal Reserve, Bretton Woods and the gold peg, the gold window, currency reserves, borrowing in your own currency) gets a graphic or a labelled picture that explains it as it is said: names on screen, a one-line label saying what the thing is, and a simple diagram where there's a mechanism.
+
 Templates in brackets exist already; **new** means a graphic to build. Footage comes from Pixabay first; real archive photos (Bretton Woods, Nixon) from Wikimedia Commons, which is public domain for US government works.
 
 | Line | Picture |
@@ -136,7 +138,7 @@ Templates in brackets exist already; **new** means a graphic to build. Footage c
 | "more than forty trillion dollars" | **New `debtclock`:** a counter racing up to 40,000,000,000,000 with digits rolling, the way the real debt clocks look, then settling on "$40 trillion" |
 | "twice what it owed in 2017" | (`chart`) debt line 2017 → 2026, doubling marked |
 | "every year since 2001" | (`chart`) bars of the yearly deficit, every bar below the line after 2001 |
-| "three agencies… perfect score" | **New `stamp`:** three "AAA" badges, each stamped down to "AA+" / "Aa1" with the year |
+| "downgraded by all three… credit rating agencies" | **New `ratings`:** the three agencies' names as our own name cards (S&P Global, Fitch Ratings, Moody's), under the label "Credit rating agencies: they grade how safe a borrower is". Each card shows America's top grade "AAA" being stamped down to "AA+" (or "Aa1") with the year. Names in our own lettering, not the companies' logos, so nothing looks like an endorsement and there's no logo licensing question |
 | "more on interest than its military" | (`split`) interest bar against defence bar, interest taller |
 | "lenders… keep handing it over" | Footage: trading floor, money counting, cargo port |
 | "a glitch in the rules of money" | **New `glitch`:** the dollar sign flickers like a video-game glitch for half a second (fits the title; use once) |
@@ -157,7 +159,7 @@ Templates in brackets exist already; **new** means a graphic to build. Footage c
 | $1.05 trillion vs $965 billion | (`split`) the two bars again, now labelled with the figures |
 | $3 billion a day | **New `daycounter`:** a clock face spinning through one day while a counter climbs to $2.9 billion; footage of a road being paved and of soldiers |
 | CBO 2036 | (`chart`) interest bill rising to $2 trillion |
-| Downgrades | The `stamp` graphic again, with dates |
+| "These are the firms that grade how safe it is to lend…" and the three downgrades | The `ratings` graphic again, slower: first a credit-score dial ("your credit score") that turns into "a country's credit score", then the three cards stamped down one by one on each name and year |
 | Economists disagree | (`split`) two sides, "Can carry more debt" / "Depends on trust" |
 | The answer | Three short cards that build up, then footage of the Capitol |
 | Outro | (`end`) with `thanks`, the same as the Norway video |
