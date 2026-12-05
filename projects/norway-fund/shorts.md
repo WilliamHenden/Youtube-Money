@@ -31,7 +31,7 @@ Files (not in the repo; sent in the chat): `out/norway-fund-short-no-oil.mp4` an
   Norway and Britain struck oil in the same sea. One saved it, one spent it. Full story: Norway's $2.3 Trillion Vs Britain's Nothing.
 
   Music: "Dreamer" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/
-  Photos and footage: Ichigo121212, davide_giordani, MustangJoe / Pixabay.
+  Photos and footage: Ichigo121212, FlorenceCdeM, MustangJoe / Pixabay.
   #shorts #norway #britain #oil #money
   ```
 
