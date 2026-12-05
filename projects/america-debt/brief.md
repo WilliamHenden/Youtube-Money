@@ -1,6 +1,6 @@
 # Video 2: America's Infinite Money Glitch
 
-**Status: SCRIPT DRAFT 1, waiting for the owner's approval (written 4 December 2026, overnight).** No voice or footage has been made. Nothing is produced until the owner approves the script.
+**Status: SCRIPT APPROVED (owner, 5 December 2026), after Claude's final read-through and two small line fixes.** Next: production (narration with James, storyboard, footage picks). Rows marked ⚠ in the fact sheet are confirmed during production, before the voice is recorded.
 
 - **Title (owner, 4 December 2026):** America's Infinite Money Glitch
 - **Thumbnail idea:** "$40 TRILLION" as the only words (owner's idea), over one strong picture (see section 5).
@@ -35,13 +35,13 @@
 | 6:50 | The answer and the takeaway | Three parts of the glitch. The bill comes as interest. Lesson for any borrower. | 130 |
 | 7:35 | Outro | Thanks for watching, beat, subscribe line | 12 |
 
-## 3. Script draft 1
+## 3. Script (approved 5 December 2026)
 
 *`[beat]` marks a pause of about a second. Numbers are written as they will be spoken. Every fact is in the fact sheet (section 7); row numbers are in the notes, not read aloud.*
 
 ### Hook
 
-America owes more than forty trillion dollars. That's twice what it owed in twenty seventeen, and the government has spent more than it collects in tax every single year since two thousand and one.
+America owes more than forty trillion dollars. That's twice what it owed in twenty seventeen, and every single year since two thousand and one, the government has spent more than it collected in tax.
 
 All three of the big credit rating agencies have taken away its perfect score. And it now spends more on interest than it does on its entire military.
 
@@ -85,7 +85,7 @@ But owing money at home doesn't explain the other quarter. Japan, Britain and ev
 
 The reason goes back to nineteen forty-four. With the Second World War nearly over, the Allies met at a hotel in Bretton Woods, New Hampshire. Over three weeks, delegates from forty-four countries worked out how the world's money would run once the fighting stopped. They agreed that other currencies would be pinned to the dollar, and the dollar would be pinned to gold, at thirty-five dollars an ounce. From then on, the dollar sat at the centre of the world's money.
 
-That part didn't last. By nineteen seventy-one there were more dollars held abroad than America had gold to swap them for, and that August, President Nixon closed what was called the gold window. Foreign governments could no longer trade their dollars for gold.
+That part didn't last. By nineteen seventy-one there were more dollars held abroad than America had gold to swap them for. That August, President Nixon went on television on a Sunday evening to close what was called the gold window. Foreign governments could no longer trade their dollars for gold.
 
 You might expect that to have been the end of the dollar's special role. It wasn't. Countries carried on keeping their savings in dollars, and they still do. Today, of all the foreign currency reserves that central banks report, about fifty-seven percent are in dollars.
 
@@ -200,6 +200,7 @@ Checked 4 December 2026. Every figure moves: re-check rows 1, 4, 5, 6 and 13 on 
 | 17 | The Federal Reserve holds about $4.5 trillion ($4.59 trillion of Treasuries, 25 November 2026) | Verified | [Federal Reserve H.4.1, 27 Nov 2026](https://www.federalreserve.gov/releases/h41/20261127/), [FRED TREAST](https://fred.stlouisfed.org/graph/?g=Vg5X) |
 | 18 | Bretton Woods 1944: currencies fixed to the dollar, the dollar to gold at $35 an ounce | Verified | [Federal Reserve History](https://www.federalreservehistory.org/essays/gold-convertibility-ends) |
 | 18b | The conference ran about three weeks (1 to 22 July 1944) with delegates from 44 countries | ⚠ Widely documented; confirm on Federal Reserve History's Bretton Woods essay at production | [Federal Reserve History: Creation of the Bretton Woods System](https://www.federalreservehistory.org/essays/bretton-woods-created) |
+| 18c | Nixon announced it in a televised address on Sunday evening, 15 August 1971 | ⚠ Widely documented; confirm on Federal Reserve History at production | [Federal Reserve History](https://www.federalreservehistory.org/essays/gold-convertibility-ends) |
 | 19 | By 1971 more dollars abroad than US gold; Nixon closed the gold window in August 1971 (15 August); foreign governments could no longer swap dollars for gold | Verified | [Federal Reserve History](https://www.federalreservehistory.org/essays/gold-convertibility-ends), [Bordo, Hoover Institution](https://www.hoover.org/sites/default/files/research/docs/16116-bordo.pdf) |
 | 20 | About 57% of the reserves central banks report by currency ("allocated reserves") are in dollars (56.7%, Q2 2026) | Verified | [IMF COFER data brief, 30 Sept 2026](https://data.imf.org/en/news/imf-data-brief-september-30) |
 | 21 | Central banks hold their dollar reserves mostly in US government bonds | Verified (economist source) | [CEPR/VoxEU: the dollar's status through the lens of reserves](https://cepr.org/index.php/voxeu/columns/dollars-status-through-lens-foreign-exchange-reserves) |
