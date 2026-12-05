@@ -7,7 +7,7 @@
 - **The question the video answers:** America owes more than forty trillion dollars, has been downgraded three times and spends more on interest than on its military, yet the world keeps lending it more. How does it get away with it?
 - **The answer, in two sentences:** Most of the debt is owed to Americans, it is borrowed in a currency only America can create, and since 1944 the rest of the world has needed somewhere safe to keep its dollars. The glitch isn't free, though: the bill arrives as interest, now over a trillion dollars a year.
 - **Promise kept from the Norway outro:** "America owes more than forty trillion dollars, and it's still the biggest economy on earth. So how does it get away with it?" The hook asks exactly that question.
-- **Length:** 1,352 words. The Norway video ran 162 words a minute with James once pauses were in, so this should run about 8¼ minutes, just over the 8 minutes needed for mid-video adverts. If the first narration comes in under 8:00, one sentence gets added.
+- **Length:** 1,317 words. The Norway video ran 162 words a minute with James once pauses were in, so this should run about 8 minutes 10 seconds, just over the 8 minutes needed for mid-video adverts. If the first narration comes in under 8:00, one sentence gets added.
 - **Free read-through:** `out/america-script-v1-read-through.mp3` (free voice, not James, to judge the words by ear).
 
 ## 1. What this draft does differently (lessons from the Norway video)
@@ -15,7 +15,7 @@
 - **Only one question → pause device**, the hook's question. Everything after it moves on with statements and turns ("But…"). The hook's question is never asked again; the ending goes straight into the answer ("So the glitch is real…").
 - **One continuous story.** The headings below are for planning only. Nothing on screen or in the narration announces a new part.
 - **The answer comes in stages**, about every 90 seconds: who holds it (first part of the answer), Bretton Woods and the dollar (second part), borrowing in its own currency (third part), then the catch.
-- **Separate outro:** "Thanks for watching." alone, a beat, then "Next time on Money Stories Forever:".
+- **Separate outro, the channel's fixed ending (owner, 5 December):** "Thanks for watching." alone, a beat, then "Subscribe to keep up with the latest money stories." End screen: Subscribe plus "Best for viewer".
 - **Footage first.** The visual plan (section 4) asks for footage or a moving graphic for every line, and no photo held longer than about 7 seconds.
 - **More ambitious graphics,** planned at the script stage this time (section 4).
 - **Shorts planned now** (section 6), so each one reuses voiced lines and costs few credits.
@@ -33,7 +33,7 @@
 | 3:10 | The glitch | The foreign quarter. Bretton Woods 1944, Nixon 1971, 57% of world reserves in dollars, "exorbitant privilege". Borrowing in a currency it creates; 2020. | 360 |
 | 5:10 | The catch | Rates up from 2022, $1.05 trillion interest against $965 billion defence, about $3 billion a day, $2 trillion by 2036, three downgrades. Economists disagree (both sides). | 280 |
 | 6:50 | The answer and the takeaway | Three parts of the glitch. The bill comes as interest. Lesson for any borrower. | 130 |
-| 7:35 | Outro | Thanks for watching, beat, next time | 40 |
+| 7:35 | Outro | Thanks for watching, beat, subscribe line | 12 |
 
 ## 3. Script draft 1
 
@@ -123,7 +123,7 @@ Thanks for watching.
 
 `[beat]`
 
-Next time on Money Stories Forever: some of the richest people in America pay for everything they want without selling a thing. So where does the money come from?
+Subscribe to keep up with the latest money stories.
 
 ## 4. Visual plan (footage first, ambitious graphics)
 
@@ -208,13 +208,11 @@ Checked 4 December 2026. Every figure moves: re-check rows 1, 4, 5, 6 and 13 on 
 | 25b | "No country that borrows in someone else's currency can do that": a central bank can only create its own currency | Follows from row 23 | As row 23 |
 | 25 | In 2020 the Fed created money and bought trillions of dollars of government bonds | ⚠ Widely documented; confirm the size on FRED TREAST (2020 to 2022) at production | [FRED TREAST](https://fred.stlouisfed.org/graph/?g=Vg5X) |
 | 26 | The Fed began raising rates quickly in 2022 to fight inflation | ⚠ Widely documented; add the Fed's March 2022 statement as the source | |
-| 27 | Outro tease (video 3): some of the richest Americans pay for what they want by borrowing against their shares rather than selling them | ⚠ Topic not yet approved; needs sources when video 3 is researched | |
 
 ## 8. Notes for the owner
 
 - **Careful with the truth in three places:** "the usual guess is China" is a narrator's opinion, not a survey; "a lender who is your own pension fund isn't going to walk away" is reasoning, not a fact; and the economists' section gives both sides without picking one, as with the Britain section in the Norway video.
 - **Words to hear by ear in the first narration:** Giscard d'Estaing, Bretton Woods, Moody's.
-- **The outro tease** names video 3 (how the very rich spend without selling). That topic isn't approved yet; change the line if you'd rather tease something else.
 - **Alternative hook (if you want a sharper start):** "Every day, America spends close to three billion dollars on interest alone. It owes more than forty trillion dollars, and it's been downgraded three times. Yet the world keeps lending it more." It works, but the chosen one keeps the Norway outro's promise more directly.
 
 ## 9. Independent fact check (4 December 2026)
