@@ -21,6 +21,11 @@ BANNED = [
 ]
 ONE_WORD_Q = re.compile(r"(?:^|[.!?]\s+)(?:The|And the|So the)?\s*\w+\?(?=\s|$)")
 NUMBER_WORDS = re.compile(r"\b(hundred|thousand|million|billion|trillion|percent|nineteen|twenty|eighteen|seventeen)\b", re.I)
+# Finance jargon a general viewer may not know (owner, 5 Dec 2026). Listed, not failed: each must be
+# explained in plain words the first time it's said, or swapped for a plain word.
+JARGON = ["securities", "security", "default", "deficit", "fiscal", "monetary", "yield", "liquidity",
+          "central bank", "reserves", "sovereign", "gdp", "bond", "treasury", "trust fund", "inflation",
+          "interest rate", "credit rating", "quantitative easing", "dividend", "equity", "portfolio"]
 PHOTO_MAX = 7.5     # seconds a still may stay on screen (owner, 3 Dec 2026: "about 7 seconds")
 PHOTO_FAIL = 10.0   # over this it is a clear breach (the Norway review: 15-25 s stills)
 SCENE_MAX = 20.0    # any single picture longer than this is flagged
@@ -54,6 +59,9 @@ def check_words(paras, label, long_form=True):
     out("PASS" if not hits else "FAIL", "Banned phrases (docs/13 section 5): " + (", ".join(hits) if hits else "none"))
     dashes = [s for s in sents if " - " in s or "—" in s or " – " in s]
     out("PASS" if not dashes else "WARN", f"Dashes used as pauses: {len(dashes)}" + "".join(f"\n          > {s[:100]}" for s in dashes))
+    found = [j for j in JARGON if re.search(r"\b" + re.escape(j) + r"s?\b", low)]
+    if found:
+        out("WARN", "Jargon: check each is explained the first time it's said: " + ", ".join(found))
     one = [m.group(0).strip() for m in ONE_WORD_Q.finditer(text)]
     out("PASS" if not one else "FAIL", "One-word rhetorical questions: " + (", ".join(one) if one else "none"))
     # Questions: the question -> beat device at most twice (owner, 1 Dec 2026). The outro's tease doesn't count.

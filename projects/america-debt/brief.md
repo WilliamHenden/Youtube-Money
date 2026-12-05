@@ -73,7 +73,7 @@ The bigger surprise is how little is owed abroad at all. Put every foreign lende
 
 The other three quarters is owed at home. About seven point eight trillion dollars is owed by the government to itself. Over the years it has borrowed the spare cash in its own trust funds. The biggest of those is Social Security, the pension American workers pay into from their wages. So in a way, if you work in America, some of that debt is tied up in your future pension.
 
-Another four and a half trillion dollars sits with the Federal Reserve, America's central bank. Most of the rest is held by American banks, pension funds, state and local governments, companies and savers.
+Another four and a half trillion dollars sits with the Federal Reserve, America's central bank, the bank in charge of the dollar itself. Most of the rest is held by American banks, pension funds, state and local governments, companies and savers.
 
 So the honest answer to who America owes forty trillion dollars to is mostly, Americans. And that's the first part of the answer. Most of America's lenders sit inside its own system: its own trust funds, its own central bank, its own banks and savers. They're not foreign lenders who might suddenly decide they've had enough.
 
@@ -95,7 +95,7 @@ And a central bank doesn't keep those dollars under the mattress. It wants somet
 
 The French spotted this long ago. In the nineteen sixties, France's finance minister, Valéry Giscard d'Estaing, called it America's exorbitant privilege, and he didn't mean it as a compliment. The phrase is often credited to President de Gaulle, but it was Giscard's.
 
-And America has a second advantage. It borrows in dollars, and its own central bank, the Federal Reserve, is the only one that can create them. A country that borrows in someone else's currency can run short of it. America can't be forced to default simply because it's run out of dollars. In twenty twenty, when markets panicked at the start of the pandemic, the Federal Reserve created new money and bought trillions of dollars of government bonds to calm things down. No country that borrows in someone else's currency can do that.
+And America has a second advantage. It borrows in dollars, and its own central bank, the Federal Reserve, is the only one that can create them. A country that borrows in someone else's currency can run short of it. America can't end up unable to pay simply because it's run out of dollars. In twenty twenty, when markets panicked at the start of the pandemic, the Federal Reserve created new money and bought trillions of dollars of government bonds to calm things down. No country that borrows in someone else's currency can do that.
 
 ### The catch
 
