@@ -1,18 +1,20 @@
-SOUND REPORT: america-debt (short-3-billion), 21.9 seconds
+SOUND REPORT: america-debt (short-3-billion), 26.1 seconds
 
 Music: el-us-hook at 20 LU under the voice
-Effects played: 1 (one every 22s on average). Requests dropped by the rules: 0.
+Effects played: 2 (one every 13s on average). Requests dropped by the rules: 0.
 
 Played:
     time  role       file                          level  scene
-    13.8  transition whoosh-medium-soft           -3.0dB  c-day (scene change)
+     3.9  transition whoosh-medium-soft           -3.0dB  c-vsmil (scene change)
+    18.0  transition whoosh-slow-soft             -5.0dB  c-day (scene change), under speech
 
 How often each file played:
   1x  whoosh-medium-soft
+  1x  whoosh-slow-soft
 
 Checks:
   PASS  No file repeated within 30 seconds (no file played twice)
-  PASS  At most one sound every 6 seconds (fewer than two sounds)
+  PASS  At most one sound every 6 seconds (closest two sounds 14.1s apart)
   PASS  Reveal sounds only on major moments (0 reveal(s): none)
   PASS  Silence during every scripted beat (0 beat(s): none)
   PASS  Counters silent (no tick sounds were asked for)

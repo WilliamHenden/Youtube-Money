@@ -1,11 +1,11 @@
-Built check: america-debt / short-3-billion  (21.9 s, 2 scenes)
+Built check: america-debt / short-3-billion  (26.1 s, 3 scenes)
   PASS  No still held over about 7 s (use 'shots', footage first)
   PASS  No scene over 20 s without a change of picture
   PASS  No part cards
   PASS  Captions show numbers as digits (0 to check)
   PASS  No placeholder scenes left
-  PASS  Short is under 60 s (21.9 s)
-  PASS  Sentence length: average 19.7 words, 0 over 30
+  PASS  Short is under 60 s (26.1 s)
+  PASS  Sentence length: average 16.5 words, 0 over 30
   PASS  Banned phrases (docs/13 section 5): none
   PASS  Dashes used as pauses: 0
   PASS  One-word rhetorical questions: none

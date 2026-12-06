@@ -6,7 +6,7 @@ Files (not in the repo; sent in the chat): `out/america-debt-short-not-china.mp4
 
 Owner's rule (4 December): 1–3 Shorts per long video, only if the material is good, and they should send viewers to the long video. Post them a few days apart after the long video is out, and link the long video from each Short (YouTube Studio → the Short → "Related video").
 
-## Short 1: "America doesn't owe China" (39 s, the strongest)
+## Short 1: "America doesn't owe China" (44 s, the strongest)
 
 - **Opening fixed 6 December** (owner: it started mid-thought, so a stranger had no idea what it was about): it now opens on "America owes more than forty trillion dollars." over the debt clock, then asks who it is owed to.
 - **Tightened 6 December** (owner: 45 s might be long): dropped "Most of us would." and "The bigger surprise is how little is owed abroad at all.", which slowed it without adding a fact.
@@ -37,7 +37,7 @@ Owner's rule (4 December): 1–3 Shorts per long video, only if the material is 
   #shorts #usdebt #history #money
   ```
 
-## Short 3: "$3 billion a day" (22 s)
+## Short 3: "$3 billion a day" (26 s)
 
 - **On screen in the first second:** "$3 BILLION A DAY"
 - **Opening fixed 6 December** (same reason as Short 1): it now opens on "America owes more than forty trillion dollars."
