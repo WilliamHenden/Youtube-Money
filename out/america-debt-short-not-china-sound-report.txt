@@ -1,13 +1,13 @@
-SOUND REPORT: america-debt (short-not-china), 44.6 seconds
+SOUND REPORT: america-debt (short-not-china), 39.4 seconds
 
 Music: el-us-explain at 20 LU under the voice
-Effects played: 3 (one every 15s on average). Requests dropped by the rules: 0.
+Effects played: 3 (one every 13s on average). Requests dropped by the rules: 0.
 
 Played:
     time  role       file                          level  scene
-     7.4  transition whoosh-medium-soft           -3.0dB  w-holders (scene change)
-    22.0  transition whoosh-slow-soft             -5.0dB  w-grid (scene change), under speech
-    37.9  reveal     shimmer-medium-bright        -4.0dB  s1-answer (scene change), under speech
+     5.9  transition whoosh-medium-soft           -3.0dB  w-holders (scene change)
+    20.6  transition whoosh-slow-soft             -5.0dB  s1-grid (scene change), under speech
+    32.7  reveal     shimmer-medium-bright        -4.0dB  s1-answer (scene change), under speech
 
 How often each file played:
   1x  whoosh-medium-soft
@@ -16,7 +16,7 @@ How often each file played:
 
 Checks:
   PASS  No file repeated within 30 seconds (no file played twice)
-  PASS  At most one sound every 6 seconds (closest two sounds 14.6s apart)
-  PASS  Reveal sounds only on major moments (1 reveal(s): s1-answer at 37.9s)
+  PASS  At most one sound every 6 seconds (closest two sounds 12.2s apart)
+  PASS  Reveal sounds only on major moments (1 reveal(s): s1-answer at 32.7s)
   PASS  Silence during every scripted beat (0 beat(s): none)
   PASS  Counters silent (no tick sounds were asked for)
