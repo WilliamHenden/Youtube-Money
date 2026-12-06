@@ -11,6 +11,7 @@ projects/*/build/
 out/*-raw.mp4
 projects/.media-cache/
 out/*-draft.mp4
+out/*-draft[0-9].mp4
 projects/*/clips/*.mp4
 out/norway-fund.mp4
 out/*-short-*.mp4
