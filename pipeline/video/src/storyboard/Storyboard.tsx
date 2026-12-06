@@ -10,7 +10,7 @@ import { Answer, Bars, BigNumber, ChapterCard, Chart, Icons, Question, Split, Ti
 import { EndCard, Flow, MapScene, NameWall, Photo, Quote, Subscribe } from "./templates-b";
 import { Ident, Mark, Placeholder, Tank, Thumb } from "./templates-c";
 import { Doc, Drill, Grid, Growth, ScaleMap } from "./templates-d";
-import { DayCounter, DebtClock, DebtLine, Glitch, GroupGrid, Peg, Ratings } from "./templates-e";
+import { DayCounter, DebtClock, DebtLine, Glitch, GroupGrid, Peg, Rates, Ratings } from "./templates-e";
 import { F } from "../lib/theme";
 import { ease, lerp } from "../lib/anim";
 
@@ -20,7 +20,7 @@ export const TEMPLATES: Record<string, Template> = {
   photo: Photo, split: Split, icons: Icons, question: Question, answer: Answer, quote: Quote, names: NameWall, flow: Flow,
   subscribe: Subscribe, end: EndCard, clip: Photo, ident: Ident, thumb: Thumb, tank: Tank, placeholder: Placeholder,
   grid: Grid, document: Doc, growth: Growth, scalemap: ScaleMap, drill: Drill,
-  debtclock: DebtClock, ratings: Ratings, glitch: Glitch, debtline: DebtLine, peg: Peg, daycounter: DayCounter, groupgrid: GroupGrid,
+  debtclock: DebtClock, ratings: Ratings, glitch: Glitch, debtline: DebtLine, peg: Peg, daycounter: DayCounter, groupgrid: GroupGrid, rates: Rates,
 };
 const FULL_BLEED = new Set(["photo", "clip", "map", "thumb", "placeholder", "scalemap", "drill", "document"]);
 const NO_BUG = new Set(["ident", "thumb"]); // these fill the frame, so the slow camera drift is left to them
@@ -44,14 +44,15 @@ const SceneView: React.FC<{ sc: SceneT; timings: Timings; opacity?: number }> = 
   );
 };
 
-/** A Short's opening line, huge, over a dimmed first scene for the first seconds: the reason to stop scrolling. */
+/** A Short's opening line, huge, on a clean background of its own for the first seconds: the reason to stop scrolling.
+    (Owner, 6 December 2026: over a dimmed scene it clashed with what was underneath.) */
 const HookText: React.FC<{ hook: { text: string; accent?: string; until?: number } }> = ({ hook }) => {
   const { t } = useT();
   const until = hook.until ?? 2.6;
-  const out = 1 - prog(t, until, 0.35);
+  const out = 1 - prog(t, until, 0.3);
   const words = hook.text.split(" ");
   return (
-    <AbsoluteFill style={{ zIndex: 35, opacity: out, alignItems: "center", justifyContent: "center", background: "rgba(7,13,22,0.62)" }}>
+    <AbsoluteFill style={{ zIndex: 35, opacity: out, alignItems: "center", justifyContent: "center", background: `radial-gradient(ellipse at 50% 45%, ${C.navy2} 0%, ${C.navy} 70%)` }}>
       <div style={{ width: 960, textAlign: "center", fontFamily: F.head, fontWeight: 900, fontSize: 118, lineHeight: 1.02, letterSpacing: -3, textTransform: "uppercase" }}>
         {words.map((w, k) => {
           const at = 0.02 + k * 0.09;

@@ -361,18 +361,30 @@ def pick(id, keep, new_id):
     x["id"], x["lines"] = new_id, [x["lines"][i] for i in keep]
     return x
 
-SHORT = lambda about, music, hook, scenes: {"format": "tall", "about": about, "leadIn": 0.05, "tail": 0.05, "loop": True,
+# ending=True: the Short comes to a natural close (music runs on a moment, then a fade) instead of looping (owner, 6 December)
+SHORT = lambda about, music, hook, scenes, ending=False: {"format": "tall", "about": about, "leadIn": 0.05, "tail": 1.6 if ending else 0.05, "loop": not ending,
     "music": {"track": music, "underVoice": 20, "then": None, "parts": None, "rests": []}, "hook": hook, "scenes": scenes}
 CUTS = {
     "short-not-china": SHORT("Short 1: who America really owes. Opens on 'America owes more than $40 trillion' so a stranger knows the topic (owner, 6 December: it started mid-thought with no context). Tightened 6 December (owner: 45 s felt long): dropped 'Most of us would.' and 'The bigger surprise is how little is owed abroad at all.' Loops on 'mostly, Americans' into 'who America owes all this money to'.",
-        "el-us-explain", {"text": "America doesn't owe China", "accent": "China", "until": 3.0},
+        "el-us-explain", {"text": "America doesn't owe China", "accent": "China", "until": 2.2},
         [only("h-clock", 1, "s1-clock"), pick("w-china", [0], "s1-china"), "w-holders", pick("w-grid", [1, 2], "s1-grid"), only("w-answer", 1, "s1-answer")]),
-    "short-1835": SHORT("Short 2: the only year America owed nothing. Loops on '$40 trillion' into 'Only once has America tried living without debt'.",
-        "el-us-history", {"text": "The year America owed nothing", "accent": "nothing", "until": 3.0},
-        ["d-jackson", "d-debtline", "h-clock"]),
-    "short-3-billion": SHORT("Short 3: the interest bill against the military. Its first line, 'In the year to September 2026, America paid $1.05 trillion in interest', already states the topic, so it does not borrow Short 1's opener (owner, 6 December: two Shorts must not start the same). Loops on 'paid a single soldier' into 'In the year to September 2026'.",
-        "el-us-hook", {"text": "$3 billion a day", "accent": "$3 billion", "until": 3.0},
-        ["c-vsmil", "c-day"]),
+    "short-1835": SHORT("Short 2: the only year America owed nothing. Ends on 'and it hasn't stopped since' as the line rockets off the chart (owner, 6 December: ending on '$40 trillion' felt like a random extra fact).",
+        "el-us-history", {"text": "The year America owed nothing", "accent": "nothing", "until": 2.2},
+        ["d-jackson", "d-debtline"], ending=True),
+    "short-3-billion": SHORT("Short 3: the interest bill against the military. Its first line, 'In the year to September 2026, America paid $1.05 trillion in interest', already states the topic, so it does not borrow Short 1's opener (owner, 6 December: two Shorts must not start the same). After the day, the hour and the second (owner, 6 December: show it per hour and per second), it ends on a live meter of the interest paid since the Short began, and 'the bill is still climbing'.",
+        "el-us-hook", {"text": "$3 billion a day", "accent": "$3 billion", "until": 2.2},
+        ["c-vsmil", "c-day",
+         {"id": "s3-rate", "template": "rates", "tone": "navy", "props": {"kicker": "Interest on the debt",
+            "rows": [{"value": 2882191781, "label": "every day"}, {"value": 120091324, "label": "every hour", "cue": "chour"}, {"value": 33359, "label": "every second", "cue": "csec"}],
+            "source": "$1,052 billion a year \u00f7 365 days, 8,760 hours, 31.5 million seconds. Source: Monthly Treasury Statement"},
+          "lines": [{"say": "That's about {chour}a hundred and twenty million dollars an hour, | or {csec}more than thirty thousand dollars every second.",
+                     "show": "That's about *$120 million an hour,* | or more than *$30,000 every second.*"}]},
+         {"id": "s3-watch", "template": "rates", "tone": "navy", "props": {"kicker": "Interest on the debt",
+            "since": {"cue": "cwatch", "rate": 33359, "label": "Paid since this Short began", "sub": "and still counting"},
+            "source": "$33,359 a second ($1,052 billion a year). Source: Monthly Treasury Statement"},
+          "lines": [{"say": "{cwatch}In the time it's taken to watch this, | America has paid about a million dollars in interest.",
+                     "show": "In the time it's taken to watch this, | America has paid about *$1 million* in interest."},
+                    {"say": "And the bill is still climbing.", "show": "And the bill is *still climbing.*"}]}], ending=True),
 }
 
 script = {

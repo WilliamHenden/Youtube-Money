@@ -29,6 +29,10 @@
 | 6 Dec | Thumbnails: a clean, striking picture beat a busy one; adding a glitch effect on top of the Capitol thumbnail made it worse | Keep thumbnails clean: one picture, the words, no piled-on effects (docs/05 thumbnail rule) | eye |
 | 6 Dec | A Short that starts mid-thought ("Now, if you had to guess who America owes…") gives a stranger no idea what it is about | Every Short's first line states the topic on its own (e.g. "America owes more than $40 trillion."); never open on a line that leans on the long video (docs/05 Shorts rule) | eye + ear |
 | 6 Dec | Two Shorts from one video started with the same line, and a "$3 billion a day" hook sat over a "$40 trillion" clock: "no point uploading shorts that are pretty much identical" | Every Short from a video starts with a different line and covers different ground; the hook words never sit over a different number on screen (docs/05 Shorts rule) | eye |
+| 6 Dec | Short captions half over the small source and credit text, and low enough to sit under the Shorts buttons and title on a phone | Tall layout: content ends at 1200 px, captions at 1225–1380 px (clear of the Shorts overlay), source notes end above the captions and grow upwards (`kit.tsx`, `ui.tsx`); check a Short's contact sheet for overlaps | eye |
+| 6 Dec | The hook words over a dimmed busy scene "look terrible" | The hook now sits on a clean background of its own for about 2 s, then the scene appears | eye |
+| 6 Dec | A Short that ends on a stray fact ("America owes $40 trillion") or stops dead feels unfinished | A Short ends on a line that closes its own story, with the music running on a moment and a fade (`ending=True` in `make_script.py`), unless it loops naturally | ear |
+| 6 Dec | Liked the $3-a-day clock; wanted per hour and per second for emphasis | New `rates` template: day, hour, second (each bigger), and a live meter of the interest paid since the Short began | eye |
 | 5 Dec | A "first-time listener" agent wouldn't beat a real person | Not built. Real listeners and YouTube's retention graph instead (docs/15) | n/a |
 
 ## Earlier decisions that still apply

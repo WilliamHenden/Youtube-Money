@@ -1,7 +1,7 @@
-SOUND REPORT: america-debt (short-1835), 24.8 seconds
+SOUND REPORT: america-debt (short-1835), 22.1 seconds
 
 Music: el-us-history at 20 LU under the voice
-Effects played: 1 (one every 25s on average). Requests dropped by the rules: 0.
+Effects played: 1 (one every 22s on average). Requests dropped by the rules: 0.
 
 Played:
     time  role       file                          level  scene

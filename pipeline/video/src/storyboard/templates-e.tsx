@@ -219,7 +219,7 @@ export const DebtLine: Template = ({ s }) => {
   const rocketAt = when(s, p.rocketCue);
   const pinAt = when(s, pin?.cue);
   const x0 = pts[0][0], xEnd = p.xEnd ?? 1870;
-  const W = l.w, H = l.h - 120;
+  const W = l.w, H = l.h - (l.tall ? 230 : 120); // tall: room under the axis for the years and the source, above the captions
   const left = l.x0, top = l.y0 + 110;
   const yMax = p.yMax ?? Math.max(...pts.filter((q) => q[0] <= 1860).map((q) => q[1])) * 1.25;
   const X = (x: number) => left + ((x - x0) / (xEnd - x0)) * W;
@@ -426,7 +426,7 @@ export const GroupGrid: Template = ({ s }) => {
   const { t, fps } = useT();
   const p = s.props;
   const groups: any[] = p.groups;
-  const size = l.tall ? 600 : 620;
+  const size = l.tall ? 540 : 620;
   const g = size * 0.012, cell = (size - g * 9) / 10;
   const off = s.tone === "navy" ? "rgba(244,239,230,0.10)" : "rgba(14,26,43,0.09)";
   let start = 0, prevEnd = -1;
@@ -456,7 +456,7 @@ export const GroupGrid: Template = ({ s }) => {
       <div style={{ position: "absolute", left: l.tall ? l.cx - size / 2 : l.x0 + 40, top: l.tall ? l.y0 + 90 : l.cy - size / 2 + 30, transform: `scale(${inn})` }}>
         <svg width={size} height={size} style={{ display: "block" }}>{rects}</svg>
       </div>
-      <div style={{ position: "absolute", left: l.tall ? l.x0 + 40 : l.x0 + size + 140, top: l.tall ? l.y0 + size + 140 : l.cy - 200, display: "flex", flexDirection: "column", gap: l.tall ? 22 : 30 }}>
+      <div style={{ position: "absolute", left: l.tall ? l.x0 + 40 : l.x0 + size + 140, top: l.tall ? l.y0 + size + 115 : l.cy - 200, display: "flex", flexDirection: "column", gap: l.tall ? 14 : 30 }}>
         {groups.map((gr, i) => (
           <Rise key={i} at={spans[i].at} from="left" dist={30}>
             <div style={{ display: "flex", alignItems: "center", gap: 24 }}>
@@ -467,6 +467,56 @@ export const GroupGrid: Template = ({ s }) => {
           </Rise>
         ))}
       </div>
+      <Source s={s} />
+    </AbsoluteFill>
+  );
+};
+
+/* =====================================================================================
+   RATES        props: kicker, rows[{value, label, cue}] (each row counts up to its whole-dollar value as it arrives,
+                       and each is bigger than the one before, so the smallest unit hits hardest),
+                       since {cue, rate, label} (a live meter: rate dollars a second × seconds since the Short began),
+                       source
+   Made for the "$3 billion a day" Short (owner, 6 December 2026): the day, then the hour, then the second.
+   ===================================================================================== */
+export const Rates: Template = ({ s }) => {
+  const l = useL();
+  const { t, fps } = useT();
+  const p = s.props;
+  const rows: any[] = p.rows ?? [];
+  const tall = l.tall;
+  const sizes = tall ? [72, 96, 150] : [70, 92, 140];
+  const money = (v: number) => "$" + Math.round(v).toLocaleString("en-US");
+  const since = p.since;
+  const sAt = since ? when(s, since.cue, 0, 1, 0.2) : 0;
+  return (
+    <AbsoluteFill>
+      <KickerRow s={s} text={p.kicker} />
+      {rows.length > 0 && (
+        <div style={{ position: "absolute", left: l.x0, width: l.w, top: tall ? l.y0 + 150 : l.y0 + 90, display: "flex", flexDirection: "column", alignItems: "center", gap: tall ? 80 : 40 }}>
+          {rows.map((r, i) => {
+            const at = r.cue ? when(s, r.cue) : s.t0 + 0.1;
+            if (t < at) return null;
+            const g = pop(t, fps, at, { damping: 13 });
+            const k = r.cue ? prog(t, at, 0.9, ease.out) : 1;
+            const big = sizes[Math.min(i, sizes.length - 1)];
+            const last = i === rows.length - 1;
+            return (
+              <div key={i} style={{ textAlign: "center", transform: `scale(${g})` }}>
+                <div style={{ fontFamily: F.head, fontWeight: 900, fontSize: big, letterSpacing: -2, lineHeight: 1, color: last ? C.red : C.yellow, fontVariantNumeric: "tabular-nums" }}>{money(r.value * k)}</div>
+                <div style={{ fontFamily: F.body, fontWeight: 800, fontSize: tall ? 34 + i * 6 : 34, letterSpacing: 5, textTransform: "uppercase", color: ink(s.tone), marginTop: 10 }}>{r.label}</div>
+              </div>
+            );
+          })}
+        </div>
+      )}
+      {since && t >= sAt && (
+        <div style={{ position: "absolute", left: l.x0, width: l.w, top: tall ? l.cy - 200 : l.cy - 170, textAlign: "center", transform: `scale(${pop(t, fps, sAt, { damping: 14 })})` }}>
+          <div style={{ fontFamily: F.body, fontWeight: 800, fontSize: tall ? 36 : 38, letterSpacing: 5, textTransform: "uppercase", color: sub(s.tone) }}>{since.label}</div>
+          <div style={{ fontFamily: F.head, fontWeight: 900, fontSize: tall ? 160 : 190, letterSpacing: -4, lineHeight: 1.1, color: C.red, fontVariantNumeric: "tabular-nums", marginTop: 20 }}>{money(since.rate * t)}</div>
+          <div style={{ fontFamily: F.body, fontWeight: 700, fontSize: tall ? 34 : 38, color: ink(s.tone), marginTop: 18 }}>{since.sub ?? "and counting"}</div>
+        </div>
+      )}
       <Source s={s} />
     </AbsoluteFill>
   );
