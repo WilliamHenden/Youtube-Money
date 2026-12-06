@@ -3163,7 +3163,7 @@
   },
   "short-3-billion": {
    "format": "tall",
-   "about": "Short 3: the interest bill against the military. Opens on 'America owes more than $40 trillion' for context (owner, 6 December). Loops on 'paid a single soldier' into the opening line.",
+   "about": "Short 3: the interest bill against the military. Its first line, 'In the year to September 2026, America paid $1.05 trillion in interest', already states the topic, so it does not borrow Short 1's opener (owner, 6 December: two Shorts must not start the same). Loops on 'paid a single soldier' into 'In the year to September 2026'.",
    "leadIn": 0.05,
    "tail": 0.05,
    "loop": true,
@@ -3180,28 +3180,6 @@
     "until": 3.0
    },
    "scenes": [
-    {
-     "id": "s3-clock",
-     "template": "debtclock",
-     "tone": "navy",
-     "sound": "none",
-     "props": {
-      "kicker": "The US national debt",
-      "value": 40809295870885,
-      "date": "3 December 2026",
-      "cue": null,
-      "dur": 2.4,
-      "big": "$40 trillion+",
-      "bigCue": "h40",
-      "source": "Source: US Treasury, Debt to the Penny"
-     },
-     "lines": [
-      {
-       "say": "America owes more than {h40}forty trillion dollars.",
-       "show": "America owes more than *$40 trillion.*"
-      }
-     ]
-    },
     "c-vsmil",
     "c-day"
    ]

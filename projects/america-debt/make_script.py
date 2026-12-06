@@ -370,9 +370,9 @@ CUTS = {
     "short-1835": SHORT("Short 2: the only year America owed nothing. Loops on '$40 trillion' into 'Only once has America tried living without debt'.",
         "el-us-history", {"text": "The year America owed nothing", "accent": "nothing", "until": 3.0},
         ["d-jackson", "d-debtline", "h-clock"]),
-    "short-3-billion": SHORT("Short 3: the interest bill against the military. Opens on 'America owes more than $40 trillion' for context (owner, 6 December). Loops on 'paid a single soldier' into the opening line.",
+    "short-3-billion": SHORT("Short 3: the interest bill against the military. Its first line, 'In the year to September 2026, America paid $1.05 trillion in interest', already states the topic, so it does not borrow Short 1's opener (owner, 6 December: two Shorts must not start the same). Loops on 'paid a single soldier' into 'In the year to September 2026'.",
         "el-us-hook", {"text": "$3 billion a day", "accent": "$3 billion", "until": 3.0},
-        [only("h-clock", 1, "s3-clock"), "c-vsmil", "c-day"]),
+        ["c-vsmil", "c-day"]),
 }
 
 script = {
