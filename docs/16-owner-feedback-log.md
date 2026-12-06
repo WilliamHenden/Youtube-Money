@@ -27,6 +27,7 @@
 | 6 Dec | The music worked because each piece suited its moment ("really appropriate"); keep doing this | Each music stretch gets its own piece written for that moment's mood (tension for the hook, period feel for history, reflective for the ending), never a generic bed (docs/05) | ear |
 | 6 Dec | Approved the America draft ("another significant upgrade") | Final render, thumbnail, description, Shorts | n/a |
 | 6 Dec | Thumbnails: a clean, striking picture beat a busy one; adding a glitch effect on top of the Capitol thumbnail made it worse | Keep thumbnails clean: one picture, the words, no piled-on effects (docs/05 thumbnail rule) | eye |
+| 6 Dec | A Short that starts mid-thought ("Now, if you had to guess who America owes…") gives a stranger no idea what it is about | Every Short's first line states the topic on its own (e.g. "America owes more than $40 trillion."); never open on a line that leans on the long video (docs/05 Shorts rule) | eye + ear |
 | 5 Dec | A "first-time listener" agent wouldn't beat a real person | Not built. Real listeners and YouTube's retention graph instead (docs/15) | n/a |
 
 ## Earlier decisions that still apply

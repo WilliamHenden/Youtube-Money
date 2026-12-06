@@ -1,18 +1,19 @@
 # America video: Shorts
 
-*Made 6 December 2026. Three Shorts, each a complete mini-story under 60 seconds, built only from lines already voiced for the long video, so they cost no voice credits. Each loops: the last line runs straight back into the first. Each has its hook in big words on screen for the first 3 seconds, and quiet music from the long video's own pieces.*
+*Made 6 December 2026. Three Shorts, each a complete mini-story under 60 seconds whose first line says what it is about, built only from lines already voiced for the long video, so they cost no voice credits. Each loops: the last line runs straight back into the first. Each has its hook in big words on screen for the first 3 seconds, and quiet music from the long video's own pieces.*
 
 Files (not in the repo; sent in the chat): `out/america-debt-short-not-china.mp4`, `out/america-debt-short-1835.mp4`, `out/america-debt-short-3-billion.mp4`, 1080×1920, -14 LUFS. To rebuild: `pipeline/build.sh america-debt --cut short-not-china` (or `short-1835`, `short-3-billion`). The cuts are defined at the end of `make_script.py`.
 
 Owner's rule (4 December): 1–3 Shorts per long video, only if the material is good, and they should send viewers to the long video. Post them a few days apart after the long video is out, and link the long video from each Short (YouTube Studio → the Short → "Related video").
 
-## Short 1: "America doesn't owe China" (39 s, the strongest)
+## Short 1: "America doesn't owe China" (44 s, the strongest)
 
+- **Opening fixed 6 December** (owner: it started mid-thought, so a stranger had no idea what it was about): it now opens on "America owes more than forty trillion dollars." over the debt clock, then asks who it is owed to.
 - **Tightened 6 December** (owner: 45 s might be long): dropped "Most of us would." and "The bigger surprise is how little is owed abroad at all.", which slowed it without adding a fact.
 
 - **On screen in the first second:** "AMERICA DOESN'T OWE CHINA"
-- **Story:** you'd guess China; Japan is the biggest foreign lender, then Britain, China only third; only about a quarter is owed abroad at all; so the honest answer is mostly, Americans.
-- **The loop:** it ends "…is mostly, Americans", and starts again with "Now, if you had to guess who America owes all this money to…"
+- **Story:** America owes more than $40 trillion; you'd guess China; Japan is the biggest foreign lender, then Britain, China only third; only about a quarter is owed abroad at all; so the honest answer is mostly, Americans.
+- **The loop:** it ends "…is mostly, Americans", and starts again with "America owes more than forty trillion dollars."
 - **Title:** America Doesn't Owe China. It Owes Americans.
 - **Description:**
   ```
@@ -36,11 +37,12 @@ Owner's rule (4 December): 1–3 Shorts per long video, only if the material is 
   #shorts #usdebt #history #money
   ```
 
-## Short 3: "$3 billion a day" (22 s)
+## Short 3: "$3 billion a day" (26 s)
 
 - **On screen in the first second:** "$3 BILLION A DAY"
-- **Story:** America paid $1.05 trillion in interest in the year to September 2026, more than its whole military; close to $3 billion a day before a single road is paved or soldier paid.
-- **The loop:** it ends "…or paid a single soldier", and starts again with "In the year to September 2026…"
+- **Opening fixed 6 December** (same reason as Short 1): it now opens on "America owes more than forty trillion dollars."
+- **Story:** America owes more than $40 trillion; it paid $1.05 trillion in interest in the year to September 2026, more than its whole military; close to $3 billion a day before a single road is paved or soldier paid.
+- **The loop:** it ends "…or paid a single soldier", and starts again with "America owes more than forty trillion dollars."
 - **Title:** America Spends $3 Billion a Day on Interest
 - **Description:**
   ```
