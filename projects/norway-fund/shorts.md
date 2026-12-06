@@ -1,6 +1,6 @@
 # Norway video: Shorts
 
-*Made 4 December 2026, overnight. Two Shorts, each a complete mini-story under 60 seconds, built from the long video's own lines (only one new line was voiced). Both loop: the last sentence runs straight back into the first, so a viewer who lets it repeat hears one continuous sentence, which adds watch time.*
+*Short 2 ("same sea") published by the owner on 6 December 2026. Made 4 December 2026, overnight. Two Shorts, each a complete mini-story under 60 seconds, built from the long video's own lines (only one new line was voiced). Both loop: the last sentence runs straight back into the first, so a viewer who lets it repeat hears one continuous sentence, which adds watch time.*
 
 Files (not in the repo; sent in the chat): `out/norway-fund-short-no-oil.mp4` and `out/norway-fund-short-same-sea.mp4`, 1080×1920, about 55 seconds each, -14 LUFS. To rebuild: `pipeline/build.sh norway-fund --cut short-no-oil` (or `short-same-sea`).
 
