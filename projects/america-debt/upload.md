@@ -6,7 +6,7 @@
 - [ ] **America's debt** is still over $40 trillion (fact sheet row 1). It only goes up, so this is a formality.
 
 ## Upload (YouTube Studio → Create → Upload video)
-1. **File:** `america-debt.mp4` (10:22, sent in the chat; save it to the Drive folder "YouTube Business - Videos").
+1. **File:** `america-debt-upload.mp4` (10:22, 1080p, sent in the chat on 6 December; the full-size render is 538 MB, over the chat limit). Save it to the Drive folder "YouTube Business - Videos".
 2. **Title:** America's Infinite Money Glitch
 3. **Description:** paste all of `projects/america-debt/description.txt` (sent in the chat): the summary, the sources and the credits. No music credit is needed this time, because the music was made for the channel with ElevenLabs.
 4. **Thumbnail:** `thumbnail-A-capitol.jpg` (your pick, 1280×720), in `out/america-debt-thumbnails/`.
