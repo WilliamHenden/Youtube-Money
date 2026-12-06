@@ -21,7 +21,7 @@ export const useL = () => {
   const tall = H > W;
   // The safe area for content. Tall videos keep clear of the Shorts title (bottom) and buttons (right).
   const x0 = tall ? 70 : 130, x1 = tall ? 1010 : 1790;
-  const y0 = tall ? 270 : 150, y1 = tall ? 1330 : 850;
+  const y0 = tall ? 270 : 150, y1 = tall ? 1200 : 850; // tall: content ends at 1200 so captions (1230-1380) clear the Shorts overlay at the bottom
   return { W, H, tall, x0, x1, y0, y1, w: x1 - x0, h: y1 - y0, cx: W / 2, cy: (y0 + y1) / 2 };
 };
 export type L = ReturnType<typeof useL>;
@@ -117,7 +117,10 @@ export const Source: React.FC<{ s: SceneCtx }> = ({ s }) => {
   const { t } = useT();
   if (!s.props.source) return null;
   return (
-    <div style={{ position: "absolute", right: l.W - l.x1, top: l.tall ? l.y1 - 6 : 56, fontFamily: F.body, fontWeight: 500, fontSize: l.tall ? 26 : 23, color: sub(s.tone), opacity: prog(t, s.t0 + 0.8, 0.5) * 0.95, textAlign: "right" }}>
+    <div style={l.tall
+      // tall: the note ends at the content edge and grows upwards, so it never runs into the captions below
+      ? { position: "absolute", left: l.x0, width: l.w, bottom: l.H - l.y1 + 4, fontFamily: F.body, fontWeight: 500, fontSize: 26, color: sub(s.tone), opacity: prog(t, s.t0 + 0.8, 0.5) * 0.95, textAlign: "center" }
+      : { position: "absolute", right: l.W - l.x1, top: 56, fontFamily: F.body, fontWeight: 500, fontSize: 23, color: sub(s.tone), opacity: prog(t, s.t0 + 0.8, 0.5) * 0.95, textAlign: "right" }}>
       {s.props.source}
     </div>
   );

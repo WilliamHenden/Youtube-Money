@@ -221,6 +221,7 @@ Checked 4 December 2026. Every figure moves: re-check rows 1, 4, 5, 6 and 13 on 
 | 30 | On screen: the Fed's rate chart (near zero, rising from March 2022, 3.88% in November 2026) and the Fed's Treasury holdings ($2.4T in January 2020 to over $5T) | Verified (5 Dec 2026, from the data). Also covers rows 25 and 26 | [FRED FEDFUNDS](https://fred.stlouisfed.org/series/FEDFUNDS), [FRED TREAST](https://fred.stlouisfed.org/series/TREAST) |
 | 31 | On screen: the grades AAA to AA+ (S&P, Fitch) and Aaa to Aa1 (Moody's) | Widely documented with row 7's sources | As row 7 |
 | 32 | On screen: the who-holds-it grid, 24% abroad, 19% the government's own funds, 11% the Fed, 46% the rest (rounded from rows 14, 16, 17 against $40.5 trillion) | Arithmetic from rows 14, 16 and 17 | As those rows |
+| 33 | Short 3 only: "about $120 million an hour", "more than $30,000 every second", and "about a million dollars" paid in the time it takes to watch the Short | Arithmetic from row 4: $1,052bn ÷ 8,760 hours = $120.1m; ÷ 31,536,000 seconds = $33,359; the on-screen meter multiplies that by the seconds elapsed | As row 4 |
 
 ## 8. Notes for the owner
 

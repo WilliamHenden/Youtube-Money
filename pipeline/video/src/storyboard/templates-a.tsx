@@ -105,7 +105,7 @@ export const Bars: Template = ({ s }) => {
   const bars: any[] = s.props.bars;
   const max = s.props.max ?? Math.max(...bars.map((b) => b.value)); // "max": headroom so the tallest label clears the title
   const top = headingSpace(s, l);
-  const areaH = l.h - top - (s.props.note ? 70 : 20);
+  const areaH = l.h - top - (s.props.note ? (l.tall ? 130 : 70) : 20);
   return (
     <AbsoluteFill>
       <Heading s={s} />
@@ -138,7 +138,7 @@ export const Bars: Template = ({ s }) => {
           );
         })}
       </div>
-      {s.props.note && <div style={{ position: "absolute", left: l.x0, width: l.w, top: l.y1 - 40, textAlign: "center" }}><Body tone={s.tone} size={l.tall ? 30 : 27}>{s.props.note}</Body></div>}
+      {s.props.note && <div style={{ position: "absolute", left: l.x0, width: l.w, ...(l.tall ? { bottom: l.H - l.y1 + 4 } : { top: l.y1 - 40 }), textAlign: "center" }}><Body tone={s.tone} size={l.tall ? 26 : 27}>{s.props.note}</Body></div>}
       <Source s={s} />
     </AbsoluteFill>
   );

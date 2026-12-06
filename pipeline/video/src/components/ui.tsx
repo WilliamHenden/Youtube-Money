@@ -177,11 +177,11 @@ export const Captions: React.FC = () => {
   const tall = H > W;
   const p = prog(t, cur.start - 0.04, 0.14);
   return (
-    <div style={{ position: "absolute", left: 0, right: 0, top: tall ? 1385 : 898, height: tall ? 150 : undefined, display: "flex", justifyContent: "center", alignItems: "center", zIndex: 40 }}>
+    <div style={{ position: "absolute", left: 0, right: 0, top: tall ? 1225 : 898, height: tall ? 150 : undefined, display: "flex", justifyContent: "center", alignItems: tall ? "flex-start" : "center", zIndex: 40 }}>
       <div
         style={{
           fontFamily: F.body, fontWeight: 700, fontSize: tall ? 54 : 48, color: C.cream, background: "rgba(7,13,22,0.86)", padding: tall ? "18px 34px 20px" : "16px 34px 18px",
-          borderRadius: 20, lineHeight: 1.15, whiteSpace: tall ? "normal" : "nowrap", maxWidth: tall ? 900 : 1700, textAlign: "center", opacity: p, transform: `translateY(${(1 - p) * 10}px)`,
+          borderRadius: 20, lineHeight: 1.15, whiteSpace: tall ? "normal" : "nowrap", maxWidth: tall ? 840 : 1700, textAlign: "center", opacity: p, transform: `translateY(${(1 - p) * 10}px)`,
           boxShadow: "0 12px 30px rgba(0,0,0,0.3)",
         }}
       >
