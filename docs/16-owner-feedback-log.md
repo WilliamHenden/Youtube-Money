@@ -24,6 +24,8 @@
 | 5 Dec | Explain technical words, or use plain ones | docs/13 §4; jargon list | auto (lists jargon) + eye |
 | 5 Dec | Footage is judged by watching the draft, not from a picks sheet | Skip the veto sheet; pick footage and show it in the draft (docs/05) | n/a |
 | 5 Dec | One music track under the whole video sounds like a loading screen or an advert, so the words feel unimportant | Owner preferred no music (6 Dec). Now: no music under the main story; music only in the cold open, subscribe moment, one or two 30–50 s feature stretches and the ending (docs/05) | ear + sound report |
+| 6 Dec | The music worked because each piece suited its moment ("really appropriate"); keep doing this | Each music stretch gets its own piece written for that moment's mood (tension for the hook, period feel for history, reflective for the ending), never a generic bed (docs/05) | ear |
+| 6 Dec | Approved the America draft ("another significant upgrade") | Final render, thumbnail, description, Shorts | n/a |
 | 5 Dec | A "first-time listener" agent wouldn't beat a real person | Not built. Real listeners and YouTube's retention graph instead (docs/15) | n/a |
 
 ## Earlier decisions that still apply
