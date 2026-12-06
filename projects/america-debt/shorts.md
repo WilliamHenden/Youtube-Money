@@ -23,7 +23,7 @@ Owner's rule (4 December): 1–3 Shorts per long video, only if the material is 
   #shorts #usdebt #china #money
   ```
 
-## Short 2: "The year America owed nothing" (about 24 s)
+## Short 2: "The year America owed nothing" (22 s)
 
 - **On screen in the first second:** "THE YEAR AMERICA OWED NOTHING"
 - **Story:** 1835, Andrew Jackson pays off the whole national debt, the only time ever; it didn't last, and the debt line rockets off the chart to "$40 trillion today".
@@ -37,7 +37,7 @@ Owner's rule (4 December): 1–3 Shorts per long video, only if the material is 
   #shorts #usdebt #history #money
   ```
 
-## Short 3: "$3 billion a day" (about 40 s)
+## Short 3: "$3 billion a day" (39 s)
 
 - **On screen in the first second:** "$3 BILLION A DAY"
 - **Opening:** "In the year to September 2026, America paid $1.05 trillion in interest", which states the topic on its own. (On 6 December it briefly got Short 1's "$40 trillion" opener too; the owner said two Shorts must never start the same, and the "$40 trillion" clock clashed with the "$3 billion a day" words, so it went back.)
