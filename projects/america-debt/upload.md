@@ -9,7 +9,7 @@
 1. **File:** `america-debt.mp4` (10:22, sent in the chat; save it to the Drive folder "YouTube Business - Videos").
 2. **Title:** America's Infinite Money Glitch
 3. **Description:** paste all of `projects/america-debt/description.txt` (sent in the chat): the summary, the sources and the credits. No music credit is needed this time, because the music was made for the channel with ElevenLabs.
-4. **Thumbnail:** your pick of A, B or C from `out/america-debt-thumbnails/` (1280×720).
+4. **Thumbnail:** `thumbnail-A-capitol.jpg` (your pick, 1280×720), in `out/america-debt-thumbnails/`.
 5. **Audience:** "No, it's not made for kids."
 6. **Show more:**
    - **Paid promotion:** leave unticked.
@@ -23,6 +23,6 @@
 
 ## After publishing
 - [ ] **Norway video's end screen:** open the Norway video → Editor → End screen, and add a video element → "Choose specific video" → this America video, over the big "Next video" box.
-- [ ] **Test & Compare:** open this video → Thumbnail → Test & Compare, and add the other two thumbnails.
+- [ ] **Test & Compare:** open this video → Thumbnail → Test & Compare, and add `thumbnail-B-glitch-tunnel.jpg` and `thumbnail-C-glitch-fan.jpg` against A.
 - [ ] Pin a comment if you like (for example: "Which country's debt should we look at next?").
 - [ ] After 2 weeks, check the click-through rate. Below about 3%: tell Claude, and we try a new title or thumbnail.

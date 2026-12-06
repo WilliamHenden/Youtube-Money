@@ -1,5 +1,7 @@
 # America video: title and thumbnails
 
+**Chosen by the owner (6 December 2026): thumbnail A, the Capitol.**
+
 - **Title (owner, 4 December 2026):** America's Infinite Money Glitch
 - **Thumbnail words (owner):** $40 TRILLION only.
 
@@ -15,6 +17,6 @@ Made with an AI image model through the ElevenLabs connector (gpt-image-2, 8 ima
 
 B and C carry the "glitch" in the title; A carries the "America" and the size of the debt. Upload the owner's pick, then Test & Compare with the other two.
 
-## Owner's steer (6 December): "A looks better", so A and the glitch were combined
+## Owner's pick (6 December): thumbnail A
 
-D1–D4 (`thumbnail-D1-capitol-glitch.jpg` to `D4`, sheet `options-D.jpg`): thumbnail A edited with gpt-image-2.5-sunburst (433 credits each, about 1,730 in all) to break the red debt counter up like a corrupted screen and add faint glitch copies of the dome on either side. The "$40 TRILLION" words are unchanged.
+"A looks better" than B and C. A version of A with the glitch added (D1–D4, about 1,730 credits) was tried and rejected ("the new ones are shit, I like the old one"), and the files were deleted. **Upload `thumbnail-A-capitol.jpg`**, then Test & Compare against B and C.
