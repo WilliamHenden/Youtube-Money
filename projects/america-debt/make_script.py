@@ -364,15 +364,15 @@ def pick(id, keep, new_id):
 SHORT = lambda about, music, hook, scenes: {"format": "tall", "about": about, "leadIn": 0.05, "tail": 0.05, "loop": True,
     "music": {"track": music, "underVoice": 20, "then": None, "parts": None, "rests": []}, "hook": hook, "scenes": scenes}
 CUTS = {
-    "short-not-china": SHORT("Short 1: who America really owes. Tightened 6 December (owner: 45 s felt long): dropped 'Most of us would.' and 'The bigger surprise is how little is owed abroad at all.' Loops on 'mostly, Americans' into 'who America owes all this money to'.",
+    "short-not-china": SHORT("Short 1: who America really owes. Opens on 'America owes more than $40 trillion' so a stranger knows the topic (owner, 6 December: it started mid-thought with no context). Tightened 6 December (owner: 45 s felt long): dropped 'Most of us would.' and 'The bigger surprise is how little is owed abroad at all.' Loops on 'mostly, Americans' into 'who America owes all this money to'.",
         "el-us-explain", {"text": "America doesn't owe China", "accent": "China", "until": 3.0},
-        [pick("w-china", [0], "s1-china"), "w-holders", pick("w-grid", [1, 2], "s1-grid"), only("w-answer", 1, "s1-answer")]),
+        [only("h-clock", 1, "s1-clock"), pick("w-china", [0], "s1-china"), "w-holders", pick("w-grid", [1, 2], "s1-grid"), only("w-answer", 1, "s1-answer")]),
     "short-1835": SHORT("Short 2: the only year America owed nothing. Loops on '$40 trillion' into 'Only once has America tried living without debt'.",
         "el-us-history", {"text": "The year America owed nothing", "accent": "nothing", "until": 3.0},
         ["d-jackson", "d-debtline", "h-clock"]),
-    "short-3-billion": SHORT("Short 3: the interest bill against the military. Loops on 'paid a single soldier' into 'In the year to September 2026'.",
+    "short-3-billion": SHORT("Short 3: the interest bill against the military. Opens on 'America owes more than $40 trillion' for context (owner, 6 December). Loops on 'paid a single soldier' into the opening line.",
         "el-us-hook", {"text": "$3 billion a day", "accent": "$3 billion", "until": 3.0},
-        ["c-vsmil", "c-day"]),
+        [only("h-clock", 1, "s3-clock"), "c-vsmil", "c-day"]),
 }
 
 script = {

@@ -3015,7 +3015,7 @@
  "cuts": {
   "short-not-china": {
    "format": "tall",
-   "about": "Short 1: who America really owes. Tightened 6 December (owner: 45 s felt long): dropped 'Most of us would.' and 'The bigger surprise is how little is owed abroad at all.' Loops on 'mostly, Americans' into 'who America owes all this money to'.",
+   "about": "Short 1: who America really owes. Opens on 'America owes more than $40 trillion' so a stranger knows the topic (owner, 6 December: it started mid-thought with no context). Tightened 6 December (owner: 45 s felt long): dropped 'Most of us would.' and 'The bigger surprise is how little is owed abroad at all.' Loops on 'mostly, Americans' into 'who America owes all this money to'.",
    "leadIn": 0.05,
    "tail": 0.05,
    "loop": true,
@@ -3032,6 +3032,28 @@
     "until": 3.0
    },
    "scenes": [
+    {
+     "id": "s1-clock",
+     "template": "debtclock",
+     "tone": "navy",
+     "sound": "none",
+     "props": {
+      "kicker": "The US national debt",
+      "value": 40809295870885,
+      "date": "3 December 2026",
+      "cue": null,
+      "dur": 2.4,
+      "big": "$40 trillion+",
+      "bigCue": "h40",
+      "source": "Source: US Treasury, Debt to the Penny"
+     },
+     "lines": [
+      {
+       "say": "America owes more than {h40}forty trillion dollars.",
+       "show": "America owes more than *$40 trillion.*"
+      }
+     ]
+    },
     {
      "id": "s1-china",
      "template": "clip",
@@ -3141,7 +3163,7 @@
   },
   "short-3-billion": {
    "format": "tall",
-   "about": "Short 3: the interest bill against the military. Loops on 'paid a single soldier' into 'In the year to September 2026'.",
+   "about": "Short 3: the interest bill against the military. Opens on 'America owes more than $40 trillion' for context (owner, 6 December). Loops on 'paid a single soldier' into the opening line.",
    "leadIn": 0.05,
    "tail": 0.05,
    "loop": true,
@@ -3158,6 +3180,28 @@
     "until": 3.0
    },
    "scenes": [
+    {
+     "id": "s3-clock",
+     "template": "debtclock",
+     "tone": "navy",
+     "sound": "none",
+     "props": {
+      "kicker": "The US national debt",
+      "value": 40809295870885,
+      "date": "3 December 2026",
+      "cue": null,
+      "dur": 2.4,
+      "big": "$40 trillion+",
+      "bigCue": "h40",
+      "source": "Source: US Treasury, Debt to the Penny"
+     },
+     "lines": [
+      {
+       "say": "America owes more than {h40}forty trillion dollars.",
+       "show": "America owes more than *$40 trillion.*"
+      }
+     ]
+    },
     "c-vsmil",
     "c-day"
    ]
