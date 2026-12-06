@@ -353,7 +353,17 @@ script = {
     "channel": "MONEY STORIES FOREVER",
     "status": "Script draft 3 (approved 5 December 2026), whole video. Storyboard first pass: placeholders for footage, archive photos and the new graphics.",
     "voice": {"engine": "elevenlabs", "voice": "GrVxA7Ub86nJH91Viyiv", "model": "eleven_v4"},
-    "music": {"track": "deliberate-thought", "underVoice": 22, "then": {"track": "dreamer", "at": "g-quarter"}},
+    # Owner, 5-6 December: no music under the main story (it felt like a loading screen and the words mattered less).
+    # Music only for the cold open, the subscribe moment, the 1944-1971 gold story and the ending.
+    "music": {"underVoice": 21, "parts": [
+        {"at": "h-clock", "track": "el-us-hook"},
+        {"at": "ident", "track": None},
+        {"at": "subscribe", "track": "el-us-explain", "level": -2},
+        {"at": "g-quarter", "track": None},
+        {"at": "g-1944", "track": "el-us-history", "start": 3},
+        {"at": "g-reserves", "track": None},
+        {"at": "a-three", "track": "el-us-ending"}],
+      "rests": [{"cue": "glitch", "before": 0.4, "hold": 8}, {"cue": "gsnap", "before": 0.3, "hold": 10}, {"cue": "abill", "before": 0.6, "hold": 3}]},
     "pauses": {"line": 0.38, "scene": 0.75, "beat": 1.2},
     "leadIn": 0.6,
     "tail": 2.4,

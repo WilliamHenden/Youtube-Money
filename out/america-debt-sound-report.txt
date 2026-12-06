@@ -1,6 +1,6 @@
 SOUND REPORT: america-debt (full), 622.1 seconds
 
-Music: deliberate-thought, then dreamer from 269s (scene g-quarter), at 22 LU under the voice. The tracks are 177s and 204s long, so the first starts again 1x and the second 1x
+Music: scored, 21 LU under the voice: 0s el-us-hook (starts again 1x), 52s silence, 262s el-us-explain, 269s silence, 292s el-us-history (starts again 1x), 345s silence, 567s el-us-ending. Drops out for 3 key line(s): glitch, gsnap, abill
 Effects played: 48 (one every 13s on average). Requests dropped by the rules: 8.
 
 Played:

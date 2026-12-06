@@ -9,12 +9,56 @@
   "model": "eleven_v4"
  },
  "music": {
-  "track": "deliberate-thought",
-  "underVoice": 22,
-  "then": {
-   "track": "dreamer",
-   "at": "g-quarter"
-  }
+  "underVoice": 21,
+  "parts": [
+   {
+    "at": "h-clock",
+    "track": "el-us-hook"
+   },
+   {
+    "at": "ident",
+    "track": null
+   },
+   {
+    "at": "subscribe",
+    "track": "el-us-explain",
+    "level": -2
+   },
+   {
+    "at": "g-quarter",
+    "track": null
+   },
+   {
+    "at": "g-1944",
+    "track": "el-us-history",
+    "start": 3
+   },
+   {
+    "at": "g-reserves",
+    "track": null
+   },
+   {
+    "at": "a-three",
+    "track": "el-us-ending"
+   }
+  ],
+  "rests": [
+   {
+    "cue": "glitch",
+    "before": 0.4,
+    "hold": 8
+   },
+   {
+    "cue": "gsnap",
+    "before": 0.3,
+    "hold": 10
+   },
+   {
+    "cue": "abill",
+    "before": 0.6,
+    "hold": 3
+   }
+  ]
  },
  "pauses": {
   "line": 0.38,
