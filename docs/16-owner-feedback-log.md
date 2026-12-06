@@ -28,6 +28,7 @@
 | 6 Dec | Approved the America draft ("another significant upgrade") | Final render, thumbnail, description, Shorts | n/a |
 | 6 Dec | Thumbnails: a clean, striking picture beat a busy one; adding a glitch effect on top of the Capitol thumbnail made it worse | Keep thumbnails clean: one picture, the words, no piled-on effects (docs/05 thumbnail rule) | eye |
 | 6 Dec | A Short that starts mid-thought ("Now, if you had to guess who America owes…") gives a stranger no idea what it is about | Every Short's first line states the topic on its own (e.g. "America owes more than $40 trillion."); never open on a line that leans on the long video (docs/05 Shorts rule) | eye + ear |
+| 6 Dec | Two Shorts from one video started with the same line, and a "$3 billion a day" hook sat over a "$40 trillion" clock: "no point uploading shorts that are pretty much identical" | Every Short from a video starts with a different line and covers different ground; the hook words never sit over a different number on screen (docs/05 Shorts rule) | eye |
 | 5 Dec | A "first-time listener" agent wouldn't beat a real person | Not built. Real listeners and YouTube's retention graph instead (docs/15) | n/a |
 
 ## Earlier decisions that still apply

@@ -37,12 +37,12 @@ Owner's rule (4 December): 1–3 Shorts per long video, only if the material is 
   #shorts #usdebt #history #money
   ```
 
-## Short 3: "$3 billion a day" (26 s)
+## Short 3: "$3 billion a day" (22 s)
 
 - **On screen in the first second:** "$3 BILLION A DAY"
-- **Opening fixed 6 December** (same reason as Short 1): it now opens on "America owes more than forty trillion dollars."
-- **Story:** America owes more than $40 trillion; it paid $1.05 trillion in interest in the year to September 2026, more than its whole military; close to $3 billion a day before a single road is paved or soldier paid.
-- **The loop:** it ends "…or paid a single soldier", and starts again with "America owes more than forty trillion dollars."
+- **Opening:** "In the year to September 2026, America paid $1.05 trillion in interest", which states the topic on its own. (On 6 December it briefly got Short 1's "$40 trillion" opener too; the owner said two Shorts must never start the same, and the "$40 trillion" clock clashed with the "$3 billion a day" words, so it went back.)
+- **Story:** America paid $1.05 trillion in interest in the year to September 2026, more than its whole military; close to $3 billion a day before a single road is paved or soldier paid.
+- **The loop:** it ends "…or paid a single soldier", and starts again with "In the year to September 2026…"
 - **Title:** America Spends $3 Billion a Day on Interest
 - **Description:**
   ```
