@@ -6,7 +6,9 @@ Files (not in the repo; sent in the chat): `out/america-debt-short-not-china.mp4
 
 Owner's rule (4 December): 1–3 Shorts per long video, only if the material is good, and they should send viewers to the long video. Post them a few days apart after the long video is out, and link the long video from each Short (YouTube Studio → the Short → "Related video").
 
-## Short 1: "America doesn't owe China" (45 s, the strongest)
+## Short 1: "America doesn't owe China" (39 s, the strongest)
+
+- **Tightened 6 December** (owner: 45 s might be long): dropped "Most of us would." and "The bigger surprise is how little is owed abroad at all.", which slowed it without adding a fact.
 
 - **On screen in the first second:** "AMERICA DOESN'T OWE CHINA"
 - **Story:** you'd guess China; Japan is the biggest foreign lender, then Britain, China only third; only about a quarter is owed abroad at all; so the honest answer is mostly, Americans.

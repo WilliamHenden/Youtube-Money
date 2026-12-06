@@ -14,3 +14,7 @@ Made with an AI image model through the ElevenLabs connector (gpt-image-2, 8 ima
 | `thumbnail-C-glitch-fan.jpg` | The same glitching note with copies fanning out to infinity, "$40 TRILLION" in yellow |
 
 B and C carry the "glitch" in the title; A carries the "America" and the size of the debt. Upload the owner's pick, then Test & Compare with the other two.
+
+## Owner's steer (6 December): "A looks better", so A and the glitch were combined
+
+D1–D4 (`thumbnail-D1-capitol-glitch.jpg` to `D4`, sheet `options-D.jpg`): thumbnail A edited with gpt-image-2.5-sunburst (433 credits each, about 1,730 in all) to break the red debt counter up like a corrupted screen and add faint glitch copies of the dome on either side. The "$40 TRILLION" words are unchanged.

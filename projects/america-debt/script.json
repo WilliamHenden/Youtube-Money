@@ -3015,7 +3015,7 @@
  "cuts": {
   "short-not-china": {
    "format": "tall",
-   "about": "Short 1: who America really owes. Loops on 'mostly, Americans' into 'who America owes all this money to'.",
+   "about": "Short 1: who America really owes. Tightened 6 December (owner: 45 s felt long): dropped 'Most of us would.' and 'The bigger surprise is how little is owed abroad at all.' Loops on 'mostly, Americans' into 'who America owes all this money to'.",
    "leadIn": 0.05,
    "tail": 0.05,
    "loop": true,
@@ -3032,9 +3032,68 @@
     "until": 3.0
    },
    "scenes": [
-    "w-china",
+    {
+     "id": "s1-china",
+     "template": "clip",
+     "tone": "navy",
+     "enter": "fade",
+     "props": {
+      "clip": "shanghai",
+      "move": "in"
+     },
+     "lines": [
+      {
+       "say": "Now, if you had to guess who America owes all this money to, | you'd probably say China.",
+       "show": "Now, if you had to guess who America owes all this money to, | you'd probably say *China.*"
+      }
+     ]
+    },
     "w-holders",
-    "w-grid",
+    {
+     "id": "s1-grid",
+     "template": "groupgrid",
+     "tone": "cream",
+     "props": {
+      "kicker": "Who America owes: every square is 1% of the debt",
+      "groups": [
+       {
+        "value": 24,
+        "color": "red",
+        "label": "Lenders abroad",
+        "cue": "wabroad"
+       },
+       {
+        "value": 19,
+        "color": "blue",
+        "label": "The government's own funds",
+        "cue": "whome"
+       },
+       {
+        "value": 11,
+        "color": "amber",
+        "label": "The Federal Reserve",
+        "dur": 0.6
+       },
+       {
+        "value": 46,
+        "color": "green",
+        "label": "American banks, funds and savers",
+        "dur": 1.0
+       }
+      ],
+      "source": "Approximate shares, 2026: USAFacts, Treasury, Federal Reserve"
+     },
+     "lines": [
+      {
+       "say": "Put every foreign lender together, | every government, bank and investor outside America, | and they hold only {wabroad}about a quarter of the debt.",
+       "show": "Put every foreign lender together, | every government, bank and investor outside America, | and they hold only *about a quarter* of the debt."
+      },
+      {
+       "say": "{whome}The other three quarters is owed at home.",
+       "show": "The other *three quarters* is owed *at home.*"
+      }
+     ]
+    },
     {
      "id": "s1-answer",
      "template": "answer",

@@ -355,12 +355,18 @@ def only(id, n, new_id):
     x["id"], x["lines"] = new_id, x["lines"][:n]
     return x
 
+def pick(id, keep, new_id):
+    """A copy of a scene keeping only the lines at these positions (same words, so the voice cache still matches)."""
+    x = json.loads(json.dumps(BY_ID[id]))
+    x["id"], x["lines"] = new_id, [x["lines"][i] for i in keep]
+    return x
+
 SHORT = lambda about, music, hook, scenes: {"format": "tall", "about": about, "leadIn": 0.05, "tail": 0.05, "loop": True,
     "music": {"track": music, "underVoice": 20, "then": None, "parts": None, "rests": []}, "hook": hook, "scenes": scenes}
 CUTS = {
-    "short-not-china": SHORT("Short 1: who America really owes. Loops on 'mostly, Americans' into 'who America owes all this money to'.",
+    "short-not-china": SHORT("Short 1: who America really owes. Tightened 6 December (owner: 45 s felt long): dropped 'Most of us would.' and 'The bigger surprise is how little is owed abroad at all.' Loops on 'mostly, Americans' into 'who America owes all this money to'.",
         "el-us-explain", {"text": "America doesn't owe China", "accent": "China", "until": 3.0},
-        ["w-china", "w-holders", "w-grid", only("w-answer", 1, "s1-answer")]),
+        [pick("w-china", [0], "s1-china"), "w-holders", pick("w-grid", [1, 2], "s1-grid"), only("w-answer", 1, "s1-answer")]),
     "short-1835": SHORT("Short 2: the only year America owed nothing. Loops on '$40 trillion' into 'Only once has America tried living without debt'.",
         "el-us-history", {"text": "The year America owed nothing", "accent": "nothing", "until": 3.0},
         ["d-jackson", "d-debtline", "h-clock"]),
