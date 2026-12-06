@@ -33,9 +33,11 @@ def main():
             L.append(f"- {c['title'].replace('File:', '')}: {c['credit']}. {c['page']}")
     mcfg = {**script.get("music", {}), **script.get("cuts", {}).get(cut, {}).get("music", {})}
     tracks = json.load(open(os.path.join(ROOT, "pipeline/audio/library/music/tracks.json")))
-    played = [k for k in (mcfg.get("track"), (mcfg.get("then") or {}).get("track")) if k and os.path.exists(os.path.join(ROOT, f"pipeline/audio/library/music/{k}.mp3"))]
-    if played:
-        L += ["", "Music:"] + [f"- {tracks[k]['credit']}" for k in dict.fromkeys(played)]
+    names = [mcfg.get("track"), (mcfg.get("then") or {}).get("track")] + [p.get("track") for p in (mcfg.get("parts") or [])]
+    played = [k for k in names if k and os.path.exists(os.path.join(ROOT, f"pipeline/audio/library/music/{k}.mp3"))]
+    credited = [k for k in dict.fromkeys(played) if tracks.get(k, {}).get("credit")]  # music made for the channel needs no credit
+    if credited:
+        L += ["", "Music:"] + [f"- {tracks[k]['credit']}" for k in credited]
     srcs = " ".join(json.dumps(tm["photos"].get(k, {})) for k in used)
     if "Pixabay" in srcs:
         L += ["", "Stock footage and photos from Pixabay (pixabay.com)."]

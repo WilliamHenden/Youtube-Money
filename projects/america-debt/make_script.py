@@ -347,6 +347,28 @@ use("c-ratings", "ratings", {"kicker": "Credit rating agencies", "sub": "They gr
     "dial": {"label": "Your credit score", "cue": "cscore", "label2": "A country's credit score", "cue2": "ccountry"}, "cardsCue": "csp", "stampDelay": 0.9,
     "agencies": [dict(AGENCIES[0], cue="csp"), dict(AGENCIES[1], cue="cfitch"), dict(AGENCIES[2], cue="cmoody")]})
 
+
+# ---------------- Shorts (brief section 6). Each reuses voiced lines, so the voice costs nothing. ----------------
+def only(id, n, new_id):
+    """A copy of a scene keeping only its first n lines (same words, so the voice cache still matches)."""
+    x = json.loads(json.dumps(BY_ID[id]))
+    x["id"], x["lines"] = new_id, x["lines"][:n]
+    return x
+
+SHORT = lambda about, music, hook, scenes: {"format": "tall", "about": about, "leadIn": 0.05, "tail": 0.05, "loop": True,
+    "music": {"track": music, "underVoice": 20, "then": None, "parts": None, "rests": []}, "hook": hook, "scenes": scenes}
+CUTS = {
+    "short-not-china": SHORT("Short 1: who America really owes. Loops on 'mostly, Americans' into 'who America owes all this money to'.",
+        "el-us-explain", {"text": "America doesn't owe China", "accent": "China", "until": 3.0},
+        ["w-china", "w-holders", "w-grid", only("w-answer", 1, "s1-answer")]),
+    "short-1835": SHORT("Short 2: the only year America owed nothing. Loops on '$40 trillion' into 'Only once has America tried living without debt'.",
+        "el-us-history", {"text": "The year America owed nothing", "accent": "nothing", "until": 3.0},
+        ["d-jackson", "d-debtline", "h-clock"]),
+    "short-3-billion": SHORT("Short 3: the interest bill against the military. Loops on 'paid a single soldier' into 'In the year to September 2026'.",
+        "el-us-hook", {"text": "$3 billion a day", "accent": "$3 billion", "until": 3.0},
+        ["c-vsmil", "c-day"]),
+}
+
 script = {
     "id": "america-debt",
     "title": "America's Infinite Money Glitch",
@@ -376,6 +398,7 @@ script = {
         "Changes from the plan: 'every year since 2002' is a number card (25 years in a row) rather than a deficit bar chart, so two charts don't sit back to back; the lending-to-America line is a flow diagram (central banks, bonds, America) rather than arrows on a world map; Giscard is a quote card with his name, no archive photo; 'economists can't agree' opens on footage before the two-sided card."
     ],
     "scenes": S,
+    "cuts": CUTS,
 }
 json.dump(script, open(sys.argv[1], "w"), indent=1, ensure_ascii=False)
 print(len(S), "scenes")
