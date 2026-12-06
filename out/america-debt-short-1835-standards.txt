@@ -1,0 +1,14 @@
+Built check: america-debt / short-1835  (24.8 s, 3 scenes)
+  PASS  No still held over about 7 s (use 'shots', footage first)
+  PASS  No scene over 20 s without a change of picture
+  PASS  No part cards
+  PASS  Captions show numbers as digits (0 to check)
+  PASS  No placeholder scenes left
+  PASS  Short is under 60 s (24.8 s)
+  PASS  Sentence length: average 9.5 words, 0 over 30
+  PASS  Banned phrases (docs/13 section 5): none
+  PASS  Dashes used as pauses: 0
+  PASS  One-word rhetorical questions: none
+  PASS  Questions in the story: 0 (2 at most)
+  PASS  No chapter announcements
+standards check: 12 passed, 0 to look at, 0 failed
