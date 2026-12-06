@@ -347,13 +347,51 @@ use("c-ratings", "ratings", {"kicker": "Credit rating agencies", "sub": "They gr
     "dial": {"label": "Your credit score", "cue": "cscore", "label2": "A country's credit score", "cue2": "ccountry"}, "cardsCue": "csp", "stampDelay": 0.9,
     "agencies": [dict(AGENCIES[0], cue="csp"), dict(AGENCIES[1], cue="cfitch"), dict(AGENCIES[2], cue="cmoody")]})
 
+
+# ---------------- Shorts (brief section 6). Each reuses voiced lines, so the voice costs nothing. ----------------
+def only(id, n, new_id):
+    """A copy of a scene keeping only its first n lines (same words, so the voice cache still matches)."""
+    x = json.loads(json.dumps(BY_ID[id]))
+    x["id"], x["lines"] = new_id, x["lines"][:n]
+    return x
+
+def pick(id, keep, new_id):
+    """A copy of a scene keeping only the lines at these positions (same words, so the voice cache still matches)."""
+    x = json.loads(json.dumps(BY_ID[id]))
+    x["id"], x["lines"] = new_id, [x["lines"][i] for i in keep]
+    return x
+
+SHORT = lambda about, music, hook, scenes: {"format": "tall", "about": about, "leadIn": 0.05, "tail": 0.05, "loop": True,
+    "music": {"track": music, "underVoice": 20, "then": None, "parts": None, "rests": []}, "hook": hook, "scenes": scenes}
+CUTS = {
+    "short-not-china": SHORT("Short 1: who America really owes. Tightened 6 December (owner: 45 s felt long): dropped 'Most of us would.' and 'The bigger surprise is how little is owed abroad at all.' Loops on 'mostly, Americans' into 'who America owes all this money to'.",
+        "el-us-explain", {"text": "America doesn't owe China", "accent": "China", "until": 3.0},
+        [pick("w-china", [0], "s1-china"), "w-holders", pick("w-grid", [1, 2], "s1-grid"), only("w-answer", 1, "s1-answer")]),
+    "short-1835": SHORT("Short 2: the only year America owed nothing. Loops on '$40 trillion' into 'Only once has America tried living without debt'.",
+        "el-us-history", {"text": "The year America owed nothing", "accent": "nothing", "until": 3.0},
+        ["d-jackson", "d-debtline", "h-clock"]),
+    "short-3-billion": SHORT("Short 3: the interest bill against the military. Loops on 'paid a single soldier' into 'In the year to September 2026'.",
+        "el-us-hook", {"text": "$3 billion a day", "accent": "$3 billion", "until": 3.0},
+        ["c-vsmil", "c-day"]),
+}
+
 script = {
     "id": "america-debt",
     "title": "America's Infinite Money Glitch",
     "channel": "MONEY STORIES FOREVER",
     "status": "Script draft 3 (approved 5 December 2026), whole video. Storyboard first pass: placeholders for footage, archive photos and the new graphics.",
     "voice": {"engine": "elevenlabs", "voice": "GrVxA7Ub86nJH91Viyiv", "model": "eleven_v4"},
-    "music": {"track": "deliberate-thought", "underVoice": 22, "then": {"track": "dreamer", "at": "g-quarter"}},
+    # Owner, 5-6 December: no music under the main story (it felt like a loading screen and the words mattered less).
+    # Music only for the cold open, the subscribe moment, the 1944-1971 gold story and the ending.
+    "music": {"underVoice": 21, "parts": [
+        {"at": "h-clock", "track": "el-us-hook"},
+        {"at": "ident", "track": None},
+        {"at": "subscribe", "track": "el-us-explain", "level": -2},
+        {"at": "g-quarter", "track": None},
+        {"at": "g-1944", "track": "el-us-history", "start": 3},
+        {"at": "g-reserves", "track": None},
+        {"at": "a-three", "track": "el-us-ending"}],
+      "rests": [{"cue": "glitch", "before": 0.4, "hold": 8}, {"cue": "gsnap", "before": 0.3, "hold": 10}, {"cue": "abill", "before": 0.6, "hold": 3}]},
     "pauses": {"line": 0.38, "scene": 0.75, "beat": 1.2},
     "leadIn": 0.6,
     "tail": 2.4,
@@ -366,6 +404,7 @@ script = {
         "Changes from the plan: 'every year since 2002' is a number card (25 years in a row) rather than a deficit bar chart, so two charts don't sit back to back; the lending-to-America line is a flow diagram (central banks, bonds, America) rather than arrows on a world map; Giscard is a quote card with his name, no archive photo; 'economists can't agree' opens on footage before the two-sided card."
     ],
     "scenes": S,
+    "cuts": CUTS,
 }
 json.dump(script, open(sys.argv[1], "w"), indent=1, ensure_ascii=False)
 print(len(S), "scenes")

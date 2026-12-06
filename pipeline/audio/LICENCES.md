@@ -46,3 +46,5 @@ The twelve files in `pipeline/audio/sfx/` were synthesised by `make_audio.py` fo
 
 - Photos are fetched per project by `pipeline/media/commons.py`, which records each one's licence and credit in `projects/<id>/photos/credits.json`. It only accepts public domain, CC0 and CC BY.
 - Map shapes come from Natural Earth (public domain) through the `world-atlas` package.
+
+**America video music, 5–6 December 2026:** `library/music/el-us-hook.mp3`, `el-us-explain.mp3`, `el-us-history.mp3` and `el-us-ending.mp3` were made for this channel with ElevenLabs Music v2.5 on the owner's paid Starter plan, under the same terms as the channel sting (commercial use, monetised YouTube included). They are the only music in the America video (cold open, subscribe moment, the 1944–1971 story and the ending). No credit is needed, so the Kevin MacLeod credit is not needed in that video's description. Don't register them with Content ID.

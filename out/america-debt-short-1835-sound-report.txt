@@ -1,0 +1,18 @@
+SOUND REPORT: america-debt (short-1835), 24.8 seconds
+
+Music: el-us-history at 20 LU under the voice
+Effects played: 1 (one every 25s on average). Requests dropped by the rules: 0.
+
+Played:
+    time  role       file                          level  scene
+    10.9  transition whoosh-medium-soft           -3.0dB  d-debtline (scene change)
+
+How often each file played:
+  1x  whoosh-medium-soft
+
+Checks:
+  PASS  No file repeated within 30 seconds (no file played twice)
+  PASS  At most one sound every 6 seconds (fewer than two sounds)
+  PASS  Reveal sounds only on major moments (0 reveal(s): none)
+  PASS  Silence during every scripted beat (0 beat(s): none)
+  PASS  Counters silent (no tick sounds were asked for)

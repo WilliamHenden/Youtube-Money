@@ -131,11 +131,70 @@ def _restarts(length, needed):
     return 0 if needed <= length else int(np.ceil((needed - length) / (length - 2)))
 
 
+def _when(tm, ref):
+    """A moment named by a scene id (its start) or a cue name."""
+    for sc in tm["scenes"]:
+        if sc["id"] == ref:
+            return sc["start"]
+    if ref in tm.get("cues", {}):
+        return tm["cues"][ref]
+    raise SystemExit(f"music: \"{ref}\" is neither a scene nor a cue in this cut")
+
+
+def scored_bed(tm, cfg, voice_lufs, n, exists):
+    """Music that follows the story (owner, 5 December: one bed under everything sounded like a loading screen).
+    "parts": [{"at": scene or cue, "track": name or null for silence, "start": s, "level": dB}], each part playing
+    until the next, with a short crossfade. "rests": [{"cue": name, "before": s, "hold": s}]: the music fades out
+    just before a key line and comes back after it, so the line stands out."""
+    t = np.arange(n) / SR
+    x = cfg.get("crossfade", 1.5)
+    level0 = voice_lufs - cfg.get("underVoice", 22)
+    parts = sorted(cfg["parts"], key=lambda p: _when(tm, p["at"]))
+    bed = np.zeros((n, 2), dtype=np.float32)
+    notes = []
+    for i, p in enumerate(parts):
+        a = _when(tm, p["at"])
+        e = _when(tm, parts[i + 1]["at"]) if i + 1 < len(parts) else n / SR
+        if not p.get("track"):
+            notes.append(f"{a:.0f}s silence")
+            continue
+        if not exists(p["track"]):
+            raise SystemExit(f"music: \"{p['track']}\" is not in the library")
+        i0 = max(int((a - (x / 2 if a > 0 else 0)) * SR), 0)
+        i1 = min(int((e + x / 2) * SR), n)
+        m, length = _track(p["track"], p.get("start", 0), i1 - i0, level0 + p.get("level", 0))
+        tt = t[i0:i1]
+        ramp = np.ones(i1 - i0)
+        if a > 0:
+            ramp *= np.clip((tt - (a - x / 2)) / x, 0, 1)
+        if i1 < n:
+            ramp *= np.clip(((e + x / 2) - tt) / x, 0, 1)
+        bed[i0:i1] += m * ramp[:, None]
+        rs = _restarts(length, (i1 - i0) / SR)
+        notes.append(f"{a:.0f}s {p['track']}" + (f" (starts again {rs}x)" if rs else ""))
+    env = np.minimum(t / 1.0, 1) * np.minimum((t[-1] - t) / 2.5, 1)
+    for r in cfg.get("rests", []):
+        c = _when(tm, r["cue"])
+        out_at = c - r.get("before", 0.6)
+        back = c + r.get("hold", 3.0)
+        env = env * (1 - np.clip((t - (out_at - 0.5)) / 0.5, 0, 1) * np.clip((back + 1.5 - t) / 1.5, 0, 1))
+    for b in tm.get("beats", []):
+        env = env * (1 - np.clip((t - (b["start"] - 0.05)) / 0.3, 0, 1) * np.clip((b["end"] + 0.5 - t) / 0.6, 0, 1))
+    note = f"scored, {cfg.get('underVoice', 22)} LU under the voice: " + ", ".join(notes)
+    if cfg.get("rests"):
+        note += f". Drops out for {len(cfg['rests'])} key line(s): " + ", ".join(r["cue"] for r in cfg["rests"])
+    return (bed * env[:, None]).astype(np.float32), note
+
+
 def music_bed(tm, cfg, voice_lufs, n):
     """The quiet bed under the voice. "then": {"track": name, "at": scene id} switches once to a second track
     at that scene, with a three-second crossfade, so a long video doesn't loop one track over and over."""
     track = cfg.get("track")
     exists = lambda k: bool(k) and os.path.exists(os.path.join(LIB, "music", f"{k}.mp3"))
+    if cfg.get("off"):
+        return np.zeros((n, 2), dtype=np.float32), "none (music switched off for this mix)"
+    if cfg.get("parts"):
+        return scored_bed(tm, cfg, voice_lufs, n, exists)
     if not exists(track):
         return np.zeros((n, 2), dtype=np.float32), f"none ({'file missing: ' + str(track) if track else 'no track chosen'})"
     level = voice_lufs - cfg.get("underVoice", 22)
@@ -174,6 +233,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("project")
     ap.add_argument("--cut", default="full")
+    ap.add_argument("--music", help="a JSON file of music settings to use instead of the script's (for listening tests)")
+    ap.add_argument("--out", help="write the mix here instead of audio.wav (for listening tests)")
     a = ap.parse_args()
     pdir = os.path.join(ROOT, "projects", a.project)
     b = os.path.join(pdir, "build", a.cut)
@@ -183,6 +244,8 @@ def main():
     cfg = {"minGap": MIN_GAP, "trim": -3.0, "revealBoost": 2.0, **script.get("sound", {})}  # trim: effects level in dB; a script can set "sound": {"trim": -6}
     cfg["minGap"] = max(cfg["minGap"], MIN_GAP)  # a project may ask for fewer sounds, never more
     mcfg = {**script.get("music", {}), **script.get("cuts", {}).get(a.cut, {}).get("music", {})}
+    if a.music:
+        mcfg = json.load(open(a.music))
 
     voice = load(os.path.join(b, "narration.wav"))
     n = len(voice)
@@ -199,7 +262,10 @@ def main():
     peak = np.abs(mix).max()
     if peak > 0.97:
         mix *= 0.97 / peak
-    sf.write(os.path.join(b, "audio.wav"), mix, SR, subtype="PCM_16")
+    sf.write(a.out or os.path.join(b, "audio.wav"), mix, SR, subtype="PCM_16")
+    if a.out:
+        print(f"test mix written to {a.out} (music: {music_note})")
+        return
 
     # ---- report ----
     dur = tm["duration"]

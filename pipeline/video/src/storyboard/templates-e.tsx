@@ -265,7 +265,7 @@ export const DebtLine: Template = ({ s }) => {
           {p.topSub && <Body tone={s.tone} size={30} style={{ color: sub(s.tone), fontWeight: 700 }}>{p.topSub}</Body>}
         </div>
       )}
-      {p.scaleNote && <div style={{ position: "absolute", left: l.x0, top: l.y0 + 30, maxWidth: 760, fontFamily: F.body, fontWeight: 600, fontSize: 24, color: sub(s.tone), opacity: 0.85 }}>{p.scaleNote}</div>}
+      {p.scaleNote && !l.tall && <div style={{ position: "absolute", left: l.x0, top: l.y0 + 30, maxWidth: 760, fontFamily: F.body, fontWeight: 600, fontSize: 24, color: sub(s.tone), opacity: 0.85 }}>{p.scaleNote}</div>}
       <Source s={s} />
     </AbsoluteFill>
   );
