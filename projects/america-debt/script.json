@@ -3015,7 +3015,7 @@
  "cuts": {
   "short-not-china": {
    "format": "tall",
-   "about": "Short 1: who America really owes. Opens on 'America owes more than $40 trillion' so a stranger knows the topic (owner, 6 December: it started mid-thought with no context). Tightened 6 December (owner: 45 s felt long): dropped 'Most of us would.' and 'The bigger surprise is how little is owed abroad at all.' Loops on 'mostly, Americans' into 'who America owes all this money to'.",
+   "about": "Short 1: who America really owes. No hook words: it opens on the debt clock and 'America owes more than $40 trillion' (owner, 7 December: the 'America doesn't owe China' words added nothing). Opens on 'America owes more than $40 trillion' so a stranger knows the topic (owner, 6 December: it started mid-thought with no context). Tightened 6 December (owner: 45 s felt long): dropped 'Most of us would.' and 'The bigger surprise is how little is owed abroad at all.' Loops on 'mostly, Americans' into 'who America owes all this money to'.",
    "leadIn": 0.05,
    "tail": 0.05,
    "loop": true,
@@ -3026,11 +3026,7 @@
     "parts": null,
     "rests": []
    },
-   "hook": {
-    "text": "America doesn't owe China",
-    "accent": "China",
-    "until": 2.2
-   },
+   "hook": null,
    "scenes": [
     {
      "id": "s1-clock",
