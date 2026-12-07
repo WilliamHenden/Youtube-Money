@@ -74,6 +74,9 @@ The task, in order:
 - If the merge has conflicts or fails, do not force anything. Leave the pull request open and tell the owner plainly what happened.
 - Never force-push or rewrite history on the default branch.
 
+### Keep STATUS.md current (owner, 7 December 2026)
+- `STATUS.md` at the top of this repo is what the owner's YouTube HQ dashboard shows for this channel. Whenever a video changes stage, the next step changes, or an idea is added, update it in the same commit (keep it short; queue lines are `- stage: Title (note)`).
+
 ### Working style
 - **Keep usage down.** The owner's Claude limit is tight. Check still frames before rendering, avoid repeat full renders, don't redo research that's already in the docs, and stop cleanly with a progress note if the limit is close.
 - **Approval gates:** the owner approves the topic, then the script, then the finished video. Don't start production on an unapproved script.

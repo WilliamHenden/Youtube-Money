@@ -1,6 +1,6 @@
 # Master prompt: YouTube HQ
 
-*Written 7 December 2026 with the owner, from their own draft (made in a voice call with Claude), reviewed and adjusted: Money Stories Forever added as the first channel, a private GitHub repo so laptop and phone stay in sync, phone access on home Wi-Fi with a PIN plus the GitHub app, no copying of channel repos, statuses for faceless channels, and low ongoing usage. Paste everything below the line into a fresh Claude Code session on the laptop, opened in an empty folder such as `~/YouTube-HQ`.*
+*Written 7 December 2026 with the owner, from their own draft (made in a voice call with Claude), reviewed and adjusted: Money Stories Forever added as the first channel, a private GitHub repo so laptop and phone stay in sync, phone access on home Wi-Fi with a PIN plus the GitHub app, channel status read live from each channel repo's STATUS.md (no copying), statuses for faceless channels, and low ongoing usage. Paste everything below the line into a fresh Claude Code session on the laptop, opened in an empty folder such as `~/YouTube-HQ`.*
 
 ---
 
@@ -35,37 +35,31 @@ YouTube-HQ/
     inbox.md         # quick capture: one line per idea, sorted into a channel later
   channels/
     money-stories-forever/
-      README.md      # what the channel is, audience, goals, link to its repo
-      queue/         # one file per video
-      ideas.md       # this channel's ideas
-      notes.md       # what's working, performance notes I add
+      channel.md     # frontmatter: name, repo URL, branch; plus a line on what the channel is
+      notes.md       # what's working, performance notes I add by hand
     _template/       # copy of the above, used to add a channel quickly
+  repos/             # git-ignored: the dashboard's own read-only copies of each channel repo
   dashboard/         # the website code
   README.md          # how to start the dashboard and use the HQ day to day
 ```
 
 **Video statuses** (my channels are faceless, made by Claude with a code pipeline; there's no filming): `idea` → `scripting` → `script approved` → `in production` → `draft review` → `scheduled` → `published`.
 
-**Each channel's detailed rules stay in that channel's own repository.** The HQ's channel README links to it and says which repo a session should open for production work. Don't copy production rules, scripts or fact sheets into the HQ.
+**Each channel's own repository is the source of truth for that channel.** Every channel repo has a short `STATUS.md` at its top (frontmatter: channel, handle, repo, ideas, updated; sections: Now, Video queue, Next steps, Ideas). Queue lines look like `- stage: Title (short note)`, using the stages above. The channel's sessions keep it current. **The HQ never copies a channel's queue, ideas, rules or scripts: it reads them from the repo** (section 5). Money Stories Forever's `STATUS.md` already exists in its repo; use it as the format. A new channel repo gets one from `_template`.
 
 ## 3. Seed content (real, not placeholders)
-**Channel: Money Stories Forever** (@MoneyStoriesForever). Faceless money-story documentaries, about 9–10 minutes, plus 2–3 Shorts per video. Production repository: `github.com/WilliamHenden/Youtube-Money` (its own CLAUDE.md has all the rules). Queue:
-- "Norway's $2.3 Trillion Vs Britain's Nothing": published (4 Dec 2026), with 2 Shorts published.
-- "America's Infinite Money Glitch": published (6–7 Dec 2026). Shorts: 2 published, "The Only Year America Owed Nothing" scheduled. Thumbnail A/B test running (results about 20 Dec).
-- Video 3: `idea`. Front-runner "Dubai Charges No Income Tax. So Who's Paying?"; also Venezuela, and "The $100 Trillion Banknote".
+**Channel: Money Stories Forever** (@MoneyStoriesForever). Faceless money-story documentaries, about 9–10 minutes, plus 2–3 Shorts per video. Repository: `github.com/WilliamHenden/Youtube-Money`, branch `claude/blissful-cannon-vqzf8t` (its default branch). Its queue, next steps and ranked ideas come from its `STATUS.md` and `docs/18-video-ideas.md`: don't copy them in.
 
-Ideas (into the channel's `ideas.md`, each one line with its twist): Dubai (no income tax, so who pays?); Venezuela (most oil, went broke: the opposite of Norway); Japan (owes more than America, why it doesn't matter); Ireland (the economy that "grew" 26% in a year); Singapore (swamp to richer than Britain); tax-haven islands with more companies than people; Iceland (let its banks fail, jailed bankers); Zimbabwe's $100 trillion note; De Beers (diamonds aren't rare); the one company behind most glasses. Note: these figures are unchecked; facts get checked in the channel's repo before any script.
+**now.md:** (1) read and approve the Dubai script (video 3); (2) check the America thumbnail test and both videos' click-through rates around 20 December; (3) decide the character channel's name and character.
 
-**now.md:** (1) pick video 3's topic; (2) check the America thumbnail test and both videos' click-through rates around 20 December; (3) decide the character channel's name and character.
-
-**todo.md:** add the America video to the Norway video's end screen (if not done); check A/B test results (~20 Dec); choose video 3.
+**todo.md:** add the America video to the Norway video's end screen (if not done); approve the Dubai script; check A/B test results (~20 Dec).
 
 **Second channel: not decided yet.** Put it in `ideas/inbox.md`, not in `channels/`: a comedy channel fronted by a simple character who teaches viewers silly things the wrong way (e.g. "how to kiss a girl": snogging the mirror; "how to pee in the snow"). The character should be very simple, or have one or two really weird features (an extremely big bum, not sexual). Name and character undecided (an alien called Leon, or Bob). It gets its own repository and its own `channels/` folder once I decide.
 
 ## 4. Root CLAUDE.md: filing rules for every session
 - At the start, read only `now.md` and `todo.md`.
-- File things as we go: a new idea → the right channel's `ideas.md` (or `ideas/inbox.md` if unsure); a task → `todo.md`; a video I commit to → a new file in that channel's `queue/`; a change in priorities → `now.md`.
-- For production work on a channel, open that channel's own repository and follow its CLAUDE.md; the HQ only gets a short status update.
+- File things as we go: a new idea for an existing channel → tell me to note it in that channel's repo (or put it in `ideas/inbox.md` if we're not in that repo); a cross-channel or new-channel idea → `ideas/inbox.md`; a task → `todo.md`; a change in priorities → `now.md`.
+- Channel queues and ideas live in each channel's own repo (`STATUS.md`); never copy them into the HQ. For production work on a channel, open that channel's repository and follow its CLAUDE.md.
 - Keep files short; update existing entries rather than adding duplicates.
 - End a reply that filed something with one line saying what went where, then commit and push.
 - Never touch anything outside this folder.
@@ -74,15 +68,17 @@ Ideas (into the channel's `ideas.md`, each one line with its twist): Dubai (no i
 A lightweight local web app in `dashboard/`:
 - **Stack:** a small Node server with few dependencies (for example chokidar to watch files, a Markdown renderer, a frontmatter parser) and a plain page that updates live (server-sent events). No build step if it can be avoided.
 - **Layout:** dark mode, clean, easy to scan, and works on a phone screen too. Left sidebar: Now, To-do, Ideas, then "Channels", listing every folder in `channels/` automatically (except `_template`).
-- **Channel page:** tabs for Overview, Video Queue, Ideas, Notes, and a link to the channel's repository.
-- **Video Queue:** cards grouped by status (a simple kanban), read from each file's frontmatter; click a card to open it.
+- **Channel repos:** for each `channels/*/channel.md`, keep a read-only clone of its repo and branch in `repos/` (git-ignored) and `git pull` it every 5 minutes (the clone uses my normal GitHub login; if it can't, say so on the page). The dashboard never writes to these clones.
+- **Channel page:** tabs for Now and Next steps (from the repo's `STATUS.md`), Video Queue, Ideas (the file named in `STATUS.md`'s `ideas:`), Notes (the HQ's own `notes.md`), and a link to the repository. Show when the status file was last updated.
+- **Video Queue:** cards grouped by stage (a simple kanban), parsed from the `- stage: Title (note)` lines in `STATUS.md`.
+- **Overview page (home):** every channel's "Now" side by side, then my `now.md` and `todo.md`, so one glance shows everything.
 - **To-do:** real checkboxes; ticking one updates `todo.md`.
 - **Quick capture:** a box to add an idea or a to-do, choosing where it goes; it writes to the right file.
-- **Sync:** when I tick or add something on the dashboard, commit and push it automatically. Pull from GitHub every 2 minutes, so things filed from my phone appear. If a pull or push fails, show a small warning banner; never force anything.
+- **Sync:** when I tick or add something on the dashboard, commit and push it automatically. Pull the HQ from GitHub every 2 minutes, so things filed from my phone appear. If a pull or push fails, show a small warning banner; never force anything.
 - **Running it:** `npm run hq` starts it on my laptop only (localhost). `npm run hq:phone` also lets my phone open it on the same home Wi-Fi, protected by a PIN I choose (stored in a local file that is git-ignored); print the address to type into my phone.
 - **README:** how to start it, how to open it on my phone, and how to stop it.
 
 ## 6. How to work
 - Ask me only questions you genuinely need, then build.
-- Build in stages and commit after each: files and CLAUDE.md first, then the dashboard, then test it end to end (edit a file and confirm the page updates live; tick a to-do and confirm the file changes; add an idea from the dashboard; check the phone mode works with the PIN).
+- Build in stages and commit after each: files and CLAUDE.md first, then the dashboard, then test it end to end (edit a file and confirm the page updates live; tick a to-do and confirm the file changes; add an idea from the dashboard; confirm Money Stories Forever's queue shows from its repo's `STATUS.md`; check the phone mode works with the PIN).
 - When done, give me the start command and a short guide to using it day to day, in plain English.
