@@ -17,6 +17,7 @@ A faceless YouTube business channel made with a code-based video pipeline. The o
 - `docs/16-owner-feedback-log.md`: **every note the owner has ever given, and how each is now checked. Go through it before sending the owner anything.** Add a row for each new note.
 - `docs/15-pipeline-review.md`: the standards check (`pipeline/check.py`), the fact-checker agent, and which "agent" ideas were turned down and why.
 - `projects/america-debt/brief.md`: video 2, "America's Infinite Money Glitch": script approved 5 December, production next, fact sheet, visual plan, planned Shorts.
+- `docs/18-video-ideas.md`: the bank of video ideas (the owner plans about 100 videos in a year). Add to it whenever a new idea comes up.
 - Background, only if needed: `docs/01` (strategy), `02` (tools), `04` (demo review), `06` (channel setup), `07` (topic shortlist).
 
 ## Where things stand
