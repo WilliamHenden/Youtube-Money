@@ -11,7 +11,7 @@ Owner's rule (4 December): 1–3 Shorts per long video, only if the material is 
 - **Opening fixed 6 December** (owner: it started mid-thought, so a stranger had no idea what it was about): it now opens on "America owes more than forty trillion dollars." over the debt clock, then asks who it is owed to.
 - **Tightened 6 December** (owner: 45 s might be long): dropped "Most of us would." and "The bigger surprise is how little is owed abroad at all.", which slowed it without adding a fact.
 
-- **On screen in the first second:** "AMERICA DOESN'T OWE CHINA"
+- **On screen in the first second:** the debt clock and "$40 trillion+" (no hook words: the owner removed "AMERICA DOESN'T OWE CHINA" on 7 December, as it added nothing).
 - **Story:** America owes more than $40 trillion; you'd guess China; Japan is the biggest foreign lender, then Britain, China only third; only about a quarter is owed abroad at all; so the honest answer is mostly, Americans.
 - **The loop:** it ends "…is mostly, Americans", and starts again with "America owes more than forty trillion dollars."
 - **Title:** America Doesn't Owe China. It Owes Americans.

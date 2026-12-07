@@ -365,8 +365,8 @@ def pick(id, keep, new_id):
 SHORT = lambda about, music, hook, scenes, ending=False: {"format": "tall", "about": about, "leadIn": 0.05, "tail": 1.6 if ending else 0.05, "loop": not ending,
     "music": {"track": music, "underVoice": 20, "then": None, "parts": None, "rests": []}, "hook": hook, "scenes": scenes}
 CUTS = {
-    "short-not-china": SHORT("Short 1: who America really owes. Opens on 'America owes more than $40 trillion' so a stranger knows the topic (owner, 6 December: it started mid-thought with no context). Tightened 6 December (owner: 45 s felt long): dropped 'Most of us would.' and 'The bigger surprise is how little is owed abroad at all.' Loops on 'mostly, Americans' into 'who America owes all this money to'.",
-        "el-us-explain", {"text": "America doesn't owe China", "accent": "China", "until": 2.2},
+    "short-not-china": SHORT("Short 1: who America really owes. No hook words: it opens on the debt clock and 'America owes more than $40 trillion' (owner, 7 December: the 'America doesn't owe China' words added nothing). Opens on 'America owes more than $40 trillion' so a stranger knows the topic (owner, 6 December: it started mid-thought with no context). Tightened 6 December (owner: 45 s felt long): dropped 'Most of us would.' and 'The bigger surprise is how little is owed abroad at all.' Loops on 'mostly, Americans' into 'who America owes all this money to'.",
+        "el-us-explain", None,
         [only("h-clock", 1, "s1-clock"), pick("w-china", [0], "s1-china"), "w-holders", pick("w-grid", [1, 2], "s1-grid"), only("w-answer", 1, "s1-answer")]),
     "short-1835": SHORT("Short 2: the only year America owed nothing. Ends on 'and it hasn't stopped since' as the line rockets off the chart (owner, 6 December: ending on '$40 trillion' felt like a random extra fact).",
         "el-us-history", {"text": "The year America owed nothing", "accent": "nothing", "until": 2.2},
