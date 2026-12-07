@@ -14,7 +14,7 @@ Owner's rule (4 December): 1–3 Shorts per long video, only if the material is 
 - **On screen in the first second:** the debt clock and "$40 trillion+" (no hook words: the owner removed "AMERICA DOESN'T OWE CHINA" on 7 December, as it added nothing).
 - **Story:** America owes more than $40 trillion; you'd guess China; Japan is the biggest foreign lender, then Britain, China only third; only about a quarter is owed abroad at all; so the honest answer is mostly, Americans.
 - **The loop:** it ends "…is mostly, Americans", and starts again with "America owes more than forty trillion dollars."
-- **Title:** America Doesn't Owe China. It Owes Americans.
+- **Title:** Who Does America Actually Owe $40 Trillion To? (changed 7 December to match the new opening; was "America Doesn't Owe China. It Owes Americans.")
 - **Description:**
   ```
   Who does America owe $40 trillion to? Not who most people think. Full story: America's Infinite Money Glitch.
