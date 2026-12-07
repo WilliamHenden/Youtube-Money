@@ -22,5 +22,22 @@ Three loose series, so the channel builds recognisable formats:
 | 9 | Hidden money | Diamonds Aren't Rare. One Company Made You Think They Were. | Why does a shiny rock cost a month's wages? | De Beers controlled supply and invented "a diamond is forever" (a nod to the channel's name) | Market share history, the 1947 slogan, lab-grown prices now |
 | 10 | Hidden money | The One Company Behind Almost Every Pair of Glasses | Why do glasses cost so much when they're cheap to make? | One company owns the brands, the factories and the shops (docs/07's old #1) | Brands and shops owned, markups |
 
+## Ranking (7 December 2026)
+
+*Based on the owner's YouTube checks of 7 December. "Proven" means a big channel got millions of views on the topic, so the audience exists; "crowded" means many near-identical small AI channels are already posting it and getting under 10,000 views, so a plain retelling won't stand out. An old hit is good news: the audience is there and nobody has told it well recently. Every fact in the angle notes is from memory and must be sourced before it goes in a script.*
+
+| Rank | Idea | Why this rank | Fresh angle (what we'd do that the others haven't) |
+|---|---|---|---|
+| 1 | **Dubai** (#1) | Proven big audience (CNBC 3M, Nitish Rajput 7.6M), and the "who pays?" question isn't the usual "how Dubai got rich" story | Follow the money out of your own pocket: no income tax, but you pay every time you rent a flat, take a taxi through a toll gate, check into a hotel or renew a visa. Dubai runs on fees, its own companies and, once, a rescue by its neighbour. **Video 3: brief in `projects/dubai-tax/`** |
+| 2 | **Singapore** (#5) | Proven (Bloomberg 5M), and a natural fit for a channel with a British narrator | Make it about homes, not GDP: most Singaporeans own the flat they live in, built by the government, and their pension savings pay for it. Set it against Britain's housing, which the viewer knows |
+| 3 | **Japan's debt** (#3) | Recent videos with solid views (320k, 167k), and it is the obvious next step after the America video (and can sit on its end screen) | Answer the question America viewers will have left with: if owing money to yourself makes debt safe, Japan is the test. Then the catch: who pays when interest rates rise after thirty years near zero |
+| 4 | **Zimbabwe's $100 trillion note** (#8) | Very big audience (7–10M) but those videos are old, so there is room for a new one; it would start the "money disasters" series | Start from the note itself (it sells to collectors online, so the "worthless" note now has a price), then tell how a country prints its way there, step by step, and link it to the America video's inflation warning |
+| 5 | **De Beers** (#9) | Proven (2.2M), but that video is only three months old, so wait a few months | Tell it from today: lab-grown diamonds, identical to the eye, have made prices fall, and the slogan "a diamond is forever" (a nod to the channel's name) is being tested |
+| 6 | **Glasses** (#10) | Proven (CBS 10M), but old and a story many people half-know | Bring it up to date: the same company that owns the brands and shops now makes smart glasses with a tech giant, so the question becomes who owns the thing on your face next |
+| 7 | **Iceland** (#7) | Crowded with tiny AI channels | Only with a sharp new angle: what it meant for an ordinary Icelandic family (loans tied to foreign currencies), told through a person, not the banks |
+| 8 | **Ireland 26%** (#4) | Crowded | Use it as one scene in a bigger "tax havens" or "Apple" video rather than its own video |
+| 9 | **Cayman** (#6) | Crowded | Same: fold it into a wider video (for example "Where the world's money hides"), told through one company's paperwork trail |
+| 10 | **Venezuela** (#2) | Crowded, even with our exact title | Park it. If it comes back, as a direct pair with Norway ("same oil, opposite choices") on the Norway video's end screen, with a different title |
+
 ## Later ideas
 (Add here as they come up.)
