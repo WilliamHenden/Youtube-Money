@@ -79,6 +79,18 @@ A lightweight local web app in `dashboard/`:
 - **README:** how to start it, how to open it on my phone, and how to stop it.
 
 ## 6. How to work
+- **Build stage 1 only (sections 1–5).** Section 7 is stage 2, for a later session: don't build it now, but keep the dashboard's layout ready for a chat box at the bottom of each page.
 - Ask me only questions you genuinely need, then build.
 - Build in stages and commit after each: files and CLAUDE.md first, then the dashboard, then test it end to end (edit a file and confirm the page updates live; tick a to-do and confirm the file changes; add an idea from the dashboard; confirm Money Stories Forever's queue shows from its repo's `STATUS.md`; check the phone mode works with the PIN).
 - When done, give me the start command and a short guide to using it day to day, in plain English.
+
+## 7. Stage 2 (a later session): talk to Claude from the dashboard
+*Only when I say "build stage 2".* A chat box on the dashboard that sends my message to a Claude Code session and shows the reply, so the dashboard becomes my command centre on the laptop.
+- **How:** the dashboard server runs the Claude Code command line in headless mode (`claude -p`, streaming JSON output), which uses my existing Claude subscription. No API key and no Agent SDK.
+- **Which project it talks to:** the page I'm on decides. On a channel's page it runs in that channel's working folder; on the overview page it runs in the HQ folder, for things that apply to everything. A small dropdown next to the box shows the target and lets me change it. Don't guess the project from my words.
+- **Working folders:** a separate writable clone per channel in `workspaces/` (git-ignored), not the read-only copies in `repos/`. The session follows that repo's own CLAUDE.md, including how it saves and merges its work.
+- **Conversations:** one ongoing conversation per target (resume it by its session id), a "New conversation" button, and the reply streamed in as it's written, with a one-line note for each action Claude takes (for example "edited STATUS.md").
+- **Permissions:** headless sessions can't ask me to approve actions, so give them a safe allowed set (read files, search, edit files, and git commands to save and push) and no more. If Claude needs anything else (installing things, running scripts, deleting), it should say so in the reply and I'll do it in the Claude app.
+- **What it's for:** planning, ideas, scripts and file edits. Video production (voice, footage, renders) stays in cloud sessions, which hold the voice key and the video tools; if I ask for that here, say so instead of trying.
+- **Usage:** it costs the same as chatting in the app. Suggest a new conversation when one gets long, since long conversations cost more per message.
+- **Test it:** send a message from the overview page and from a channel page, and check each reply came from the right folder.
