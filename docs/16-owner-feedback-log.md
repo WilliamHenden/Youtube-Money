@@ -33,6 +33,10 @@
 | 6 Dec | The hook words over a dimmed busy scene "look terrible" | The hook now sits on a clean background of its own for about 2 s, then the scene appears | eye |
 | 6 Dec | A Short that ends on a stray fact ("America owes $40 trillion") or stops dead feels unfinished | A Short ends on a line that closes its own story, with the music running on a moment and a fade (`ending=True` in `make_script.py`), unless it loops naturally | ear |
 | 6 Dec | Liked the $3-a-day clock; wanted per hour and per second for emphasis | New `rates` template: day, hour, second (each bigger), and a live meter of the interest paid since the Short began | eye |
+| 9 Dec | Shorts cut from the documentary feel like random snippets, not complete videos | Each Short has its own 30–50 s script (hook in 1–2 s, one story, payoff, reason to watch on), its own voiceover, and tall visuals changing every 1–3 s (docs/05 Shorts rule) | eye + ear |
+| 9 Dec | Hooks: open with one specific question or surprising fact in the first 10–15 s, and pay it off at the end | docs/13 §1 (rule 1) | eye (time the question) |
+| 9 Dec | Catchier scripts: shorter sentences, more tension and curiosity, some personality or light humour, still accurate | docs/13 §3 and §4 | auto (sentence length) + ear |
+| 9 Dec | A slightly more upbeat delivery, if the voice allows | James is already on his most expressive settings and `eleven_v4` ignores speed; the gaps between lines are a little shorter instead (0.32 s, was 0.38). A new voice is planned from video 4 | ear |
 | 5 Dec | A "first-time listener" agent wouldn't beat a real person | Not built. Real listeners and YouTube's retention graph instead (docs/15) | n/a |
 
 ## Earlier decisions that still apply

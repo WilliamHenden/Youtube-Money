@@ -300,7 +300,8 @@ def main():
             v[k] = getattr(a, k)
     if "speed" not in v and "speed" in script:
         v["speed"] = script["speed"]
-    pauses = script.get("pauses", {})
+    pauses = dict(script.get("pauses", {}))
+    pauses.update(script.get("cuts", {}).get(a.cut, {}).get("pauses", {}))  # a Short can set tighter gaps of its own
     line_gap = pauses.get("line", script.get("lineGap", 0.35))
     scene_gap = pauses.get("scene", script.get("sceneGap", 0.7))
     default_beat = pauses.get("beat", 1.1)

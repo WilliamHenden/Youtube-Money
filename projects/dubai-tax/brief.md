@@ -54,7 +54,7 @@ Dubai doesn't tax your salary. Not a single dirham.
 
 Yet in twenty twenty-six, its government plans to spend about twenty-seven billion dollars.
 
-And no, it isn't oil money. In Dubai's last published budget breakdown, oil brought in just four cents of every dollar.
+And no, it isn't oil money. In Dubai's twenty twenty-four budget, oil was expected to bring in just four cents of every dollar.
 
 So who's paying for it all? `[beat]`
 
@@ -94,7 +94,7 @@ Say you fly in for a week's holiday. Every night in a five-star hotel adds a lit
 
 But in twenty twenty-five, nearly twenty million visitors stayed overnight in Dubai. All those little charges, on all those nights, add up fast.
 
-Hire a car, and sooner or later you'll drive under a toll gate. There's no booth and no barrier. A camera just quietly charges you. The company that runs the gates, Salik, took in about eight hundred and forty million dollars in twenty twenty-five. In twenty twenty-two the government sold a quarter of Salik on the stock market, and it kept the other three quarters.
+Hire a car, and sooner or later you'll drive under a toll gate. There's no booth and no barrier. The gate just quietly charges you as you drive under it. The company that runs the gates, Salik, took in about eight hundred and forty million dollars in twenty twenty-five. In twenty twenty-two the government sold a quarter of Salik on the stock market, and it kept the other three quarters.
 
 Stay longer and rent a flat, and the city takes five percent of your yearly rent as a housing fee. It's added to your electricity and water bill, every month. On a flat costing a hundred thousand dirhams a year, that's about thirteen hundred and sixty dollars. It's council tax, really, in fancy dress.
 
@@ -130,7 +130,7 @@ Through the two thousands, Dubai built at astonishing speed. Its state companies
 
 In November two thousand and nine, Dubai World asked the banks and investors it owed for a six-month pause on paying its debts. It came as a shock. The next day, Europe's main stock markets fell by more than three percent. Within days, the company put the figure at about twenty-six billion dollars.
 
-But one bill mattered more than the rest. Nakheel owed investors about three and a half billion dollars, borrowed through an Islamic bond, a kind of loan that follows Islamic rules. It was due on the fourteenth of December, and the whole world was watching the clock.
+But one bill mattered more than the rest. Nakheel owed investors about three and a half billion dollars, borrowed through an Islamic bond, a kind of loan that follows Islamic rules. It was due on the fourteenth of December, and markets around the world were watching the clock.
 
 On the day it fell due, help came from next door. Abu Dhabi handed over ten billion dollars, and four point one billion of it went straight to paying off Nakheel's bond. That was on top of ten billion dollars of Dubai's bonds that the UAE's central bank, the bank in charge of the country's money, had already bought earlier that year.
 
@@ -144,7 +144,7 @@ If you've ever been bailed out by a relative, you'll know how that goes. Nobody 
 
 So Dubai's money comes from the people who use it. You pay if you stay in its hotels, drive its roads, rent its flats, buy its homes or hire its workers. Its own companies pay too, from the airline to the toll gates. More and more, ordinary taxes on spending and profits chip in. And once, when the bills all came due together, its richer neighbour paid.
 
-So if you've ever had a holiday in Dubai, you really did help pay for it, one hotel night at a time.
+So if you've ever stayed in a Dubai hotel, you've helped pay for it, one night at a time.
 
 For now, the arrangement works. In twenty twenty-six, Dubai's government expects to collect more than it spends, without taking a penny from anyone's wages.
 
@@ -163,18 +163,20 @@ Subscribe to keep up with the latest money stories.
 *Draft 1 is unchanged in `archive/script-draft-1.md`. No new facts were added; every figure is the same fact-sheet row as before.*
 
 1. **New hook (first 15 seconds).** Draft 1 took about 40 seconds to reach its question. Draft 2 opens with three short facts (no tax on your salary; $27 billion of spending in 2026; oil only four cents in the dollar) and asks "So who's paying for it all?" at about 13 seconds. After the beat comes a tease: "If you've ever had a holiday there, the answer might be you." (true: visitors pay the hotel fee, tolls and VAT, rows 7, 9, 15).
-2. **The hook is paid off at the end:** new line "So if you've ever had a holiday in Dubai, you really did help pay for it, one hotel night at a time." The opening question is still never asked again.
-3. **"Four percent" became "four cents of every dollar"** in the hook (the same 4%, row 5), and it says "last published budget breakdown", because the 2024 figures are the newest breakdown (row 5b).
+2. **The hook is paid off at the end:** new line "So if you've ever stayed in a Dubai hotel, you've helped pay for it, one night at a time." The opening question is still never asked again.
+3. **"Four percent" became "four cents of every dollar"** in the hook (the same 4%, row 5), and it says "In Dubai's twenty twenty-four budget, oil was expected to bring in…", because these are the 2024 estimates, the newest breakdown found (rows 5, 5b).
 4. **The bins line and "nearly five million people" moved to just after the title** ("Think about it…"), so the hook is shorter. "Not for the locals, and not for the foreigners who make up most of the city" was cut from the hook; the same point (fewer than one in ten are Emirati) is still made at the work permits.
 5. **"So let's clear up the oil first"** opens the oil section, and it ends on a new open loop: "So Dubai needed another way to pay the bills. And it found a clever one."
 6. **The budget is now a countdown**, smallest to biggest: oil 4, customs 8, taxes 14, the government's businesses 17, then "the biggest slice, by a mile, was fees and fines. Fifty-six percent. More than half of everything." Same five figures (row 5). The graphic builds in the same order.
-7. **Shorter sentences in the fees section,** plus small moments of personality: "On its own, you'd hardly notice", "add up fast", "There's no booth and no barrier. A camera just quietly charges you" (row 9b, still ⚠: confirm on Salik's site), "It's council tax, really, in fancy dress" (was "a bit like council tax, under another name").
+7. **Shorter sentences in the fees section,** plus small moments of personality: "On its own, you'd hardly notice", "add up fast", "There's no booth and no barrier. The gate just quietly charges you as you drive under it" (row 9b, still ⚠: confirm on Salik's site; it reads a windscreen tag, with cameras as back-up), "It's council tax, really, in fancy dress" (was "a bit like council tax, under another name").
 8. **Taxes section:** "But tax-free isn't quite what it used to be" became "But Dubai's tax-free sticker is starting to peel." The last line is now "So your wages are still untouched. But what you spend, and what businesses earn, are fair game."
 9. **Businesses section:** "that's a clue to the second part of the answer"; "a fine way" became "a great way".
-10. **2009 story, more tension:** "But one bill mattered more than the rest… and the whole world was watching the clock" (was "The bill everyone was watching belonged to Nakheel"). A `[beat]` now sits before "Burj Khalifa", the video's big reveal. "Even so" became "But". The relative joke is split into shorter sentences.
+10. **2009 story, more tension:** "But one bill mattered more than the rest… and markets around the world were watching the clock" (was "The bill everyone was watching belonged to Nakheel"). A `[beat]` now sits before "Burj Khalifa", the video's big reveal. "Even so" became "But". The relative joke is split into shorter sentences.
 11. **Answer:** "ordinary taxes… pay their part" became "chip in". The last line of the lesson is split in two: "Someone is always paying. It's worth knowing when it's you."
 12. **Not changed:** the subscribe line, the fixed outro, every figure, the careful wording from the fact check ("expected", "was to come from", "Officially, nobody said…", "fewer than one in ten").
 13. **One playbook rule bent on purpose:** the owner asked for lines like "but here's the problem". The playbook bans "here's the thing" and similar stock phrases, so the tension comes from plain turns instead ("But one bill mattered more than the rest", "But Dubai's tax-free sticker is starting to peel").
+
+**Fact check of draft 2 (9 December, `fact-checker` agent, changed lines only):** fixed before narration: the hook said oil "brought in" four cents in the "last published" budget (it is the 2024 *estimate*, and only the newest found), now "was expected to bring in" in "Dubai's twenty twenty-four budget"; "A camera just quietly charges you" overstated how Salik works (a windscreen tag is read; cameras are the back-up), now "The gate just quietly charges you"; the payoff "if you've ever had a holiday in Dubai, you really did help pay" was too absolute (the hotel fee dates from 2014 and only hotel guests pay it), now "if you've ever stayed in a Dubai hotel, you've helped pay for it"; "the whole world was watching" is now "markets around the world were watching". Confirmed fine: the hedged "the answer might be you", the budget countdown, "nearly five million", "$27 billion", the opinion lines.
 
 ## 4. Visual plan (footage first, ambitious graphics)
 
