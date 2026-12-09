@@ -25,6 +25,7 @@ updated: 2026-12-07
 - Owner: read and approve the Dubai script, or send changes.
 - Owner: add the America video to the Norway video's end screen, if not done.
 - Claude, once the script is approved: script.json, narration, footage, graphics, draft render.
+- Owner: pick a narrator voice (A, B, C or keep James) at https://claude.ai/artifact/LMfaWxRoE5U7zDoVdrApXt and OK the catchiness playbook for video 4 on (`docs/20-catchiness-playbook.md`, proposed).
 
 ## Ideas
 The full, ranked list is in `docs/18-video-ideas.md`.

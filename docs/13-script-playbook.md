@@ -100,6 +100,21 @@ The channel's narrator is ElevenLabs "James - English Story Teller" (`GrVxA7Ub86
 7. Read it aloud. Then make the hook in the channel's voice and listen before the owner sees it. (Claude can't listen, so the owner's ear is the test.)
 8. Offer the owner hook and outro options, and say where the script is being careful with the truth.
 
+## 9. PROPOSED: waiting for the owner's OK (catchiness rules, 9 December 2026)
+
+*Not in force yet. Don't apply these to any script until the owner approves them, and never to video 3 (Dubai). Reasons, examples and before-and-after rewrites: `docs/20-catchiness-playbook.md`. Once approved, delete this note, fold the rules into the sections above, add a row to `docs/16-owner-feedback-log.md`, and consider a `pipeline/check.py` warning for hook length.*
+
+1. **Hook: about 80–90 words, the question by about 0:30.** Start with a moment (a person, a scene, an object, a decision), not a statistic. Then the stakes in the viewer's own life, the contradiction, a promise of the video's best story (named, not explained), and the one question.
+2. **The first line matches the thumbnail:** it shows the thumbnail's picture or says its idea.
+3. **Plant the climax by 1:00** and pay it off late. The best story is never a surprise the viewer didn't know to wait for.
+4. **A re-hook every 60–90 seconds,** as a forward promise in a statement ("It wasn't, and in nineteen eighty-six Norway found out why."), not a question. Mark each one with its time in the outline; no gap over 90 seconds.
+5. **No lecture transitions.** Never "To understand X, it helps to know…" or "To see why…". Give background inside a scene or a surprise.
+6. **Something at stake in every section:** a deadline, a risk, a rival or a person who could lose. A list (of fees, holders, rules) gets a running device (a tally, a receipt, a ranking) and builds to its biggest item.
+7. **Fairness with an edge:** when experts disagree, name the two camps and say what happens to the viewer if each is right.
+8. **One wry line about every 90 seconds,** drawn from the facts (an understatement, an everyday comparison, a dry reaction). Never about suffering or private people.
+9. **Rhythm:** most sentences 10–20 words, with a short one (3–6 words) to land a point about once a paragraph. Still full sentences, never strings of fragments (§5).
+10. **End on a promised payoff, then the answer, the lesson and a last line with a smile or a twist,** then the fixed outro.
+
 ## Sources
 
 - Retention and structure (creator guides, not measured data): [MySocial](https://mysocial.io/blog/make-youtube-script/), [OutlierKit](https://outlierkit.com/resources/youtube-script-writing/), [OverseerOS](https://www.overseeros.com/blog/youtube-retention-architecture-2026), [Social Media Examiner](https://www.socialmediaexaminer.com/youtube-retention)
