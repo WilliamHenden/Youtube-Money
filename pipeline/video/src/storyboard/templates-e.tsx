@@ -426,7 +426,7 @@ export const GroupGrid: Template = ({ s }) => {
   const { t, fps } = useT();
   const p = s.props;
   const groups: any[] = p.groups;
-  const size = l.tall ? 540 : 620;
+  const size = l.tall ? 460 : 620; // tall: leaves room for five legend rows above the captions
   const g = size * 0.012, cell = (size - g * 9) / 10;
   const off = s.tone === "navy" ? "rgba(244,239,230,0.10)" : "rgba(14,26,43,0.09)";
   let start = 0, prevEnd = -1;
@@ -456,7 +456,7 @@ export const GroupGrid: Template = ({ s }) => {
       <div style={{ position: "absolute", left: l.tall ? l.cx - size / 2 : l.x0 + 40, top: l.tall ? l.y0 + 90 : l.cy - size / 2 + 30, transform: `scale(${inn})` }}>
         <svg width={size} height={size} style={{ display: "block" }}>{rects}</svg>
       </div>
-      <div style={{ position: "absolute", left: l.tall ? l.x0 + 40 : l.x0 + size + 140, top: l.tall ? l.y0 + size + 115 : l.cy - 200, display: "flex", flexDirection: "column", gap: l.tall ? 14 : 30 }}>
+      <div style={{ position: "absolute", left: l.tall ? l.x0 + 40 : l.x0 + size + 140, top: l.tall ? l.y0 + size + 100 : l.cy - 200, display: "flex", flexDirection: "column", gap: l.tall ? 14 : 30 }}>
         {groups.map((gr, i) => (
           <Rise key={i} at={spans[i].at} from="left" dist={30}>
             <div style={{ display: "flex", alignItems: "center", gap: 24 }}>

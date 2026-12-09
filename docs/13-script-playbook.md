@@ -13,7 +13,7 @@ I looked for research on three things: what keeps viewers watching, how to write
 
 ## 1. Shape: what keeps people listening
 
-1. **The first sentence keeps the title's promise** and carries the most surprising true fact. No greeting, no "in this video".
+1. **The first sentence keeps the title's promise** and carries the most surprising true fact. No greeting, no "in this video". **The hook's question comes within the first 10 to 15 seconds (owner, 9 December 2026):** one specific question or surprising fact the viewer needs answered, not a general introduction. Put the scene-setting after the title. The ending pays the hook off, without asking the question again (the Dubai hook "If you've ever had a holiday there, the answer might be you" is paid off by "if you've ever stayed in a Dubai hotel, you've helped pay for it").
 2. **The hook ends on one clear question** the whole video answers. Keep the hook under about 45 seconds.
 3. **Pay off in stages.** Give a real answer every 60 to 90 seconds, and let each answer raise the next question (early payoff, deeper question, next payoff).
 4. **Every section ends on an open loop** that the next section closes.
@@ -33,6 +33,7 @@ Some people will only listen. The video has to work with the screen off.
 
 ## 3. Writing for the ear
 
+- **Catchy, not breathless (owner, 9 December 2026).** Shorter sentences (the Dubai draft 2 averages 12 words), a turn every paragraph or so that adds tension ("But one bill mattered more than the rest"), and a few moments of personality or light humour ("council tax, really, in fancy dress"). Tension comes from plain turns, not stock phrases: "here's the thing" and its cousins stay banned.
 - **One idea per sentence.** Most sentences run 10 to 25 words. A short one now and then for emphasis. The Norway draft averages 16 words, with only two over 30.
 - **Full sentences that flow into each other.** No strings of clipped fragments.
 - **Keep the subject and its verb together.** Don't park a long clause between them: the listener can't re-read.
@@ -114,6 +115,16 @@ The channel's narrator is ElevenLabs "James - English Story Teller" (`GrVxA7Ub86
 8. **One wry line about every 90 seconds,** drawn from the facts (an understatement, an everyday comparison, a dry reaction). Never about suffering or private people.
 9. **Rhythm:** most sentences 10–20 words, with a short one (3–6 words) to land a point about once a paragraph. Still full sentences, never strings of fragments (§5).
 10. **End on a promised payoff, then the answer, the lesson and a last line with a smile or a twist,** then the fixed outro.
+
+## 10. Shorts scripts (owner, 9 December 2026)
+
+Every Short gets its own script; it is never a cut-down of the long one. 30 to 50 seconds, about 85 to 140 words.
+
+1. **Line one is the hook** and states the topic on its own ("The world's tallest building had a different name until the day it opened."). The hook words on screen say the same thing in 2 to 5 words.
+2. **One story or one surprising fact,** told in short lines (5 to 15 words), each line moving it on. No set-up a stranger doesn't need.
+3. **The payoff is the last line,** and it closes the story ("But his name is now on the tallest building in the world."). Either it loops back into line one, or it gives a reason to watch the full video.
+4. **Every fact from the fact sheet,** worded as carefully as in the long video.
+5. **Different Shorts from one video start differently and cover different ground** (docs/05).
 
 ## Sources
 

@@ -1,0 +1,16 @@
+Built check: dubai-tax / short-oil  (43.1 s, 7 scenes)
+  PASS  No still held over about 7 s (use 'shots', footage first)
+  PASS  No scene over 20 s without a change of picture
+  PASS  No part cards
+  PASS  Captions show numbers as digits (0 to check)
+  PASS  No placeholder scenes left
+  PASS  Short is under 60 s (43.1 s)
+  PASS  Sentence length: average 6.6 words, 0 over 30
+  PASS  Banned phrases (docs/13 section 5): none
+  PASS  Dashes used as pauses: 0
+  PASS  One-word rhetorical questions: none
+  PASS  Questions in the story: 1 (2 at most)
+          > And fees and fines?
+  PASS  The opening question is never asked again
+  PASS  No chapter announcements
+standards check: 13 passed, 0 to look at, 0 failed
