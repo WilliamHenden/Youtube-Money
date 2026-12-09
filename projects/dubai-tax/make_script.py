@@ -32,10 +32,12 @@ RECEIPT = [
     {"label": "Work permit, 2 years", "value": "up to AED 3,450"},
     {"label": "Property registration", "value": "4% of price"},
 ]
-def receipt(shown, cues, **kw):
+SHORT_LABELS = ["Income tax", "Hotel night (5-star)", "Toll gate (Salik)", "Housing fee, 5% rent", "Work permit, 2 yrs", "Buying a home"]
+def receipt(shown, cues, short=False, **kw):
     items = []
     for i, it in enumerate(RECEIPT[:shown + len(cues)]):
         x = dict(it)
+        if short: x["label"] = SHORT_LABELS[i]  # Shorts are narrow: labels that fit without "…"
         if i >= shown:
             x["cue"] = cues[i - shown]
         items.append(x)
@@ -59,7 +61,7 @@ sc("h-question", "question", tone="cream", props={"kicker": "No income tax. Hard
 sc("h-you", "photo", enter="fade", props={"title": "Maybe you", "titleCue": "hyou", "shots": [C("airport"), C("burj-al-arab", "hyou")]}, lines=[
     L("If you've ever had a holiday there, | {hyou}the answer might be you.", "If you've ever had a holiday there, | the answer might be *you.*")])
 sc("ident", "ident", major=True, sound="sting", hold=3.0, enter="cut", props={"name": "MONEY STORIES FOREVER", "tagline": "How money really works"})
-sc("title", "title", major=True, sound="reveal", hold=2.0, props={"lines": ["No income tax.", "So who's paying?"], "accent": 1})
+sc("title", "title", major=True, sound="reveal", hold=2.0, props={"lines": ["No income tax.", "Who's paying?"], "accent": 1})
 
 # ---------------- Setup ----------------
 sc("s-bins", "clip", enter="fade", props={"clip": "bins", "move": "in"}, lines=[
@@ -360,26 +362,26 @@ CUTS = {
           {"from": "BURJ DUBAI", "to": "BURJ KHALIFA", "cue": "sbkh", "card": {"name": "Sheikh Khalifa bin Zayed Al Nahyan", "role": "Ruler of Abu Dhabi", "cue": "sbsheikh"}}, major=True, sound="reveal"),
         T("sb-end", "clip", [L("Officially, nobody said what Abu Dhabi got in return.", "Officially, *nobody said* what Abu Dhabi got in return."),
                              L("{sbname}But his name is now on the tallest building in the world.", "But his name is now on *the tallest building in the world.*")],
-          {"clip": "v-towers", "move": "out", "title": "Burj Khalifa", "titleCue": "sbname"}),
+          {"clip": "v-burj", "start": 12, "move": "out", "title": "Burj Khalifa", "titleCue": "sbname"}),
     ], ending=True),
     "short-bill": SHORT("Short 2, Dubai's tax-free bill: its own script (owner, 9 December 2026). Hook: no income tax, so here's what it charges you instead. The receipt prints one fee at a time between quick clips. Payoff: you still pay, just not on your payslip. Loops back to 'Dubai has no income tax'.",
         "el-du-explain", {"text": "No income tax. But…", "accent": "But…", "until": 1.6}, [
         T("sl-zero", "payslip", [L("Dubai has no income tax.", "Dubai has *no income tax.*")],
           {"salary": "AED 30,000", "taxFrom": 7500, "cue": "slzero", "stamp": "AED 0", "fast": True}),
         T("sl-instead", "receipt", [L("{slinstead}So here's what it charges you instead.", "So here's what it charges you *instead.*")],
-          receipt(1, [], sub="What you pay instead"), tone="cream"),
+          receipt(1, [], sub="What you pay instead", short=True), tone="cream"),
         T("sl-hotel", "clip", [L("{slhotel}Check into a five-star hotel, | and every night adds twenty dirhams to your bill.", "Check into a five-star hotel, | and every night adds *20 dirhams* to your bill.")],
           {"clip": "v-sea", "move": "in", "title": "+ AED 20 a night", "titleCue": "slhotel"}),
         T("sl-toll", "clip", [L("Drive under a {sltoll}toll gate, | and it quietly charges you.", "Drive under a *toll gate,* | and it quietly *charges you.*")],
           {"clip": "v-night-roads", "move": "in", "title": "+ a toll at every gate", "titleCue": "sltoll"}),
         T("sl-rent", "receipt", [L("Rent a flat, | and {slrent}five percent of your yearly rent goes to the city, | added to your electricity bill.", "Rent a flat, | and *5% of your yearly rent* goes to the city, | added to your electricity bill.")],
-          receipt(3, ["slrent"], sub="What you pay instead"), tone="cream"),
+          receipt(3, ["slrent"], sub="What you pay instead", short=True), tone="cream"),
         T("sl-job", "clip", [L("Get a job, | and your employer pays {sljob}up to about nine hundred and forty dollars | for your work permit.", "Get a job, | and your employer pays up to about *$940* | for your work permit.")],
           {"clip": "v-towers-2", "move": "in", "title": "+ up to $940 permit", "titleCue": "sljob"}),
         T("sl-home", "clip", [L("Buy a home, | and {slhome}four percent of the price | goes to the Land Department.", "Buy a home, | and *4% of the price* | goes to the Land Department.")],
           {"clip": "palm", "move": "in", "title": "+ 4% of the price", "titleCue": "slhome"}),
         T("sl-all", "receipt", [L("{slall}Add it all up, | and fees and fines were expected to bring in | more than half of the government's money.", "Add it all up, | and fees and fines were expected to bring in | *more than half* of the government's money.")],
-          receipt(6, [], sub="2024 budget: 56% from fees and fines", pullCue="slall"), tone="cream"),
+          receipt(6, [], sub="2024 budget: 56% from fees and fines", pullCue="slall", short=True), tone="cream"),
         T("sl-pay", "payslip", [L("So you still pay. | {slpay}Just not on your payslip.", "So you *still pay.* | Just not on your *payslip.*")],
           {"salary": "AED 30,000", "taxFrom": 0, "cue": "slpay", "stamp": "AED 0", "fast": True}),
     ]),
@@ -396,8 +398,8 @@ CUTS = {
         T("so-1966", "drill", [L("Dubai did strike oil, | offshore, in {so66}nineteen sixty-six.", "Dubai did strike oil, | offshore, in *1966.*"),
                                L("But its share was small.", "But its share was *small.*")],
           {"cue": "so66", "label": "1966", "text": "Fateh field, offshore Dubai", "sea": "Arabian Gulf", "startDepth": 0.25}),
-        T("so-4", "grid", [L("In its twenty twenty-four budget, | oil was expected to bring in | {so4}just four percent of the government's money.", "In its *2024* budget, | oil was expected to bring in | just *4%* of the government's money.")],
-          {"value": 4, "color": "amber", "cue": "so4", "fillDur": 0.6, "big": "4%", "bigCue": "so4", "text": "from oil (2024 budget estimate)"}),
+        T("so-4", "number", [L("In its twenty twenty-four budget, | oil was expected to bring in | {so4}just four percent of the government's money.", "In its *2024* budget, | oil was expected to bring in | just *4%* of the government's money.")],
+          {"label": "Dubai's budget from oil, 2024", "value": 4, "suffix": "%", "cue": "so4", "caption": "Budget estimate. Source: Dubai Law No. (20) of 2023"}),
         T("so-rest", "groupgrid", [L("{so8}Customs brought in eight. | {so14}Taxes, fourteen. | {so17}The airline and other businesses the government owns, | seventeen.",
                                      "Customs brought in *8.* | Taxes, *14.* | The airline and other businesses the government owns, | *17.*"),
                                    L("And {so56}fees and fines? | Fifty-six percent.", "And fees and fines? | *56%.*")],

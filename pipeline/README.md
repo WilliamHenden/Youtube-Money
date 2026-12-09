@@ -77,6 +77,7 @@ Music level is `"music": { "underVoice": 22 }` (bigger is quieter). A long video
 - `"beat": 1.3` on a line, or `[beat]` / `[beat 1.3]` inside `say`: a held silence. Music and effects drop out, and the picture holds until the next word. This is the question → beat → payoff device. Use it 3 or 4 times a video.
 - `"pause": 0.8` on a line: a plain longer gap. Music keeps playing.
 - `"hold": 3` on a scene with no lines: a silent scene (title card, subscribe moment, end card).
+- The script's `"pauses": {"line", "scene", "beat"}` set the default gaps; a cut can set its own (`"pauses"` inside the cut), so a Short can run tighter than the long video.
 
 **Scenes**
 - `template` and `props`: see the table below. `tone` is `navy` or `cream`.
@@ -117,6 +118,13 @@ Each has a 16:9 and a 9:16 layout. Code: `video/src/storyboard/`.
 | `tank` | A pot that fills while a tap lets out a little: saving the capital, spending the return | `title`, `inLabel`, `tankLabel`, `rate`, `outLabel`, `fillCue`, `tapCue` |
 | `subscribe` | The five-second subscribe moment | `line`, `sub`, `cue` (same design every time) |
 | `end` | End card with room for YouTube's end-screen elements | `kicker`, `title` |
+| `payslip` | An example payslip; the income-tax line counts down to 0.00 and is stamped (Dubai) | `kicker`, `salary`, `taxFrom`, `cue`, `stamp`, `note`, `fast` |
+| `receipt` | A till receipt that grows a line at a time; `pullCue` zooms out as blank lines keep printing ("lots of small charges") | `header`, `sub`, `items[{label, value, cue, zero}]`, `pullCue`, `note` |
+| `stamps` | A TAX-FREE sticker peels, then new taxes are stamped in turn | `sign`, `peelCue`, `stamps[{big, year, text, cue}]`, `source` |
+| `owners` | Who owns what: a tree of name cards, top to bottom | `kicker`, `nodes[{id, label, sub, parent, cue, delay, color}]` |
+| `deadline` | Calendar page, a countdown, a bill, a PAID stamp, cards | `kicker`, `date{day, month, year}`, `countdown{from, to, cue, dur, label}`, `bill{title, amount, due}`, `paid{cue, text, by}`, `cards[{big, text, cue, color}]` |
+| `nameplate` | Split-flap letters flip from one name to another, with a name card | `kicker`, `from`, `to`, `cue`, `card{name, role, cue}` |
+| `drill` | Cross-section of a well striking oil | `cue`, `label`, `text`, `sea` (default "North Sea"), `startDepth` |
 | `placeholder` | Draft cuts only: a dark card standing in for footage, a photo or a graphic not made yet, with an icon and a label saying what goes there | `kind` (`footage`, `photo`, `graphic`, `custom`), `label`, `note`, `kicker`, `title`, `titleCue` |
 
 Drawn icons, in the channel's own style, are named `draw:rig`, `draw:contract`, `draw:fine`, `draw:barrel`, `draw:bank`, `draw:house`, `draw:people`, `draw:lock` and `draw:clock` (add more in `storyboard/icons-drawn.tsx`). Other icons are Fluent Emoji. To use a new one, add its name to `video/src/icons/list.json` and run `node scripts/extract-icons.mjs` in `pipeline/video`. Flags available: `norway`, `uk`, `usa` (drawn in `storyboard/kit.tsx`).

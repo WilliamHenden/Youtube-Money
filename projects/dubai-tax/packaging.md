@@ -12,13 +12,13 @@ The big channels' Dubai videos ask "how did Dubai get so rich?" (brief section 1
 
 ## Thumbnails
 
-Made with an AI image model through the ElevenLabs connector (gpt-image-2, one image each, about 185 credits each). Files in `out/dubai-tax-thumbnails/` (1280×720), with all three side by side and at phone size in `options.jpg`. Each is one picture and one or two words, and the words don't repeat the title (docs/05; your note of 6 December: clean beats busy).
+A and B were made with an AI image model through the ElevenLabs connector (gpt-image-2, one image each, 185 credits each). C was blocked by the image service's filter (a false alarm on a harmless prompt), so it was made in code from a frame of our own Burj Khalifa footage (Pixabay video 203952 by maksoy). Files in `out/dubai-tax-thumbnails/` (1280×720), with all three side by side and at phone size in `options.jpg`. Each is one picture and one or two words, and the words don't repeat the title (docs/05; your note of 6 December: clean beats busy).
 
 | File | Idea |
 |---|---|
 | `thumbnail-A-you-are.jpg` | Dubai skyline at dusk, Burj Khalifa in the middle, "YOU ARE." in big white letters. It answers the title's question ("So who's paying?") and makes people click to find out how. **My pick.** |
 | `thumbnail-B-the-catch.jpg` | A till receipt unrolling from the top of Burj Khalifa, "Income tax 0.00" circled, "THE CATCH" in yellow |
-| `thumbnail-C-zero.jpg` | A huge gold "0%" in front of the skyline at night, with a red question mark |
+| `thumbnail-C-zero.jpg` | Burj Khalifa against a blue sky, a huge gold "0%" and a red question mark. Simplest; closest to the Norway and America style |
 
 Upload your pick, then use Test & Compare with the other two.
 

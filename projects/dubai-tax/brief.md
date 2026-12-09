@@ -1,8 +1,8 @@
 # Video 3: Dubai Charges No Income Tax. So Who's Paying?
 
-> **Progress (7 December 2026, overnight session): script draft 1 ready for the owner.** Done: sourced fact sheet (section 7), outline, script draft 1 (section 3), visual plan with five new graphics (section 4), title and thumbnail ideas (section 5), three planned Shorts (section 6). Checked with `pipeline/check.py dubai-tax` and the `fact-checker` agent (section 9). **Not started (owner approves the script first):** narration, footage, graphics, renders. **Next:** the owner reads the script and approves or edits it; then `script.json`, narration with James (about 9,000 credits), footage, graphics, draft render, as for the America video.
+> **Progress (9 December 2026, overnight): in production, video and Shorts at draft review.** Script draft 2 (section 3, changes in 3b) was treated as approved at the owner's instruction. Done: `script.json` (built by `make_script.py`), narration with James, four music pieces made for the video, six new graphics (`templates-f.tsx`), Pixabay footage, contact-sheet fixes, three Shorts with their own scripts and voiceover (`shorts.md`), thumbnails A–C, titles, description with chapters (`packaging.md`, `description.txt`, `upload.md`). Renders: `out/dubai-tax.mp4` and the three Shorts, sent to the owner in the chat. **Next:** the owner watches and sends changes; then a final render if anything changed, and upload on 10 December.
 
-**Status: SCRIPT DRAFT 1 (7 December 2026).** Waiting on the owner.
+**Status: DRAFT REVIEW (9 December 2026).** Waiting on the owner's verdict on the video and the Shorts.
 
 - **Title (owner's working title):** Dubai Charges No Income Tax. So Who's Paying?
 - **Thumbnail idea:** one picture, 1–3 words that don't repeat the title (section 5).

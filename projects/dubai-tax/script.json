@@ -332,7 +332,7 @@
    "props": {
     "lines": [
      "No income tax.",
-     "So who's paying?"
+     "Who's paying?"
     ],
     "accent": 1
    }
@@ -2182,7 +2182,8 @@
       }
      ],
      "props": {
-      "clip": "v-towers",
+      "clip": "v-burj",
+      "start": 12,
       "move": "out",
       "title": "Burj Khalifa",
       "titleCue": "sbname"
@@ -2308,15 +2309,15 @@
         "zero": true
        },
        {
-        "label": "Tourism Dirham, 5-star room, per night",
+        "label": "Hotel night (5-star)",
         "value": "AED 20"
        },
        {
-        "label": "Road toll (Salik), every gate",
+        "label": "Toll gate (Salik)",
         "value": "per trip"
        },
        {
-        "label": "Housing fee, 5% of yearly rent",
+        "label": "Housing fee, 5% rent",
         "value": "AED 5,000*",
         "cue": "slrent"
        }
@@ -2377,23 +2378,23 @@
         "zero": true
        },
        {
-        "label": "Tourism Dirham, 5-star room, per night",
+        "label": "Hotel night (5-star)",
         "value": "AED 20"
        },
        {
-        "label": "Road toll (Salik), every gate",
+        "label": "Toll gate (Salik)",
         "value": "per trip"
        },
        {
-        "label": "Housing fee, 5% of yearly rent",
+        "label": "Housing fee, 5% rent",
         "value": "AED 5,000*"
        },
        {
-        "label": "Work permit, 2 years",
+        "label": "Work permit, 2 yrs",
         "value": "up to AED 3,450"
        },
        {
-        "label": "Property registration",
+        "label": "Buying a home",
         "value": "4% of price"
        }
       ],
@@ -2546,7 +2547,7 @@
     },
     {
      "id": "so-4",
-     "template": "grid",
+     "template": "number",
      "tone": "navy",
      "lines": [
       {
@@ -2555,13 +2556,11 @@
       }
      ],
      "props": {
+      "label": "Dubai's budget from oil, 2024",
       "value": 4,
-      "color": "amber",
+      "suffix": "%",
       "cue": "so4",
-      "fillDur": 0.6,
-      "big": "4%",
-      "bigCue": "so4",
-      "text": "from oil (2024 budget estimate)"
+      "caption": "Budget estimate. Source: Dubai Law No. (20) of 2023"
      }
     },
     {
