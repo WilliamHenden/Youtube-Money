@@ -4,6 +4,7 @@ handle: "@MoneyStoriesForever"
 repo: https://github.com/WilliamHenden/Youtube-Money
 ideas: docs/18-video-ideas.md
 updated: 2026-12-09
+shared_read: 2026-12-09
 ---
 # Money Stories Forever: status
 

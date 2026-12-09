@@ -79,6 +79,11 @@ The task, in order:
 ### Keep STATUS.md current (owner, 7 December 2026)
 - `STATUS.md` at the top of this repo is what the owner's YouTube HQ dashboard shows for this channel. Whenever a video changes stage, the next step changes, or an idea is added, update it in the same commit (keep it short; queue lines are `- stage: Title (note)`).
 
+### Shared notes from the HQ (owner, 9 December 2026)
+- The owner's YouTube HQ (private repo `WilliamHenden/youtube-hq`) keeps one file, `shared.md`, for ideas and notes meant for every channel. Lines look like `- 2026-12-09 | for: all | the note`.
+- At the start of each session, attach it read-only (`add_repo` owner WilliamHenden, repo youtube-hq) and read only `shared.md`. Take the lines dated after `shared_read:` in `STATUS.md` whose `for:` is `all` or Money Stories Forever: put video ideas in `docs/18-video-ideas.md`, mention anything else to the owner in one line, then set `shared_read:` to today. Never edit the HQ repo from here.
+- If it can't be attached, carry on and tell the owner in one line.
+
 ### Working style
 - **Keep usage down.** The owner's Claude limit is tight. Check still frames before rendering, avoid repeat full renders, don't redo research that's already in the docs, and stop cleanly with a progress note if the limit is close.
 - **Approval gates:** the owner approves the topic, then the script, then the finished video. Don't start production on an unapproved script.
