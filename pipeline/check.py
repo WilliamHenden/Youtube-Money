@@ -18,6 +18,7 @@ BANNED = [
     "fast forward to", "fast-forward to", "little did they know", "you won't believe", "in today's video",
     "stop scrolling", "what happened next", "delve", "dive into", "game-changer", "game changer", "supercharge",
     "changed everything", "something remarkable", "as you can see", "this chart shows",
+    "quietly", "add it all up", "add it up",
 ]
 ONE_WORD_Q = re.compile(r"(?:^|[.!?]\s+)(?:The|And the|So the)?\s*\w+\?(?=\s|$)")
 NUMBER_WORDS = re.compile(r"\b(hundred|thousand|million|billion|trillion|percent|nineteen|twenty|eighteen|seventeen)\b", re.I)

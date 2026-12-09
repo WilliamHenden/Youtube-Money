@@ -62,7 +62,9 @@ Never use these. One alone is harmless; a cluster is what listeners notice.
 
 - **Stock connectors:** "here's the thing", "but here's the strange part", "that said", "it's important to note", "let that sink in", "fast forward to", "little did they know".
 - **Stock hooks:** "you won't believe", "in today's video", "stop scrolling", "what happened next will…".
-- **Stock vocabulary:** "delve", "dive into", "game-changer", "supercharge", "changed everything", "something remarkable".
+- **Stock vocabulary:** "delve", "dive into", "game-changer", "supercharge", "changed everything", "something remarkable", "quietly" (as in "it quietly charges you"), "add it all up" (owner, 9 December: "nobody talks like that").
+- **Things doing things on their own:** a gate that "charges you", a fund that "watches", a country that "decides". Say who does it, the way you would to a friend: "you get charged as you drive under it".
+- **The read-aloud test:** if you wouldn't say the sentence to a friend in a pub, rewrite it. Better still, the owner tells the story into a voice memo and the script keeps their phrasing (section 8).
 - **The flip:** "it's not X, it's Y", as a flourish. Answering a real question with a contrast is fine.
 - **Punchy lists of three fragments** ("The cheap groceries. The cheap fuel. The hot dog.").
 - **One-word rhetorical questions** ("The result?").
