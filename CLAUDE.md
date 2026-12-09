@@ -81,7 +81,7 @@ The task, in order:
 
 ### Shared notes from the HQ (owner, 9 December 2026)
 - The owner's YouTube HQ (private repo `WilliamHenden/youtube-hq`) keeps one file, `shared.md`, for ideas and notes meant for every channel. Lines look like `- 2026-12-09 | for: all | the note`.
-- At the start of each session, attach it read-only (`add_repo` owner WilliamHenden, repo youtube-hq) and read only `shared.md`. Take the lines dated after `shared_read:` in `STATUS.md` whose `for:` is `all` or Money Stories Forever: put video ideas in `docs/18-video-ideas.md`, mention anything else to the owner in one line, then set `shared_read:` to today. Never edit the HQ repo from here.
+- At the start of each session, attach it read-only (`add_repo` owner WilliamHenden, repo youtube-hq, access read; works from inside a session, tested 9 December) and read only `shared.md` with `gh api repos/WilliamHenden/youtube-hq/contents/shared.md -H "Accept: application/vnd.github.raw"`. No clone needed. A 404 means the file isn't there yet: nothing to do. Take the lines dated after `shared_read:` in `STATUS.md` whose `for:` is `all` or Money Stories Forever: put video ideas in `docs/18-video-ideas.md`, mention anything else to the owner in one line, then set `shared_read:` to today. Never edit the HQ repo from here.
 - If it can't be attached, carry on and tell the owner in one line.
 
 ### Working style
