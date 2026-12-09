@@ -66,7 +66,7 @@ export const Payslip: Template = ({ s }) => {
         {row("Salary", p.salary ?? "AED 30,000")}
         {row("Income tax", `AED ${fmt(tax, 2)}`, true)}
         {row("Take-home pay", p.salary ?? "AED 30,000")}
-        <div style={{ position: "absolute", right: l.tall ? 40 : 60, bottom: l.tall ? -60 : -50 }}>
+        <div style={{ position: "absolute", left: 0, right: 0, bottom: l.tall ? -150 : -140, display: "flex", justifyContent: "center" }}>
           <Stamp at={zeroAt + 0.05} text={p.stamp ?? "AED 0"} size={l.tall ? 96 : 110} color={C.green} rot={-10} small="INCOME TAX" />
         </div>
       </div>
@@ -90,9 +90,9 @@ export const Receipt: Template = ({ s }) => {
   const { t, fps } = useT();
   const p = s.props;
   const items: any[] = p.items ?? [];
-  const w = l.tall ? 880 : 860;
-  const rowH = l.tall ? 96 : 76;
-  const fs = l.tall ? 34 : 30;
+  const w = l.tall ? 880 : 1100;
+  const rowH = l.tall ? 96 : 84;
+  const fs = l.tall ? 34 : 36;
   const pullAt = p.pullCue ? when(s, p.pullCue) : Infinity;
   const pull = prog(t, pullAt, 2.2, ease.inOut);
   const g = pop(t, fps, s.t0 + 0.05, { damping: 20 });
@@ -188,12 +188,12 @@ export const Stamps: Template = ({ s }) => {
           </svg>
         )}
       </div>
-      <div style={{ position: "absolute", left: l.x0, width: l.w, top: l.tall ? l.y0 + 230 : l.cy - 90, display: "flex", flexDirection: l.tall ? "column" : "row", alignItems: "center", justifyContent: "center", gap: l.tall ? 46 : 50 }}>
+      <div style={{ position: "absolute", left: l.x0, width: l.w, top: l.tall ? l.y0 + 230 : l.cy - 90, display: "flex", flexDirection: l.tall ? "column" : "row", alignItems: "center", justifyContent: "center", gap: l.tall ? 46 : 20 }}>
         {st.map((x, i) => {
           const at = when(s, x.cue, i, st.length);
           return (
-            <div key={i} style={{ width: l.tall ? 820 : 500, display: "flex", flexDirection: "column", alignItems: "center", minHeight: l.tall ? 230 : 300 }}>
-              <Stamp at={at} text={x.big} size={l.tall ? 76 : 70} color={C.red} rot={[-6, 4, -3][i % 3]} small={x.year} />
+            <div key={i} style={{ width: l.tall ? 820 : 520, display: "flex", flexDirection: "column", alignItems: "center", minHeight: l.tall ? 230 : 300 }}>
+              <Stamp at={at} text={x.big} size={l.tall ? 76 : (String(x.big).length > 10 ? 50 : 62)} color={C.red} rot={[-6, 4, -3][i % 3]} small={x.year} />
               <Rise at={at + 0.35} style={{ marginTop: 22 }}>
                 <Body tone={s.tone} size={l.tall ? 34 : 32} style={{ textAlign: "center", color: ink(s.tone) }}>{x.text}</Body>
               </Rise>
@@ -222,7 +222,7 @@ export const Owners: Template = ({ s }) => {
   const levels = Math.max(...Object.values(depth)) + 1;
   const byLevel: any[][] = Array.from({ length: levels }, () => []);
   nodes.forEach((n) => byLevel[depth[n.id]].push(n));
-  const cw = l.tall ? 760 : 700, ch = l.tall ? 150 : 118;
+  const cw = l.tall ? 860 : 900, ch = l.tall ? 150 : 118;
   const areaTop = l.y0 + (p.kicker ? 50 : 0), areaH = l.h - (p.kicker ? 70 : 0);
   const gapY = levels > 1 ? Math.min((areaH - ch * levels) / (levels - 1), l.tall ? 120 : 90) : 0;
   const totalH = ch * levels + gapY * (levels - 1);
@@ -253,7 +253,7 @@ export const Owners: Template = ({ s }) => {
         const col = colour(n.color, depth[n.id] === 0 ? C.navy3 : C.blue);
         return (
           <div key={n.id} style={{ position: "absolute", left: q.x - cw / 2, top: q.y, width: cw, height: ch, transform: `scale(${g})`, background: s.tone === "navy" ? C.navy2 : "#FFFFFF", borderRadius: 22, border: `4px solid ${col}`, boxShadow: "0 16px 40px rgba(0,0,0,0.25)", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }}>
-            <div style={{ fontFamily: F.head, fontWeight: 900, fontSize: l.tall ? 50 : 44, color: ink(s.tone), textAlign: "center", lineHeight: 1.05 }}>{n.label}</div>
+            <div style={{ fontFamily: F.head, fontWeight: 900, fontSize: (l.tall ? 50 : 44) * (String(n.label).length > 22 ? 0.8 : 1), color: ink(s.tone), textAlign: "center", lineHeight: 1.05, padding: "0 20px" }}>{n.label}</div>
             {n.sub && <div style={{ fontFamily: F.body, fontWeight: 700, fontSize: l.tall ? 30 : 26, color: sub(s.tone), marginTop: 6 }}>{n.sub}</div>}
           </div>
         );

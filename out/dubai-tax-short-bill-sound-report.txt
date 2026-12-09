@@ -1,0 +1,30 @@
+SOUND REPORT: dubai-tax (short-bill), 39.2 seconds
+
+Music: el-du-explain at 19 LU under the voice. It is 15s long, so it starts again 2x
+Effects played: 4 (one every 10s on average). Requests dropped by the rules: 4.
+
+Played:
+    time  role       file                          level  scene
+     2.4  transition whoosh-medium-soft           -5.0dB  sl-instead (scene change), under speech
+    10.4  transition whoosh-slow-soft             -5.0dB  sl-toll (scene change), under speech
+    20.3  transition reverse-whoosh-medium-soft   -6.0dB  sl-job (scene change), under speech
+    30.3  transition whoosh-medium-medium         -6.0dB  sl-all (scene change), under speech
+
+How often each file played:
+  1x  whoosh-medium-soft
+  1x  whoosh-slow-soft
+  1x  reverse-whoosh-medium-soft
+  1x  whoosh-medium-medium
+
+Dropped:
+     5.1  transition sl-hotel (scene change): within 6s of the transition at 2.4s
+    13.9  transition sl-rent (scene change): within 6s of the transition at 10.4s
+    26.0  transition sl-home (scene change): within 6s of the transition at 20.3s
+    35.9  transition sl-pay (scene change): within 6s of the transition at 30.3s
+
+Checks:
+  PASS  No file repeated within 30 seconds (no file played twice)
+  PASS  At most one sound every 6 seconds (closest two sounds 8.0s apart)
+  PASS  Reveal sounds only on major moments (0 reveal(s): none)
+  PASS  Silence during every scripted beat (0 beat(s): none)
+  PASS  Counters silent (no tick sounds were asked for)

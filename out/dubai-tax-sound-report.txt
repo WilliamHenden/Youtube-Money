@@ -1,7 +1,7 @@
-SOUND REPORT: dubai-tax (full), 554.4 seconds
+SOUND REPORT: dubai-tax (full), 555.2 seconds
 
-Music: scored, 21 LU under the voice: 0s el-du-hook, 27s silence, 249s el-du-explain, 256s silence, 379s el-du-2009 (starts again 1x), 454s silence, 486s el-du-ending (starts again 1x). Drops out for 2 key line(s): hask, nkh
-Effects played: 45 (one every 12s on average). Requests dropped by the rules: 6.
+Music: scored, 21 LU under the voice: 0s el-du-hook, 27s silence, 249s el-du-explain, 257s silence, 380s el-du-2009 (starts again 1x), 455s silence, 486s el-du-ending (starts again 1x). Drops out for 2 key line(s): hask, nkh
+Effects played: 44 (one every 13s on average). Requests dropped by the rules: 8.
 
 Played:
     time  role       file                          level  scene
@@ -14,49 +14,48 @@ Played:
     67.0  transition whoosh-medium-soft           -3.0dB  o-1966 (scene change)
     78.1  transition whoosh-slow-soft             -5.0dB  o-clever (scene change), under speech
     92.0  transition reverse-whoosh-medium-soft   -6.0dB  b-grid (scene change), under speech
-   116.2  reveal     shimmer-medium-bright        -4.0dB  b-answer (scene change), under speech
-   125.7  transition whoosh-medium-medium         -3.0dB  f-hotel (scene change)
-   134.6  transition swish-soft                   -3.0dB  f-r1 (scene change)
-   141.6  transition whoosh-medium-soft           -3.0dB  f-visitors (scene change)
-   152.5  transition whoosh-slow-soft             -5.0dB  f-toll (scene change), under speech
-   163.7  transition reverse-whoosh-medium-soft   -6.0dB  f-salik (scene change), under speech
-   177.5  transition whoosh-medium-medium         -3.0dB  f-rent (scene change)
-   187.8  transition swish-soft                   -3.0dB  f-r2 (scene change)
-   197.7  transition whoosh-medium-soft           -3.0dB  f-work (scene change)
-   207.1  transition whoosh-slow-soft             -5.0dB  f-emirati (scene change), under speech
-   214.7  transition reverse-whoosh-medium-soft   -6.0dB  f-property (scene change), under speech
-   232.8  transition whoosh-medium-medium         -3.0dB  f-r3 (scene change)
-   249.1  pop        pop-medium-in                -3.0dB  subscribe (scene change)
-   282.9  transition swish-soft                   -3.0dB  t-share (scene change)
-   291.9  transition whoosh-medium-soft           -3.0dB  t-wages (scene change)
-   299.5  transition whoosh-slow-soft             -5.0dB  e-plane (scene change), under speech
-   307.6  transition reverse-whoosh-medium-soft   -6.0dB  e-owners (scene change), under speech
-   323.2  transition whoosh-medium-medium         -3.0dB  e-profit (scene change)
-   338.2  transition swish-soft                   -3.0dB  e-sixth (scene change)
-   349.7  transition whoosh-medium-soft           -3.0dB  e-great (scene change)
-   359.9  transition whoosh-slow-soft             -5.0dB  n-boom (scene change), under speech
-   367.8  transition reverse-whoosh-medium-soft   -6.0dB  n-owners (scene change), under speech
-   379.3  transition whoosh-medium-medium         -3.0dB  n-pause (scene change)
-   398.7  transition swish-soft                   -3.0dB  n-palm (scene change)
-   410.3  transition whoosh-medium-soft           -3.0dB  n-bill (scene change)
-   420.2  transition whoosh-slow-soft             -5.0dB  n-paid (scene change), under speech
-   437.5  transition reverse-whoosh-medium-soft   -6.0dB  n-burj (scene change), under speech
-   445.0  reveal     boom-hit-medium              -9.0dB  n-name (scene change), under speech
-   454.0  transition whoosh-medium-medium         -3.0dB  n-said (scene change)
-   463.1  transition swish-soft                   -3.0dB  n-2014 (scene change)
-   476.0  transition whoosh-medium-soft           -3.0dB  n-relative (scene change)
-   485.7  reveal     sting-minimal-short          -7.0dB  a-answer (scene change), under speech
-   510.4  transition whoosh-slow-soft             -5.0dB  a-hotel (scene change), under speech
-   516.6  transition reverse-whoosh-medium-soft   -6.0dB  a-surplus (scene change), under speech
-   527.7  transition whoosh-medium-medium         -3.0dB  a-lesson (scene change)
-   546.7  transition swish-soft                   -3.0dB  end (scene change)
+   121.5  reveal     shimmer-medium-bright        -4.0dB  b-answer (scene change), under speech
+   135.0  transition whoosh-medium-medium         -3.0dB  f-r1 (scene change)
+   142.0  transition swish-soft                   -3.0dB  f-visitors (scene change)
+   152.9  transition whoosh-medium-soft           -3.0dB  f-toll (scene change)
+   164.1  transition whoosh-slow-soft             -5.0dB  f-salik (scene change), under speech
+   177.8  transition reverse-whoosh-medium-soft   -6.0dB  f-rent (scene change), under speech
+   188.2  transition whoosh-medium-medium         -3.0dB  f-r2 (scene change)
+   198.1  transition swish-soft                   -3.0dB  f-work (scene change)
+   207.5  transition whoosh-medium-soft           -3.0dB  f-emirati (scene change)
+   215.1  transition whoosh-slow-soft             -5.0dB  f-property (scene change), under speech
+   233.2  transition reverse-whoosh-medium-soft   -6.0dB  f-r3 (scene change), under speech
+   249.5  pop        pop-medium-in                -3.0dB  subscribe (scene change)
+   283.3  transition whoosh-medium-medium         -3.0dB  t-share (scene change)
+   292.2  transition swish-soft                   -3.0dB  t-wages (scene change)
+   299.9  transition whoosh-medium-soft           -3.0dB  e-plane (scene change)
+   308.0  transition whoosh-slow-soft             -5.0dB  e-owners (scene change), under speech
+   323.6  transition reverse-whoosh-medium-soft   -6.0dB  e-profit (scene change), under speech
+   338.6  transition whoosh-medium-medium         -3.0dB  e-salik (scene change)
+   350.4  transition swish-soft                   -3.0dB  e-great (scene change)
+   360.7  transition whoosh-medium-soft           -3.0dB  n-boom (scene change)
+   368.6  transition whoosh-slow-soft             -5.0dB  n-owners (scene change), under speech
+   380.1  transition reverse-whoosh-medium-soft   -6.0dB  n-pause (scene change), under speech
+   399.5  transition whoosh-medium-medium         -3.0dB  n-palm (scene change)
+   411.1  transition swish-soft                   -3.0dB  n-bill (scene change)
+   421.0  transition whoosh-medium-soft           -3.0dB  n-paid (scene change)
+   438.3  transition whoosh-slow-soft             -5.0dB  n-burj (scene change), under speech
+   445.7  reveal     boom-hit-medium              -9.0dB  n-name (scene change), under speech
+   454.8  transition reverse-whoosh-medium-soft   -6.0dB  n-said (scene change), under speech
+   463.9  transition whoosh-medium-medium         -3.0dB  n-2014 (scene change)
+   476.8  transition swish-soft                   -3.0dB  n-relative (scene change)
+   486.5  reveal     sting-minimal-short          -7.0dB  a-answer (scene change), under speech
+   511.2  transition whoosh-medium-soft           -3.0dB  a-hotel (scene change)
+   517.4  transition whoosh-slow-soft             -5.0dB  a-surplus (scene change), under speech
+   528.5  transition reverse-whoosh-medium-soft   -6.0dB  a-lesson (scene change), under speech
+   547.5  transition whoosh-medium-medium         -3.0dB  end (scene change)
 
 How often each file played:
   8x  whoosh-medium-soft
   8x  whoosh-slow-soft
   8x  reverse-whoosh-medium-soft
   8x  whoosh-medium-medium
-  8x  swish-soft
+  7x  swish-soft
   1x  channel-sting
   1x  shimmer-medium-bright
   1x  pop-medium-in
@@ -68,12 +67,14 @@ Dropped:
     30.7  reveal     title (scene change): within 6s of the sting at 27.1s
     33.0  transition s-bins (scene change): within 6s of the sting at 27.1s
     83.8  transition b-law (scene change): within 6s of the transition at 78.1s
-   220.7  transition f-185 (scene change): within 6s of the transition at 214.7s
-   416.3  transition n-ad (scene change): within 6s of the transition at 410.3s
+   126.0  transition f-hotel (scene change): within 6s of the reveal at 121.5s
+   221.0  transition f-185 (scene change): within 6s of the transition at 215.1s
+   342.9  transition e-sixth (scene change): within 6s of the transition at 338.6s
+   417.0  transition n-ad (scene change): within 6s of the transition at 411.1s
 
 Checks:
   PASS  No file repeated within 30 seconds (closest repeat 51s apart)
   PASS  At most one sound every 6 seconds (closest two sounds 6.2s apart)
-  PASS  Reveal sounds only on major moments (4 reveal(s): ident at 27.1s, b-answer at 116.2s, n-name at 445.0s, a-answer at 485.7s)
-  PASS  Silence during every scripted beat (3 beat(s): 22.3-23.5s, 448.4-449.6s, 548.2-549.1s)
+  PASS  Reveal sounds only on major moments (4 reveal(s): ident at 27.1s, b-answer at 121.5s, n-name at 445.7s, a-answer at 486.5s)
+  PASS  Silence during every scripted beat (3 beat(s): 22.3-23.5s, 449.2-450.4s, 548.9-549.8s)
   PASS  Counters silent (no tick sounds were asked for)

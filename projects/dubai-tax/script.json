@@ -85,10 +85,10 @@
    "pixabay": 203951
   },
   "downtown": {
-   "pixabay": 110937
+   "pixabay": 26114
   },
   "skyline-dusk": {
-   "pixabay": 122679
+   "pixabay": 264535
   },
   "fountain": {
    "pixabay": 163160
@@ -106,13 +106,10 @@
    "pixabay": 108529
   },
   "pool": {
-   "pixabay": 211152
+   "pixabay": 25905
   },
   "marina-sunset": {
-   "pixabay": 122679
-  },
-  "keys": {
-   "pixabay": 131988
+   "pixabay": 203951
   },
   "villa": {
    "pixabay": 143861
@@ -142,7 +139,7 @@
    "pixabay": 3992
   },
   "cranes-2": {
-   "pixabay": 52890
+   "pixabay": 206315
   },
   "abu-dhabi": {
    "pixabay": 47052
@@ -334,7 +331,7 @@
    "hold": 2.0,
    "props": {
     "lines": [
-     "Dubai charges no income tax.",
+     "No income tax.",
      "So who's paying?"
     ],
     "accent": 1
@@ -408,7 +405,7 @@
     "countries": [
      {
       "name": "United Arab Emirates",
-      "color": "navy3",
+      "color": "blue",
       "label": "UAE",
       "labelAt": [
        55.6,
@@ -488,8 +485,9 @@
    "tone": "navy",
    "props": {
     "cue": "o1966",
-    "label": "Fateh field",
-    "text": "Offshore Dubai, 1966",
+    "label": "1966",
+    "text": "Fateh field, offshore Dubai",
+    "sea": "Arabian Gulf",
     "startDepth": 0.15
    },
    "lines": [
@@ -628,6 +626,30 @@
    ]
   },
   {
+   "id": "b-first",
+   "template": "payslip",
+   "tone": "navy",
+   "sound": "none",
+   "props": {
+    "kicker": "The first part of the answer",
+    "salary": "AED 30,000",
+    "taxFrom": 7500,
+    "fast": true,
+    "cue": "bearn",
+    "stamp": "AED 0"
+   },
+   "lines": [
+    {
+     "say": "So that's the first part of the answer.",
+     "show": "So that's the *first part* of the answer."
+    },
+    {
+     "say": "Dubai doesn't tax {bearn}what you earn.",
+     "show": "Dubai doesn't tax *what you earn.*"
+    }
+   ]
+  },
+  {
    "id": "b-answer",
    "template": "answer",
    "tone": "navy",
@@ -640,14 +662,6 @@
     "cue": "bfee"
    },
    "lines": [
-    {
-     "say": "So that's the first part of the answer.",
-     "show": "So that's the *first part* of the answer."
-    },
-    {
-     "say": "Dubai doesn't tax what you earn.",
-     "show": "Dubai doesn't tax *what you earn.*"
-    },
     {
      "say": "Instead, it charges you {bfee}a fee for almost everything you do.",
      "show": "Instead, it charges you *a fee* for almost everything you do."
@@ -831,11 +845,8 @@
     "titleCue": "f5",
     "shots": [
      {
-      "clip": "marina-sunset"
-     },
-     {
-      "clip": "keys",
-      "cue": "f5"
+      "clip": "marina-sunset",
+      "start": 12
      },
      {
       "clip": "villa",
@@ -873,7 +884,11 @@
      },
      {
       "label": "Road toll (Salik), every gate",
-      "value": "per trip",
+      "value": "per trip"
+     },
+     {
+      "label": "Housing fee, 5% of yearly rent",
+      "value": "AED 5,000*",
       "cue": "f1360"
      }
     ],
@@ -930,7 +945,7 @@
     "color": "green",
     "cue": "femirati",
     "fillDur": 1.0,
-    "big": "Fewer than 1 in 10",
+    "big": "Under 10%",
     "bigCue": "femirati",
     "text": "are Emirati citizens. Everyone else needs a work permit to work",
     "source": "Estimates of the Emirati share run from about 6% to 8%. Grid illustrative at 7%"
@@ -1208,8 +1223,7 @@
     "nodes": [
      {
       "id": "gov",
-      "label": "Government of Dubai",
-      "cue": "eown"
+      "label": "Government of Dubai"
      },
      {
       "id": "icd",
@@ -1239,7 +1253,7 @@
      "show": "Dubai's government doesn't just *run the city.*"
     },
     {
-     "say": "{eown}It owns businesses too, | starting with that airline.",
+     "say": "It owns businesses too, | starting with that airline.",
      "show": "It *owns businesses* too, | starting with that airline."
     },
     {
@@ -1288,6 +1302,26 @@
    ]
   },
   {
+   "id": "e-salik",
+   "template": "clip",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "clip": "traffic-2",
+    "start": 9,
+    "move": "in",
+    "kicker": "Salik, the toll company",
+    "title": "And plenty more",
+    "titleCue": "emore"
+   },
+   "lines": [
+    {
+     "say": "Then there's the toll company, Salik, | {emore}and plenty more.",
+     "show": "Then there's the toll company, *Salik,* | and plenty more."
+    }
+   ]
+  },
+  {
    "id": "e-sixth",
    "template": "groupgrid",
    "tone": "navy",
@@ -1305,10 +1339,6 @@
     "source": "Budget estimate. Source: Dubai Law No. (20) of 2023"
    },
    "lines": [
-    {
-     "say": "Then there's the toll company, Salik, | and plenty more.",
-     "show": "Then there's the toll company, *Salik,* | and plenty more."
-    },
     {
      "say": "Altogether, the government's businesses and investments | were expected to bring in {esixth}about a sixth of its budget | in twenty twenty-four.",
      "show": "Altogether, the government's businesses and investments | were expected to bring in about *a sixth* of its budget | in *2024.*"
@@ -2102,7 +2132,8 @@
      "lines": [
       {
        "say": "Three weeks later, | the tower {sbopen}opened, | with a new name.",
-       "show": "Three weeks later, | the tower *opened,* | with *a new name.*"
+       "show": "Three weeks later, | the tower *opened,* | with *a new name.*",
+       "beat": 0.6
       }
      ],
      "props": {
@@ -2119,7 +2150,7 @@
      "tone": "navy",
      "lines": [
       {
-       "say": "[beat 0.6] {sbkh}Burj Khalifa, | after {sbsheikh}Sheikh Khalifa, | the ruler of Abu Dhabi.",
+       "say": "{sbkh}Burj Khalifa, | after {sbsheikh}Sheikh Khalifa, | the ruler of Abu Dhabi.",
        "show": "*Burj Khalifa,* | after Sheikh Khalifa, | the ruler of *Abu Dhabi.*"
       }
      ],
@@ -2451,7 +2482,7 @@
       "countries": [
        {
         "name": "United Arab Emirates",
-        "color": "navy3"
+        "color": "blue"
        }
       ],
       "points": [
@@ -2507,8 +2538,9 @@
      ],
      "props": {
       "cue": "so66",
-      "label": "Fateh field",
-      "text": "Offshore Dubai, 1966",
+      "label": "1966",
+      "text": "Fateh field, offshore Dubai",
+      "sea": "Arabian Gulf",
       "startDepth": 0.25
      }
     },
@@ -2619,7 +2651,7 @@
      "tone": "navy",
      "lines": [
       {
-       "say": "{soend}Dubai didn't strike it rich. | It sends you the bill.",
+       "say": "{soend}Dubai didn't strike it rich. | {sobill}It sends you the bill.",
        "show": "Dubai didn't *strike it rich.* | It sends you *the bill.*"
       }
      ],

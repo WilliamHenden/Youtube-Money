@@ -59,7 +59,7 @@ sc("h-question", "question", tone="cream", props={"kicker": "No income tax. Hard
 sc("h-you", "photo", enter="fade", props={"title": "Maybe you", "titleCue": "hyou", "shots": [C("airport"), C("burj-al-arab", "hyou")]}, lines=[
     L("If you've ever had a holiday there, | {hyou}the answer might be you.", "If you've ever had a holiday there, | the answer might be *you.*")])
 sc("ident", "ident", major=True, sound="sting", hold=3.0, enter="cut", props={"name": "MONEY STORIES FOREVER", "tagline": "How money really works"})
-sc("title", "title", major=True, sound="reveal", hold=2.0, props={"lines": ["Dubai charges no income tax.", "So who's paying?"], "accent": 1})
+sc("title", "title", major=True, sound="reveal", hold=2.0, props={"lines": ["No income tax.", "So who's paying?"], "accent": 1})
 
 # ---------------- Setup ----------------
 sc("s-bins", "clip", enter="fade", props={"clip": "bins", "move": "in"}, lines=[
@@ -73,7 +73,7 @@ sc("s-city", "photo", props={"kicker": "Dubai, 2026", "title": "Nearly 5 million
 
 # ---------------- The oil myth ----------------
 sc("o-map", "map", props={"kicker": "Seven emirates, one country", "center": [54.4, 24.3], "span": 7.2,
-        "countries": [{"name": "United Arab Emirates", "color": "navy3", "label": "UAE", "labelAt": [55.6, 23.4]}],
+        "countries": [{"name": "United Arab Emirates", "color": "blue", "label": "UAE", "labelAt": [55.6, 23.4]}],
         "points": [{"lon": 55.27, "lat": 25.2, "label": "Dubai", "cue": "o7"},
                    {"lon": 54.37, "lat": 24.45, "label": "Abu Dhabi", "cue": "oad", "side": "left"},
                    {"lon": 53.2, "lat": 23.6, "kind": "oil", "cue": "o90"}, {"lon": 52.4, "lat": 24.2, "kind": "oil", "cue": "o90", "delay": 0.2},
@@ -84,7 +84,7 @@ sc("o-map", "map", props={"kicker": "Seven emirates, one country", "center": [54
     L("Dubai is one of {o7}seven emirates, | which together make up the United Arab Emirates.", "Dubai is one of *seven emirates,* | which together make up the United Arab Emirates."),
     L("And almost all of the country's oil sits under a different emirate, | Dubai's neighbour {oad}Abu Dhabi, | which has {o90}well over nine tenths of it.",
       "And almost all of the country's oil sits under a different emirate, | Dubai's neighbour *Abu Dhabi,* | which has *well over nine tenths* of it.")])
-sc("o-1966", "drill", props={"cue": "o1966", "label": "Fateh field", "text": "Offshore Dubai, 1966", "startDepth": 0.15}, lines=[
+sc("o-1966", "drill", props={"cue": "o1966", "label": "1966", "text": "Fateh field, offshore Dubai", "sea": "Arabian Gulf", "startDepth": 0.15}, lines=[
     L("Dubai did strike oil of its own, | offshore, in {o1966}nineteen sixty-six.", "Dubai did strike oil of its own, | offshore, in *1966.*"),
     L("But its share was small, | and today oil brings in only a sliver of the government's money.", "But its share was *small,* | and today oil brings in only a *sliver* of the government's money.")])
 sc("o-clever", "photo", enter="fade", props={"shots": [C("skyline-dusk"), C("fountain", "oclever")]}, lines=[
@@ -111,9 +111,11 @@ sc("b-grid", "groupgrid", props={"kicker": "Dubai's budget, 2024: every square i
     L("{b17}The profits of businesses the government owns brought in seventeen.", "The profits of businesses the government owns brought in *17.*"),
     L("And the biggest slice, by a mile, | was {b56}fees and fines.", "And the biggest slice, by a mile, | was *fees and fines.*"),
     L("Fifty-six percent. | More than half of everything.", "*56%.* | More than half of *everything.*")])
-sc("b-answer", "answer", major=True, sound="reveal", props={"kicker": "The first part of the answer", "text": "A fee for almost everything", "sub": "No tax on what you earn", "cue": "bfee"}, lines=[
+sc("b-first", "payslip", sound="none", props={"kicker": "The first part of the answer", "salary": "AED 30,000", "taxFrom": 7500, "fast": True, "cue": "bearn",
+        "stamp": "AED 0"}, lines=[
     L("So that's the first part of the answer.", "So that's the *first part* of the answer."),
-    L("Dubai doesn't tax what you earn.", "Dubai doesn't tax *what you earn.*"),
+    L("Dubai doesn't tax {bearn}what you earn.", "Dubai doesn't tax *what you earn.*")])
+sc("b-answer", "answer", major=True, sound="reveal", props={"kicker": "The first part of the answer", "text": "A fee for almost everything", "sub": "No tax on what you earn", "cue": "bfee"}, lines=[
     L("Instead, it charges you {bfee}a fee for almost everything you do.", "Instead, it charges you *a fee* for almost everything you do.")])
 
 # ---------------- The fees, as you'd meet them ----------------
@@ -140,10 +142,10 @@ sc("f-salik", "split", props={"kicker": "Salik, the toll company",
     L("The company that runs the gates, {fsalik}Salik, | took in about eight hundred and forty million dollars in twenty twenty-five.", "The company that runs the gates, *Salik,* | took in about *$840 million* in *2025.*"),
     L("In twenty twenty-two the government sold {fquarter}a quarter of Salik on the stock market, | and it kept the other three quarters.", "In *2022* the government sold *a quarter* of Salik on the stock market, | and it kept the other *three quarters.*")])
 sc("f-rent", "photo", enter="fade", props={"kicker": "The housing fee", "title": "5% of your yearly rent", "titleCue": "f5",
-        "shots": [C("marina-sunset"), C("keys", "f5"), C("villa", "fbill")]}, lines=[
+        "shots": [C("marina-sunset", start=12), C("villa", "fbill")]}, lines=[
     L("Stay longer and rent a flat, | and the city takes {f5}five percent of your yearly rent as a housing fee.", "Stay longer and rent a flat, | and the city takes *5% of your yearly rent* as a housing fee."),
     L("{fbill}It's added to your electricity and water bill, every month.", "It's added to your *electricity and water bill,* every month.")])
-sc("f-r2", "receipt", tone="cream", props=receipt(2, ["f1360"], note="*On a flat at AED 100,000 a year: AED 5,000 ≈ $1,360"), lines=[
+sc("f-r2", "receipt", tone="cream", props=receipt(3, ["f1360"], note="*On a flat at AED 100,000 a year: AED 5,000 ≈ $1,360"), lines=[
     L("On a flat costing a hundred thousand dirhams a year, | that's about {f1360}thirteen hundred and sixty dollars.", "On a flat costing *100,000 dirhams* a year, | that's about *$1,360.*"),
     L("It's council tax, really, {ffancy}in fancy dress.", "It's council tax, really, *in fancy dress.*")])
 sc("f-work", "photo", enter="fade", props={"kicker": "Work permits", "title": "Up to $940 for 2 years", "titleCue": "f940",
@@ -151,7 +153,7 @@ sc("f-work", "photo", enter="fade", props={"kicker": "Work permits", "title": "U
     L("Take a job there, | and your employer has to pay for your work permit.", "Take a job there, | and your employer has to pay for your *work permit.*"),
     L("That can cost {f940}up to about nine hundred and forty dollars for two years.", "That can cost up to about *$940* for *two years.*")])
 sc("f-emirati", "grid", props={"kicker": "Dubai's residents", "value": 7, "color": "green", "cue": "femirati", "fillDur": 1.0,
-        "big": "Fewer than 1 in 10", "bigCue": "femirati", "text": "are Emirati citizens. Everyone else needs a work permit to work",
+        "big": "Under 10%", "bigCue": "femirati", "text": "are Emirati citizens. Everyone else needs a work permit to work",
         "source": "Estimates of the Emirati share run from about 6% to 8%. Grid illustrative at 7%"}, lines=[
     L("And in Dubai, that covers almost everyone, | because {femirati}fewer than one in ten of the people living there | are Emirati citizens.",
       "And in Dubai, that covers *almost everyone,* | because *fewer than 1 in 10* of the people living there | are Emirati citizens.")])
@@ -195,13 +197,13 @@ sc("e-plane", "photo", props={"kicker": "Emirates, Dubai's airline", "title": "T
         "shots": [C("takeoff"), C("jet", "e15")]}, lines=[
     L("Even Dubai's own airline pays.", "Even Dubai's own *airline* pays."),
     L("Emirates now pays {e15}fifteen percent tax on its profits, | up from nine.", "Emirates now pays *15% tax* on its profits, | up from *9.*")])
-OWN1 = [{"id": "gov", "label": "Government of Dubai", "cue": "eown"},
+OWN1 = [{"id": "gov", "label": "Government of Dubai"},
         {"id": "icd", "label": "Investment Corporation of Dubai", "sub": "the government's investment company", "parent": "gov", "cue": "eicd"},
         {"id": "ek", "label": "Emirates Group", "sub": "airline", "parent": "icd", "cue": "eicd", "delay": 0.8}]
 sc("e-owners", "owners", tone="cream", props={"kicker": "What Dubai's government owns", "nodes": OWN1, "source": "Our own name cards, not company logos"}, lines=[
     L("And that's a clue to the second part of the answer.", "And that's a clue to the *second part* of the answer."),
     L("Dubai's government doesn't just run the city.", "Dubai's government doesn't just *run the city.*"),
-    L("{eown}It owns businesses too, | starting with that airline.", "It *owns businesses* too, | starting with that airline."),
+    L("It owns businesses too, | starting with that airline.", "It *owns businesses* too, | starting with that airline."),
     L("Emirates belongs to the {eicd}Investment Corporation of Dubai, | the government's own investment company.", "Emirates belongs to the *Investment Corporation of Dubai,* | the government's own investment company.")])
 sc("e-profit", "split", props={"kicker": "Emirates Group, year to March 2026",
         "left": {"label": "Record profit before tax", "value": 6.6, "decimals": 1, "prefix": "$", "unit": "billion", "caption": "AED 24.4 billion", "cue": "e66", "color": "green"},
@@ -209,10 +211,11 @@ sc("e-profit", "split", props={"kicker": "Emirates Group, year to March 2026",
         "source": "Source: Emirates Group annual results, May 2026"}, lines=[
     L("In the year to March twenty twenty-six, | the Emirates Group made a record profit | of {e66}six point six billion dollars before tax.", "In the year to March *2026,* | the Emirates Group made a *record profit* | of *$6.6 billion* before tax."),
     L("Out of that, it paid its owner a share of the profits, | called {ediv}a dividend, | of about a billion dollars.", "Out of that, it paid its owner a share of the profits, | called a *dividend,* | of about *$1 billion.*")])
+sc("e-salik", "clip", enter="fade", props={"clip": "traffic-2", "start": 9, "move": "in", "kicker": "Salik, the toll company", "title": "And plenty more", "titleCue": "emore"}, lines=[
+    L("Then there's the toll company, Salik, | {emore}and plenty more.", "Then there's the toll company, *Salik,* | and plenty more.")])
 sc("e-sixth", "groupgrid", props={"kicker": "Dubai's budget, 2024: every square is 1%", "groups": [
         {"value": 17, "color": "green", "label": "Businesses and investments the government owns", "big": "1/6", "cue": "esixth"}],
         "source": "Budget estimate. Source: Dubai Law No. (20) of 2023"}, lines=[
-    L("Then there's the toll company, Salik, | and plenty more.", "Then there's the toll company, *Salik,* | and plenty more."),
     L("Altogether, the government's businesses and investments | were expected to bring in {esixth}about a sixth of its budget | in twenty twenty-four.", "Altogether, the government's businesses and investments | were expected to bring in about *a sixth* of its budget | in *2024.*")])
 sc("e-great", "photo", enter="fade", props={"shots": [C("skyline-dusk", start=6), C("cranes", "e2009", old=True)]}, lines=[
     L("Owning companies is a great way to pay for a city, | as long as the companies keep making money.", "Owning companies is a great way to pay for a city, | as long as the companies *keep making money.*"),
@@ -311,10 +314,10 @@ sc("end", "end", props={"kicker": "Money Stories Forever", "title": "Subscribe t
 # ---------------- Footage (Pixabay ids, picked from searches on 9 December 2026) ----------------
 CLIPS = {
     "szr": 48504, "szr-2": 48504, "metro": 203953, "airport": 51857, "burj-al-arab": 339596, "bins": 47516,
-    "marina-night": 203951, "downtown": 110937, "skyline-dusk": 122679, "fountain": 163160, "downtown-aerial": 108522,
-    "downtown-aerial-2": 108523, "traffic": 108530, "traffic-2": 108529, "pool": 211152, "marina-sunset": 122679, "keys": 131988,
+    "marina-night": 203951, "downtown": 26114, "skyline-dusk": 264535, "fountain": 163160, "downtown-aerial": 108522,
+    "downtown-aerial-2": 108523, "traffic": 108530, "traffic-2": 108529, "pool": 25905, "marina-sunset": 203951,
     "villa": 143861, "workers": 67460, "office": 27091, "office-2": 6395, "palm": 39760, "mall": 12876, "takeoff": 176930,
-    "jet": 3473, "cranes": 3992, "cranes-2": 52890, "abu-dhabi": 47052, "burj": 265261, "burj-2": 203952, "burj-dusk": 31956,
+    "jet": 3473, "cranes": 3992, "cranes-2": 206315, "abu-dhabi": 47052, "burj": 265261, "burj-2": 203952, "burj-dusk": 31956,
     "fireworks": 46950, "family": 172686, "family-2": 172667, "calculator": 3928, "phone": 202987, "contract": 198890,
     "skyline-night": 203951,
     # tall (9:16) clips for the Shorts
@@ -351,9 +354,9 @@ CUTS = {
         T("sb-paid", "deadline", [L("On the day it fell due, | {sbad}Abu Dhabi, next door, | handed over {sb10}ten billion dollars.", "On the day it fell due, | *Abu Dhabi,* next door, | handed over *$10 billion.*")],
           {"kicker": "14 December 2009", "date": {"day": "14", "month": "DEC", "year": "2009"}, "bill": {"title": "Nakheel Islamic bond", "amount": "$3.52 billion", "due": "Due 14 December 2009"},
            "paid": {"cue": "sb10", "text": "PAID", "by": "with Abu Dhabi's money"}}, tone="cream"),
-        T("sb-open2", "clip", [L("Three weeks later, | the tower {sbopen}opened, | with a new name.", "Three weeks later, | the tower *opened,* | with *a new name.*")],
+        T("sb-open2", "clip", [L("Three weeks later, | the tower {sbopen}opened, | with a new name.", "Three weeks later, | the tower *opened,* | with *a new name.*", beat=0.6)],
           {"clip": "v-downtown", "move": "in", "kicker": "4 January 2010", "title": "Opening day", "titleCue": "sbopen"}),
-        T("sb-name", "nameplate", [L("[beat 0.6] {sbkh}Burj Khalifa, | after {sbsheikh}Sheikh Khalifa, | the ruler of Abu Dhabi.", "*Burj Khalifa,* | after Sheikh Khalifa, | the ruler of *Abu Dhabi.*")],
+        T("sb-name", "nameplate", [L("{sbkh}Burj Khalifa, | after {sbsheikh}Sheikh Khalifa, | the ruler of Abu Dhabi.", "*Burj Khalifa,* | after Sheikh Khalifa, | the ruler of *Abu Dhabi.*")],
           {"from": "BURJ DUBAI", "to": "BURJ KHALIFA", "cue": "sbkh", "card": {"name": "Sheikh Khalifa bin Zayed Al Nahyan", "role": "Ruler of Abu Dhabi", "cue": "sbsheikh"}}, major=True, sound="reveal"),
         T("sb-end", "clip", [L("Officially, nobody said what Abu Dhabi got in return.", "Officially, *nobody said* what Abu Dhabi got in return."),
                              L("{sbname}But his name is now on the tallest building in the world.", "But his name is now on *the tallest building in the world.*")],
@@ -385,14 +388,14 @@ CUTS = {
         T("so-myth", "clip", [L("Dubai isn't rich because of oil.", "Dubai *isn't rich* because of oil.")], {"clip": "v-towers", "move": "in"}),
         T("so-map", "map", [L("Almost all of the UAE's oil | sits under {soad}Abu Dhabi, next door.", "Almost all of the UAE's oil | sits under *Abu Dhabi,* next door."),
                             L("{so90}Well over nine tenths of it.", "*Well over nine tenths* of it.")],
-          {"center": [54.3, 24.3], "span": 5.2, "countries": [{"name": "United Arab Emirates", "color": "navy3"}],
+          {"center": [54.3, 24.3], "span": 5.2, "countries": [{"name": "United Arab Emirates", "color": "blue"}],
            "points": [{"lon": 55.27, "lat": 25.2, "label": "Dubai"}, {"lon": 54.37, "lat": 24.45, "label": "Abu Dhabi", "cue": "soad", "side": "left"},
                       {"lon": 53.2, "lat": 23.6, "kind": "oil", "cue": "so90"}, {"lon": 52.5, "lat": 24.1, "kind": "oil", "cue": "so90", "delay": 0.2},
                       {"lon": 53.9, "lat": 23.3, "kind": "oil", "cue": "so90", "delay": 0.4}],
            "source": "Estimates: 92 to 96%. Oil drops illustrative"}),
         T("so-1966", "drill", [L("Dubai did strike oil, | offshore, in {so66}nineteen sixty-six.", "Dubai did strike oil, | offshore, in *1966.*"),
                                L("But its share was small.", "But its share was *small.*")],
-          {"cue": "so66", "label": "Fateh field", "text": "Offshore Dubai, 1966", "startDepth": 0.25}),
+          {"cue": "so66", "label": "1966", "text": "Fateh field, offshore Dubai", "sea": "Arabian Gulf", "startDepth": 0.25}),
         T("so-4", "grid", [L("In its twenty twenty-four budget, | oil was expected to bring in | {so4}just four percent of the government's money.", "In its *2024* budget, | oil was expected to bring in | just *4%* of the government's money.")],
           {"value": 4, "color": "amber", "cue": "so4", "fillDur": 0.6, "big": "4%", "bigCue": "so4", "text": "from oil (2024 budget estimate)"}),
         T("so-rest", "groupgrid", [L("{so8}Customs brought in eight. | {so14}Taxes, fourteen. | {so17}The airline and other businesses the government owns, | seventeen.",
@@ -401,7 +404,7 @@ CUTS = {
           {"kicker": "Dubai's budget, 2024", "groups": [dict(BUDGET[0], cue="so4b", dur=0.3), dict(BUDGET[1], cue="so8"), dict(BUDGET[2], cue="so14"), dict(BUDGET[3], cue="so17"), dict(BUDGET[4], cue="so56")]}),
         T("so-fees", "photo", [L("{sofees}Hotel nights, toll gates, rent, permits, property.", "Hotel nights, toll gates, rent, permits, property.")],
           {"shots": [V("v-sea"), V("v-night-roads", cue="sotoll"), V("v-downtown", cue="sorent")]}),
-        T("so-end", "clip", [L("{soend}Dubai didn't strike it rich. | It sends you the bill.", "Dubai didn't *strike it rich.* | It sends you *the bill.*")],
+        T("so-end", "clip", [L("{soend}Dubai didn't strike it rich. | {sobill}It sends you the bill.", "Dubai didn't *strike it rich.* | It sends you *the bill.*")],
           {"clip": "v-burj", "move": "out", "title": "It sends you the bill", "titleCue": "sobill"}),
     ], ending=True),
 }

@@ -373,12 +373,12 @@ export const Drill: Template = ({ s }) => {
         </g>
         {/* oil rising up the pipe once struck */}
         {struck && <line x1={rx} y1={tip} x2={rx} y2={lerp(tip, seaTop - 40, clamp01((t - hit) * 0.9))} stroke={C.yellow} strokeWidth={9} strokeLinecap="round" />}
-        <text x={W * 0.06} y={seaTop + 50} fontFamily={F.body} fontWeight={700} fontSize={26} fill={C.cream} opacity={0.55}>North Sea</text>
+        <text x={W * 0.06} y={seaTop + 50} fontFamily={F.body} fontWeight={700} fontSize={26} fill={C.cream} opacity={0.55}>{p.sea ?? "North Sea"}</text>
         <text x={W * 0.06} y={bed + 60} fontFamily={F.body} fontWeight={700} fontSize={26} fill={C.cream} opacity={0.45}>Seabed</text>
       </svg>
       {p.label && (
         <div style={{ position: "absolute", left: l.tall ? 0 : rx + W * 0.2 + 120, width: l.tall ? W : undefined, top: l.tall ? oilY + 110 : oilY - 120, textAlign: l.tall ? "center" : "left", opacity: struck ? 1 : 0, transform: `scale(${labelPop})`, transformOrigin: "0% 50%" }}>
-          <div style={{ fontFamily: F.head, fontWeight: 900, fontSize: l.tall ? 120 : 130, color: C.yellow, letterSpacing: -2, lineHeight: 1, textShadow: `0 0 40px ${C.yellow}66` }}>{p.label}</div>
+          <div style={{ fontFamily: F.head, fontWeight: 900, fontSize: (l.tall ? 120 : 130) * (String(p.label).length > 9 ? 0.62 : 1), color: C.yellow, letterSpacing: -2, lineHeight: 1, textShadow: `0 0 40px ${C.yellow}66` }}>{p.label}</div>
           {p.text && <Body tone="navy" size={38} style={{ color: C.cream, marginTop: 10 }}>{p.text}</Body>}
         </div>
       )}
