@@ -3,12 +3,12 @@
 *Prepared 9 December 2026. Upload by 10 December. Only after you have watched the draft and are happy with it.*
 
 ## Before uploading
-- [ ] Watch `dubai-tax.mp4` (sent in the chat) and the three Shorts. If you want changes, tell Claude first: small line or picture changes are quick.
+- [ ] Watch `dubai-tax-upload.mp4` (sent in the chat) and the three Shorts. If you want changes, tell Claude first: small line or picture changes are quick.
 - [ ] Listen for these names: dirham, Salik, Nakheel, Jumeirah, Burj Khalifa.
 - [ ] Save the video to the Drive folder "YouTube Business - Videos".
 
 ## Upload (YouTube Studio → Create → Upload video)
-1. **File:** `dubai-tax.mp4` (about 9:15, 1080p).
+1. **File:** `dubai-tax-upload.mp4` (about 9:15, 1080p, 313 MB).
 2. **Title:** Dubai Charges No Income Tax. So Who's Paying? (other options in `packaging.md`).
 3. **Description:** paste all of `projects/dubai-tax/description.txt` (sent in the chat): the summary, the chapters, the sources and the credits.
 4. **Thumbnail:** your pick from `out/dubai-tax-thumbnails/` (my pick: `thumbnail-A-you-are.jpg`).
@@ -20,7 +20,7 @@
    - **Language:** English. **Captions:** let YouTube make them, then check "Salik", "Nakheel", "Jumeirah" and "dirham".
    - **Category:** Education.
    - **Chapters:** already in the description; YouTube picks them up by itself ("Automatic chapters" can stay off).
-7. **Video elements → End screen:** END_SCREEN_LINE
+7. **Video elements → End screen:** the end card is on screen for the last 8 seconds (about 9:07 to 9:15). Add **Subscribe** over the round box and **Video → Best for viewer** over the big box.
 8. **Visibility:** Unlisted (or Schedule). Wait until the checks finish and the HD version is ready, then publish.
 
 ## After publishing

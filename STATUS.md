@@ -10,7 +10,7 @@ updated: 2026-12-09
 *Read by the owner's YouTube HQ dashboard. Keep it short. Every session in this repo updates it when a video changes stage, the next step changes, or an idea is added. Queue lines use the form `- stage: Title (short note)`, with stage one of: idea, scripting, script approved, in production, draft review, scheduled, published.*
 
 ## Now (morning report, 9 December)
-- **Ready for you to watch:** the Dubai video (`dubai-tax.mp4`, 9:15) and three Shorts (`dubai-tax-short-burj.mp4`, `-short-bill.mp4`, `-short-oil.mp4`), all sent in the chat. Save them to the Drive folder "YouTube Business - Videos".
+- **Ready for you to watch:** the Dubai video (`dubai-tax-upload.mp4`, 9:15) and three Shorts (`dubai-tax-short-burj.mp4`, `-short-bill.mp4`, `-short-oil.mp4`), all sent in the chat. Save them to the Drive folder "YouTube Business - Videos".
 - **Upload pack:** titles and thumbnails in `projects/dubai-tax/packaging.md` (thumbnails A–C in `out/dubai-tax-thumbnails/`, my pick A "YOU ARE."); description with chapters, sources and credits in `projects/dubai-tax/description.txt`; tags in `packaging.md`; Shorts titles and descriptions in `projects/dubai-tax/shorts.md`; step-by-step upload in `projects/dubai-tax/upload.md`.
 - **Script changes to check:** the 13 numbered changes in `projects/dubai-tax/brief.md` section 3b (new hook, "you might be paying" payoff, punchier lines). Draft 1 is kept in `projects/dubai-tax/archive/`. No new facts.
 - **Shorts, the new way:** each has its own 39–48 s script and voiceover, a hook in the first second, one story and a payoff. The rule is now in `docs/05` and `docs/13`.
