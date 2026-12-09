@@ -62,24 +62,6 @@
   "page": "https://pixabay.com/videos/id-203951/",
   "needs_credit": false
  },
- "downtown": {
-  "title": "Pixabay video 110937 by criss1234",
-  "author": "criss1234",
-  "licence": "Pixabay Content License",
-  "licence_url": "https://pixabay.com/service/license-summary/",
-  "credit": "criss1234 / Pixabay",
-  "page": "https://pixabay.com/videos/id-110937/",
-  "needs_credit": false
- },
- "skyline-dusk": {
-  "title": "Pixabay video 122679 by RicardoVallejos",
-  "author": "RicardoVallejos",
-  "licence": "Pixabay Content License",
-  "licence_url": "https://pixabay.com/service/license-summary/",
-  "credit": "RicardoVallejos / Pixabay",
-  "page": "https://pixabay.com/videos/id-122679/",
-  "needs_credit": false
- },
  "fountain": {
   "title": "Pixabay video 163160 by livesmart",
   "author": "livesmart",
@@ -123,33 +105,6 @@
   "licence_url": "https://pixabay.com/service/license-summary/",
   "credit": "Galaxy7894 / Pixabay",
   "page": "https://pixabay.com/videos/id-108529/",
-  "needs_credit": false
- },
- "pool": {
-  "title": "Pixabay video 211152 by nuwaus",
-  "author": "nuwaus",
-  "licence": "Pixabay Content License",
-  "licence_url": "https://pixabay.com/service/license-summary/",
-  "credit": "nuwaus / Pixabay",
-  "page": "https://pixabay.com/videos/id-211152/",
-  "needs_credit": false
- },
- "marina-sunset": {
-  "title": "Pixabay video 122679 by RicardoVallejos",
-  "author": "RicardoVallejos",
-  "licence": "Pixabay Content License",
-  "licence_url": "https://pixabay.com/service/license-summary/",
-  "credit": "RicardoVallejos / Pixabay",
-  "page": "https://pixabay.com/videos/id-122679/",
-  "needs_credit": false
- },
- "keys": {
-  "title": "Pixabay video 131988 by Dx21",
-  "author": "Dx21",
-  "licence": "Pixabay Content License",
-  "licence_url": "https://pixabay.com/service/license-summary/",
-  "credit": "Dx21 / Pixabay",
-  "page": "https://pixabay.com/videos/id-131988/",
   "needs_credit": false
  },
  "villa": {
@@ -393,6 +348,42 @@
   "licence_url": "https://pixabay.com/service/license-summary/",
   "credit": "43413641 / Pixabay",
   "page": "https://pixabay.com/videos/id-209890/",
+  "needs_credit": false
+ },
+ "downtown": {
+  "title": "Pixabay video 26114 by guardiola86",
+  "author": "guardiola86",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "guardiola86 / Pixabay",
+  "page": "https://pixabay.com/videos/id-26114/",
+  "needs_credit": false
+ },
+ "skyline-dusk": {
+  "title": "Pixabay video 264535 by conghuynh8",
+  "author": "conghuynh8",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "conghuynh8 / Pixabay",
+  "page": "https://pixabay.com/videos/id-264535/",
+  "needs_credit": false
+ },
+ "pool": {
+  "title": "Pixabay video 25905 by Engin_Akyurt",
+  "author": "Engin_Akyurt",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "Engin_Akyurt / Pixabay",
+  "page": "https://pixabay.com/videos/id-25905/",
+  "needs_credit": false
+ },
+ "marina-sunset": {
+  "title": "Pixabay video 203951 by maksoy",
+  "author": "maksoy",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "maksoy / Pixabay",
+  "page": "https://pixabay.com/videos/id-203951/",
   "needs_credit": false
  }
 }
