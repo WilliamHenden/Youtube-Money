@@ -1,6 +1,6 @@
 # Dubai Shorts (made the new way, 9 December 2026)
 
-**New this time (owner, 9 December):** each Short is its own mini-video, not a clip cut from the documentary. Each has its own script written for Shorts (30–50 s), its own voiceover with James, a hook in the first 1–2 seconds, one story, a payoff, and tall 9:16 pictures that change every 1–3 seconds. The documentary's graphics are reused where they fit (the nameplate, the deadline calendar, the receipt, the payslip, the budget grid, the map). The rule is in `docs/05` and `docs/13` section 9. The scripts are in `make_script.py` (the `CUTS` at the bottom).
+**New this time (owner, 9 December):** each Short is its own mini-video, not a clip cut from the documentary. Each has its own script written for Shorts (30–50 s), its own voiceover with James, a hook in the first 1–2 seconds, one story, a payoff, and tall 9:16 pictures that change every 1–3 seconds. The documentary's graphics are reused where they fit (the nameplate, the deadline calendar, the receipt, the payslip, the budget grid, the map). The rule is in `docs/05` and `docs/13` section 10. The scripts are in `make_script.py` (the `CUTS` at the bottom).
 
 Files: `out/dubai-tax-short-burj.mp4`, `out/dubai-tax-short-bill.mp4`, `out/dubai-tax-short-oil.mp4` (1080×1920, sent in the chat).
 

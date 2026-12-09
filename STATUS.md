@@ -31,6 +31,7 @@ updated: 2026-12-09
 - Claude: make any changes, re-render only what changed.
 - Owner: upload the Dubai video and Shorts (`projects/dubai-tax/upload.md`); pick a thumbnail.
 - Owner: add the America video to the Norway video's end screen, if not done.
+- Owner: pick a narrator voice (A, B, C or keep James) at https://claude.ai/artifact/LMfaWxRoE5U7zDoVdrApXt and OK the catchiness playbook for video 4 on (`docs/20-catchiness-playbook.md`, proposed).
 - Next video: pick video 4 from `docs/18-video-ideas.md` (a new voice is planned from video 4).
 
 ## Ideas
