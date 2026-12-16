@@ -35,6 +35,7 @@ Some people will only listen. The video has to work with the screen off.
 
 - **Catchy, not breathless (owner, 9 December 2026).** Shorter sentences (the Dubai draft 2 averages 12 words), a turn every paragraph or so that adds tension ("But one bill mattered more than the rest"), and a few moments of personality or light humour ("council tax, really, in fancy dress"). Tension comes from plain turns, not stock phrases: "here's the thing" and its cousins stay banned.
 - **One idea per sentence.** Most sentences run 10 to 25 words. A short one now and then for emphasis. The Norway draft averages 16 words, with only two over 30.
+- **Every voiceover line is a full sentence a real person would say out loud (owner, 16 December 2026; permanent, videos and Shorts).** Keep the small joining words ("if", "when", "so", "you", "the", "that's why"); never clip a line to save words. Wrong: "Check into a hotel and you get charged…". Right: "If you check into a hotel, you get charged…". Read each line aloud before finishing a script; if it sounds like a headline or a list, rewrite it.
 - **Full sentences that flow into each other.** No strings of clipped fragments.
 - **Keep the subject and its verb together.** Don't park a long clause between them: the listener can't re-read.
 - **Put the important thing at the end of the sentence,** where the voice naturally lands on it.
