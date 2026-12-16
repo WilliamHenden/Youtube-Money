@@ -2,6 +2,8 @@
 
 **New this time (owner, 9 December):** each Short is its own mini-video, not a clip cut from the documentary. Each has its own script written for Shorts (30–50 s), its own voiceover with James, a hook in the first 1–2 seconds, one story, a payoff, and tall 9:16 pictures that change every 1–3 seconds. The documentary's graphics are reused where they fit (the nameplate, the deadline calendar, the receipt, the payslip, the budget grid, the map). The rule is in `docs/05` and `docs/13` section 10. The scripts are in `make_script.py` (the `CUTS` at the bottom).
 
+**Re-voiced 16 December (owner):** Shorts 2 and 3 had lines the owner doesn't like ("quietly charges you", "Add it all up") and clipped lines that break the full-sentence rule (docs/13 §3). Eight lines were rewritten ("If you check into…", "If you drive under a toll gate, you pay every time.", "That's well over nine tenths of it.", "That's money from hotel nights…") and both Shorts re-rendered.
+
 Files: `out/dubai-tax-short-burj.mp4`, `out/dubai-tax-short-bill.mp4`, `out/dubai-tax-short-oil.mp4` (1080×1920, sent in the chat).
 
 **How to upload each one** (YouTube Studio → Create → Upload, from the phone app or the website):
@@ -22,7 +24,7 @@ Files: `out/dubai-tax-short-burj.mp4`, `out/dubai-tax-short-bill.mp4`, `out/duba
 ## Short 2: "Dubai's tax-free bill" (39 s, loops)
 
 - **On screen in the first second:** the payslip with income tax counting to zero, and "No income tax. But…".
-- **Story:** Dubai has no income tax, so here's what it charges you instead: the receipt prints a line for each fee between quick clips (hotel nights, toll gates, 5% of your rent, work permits, 4% when you buy a home); add it up and fees and fines were expected to bring in more than half of the government's money.
+- **Story:** Dubai has no income tax, so here's what it charges you instead: the receipt prints a line for each fee between quick clips (hotel nights, toll gates, 5% of your rent, work permits, 4% when you buy a home); once you add them all up, fees and fines were expected to bring in more than half of the government's money.
 - **Ending:** "So you still pay. Just not on your payslip." It loops straight back to "Dubai has no income tax."
 - **Title:** Dubai Has No Income Tax. Here's What It Charges You Instead
 - **Description:**

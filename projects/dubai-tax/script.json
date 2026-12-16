@@ -2261,8 +2261,8 @@
      "tone": "navy",
      "lines": [
       {
-       "say": "{slhotel}Check into a five-star hotel, | and every night adds twenty dirhams to your bill.",
-       "show": "Check into a five-star hotel, | and every night adds *20 dirhams* to your bill."
+       "say": "{slhotel}If you check into a five-star hotel, | every night adds twenty dirhams to your bill.",
+       "show": "If you check into a five-star hotel, | every night adds *20 dirhams* to your bill."
       }
      ],
      "props": {
@@ -2278,8 +2278,8 @@
      "tone": "navy",
      "lines": [
       {
-       "say": "Drive under a {sltoll}toll gate, | and it quietly charges you.",
-       "show": "Drive under a *toll gate,* | and it quietly *charges you.*"
+       "say": "If you drive under a {sltoll}toll gate, | you pay every time.",
+       "show": "If you drive under a *toll gate,* | you *pay every time.*"
       }
      ],
      "props": {
@@ -2295,8 +2295,8 @@
      "tone": "cream",
      "lines": [
       {
-       "say": "Rent a flat, | and {slrent}five percent of your yearly rent goes to the city, | added to your electricity bill.",
-       "show": "Rent a flat, | and *5% of your yearly rent* goes to the city, | added to your electricity bill."
+       "say": "If you rent a flat, | {slrent}five percent of your yearly rent goes to the city, | added to your electricity bill.",
+       "show": "If you rent a flat, | *5% of your yearly rent* goes to the city, | added to your electricity bill."
       }
      ],
      "props": {
@@ -2330,8 +2330,8 @@
      "tone": "navy",
      "lines": [
       {
-       "say": "Get a job, | and your employer pays {sljob}up to about nine hundred and forty dollars | for your work permit.",
-       "show": "Get a job, | and your employer pays up to about *$940* | for your work permit."
+       "say": "If you get a job, | your employer pays {sljob}up to about nine hundred and forty dollars | for your work permit.",
+       "show": "If you get a job, | your employer pays up to about *$940* | for your work permit."
       }
      ],
      "props": {
@@ -2347,8 +2347,8 @@
      "tone": "navy",
      "lines": [
       {
-       "say": "Buy a home, | and {slhome}four percent of the price | goes to the Land Department.",
-       "show": "Buy a home, | and *4% of the price* | goes to the Land Department."
+       "say": "If you buy a home, | {slhome}four percent of the price | goes to the Land Department.",
+       "show": "If you buy a home, | *4% of the price* | goes to the Land Department."
       }
      ],
      "props": {
@@ -2364,8 +2364,8 @@
      "tone": "cream",
      "lines": [
       {
-       "say": "{slall}Add it all up, | and fees and fines were expected to bring in | more than half of the government's money.",
-       "show": "Add it all up, | and fees and fines were expected to bring in | *more than half* of the government's money."
+       "say": "{slall}Once you add them all up, | fees and fines were expected to bring in | more than half of the government's money.",
+       "show": "Once you add them all up, | fees and fines were expected to bring in | *more than half* of the government's money."
       }
      ],
      "props": {
@@ -2470,8 +2470,8 @@
        "show": "Almost all of the UAE's oil | sits under *Abu Dhabi,* next door."
       },
       {
-       "say": "{so90}Well over nine tenths of it.",
-       "show": "*Well over nine tenths* of it."
+       "say": "{so90}That's well over nine tenths of it.",
+       "show": "That's *well over nine tenths* of it."
       }
      ],
      "props": {
@@ -2621,8 +2621,8 @@
      "tone": "navy",
      "lines": [
       {
-       "say": "{sofees}Hotel nights, {sotoll}toll gates, {sorent}rent, permits, property.",
-       "show": "Hotel nights, toll gates, rent, permits, property."
+       "say": "{sofees}That's money from hotel nights, {sotoll}toll gates, {sorent}rent, permits and property.",
+       "show": "That's money from hotel nights, toll gates, rent, permits and property."
       }
      ],
      "props": {
