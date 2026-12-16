@@ -13,10 +13,16 @@ data = {
   "tags": "Dubai, Dubai tax, no income tax, UAE, Burj Khalifa, Abu Dhabi, tax free, economics, money",
   "videoParts": parts,
   "thumbs": [
-    {"file": "thumbnail-A-you-are.jpg", "name": "A", "alt": "Dubai skyline at dusk with the words YOU ARE.", "idea": "the skyline at dusk, “YOU ARE.” It answers the title's question."},
-    {"file": "thumbnail-B-the-catch.jpg", "name": "B", "alt": "A receipt unrolling from Burj Khalifa with THE CATCH", "idea": "a receipt unrolling from Burj Khalifa, “THE CATCH”."},
-    {"file": "thumbnail-C-zero.jpg", "name": "C", "alt": "Burj Khalifa with a gold 0% and a red question mark", "idea": "Burj Khalifa, a gold “0%” and a red question mark."},
+    {"file": "test-3-not-oil.jpg", "name": "Not oil", "alt": "An empty rusty oil barrel on the sand in front of the Dubai skyline, with the words NOT OIL", "idea": "An empty oil barrel in front of Dubai. It says the money isn't coming from where you'd guess (oil is about 4% of the budget), so you want to know what is.", "mine": True},
+    {"file": "test-2-renamed.jpg", "name": "Renamed", "alt": "Burj Khalifa at dusk, the words BURJ DUBAI crossed out in red, KHALIFA below", "idea": "The tower's first name crossed out. Why would the world's tallest building change its name on opening day?"},
+    {"file": "test-1-your-bill.jpg", "name": "Your bill", "alt": "A long till receipt unrolling over the Dubai skyline, with the words YOUR BILL", "idea": "A receipt as long as a skyscraper. It says the cost lands on you, without saying how."}
   ],
+  "feed": [
+    {"file": "feed-norway.jpg", "title": "Norway's $2.3 Trillion Vs Britain's Nothing"},
+    {"file": "DUBAI", "title": "Dubai Charges No Income Tax. So Who's Paying?"},
+    {"file": "feed-america.jpg", "title": "America's Infinite Money Glitch"}
+  ],
+
   "shorts": [
     {"file": "short-burj.mp4", "save": "dubai-short-1-burj.mp4", "when": "Today, with the video", "len": "48 seconds · the strongest",
      "title": "The World's Tallest Building Changed Its Name on Opening Day",
@@ -30,5 +36,15 @@ data = {
   ],
 }
 html = (here / "template.html").read_text().replace("__DATA__", json.dumps(data, ensure_ascii=False).replace("<", "\\u003c"))
-(root / "out/dubai-upload-page/index.html").write_text(html)
+page = root / "out/dubai-upload-page"
+# thumbnails: the three test options, plus Norway and America for the phone-feed preview
+from PIL import Image
+for t in data["thumbs"]:
+    shutil.copy(root / "out/dubai-tax-thumbnails" / t["file"], page / t["file"])
+for src, dst in [("out/norway-fund-thumbnails/thumbnail-D-chatgpt.jpg", "feed-norway.jpg"),
+                 ("out/america-debt-thumbnails/thumbnail-A-capitol.jpg", "feed-america.jpg")]:
+    Image.open(root / src).convert("RGB").resize((640, 360), Image.LANCZOS).save(page / dst, quality=85)
+for old in page.glob("thumbnail-*.jpg"):
+    old.unlink()
+(page / "index.html").write_text(html)
 print("ok", parts, "video parts,", len(chapters), "chapters")

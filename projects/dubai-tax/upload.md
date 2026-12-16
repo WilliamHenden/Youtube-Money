@@ -11,7 +11,7 @@
 1. **File:** `dubai-tax-upload.mp4` (about 9:15, 1080p, 313 MB).
 2. **Title:** Dubai Charges No Income Tax. So Who's Paying? (other options in `packaging.md`).
 3. **Description:** paste all of `projects/dubai-tax/description.txt` (sent in the chat): the summary, the chapters, the sources and the credits.
-4. **Thumbnail:** your pick from `out/dubai-tax-thumbnails/` (my pick: `thumbnail-A-you-are.jpg`).
+4. **Thumbnail:** Test & Compare with all three new options in `out/dubai-tax-thumbnails/` (`test-1-your-bill.jpg`, `test-2-renamed.jpg`, `test-3-not-oil.jpg`; redone 16 December). If Test & Compare isn't offered, use your pick (my suggestion: `test-3-not-oil.jpg`).
 5. **Audience:** "No, it's not made for kids."
 6. **Show more:**
    - **Paid promotion:** leave unticked.
@@ -26,6 +26,6 @@
 ## After publishing
 - [ ] Upload the Shorts (steps in `shorts.md`), each with this video as its **Related video**.
 - [ ] Add this video to the America video's end screen ("Choose specific video"), or leave both on "Best for viewer".
-- [ ] **Test & Compare:** open this video → Thumbnail → Test & Compare, and add the other two thumbnails.
+- [ ] **Test & Compare:** if not done on upload, open this video → Thumbnail → Test & Compare, and add all three new thumbnails.
 - [ ] Pin a comment if you like (for example: "Would you trade income tax for a fee on everything?").
 - [ ] After 2 weeks, check the click-through rate. Below about 3%: tell Claude, and we try a new title or thumbnail.

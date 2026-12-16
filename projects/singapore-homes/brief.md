@@ -27,9 +27,9 @@
 | 5. No lecture transitions | None ("to understand…" never used); background is inside the fire and the payslip |
 | 6. Something at stake in every section | A fire and 16,000 homeless; flats nobody can afford; land; prices; the countdown |
 | 7. Fairness with an edge | The two camps on the leases, with what happens to the viewer's kind of family if each is right |
-| 8. One wry line about every 90 s | "…not a pace that beats a fire", the payslip "already spoken for", "a hard sell in Britain", the million-dollar flat, "Exactly one lifetime" |
+| 8. One wry line about every 90 s | "…not a pace that beats a fire", the payslip "already spoken for", "a hard sell in Britain", the million-dollar flat, "and not a day longer" |
 | 9. Rhythm: 10–20 words, a short line to land a point | Throughout |
-| 10. End: payoff, answer, lesson, last line with a twist | The fire and the 99 years: "Exactly one lifetime." Then the fixed outro |
+| 10. End: payoff, answer, lesson, last line with a twist | The fire and the 99 years: "built to last a lifetime, and not a day longer." Then the fixed outro |
 
 The owner's earlier rules still apply: two questions at most (the hook's question and "So does it work?"), no chapter cards, the opening question isn't asked again, plain words, the fixed outro.
 
@@ -44,7 +44,7 @@ The owner's earlier rules still apply: two questions at most (the hook's questio
 | 2:35 | 1964: selling flats nobody could afford; 1968: the CPF trick; 37% | 230 | ⟶ 4:00 "one problem money couldn't solve" |
 | 4:05 | Subscribe moment | 25 | |
 | 4:15 | The land: 1966 law, a third of the island, nine-tenths now | 120 | ⟶ 5:00 "the part other countries find hardest to copy" |
-| 5:05 | Does it work? 3 in 4, 91% against England's 65%, million-dollar flats | 170 | ⟶ 6:15 "Because there's the clock." |
+| 5:05 | Does it work? 3 in 4, 91% against England's 65%, million-dollar flats | 170 | ⟶ 6:15 "And that's where the clock comes in." |
 | 6:20 | Feature stretch (music): the 99-year clock, SERS, VERS, the two camps | 290 | ⟶ 7:30 "It isn't far anymore." |
 | 8:15 | Answer, lesson, the last line | 120 | |
 | 9:05 | Outro (fixed) | 13 | |
@@ -69,15 +69,15 @@ So how did a tiny island turn almost everyone into a homeowner? `[beat]`
 
 ### The crisis
 
-In nineteen fifty-nine, Singapore got its first government that could run its own affairs. It also got a housing crisis. The old colonial housing body had built about twenty-three thousand homes in thirty-two years. Which is not a pace that beats a fire.
+In nineteen fifty-nine, Singapore got its first government that could run its own affairs. It also got a housing crisis. The old colonial housing body had built about twenty-three thousand homes in thirty-two years. That's not a pace that beats a fire.
 
 So in February nineteen sixty, the new government set up the Housing and Development Board, the HDB, with one job: build homes, fast. Fifteen months later, Bukit Ho Swee burned, and the new board had its first real test.
 
 ### The fire, and the first answer
 
-The day after the fire, the prime minister, Lee Kuan Yew, announced where the families would go: into new flats across the island, some of them still being built. Schools were turned into shelters while the builders worked. Across town, at Tiong Bahru, nine hundred and four one-room flats were already half built on an old cemetery site. They were finished that September, and more than seven hundred went to families from the fire. By February nineteen sixty-two, the last of the families had been rehoused.
+The day after the fire, the prime minister, Lee Kuan Yew, announced where the families would go: into new flats across the island, some of them still being built. Schools were turned into shelters while the builders worked. Across town, at Tiong Bahru, nine hundred and four one-room flats were already half built on an old cemetery site. They were finished that September, and more than seven hundred went to families from the fire. By February nineteen sixty-two, the last of the families had been rehoused. And on the burnt ground itself, the HDB put up a whole new estate.
 
-Not everyone was grateful. Historians who later spoke to the families found many unhappy with the cramped emergency flats. And most of the people who eventually moved into the new estate on the fire site hadn't lived there before. The government got a showcase. Not every family got the home it had lost. And on the burnt ground itself, the HDB put up a whole new estate.
+Not everyone was grateful. Historians who later spoke to the families found many unhappy with the cramped emergency flats. And most of the people who eventually moved into the new estate on the fire site hadn't lived there before. The government got a showcase. Not every family got the home it had lost.
 
 That's the first part of the answer. Singapore didn't wait for builders to decide homes were worth building. The government built them itself. In its first five years, the HDB finished more than fifty-four thousand flats. That's more than twice what the old body managed in thirty-two years.
 
@@ -105,11 +105,11 @@ Between nineteen fifty-nine and nineteen eighty-four, the government acquired ab
 
 ### Does it work?
 
-So does it work? By the numbers, yes. About three in four Singapore residents live in a flat the HDB built. In twenty twenty-five, ninety-one percent of households owned their home. In England, about sixty-five percent do, and in London, about half. In London, the typical home costs more than ten years' pay. In Kensington and Chelsea, it's over twenty-five. At that price, you're not saving for a deposit. You're saving for a different life.
+So does it work? By the numbers, it does. About three in four Singapore residents live in a flat the HDB built. In twenty twenty-five, ninety-one percent of households owned their home. In England, about sixty-five percent do, and in London, about half. In London, the typical home costs more than ten years' pay. In Kensington and Chelsea, it's over twenty-five. At that price, you're not saving for a deposit. You're saving for a different life.
 
 But the flats have turned into something the planners of nineteen sixty might not recognise: an investment. In twenty twenty-five, one thousand five hundred and ninety-four HDB flats were resold for a million Singapore dollars or more. That was a record, and over half as many again as the year before. A million-dollar flat, built by the government, sounds like a joke. For the people selling, it's a very good year. For the people buying, it's a reason to ask what exactly they're paying for.
 
-Because there's the clock.
+And that's where the clock comes in.
 
 ### Feature stretch: the clock
 
@@ -131,7 +131,7 @@ Singapore built the homes itself, and fast. It bought most of the land. And it l
 
 The lesson for your own money works anywhere. Whether it's a flat, a pension or a fund, check what you're really buying, and check when it ends. A lease, a fixed-rate mortgage, a savings bonus: almost everything you sign has an end date somewhere in the small print. The headline price never tells you that.
 
-The fire took one day to burn Bukit Ho Swee. The flats that replaced it were built to last a lifetime. Exactly one lifetime.
+The fire took one day to burn Bukit Ho Swee. The flats that replaced it were built to last a lifetime, and not a day longer.
 
 ### Outro
 
@@ -150,7 +150,7 @@ Footage first, graphics that explain (docs/05). No photo longer than about 7 sec
 - **The land:** the island map (Natural Earth outline) shading to "about a third, 1959–1984", then "about nine-tenths today".
 - **Does it work?:** **ownership bars** Singapore 91% · England 65% · London 51%; a price tag "S$1,000,000" stamped 1,594 times (a grid filling, like Norway's `grid`).
 - **The clock:** the lease dial again, at 60 years gone; a timeline 1966 → 2065; SERS "about 4%" as a grid; VERS "about 70 years" marked on the dial.
-- **Ending:** the fire photo cross-fades into the towers; the dial completes one turn on "Exactly one lifetime."
+- **Ending:** the fire photo cross-fades into the towers; the dial completes one turn on "and not a day longer."
 
 ## 5. Shorts (planned; each its own 30–50 s script, docs/13 §10)
 

@@ -12,15 +12,17 @@ The big channels' Dubai videos ask "how did Dubai get so rich?" (brief section 1
 
 ## Thumbnails
 
-A and B were made with an AI image model through the ElevenLabs connector (gpt-image-2, one image each, 185 credits each). C was blocked by the image service's filter (a false alarm on a harmless prompt), so it was made in code from a frame of our own Burj Khalifa footage (Pixabay video 203952 by maksoy). Files in `out/dubai-tax-thumbnails/` (1280×720), with all three side by side and at phone size in `options.jpg`. Each is one picture and one or two words, and the words don't repeat the title (docs/05; your note of 6 December: clean beats busy).
+**Redone 16 December 2026** under the new rule in docs/05 (a thumbnail hooks on its own, without the title). Three different ideas for YouTube's Test & Compare, in the Norway and America look: a dramatic dusk photo, one subject, two or three huge words in Inter Display Black, white or yellow, with a black outline and shadow. Backgrounds made with gpt-image-2 through the ElevenLabs connector (about 92 credits each, 277 in all), words added in code by `make_thumbnails.py`. Files in `out/dubai-tax-thumbnails/` (1280×720); `phone-size-check.jpg` shows each at 360 px (home feed) and 168 px (search). All three were checked at both sizes; the crossed-out line on "BURJ DUBAI" was made thinner after the first check, because at 168 px it hid the words.
 
-| File | Idea |
-|---|---|
-| `thumbnail-A-you-are.jpg` | Dubai skyline at dusk, Burj Khalifa in the middle, "YOU ARE." in big white letters. It answers the title's question ("So who's paying?") and makes people click to find out how. **My pick.** |
-| `thumbnail-B-the-catch.jpg` | A till receipt unrolling from the top of Burj Khalifa, "Income tax 0.00" circled, "THE CATCH" in yellow |
-| `thumbnail-C-zero.jpg` | Burj Khalifa against a blue sky, a huge gold "0%" and a red question mark. Simplest; closest to the Norway and America style |
+| File | Idea | Why it hooks without the title |
+|---|---|---|
+| `test-3-not-oil.jpg` | An empty, rusty oil barrel on the sand, the Dubai skyline behind, "NOT OIL" (NOT in yellow) | Everyone assumes Dubai is rich from oil; the picture says no, so where is the money from? Oil is about 4% of the 2024 budget (fact sheet row 5). **My suggestion.** |
+| `test-2-renamed.jpg` | Burj Khalifa at dusk from below, "BURJ DUBAI" crossed out in red, "KHALIFA" in yellow | Why would the world's tallest building change its name? (Renamed at the opening ceremony, January 2010; the script's 2009 story.) It doesn't say Abu Dhabi bought the name |
+| `test-1-your-bill.jpg` | A till receipt as tall as the skyline, unrolling over Dubai at sunset, "YOUR BILL" | A bill for what? It puts the viewer in the picture, as the video does |
 
-Upload your pick, then use Test & Compare with the other two.
+The earlier A–C (9 December: "YOU ARE.", "THE CATCH", "0%?") are in `old/`. They leaned on the title to make sense, which is what the new rule rules out.
+
+How to use them: the upload page shows each one in a phone feed between Norway and America. Put all three in Test & Compare (on upload, or later from the video's Details page if Dubai is already up). If Test & Compare isn't offered, upload the one the owner picks.
 
 ## Tags
 
