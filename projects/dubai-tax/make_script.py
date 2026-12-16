@@ -370,17 +370,17 @@ CUTS = {
           {"salary": "AED 30,000", "taxFrom": 7500, "cue": "slzero", "stamp": "AED 0", "fast": True}),
         T("sl-instead", "receipt", [L("{slinstead}So here's what it charges you instead.", "So here's what it charges you *instead.*")],
           receipt(1, [], sub="What you pay instead", short=True), tone="cream"),
-        T("sl-hotel", "clip", [L("{slhotel}Check into a five-star hotel, | and every night adds twenty dirhams to your bill.", "Check into a five-star hotel, | and every night adds *20 dirhams* to your bill.")],
+        T("sl-hotel", "clip", [L("{slhotel}If you check into a five-star hotel, | every night adds twenty dirhams to your bill.", "If you check into a five-star hotel, | every night adds *20 dirhams* to your bill.")],
           {"clip": "v-sea", "move": "in", "title": "+ AED 20 a night", "titleCue": "slhotel"}),
-        T("sl-toll", "clip", [L("Drive under a {sltoll}toll gate, | and it quietly charges you.", "Drive under a *toll gate,* | and it quietly *charges you.*")],
+        T("sl-toll", "clip", [L("If you drive under a {sltoll}toll gate, | you pay every time.", "If you drive under a *toll gate,* | you *pay every time.*")],
           {"clip": "v-night-roads", "move": "in", "title": "+ a toll at every gate", "titleCue": "sltoll"}),
-        T("sl-rent", "receipt", [L("Rent a flat, | and {slrent}five percent of your yearly rent goes to the city, | added to your electricity bill.", "Rent a flat, | and *5% of your yearly rent* goes to the city, | added to your electricity bill.")],
+        T("sl-rent", "receipt", [L("If you rent a flat, | {slrent}five percent of your yearly rent goes to the city, | added to your electricity bill.", "If you rent a flat, | *5% of your yearly rent* goes to the city, | added to your electricity bill.")],
           receipt(3, ["slrent"], sub="What you pay instead", short=True), tone="cream"),
-        T("sl-job", "clip", [L("Get a job, | and your employer pays {sljob}up to about nine hundred and forty dollars | for your work permit.", "Get a job, | and your employer pays up to about *$940* | for your work permit.")],
+        T("sl-job", "clip", [L("If you get a job, | your employer pays {sljob}up to about nine hundred and forty dollars | for your work permit.", "If you get a job, | your employer pays up to about *$940* | for your work permit.")],
           {"clip": "v-towers-2", "move": "in", "title": "+ up to $940 permit", "titleCue": "sljob"}),
-        T("sl-home", "clip", [L("Buy a home, | and {slhome}four percent of the price | goes to the Land Department.", "Buy a home, | and *4% of the price* | goes to the Land Department.")],
+        T("sl-home", "clip", [L("If you buy a home, | {slhome}four percent of the price | goes to the Land Department.", "If you buy a home, | *4% of the price* | goes to the Land Department.")],
           {"clip": "palm", "move": "in", "title": "+ 4% of the price", "titleCue": "slhome"}),
-        T("sl-all", "receipt", [L("{slall}Add it all up, | and fees and fines were expected to bring in | more than half of the government's money.", "Add it all up, | and fees and fines were expected to bring in | *more than half* of the government's money.")],
+        T("sl-all", "receipt", [L("{slall}Once you add them all up, | fees and fines were expected to bring in | more than half of the government's money.", "Once you add them all up, | fees and fines were expected to bring in | *more than half* of the government's money.")],
           receipt(6, [], sub="2024 budget: 56% from fees and fines", pullCue="slall", short=True), tone="cream"),
         T("sl-pay", "payslip", [L("So you still pay. | {slpay}Just not on your payslip.", "So you *still pay.* | Just not on your *payslip.*")],
           {"salary": "AED 30,000", "taxFrom": 0, "cue": "slpay", "stamp": "AED 0", "fast": True}),
@@ -389,7 +389,7 @@ CUTS = {
         "el-du-hook", {"text": "Only 4% oil", "accent": "4%", "until": 1.6}, [
         T("so-myth", "clip", [L("Dubai isn't rich because of oil.", "Dubai *isn't rich* because of oil.")], {"clip": "v-towers", "move": "in"}),
         T("so-map", "map", [L("Almost all of the UAE's oil | sits under {soad}Abu Dhabi, next door.", "Almost all of the UAE's oil | sits under *Abu Dhabi,* next door."),
-                            L("{so90}Well over nine tenths of it.", "*Well over nine tenths* of it.")],
+                            L("{so90}That's well over nine tenths of it.", "That's *well over nine tenths* of it.")],
           {"center": [54.3, 24.3], "span": 5.2, "countries": [{"name": "United Arab Emirates", "color": "blue"}],
            "points": [{"lon": 55.27, "lat": 25.2, "label": "Dubai"}, {"lon": 54.37, "lat": 24.45, "label": "Abu Dhabi", "cue": "soad", "side": "left"},
                       {"lon": 53.2, "lat": 23.6, "kind": "oil", "cue": "so90"}, {"lon": 52.5, "lat": 24.1, "kind": "oil", "cue": "so90", "delay": 0.2},
@@ -404,7 +404,7 @@ CUTS = {
                                      "Customs brought in *8.* | Taxes, *14.* | The airline and other businesses the government owns, | *17.*"),
                                    L("And {so56}fees and fines? | Fifty-six percent.", "And fees and fines? | *56%.*")],
           {"kicker": "Dubai's budget, 2024", "groups": [dict(BUDGET[0], cue="so4b", dur=0.3), dict(BUDGET[1], cue="so8"), dict(BUDGET[2], cue="so14"), dict(BUDGET[3], cue="so17"), dict(BUDGET[4], cue="so56")]}),
-        T("so-fees", "photo", [L("{sofees}Hotel nights, toll gates, rent, permits, property.", "Hotel nights, toll gates, rent, permits, property.")],
+        T("so-fees", "photo", [L("{sofees}That's money from hotel nights, toll gates, rent, permits and property.", "That's money from hotel nights, toll gates, rent, permits and property.")],
           {"shots": [V("v-sea"), V("v-night-roads", cue="sotoll"), V("v-downtown", cue="sorent")]}),
         T("so-end", "clip", [L("{soend}Dubai didn't strike it rich. | {sobill}It sends you the bill.", "Dubai didn't *strike it rich.* | It sends you *the bill.*")],
           {"clip": "v-burj", "move": "out", "title": "It sends you the bill", "titleCue": "sobill"}),
@@ -412,7 +412,7 @@ CUTS = {
 }
 # 'so-rest' has its oil group lit instantly at the start (cue so4b is never spoken, so it falls back to the scene start).
 # 'so-fees' shot cues: sotoll and sorent are placed inside the line below.
-CUTS["short-oil"]["scenes"][5]["lines"][0]["say"] = "{sofees}Hotel nights, {sotoll}toll gates, {sorent}rent, permits, property."
+CUTS["short-oil"]["scenes"][5]["lines"][0]["say"] = "{sofees}That's money from hotel nights, {sotoll}toll gates, {sorent}rent, permits and property."
 
 script = {
     "id": "dubai-tax",
