@@ -11,8 +11,9 @@ shared_read: 2026-12-16
 *Read by the owner's YouTube HQ dashboard. Keep it short. Every session in this repo updates it when a video changes stage, the next step changes, or an idea is added. Queue lines use the form `- stage: Title (note)`, with stage one of: idea, scripting, script approved, in production, draft review, scheduled, published. In the note, separated by `;`: `since YYYY-MM-DD` when the stage changed, `due YYYY-MM-DD`, `on YYYY-MM-DD` for scheduled or published dates, `review: path, path` for files the owner should check. Each Short gets its own line, title starting `Short:`. Owner tasks under Next steps start `- Owner:` (HQ, 10 December).*
 
 ## Now (16 December)
-- **Dubai thumbnails redone:** three new, different ideas for Test & Compare ("NOT OIL", "BURJ DUBAI → KHALIFA", "YOUR BILL"), shown in a phone feed between Norway and America on the upload page: https://claude.ai/artifact/481ehN1jjX1Z62GipeSWpA (step 4). Pick the one you'd tap; use all three in Test & Compare.
-- **New permanent rules:** thumbnails must hook without the title (docs/05); every voiceover line is a full sentence a person would say (docs/13 §3). The Singapore draft's clipped lines were fixed to match.
+- **Dubai is published** (owner, 16 Dec), with the first Short; Shorts 2 and 3 scheduled. Thumbnails on Test & Compare.
+- **Next video: Singapore.** The script draft is waiting for the owner: `projects/singapore-homes/brief.md`.
+- **Voice credits:** about 4,500 left until about 31 December; a full narration needs about 9,000, so Singapore can be narrated after the reset (or after an upgrade).
 - Around 20 December: check the America thumbnail test and the click-through rates.
 
 ## Video queue
@@ -23,21 +24,20 @@ shared_read: 2026-12-16
 - published: Short: Who Does America Actually Owe $40 Trillion To? (on 2026-12-07)
 - published: Short: The Only Year America Owed Nothing
 - scheduled: Short: America Spends $3 Billion a Day on Interest
-- draft review: Dubai Charges No Income Tax. So Who's Paying? (upload was planned for 10 Dec, not confirmed here; new thumbnails 16 Dec; since 2026-12-16; review: out/dubai-tax-thumbnails/, projects/dubai-tax/packaging.md)
-- draft review: Short: The World's Tallest Building Changed Its Name on Opening Day (with the video; since 2026-12-09; review: projects/dubai-tax/shorts.md)
-- draft review: Short: Dubai Has No Income Tax. Here's What It Charges You Instead (2–3 days after; since 2026-12-09; review: projects/dubai-tax/shorts.md)
-- draft review: Short: Dubai Isn't Rich Because of Oil (2–3 days after that; since 2026-12-09; review: projects/dubai-tax/shorts.md)
+- published: Dubai Charges No Income Tax. So Who's Paying? (on 2026-12-16; thumbnail Test & Compare with 3 options; due 2026-12-30 to check it)
+- published: Short: The World's Tallest Building Changed Its Name on Opening Day (on 2026-12-16)
+- scheduled: Short: Dubai Has No Income Tax. Here's What It Charges You Instead (re-voiced 16 Dec; since 2026-12-16)
+- scheduled: Short: Dubai Isn't Rich Because of Oil (re-voiced 16 Dec; since 2026-12-16)
 - scripting: Singapore Made Everyone a Homeowner. There's a Catch. (draft 1, proposed rules, waiting for the owner; since 2026-12-10; review: projects/singapore-homes/brief.md)
 - idea: Japan's debt, the test of "owing yourself" (ranked 3rd)
 - idea: Zimbabwe's $100 trillion note (ranked 4th)
 
 ## Next steps
-- Owner: pick a Dubai thumbnail on the upload page and set up Test & Compare with all three.
-- Owner: if Dubai isn't up yet, upload it and the first Short from the upload page; the other two Shorts two or three days apart.
-- Owner: add the America video to the Norway video's end screen, if not done.
-- Owner: read the Singapore draft; approve, change or reject it and the proposed rules.
+- Owner: read the Singapore draft; approve, change or reject it and the proposed rules (docs/13 §9).
 - Owner: pick a narrator voice for video 4 (A, B, C or keep James) at https://claude.ai/artifact/LMfaWxRoE5U7zDoVdrApXt.
-- Claude, once approved: fact-checker agent, check the ⚠ rows, then production.
+- Owner: add the Dubai video to the America video's end screen, or leave both on "Best for viewer".
+- Owner: around 20 December, check the America thumbnail test; around 30 December, the Dubai one.
+- Claude, once the script is approved: fact-checker agent, check the ⚠ rows, then production; narration after the credit reset (about 31 December).
 
 ## Ideas
 The full, ranked list is in `docs/18-video-ideas.md`.
