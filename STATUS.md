@@ -12,7 +12,7 @@ shared_read: 2026-12-16
 
 ## Now (18 December)
 - **Dubai is published** (owner, 16 Dec), with the first Short; Shorts 2 and 3 scheduled. Thumbnails on Test & Compare.
-- **Next video: Singapore. Script approved (18 Dec); production started:** storyboard and two new graphics (the lease clock, the CPF payslip) done; footage, music, narration and a half-resolution draft next.
+- **Next video: Singapore. Script approved (18 Dec); narrated (9 min 24 s);** half-resolution draft rendering for the owner. One line changed to match the government's own page (see the brief).
 - **Voice credits:** reset on 17 December: 34,534 available (30,000 plus 4,534 carried over); next reset 17 January. Enough for Singapore's narration (about 9,000).
 - Around 20 December: check the America thumbnail test and the click-through rates.
 
@@ -39,7 +39,8 @@ shared_read: 2026-12-16
 - Owner: send YouTube Studio screenshots each week (impressions, click-through rate, average view duration, first-minute retention) for each video (docs/19).
 - Owner: add the Dubai video to the America video's end screen, or leave both on "Best for viewer".
 - Owner: around 20 December, check the America thumbnail test; around 30 December, the Dubai one.
-- Claude: Singapore production: footage, music, check the ⚠ fact rows (needs the Singapore government sites allowed), narration, then a half-resolution draft for the owner.
+- Owner: watch the Singapore draft and send changes (listen for "flat" in the hook, "old estate" and "two clear sides", which the listening check misheard).
+- Claude, after the owner's notes: fix, then the three Shorts (about 1,700 credits), thumbnails ("99 YEARS"), full-quality render and upload pack.
 
 ## Ideas
 The full, ranked list is in `docs/18-video-ideas.md`.
