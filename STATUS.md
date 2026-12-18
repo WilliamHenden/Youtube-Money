@@ -10,9 +10,9 @@ shared_read: 2026-12-16
 
 *Read by the owner's YouTube HQ dashboard. Keep it short. Every session in this repo updates it when a video changes stage, the next step changes, or an idea is added. Queue lines use the form `- stage: Title (note)`, with stage one of: idea, scripting, script approved, in production, draft review, scheduled, published. In the note, separated by `;`: `since YYYY-MM-DD` when the stage changed, `due YYYY-MM-DD`, `on YYYY-MM-DD` for scheduled or published dates, `review: path, path` for files the owner should check. Each Short gets its own line, title starting `Short:`. Owner tasks under Next steps start `- Owner:` (HQ, 10 December).*
 
-## Now (16 December)
+## Now (18 December)
 - **Dubai is published** (owner, 16 Dec), with the first Short; Shorts 2 and 3 scheduled. Thumbnails on Test & Compare.
-- **Next video: Singapore.** Draft 2 (no Britain, smoother sentences, CPF explained, new-style Shorts) is waiting for the owner: `projects/singapore-homes/brief.md`.
+- **Next video: Singapore. Script approved (18 Dec); production started:** storyboard and two new graphics (the lease clock, the CPF payslip) done; footage, music, narration and a half-resolution draft next.
 - **Voice credits:** reset on 17 December: 34,534 available (30,000 plus 4,534 carried over); next reset 17 January. Enough for Singapore's narration (about 9,000).
 - Around 20 December: check the America thumbnail test and the click-through rates.
 
@@ -28,16 +28,18 @@ shared_read: 2026-12-16
 - published: Short: The World's Tallest Building Changed Its Name on Opening Day (on 2026-12-16)
 - scheduled: Short: Dubai Has No Income Tax. Here's What It Charges You Instead (re-voiced 16 Dec; since 2026-12-16)
 - scheduled: Short: Dubai Isn't Rich Because of Oil (re-voiced 16 Dec; since 2026-12-16)
-- scripting: Singapore Made Everyone a Homeowner. There's a Catch. (draft 2 with the owner's notes, narrator James; since 2026-12-18; review: projects/singapore-homes/brief.md)
+- in production: Singapore Made Everyone a Homeowner. There's a Catch. (script draft 2 approved, narrator James; since 2026-12-18)
+- in production: Short: One Fire Left 16,000 People Homeless (since 2026-12-18)
+- in production: Short: A Fifth of Your Pay, Gone Before Payday (since 2026-12-18)
+- in production: Short: Every Flat in Singapore Has a Countdown (since 2026-12-18)
 - idea: Japan's debt, the test of "owing yourself" (ranked 3rd)
 - idea: Zimbabwe's $100 trillion note (ranked 4th)
 
 ## Next steps
-- Owner: read Singapore draft 2; approve or change it.
 - Owner: send YouTube Studio screenshots each week (impressions, click-through rate, average view duration, first-minute retention) for each video (docs/19).
 - Owner: add the Dubai video to the America video's end screen, or leave both on "Best for viewer".
 - Owner: around 20 December, check the America thumbnail test; around 30 December, the Dubai one.
-- Claude, once the script is approved: fact-checker agent, check the ⚠ rows, then production.
+- Claude: Singapore production: footage, music, check the ⚠ fact rows (needs the Singapore government sites allowed), narration, then a half-resolution draft for the owner.
 
 ## Ideas
 The full, ranked list is in `docs/18-video-ideas.md`.

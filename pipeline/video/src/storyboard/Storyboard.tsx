@@ -12,6 +12,7 @@ import { Ident, Mark, Placeholder, Tank, Thumb } from "./templates-c";
 import { Doc, Drill, Grid, Growth, ScaleMap } from "./templates-d";
 import { DayCounter, DebtClock, DebtLine, Glitch, GroupGrid, Peg, Rates, Ratings } from "./templates-e";
 import { Deadline, Nameplate, Owners, Payslip, Receipt, Stamps } from "./templates-f";
+import { Cpf, LeaseClock } from "./templates-g";
 import { F } from "../lib/theme";
 import { ease, lerp } from "../lib/anim";
 
@@ -23,6 +24,7 @@ export const TEMPLATES: Record<string, Template> = {
   grid: Grid, document: Doc, growth: Growth, scalemap: ScaleMap, drill: Drill,
   debtclock: DebtClock, ratings: Ratings, glitch: Glitch, debtline: DebtLine, peg: Peg, daycounter: DayCounter, groupgrid: GroupGrid, rates: Rates,
   payslip: Payslip, receipt: Receipt, stamps: Stamps, owners: Owners, deadline: Deadline, nameplate: Nameplate,
+  leaseclock: LeaseClock, cpf: Cpf,
 };
 const FULL_BLEED = new Set(["photo", "clip", "map", "thumb", "placeholder", "scalemap", "drill", "document"]);
 const NO_BUG = new Set(["ident", "thumb"]); // these fill the frame, so the slow camera drift is left to them

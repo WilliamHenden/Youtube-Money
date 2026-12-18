@@ -1,8 +1,10 @@
 # Video 4 (draft 2): Singapore Made Everyone a Homeowner. There's a Catch.
 
-> **Progress (18 December 2026):** the owner read draft 1 and likes the idea. **Draft 2** applies the owner's notes: no comparisons with Britain (the channel is for a wider audience); smoother sentences that read in one breath, not stop-start; every abbreviation said in full first (Central Provident Fund, Housing and Development Board); narrator stays **James**. It also applies the quality review (docs/19): the best twist (the lease clock) is planted in the hook, the hook goes straight into the story (no title card), more footage and fewer number screens, and three Shorts written to the new Shorts rule (hook, one idea, answer, subscribe outro). Draft 1 is in `archive/brief-draft-1.md`. **Next:** the owner approves or changes draft 2; then the `fact-checker` agent and the ⚠ rows; then production.
+> **Production progress (18 December 2026):** draft 2 approved. Done: `make_script.py` → `script.json` (50 scenes and three Shorts; it stops if a word differs from sections 3 and 5), new graphics `leaseclock` and `cpf` in `pipeline/video/src/storyboard/templates-g.tsx`. **Next:** fetch footage, make the four music pieces, check the ⚠ fact rows (the Singapore government sites must be allowed first), narrate, contact sheet, half-resolution draft for the owner.
+>
+> **Script progress (18 December 2026):** the owner read draft 1 and likes the idea. **Draft 2** applies the owner's notes: no comparisons with Britain (the channel is for a wider audience); smoother sentences that read in one breath, not stop-start; every abbreviation said in full first (Central Provident Fund, Housing and Development Board); narrator stays **James**. It also applies the quality review (docs/19): the best twist (the lease clock) is planted in the hook, the hook goes straight into the story (no title card), more footage and fewer number screens, and three Shorts written to the new Shorts rule (hook, one idea, answer, subscribe outro). Draft 1 is in `archive/brief-draft-1.md`. **Next:** the owner approves or changes draft 2; then the `fact-checker` agent and the ⚠ rows; then production.
 
-**Status: SCRIPTING, draft 2, waiting for the owner.** Not approved; don't start production.
+**Status: SCRIPT APPROVED (owner, 18 December 2026): IN PRODUCTION.**
 
 - **Demand (checked 18 December with `tools/yt_search.py`):** "How Singapore Solved Housing" (PolyMatter) 2.7M views; Bloomberg 2.3M and 512K; Money & Macro 171K in six days. The 99-year-lease angle has far less coverage (the biggest, 81K and 92K), so our catch is the fresh part. Lead with it in the packaging.
 - **Title options (best first):**
@@ -45,7 +47,7 @@ The owner's rules still apply: two questions at most, the opening question isn't
 | 9:00 | Answer, lesson, the last line | 125 |
 | 9:50 | Outro (fixed) | 13 |
 
-## 3. Script draft 2 (18 December 2026): DRAFT, not approved, not narrated
+## 3. Script draft 2 (18 December 2026): APPROVED by the owner, 18 December
 
 *`[beat]` marks a pause of about a second. Numbers are written as they will be spoken. Every fact is in the fact sheet (section 6); ⚠ rows must be checked before narration.*
 
