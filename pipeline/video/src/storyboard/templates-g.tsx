@@ -34,8 +34,8 @@ export const LeaseClock: Template = ({ s }) => {
   if (t >= endAt) gone = lerp(gone, total, prog(t, endAt, 1.6, ease.inOut));
   const frac = clamp01(gone / total);
   const ended = frac >= 0.999;
-  const R = l.tall ? 330 : 300;
-  const cx = l.cx, cy = l.tall ? l.y0 + 120 + R : l.cy + 10;
+  const R = l.tall ? 330 : 255;
+  const cx = l.cx, cy = l.tall ? l.y0 + 120 + R : l.cy - 40;
   const g = pop(t, fps, s.t0 + 0.1, { damping: 15 });
   const ang = (f: number) => -Math.PI / 2 + f * Math.PI * 2;
   const pt = (f: number, r: number) => [cx + r * Math.cos(ang(f)), cy + r * Math.sin(ang(f))];
@@ -48,7 +48,7 @@ export const LeaseClock: Template = ({ s }) => {
   const warn = frac > 0.6;
   const fill = ended ? C.red : C.yellow;
   const left = Math.max(0, Math.round(total - gone));
-  const [hx, hy] = pt(frac, R * 0.78);
+  const [hx, hy] = pt(frac, R);
   const endShown = ended ? prog(t, Math.max(endAt, s.t0), 0.5) : 0;
   return (
     <AbsoluteFill>
@@ -72,8 +72,7 @@ export const LeaseClock: Template = ({ s }) => {
           const [a, b] = pt(m.at / total, R - 34), [c, d] = pt(m.at / total, R + 50);
           return <line key={i} x1={a} y1={b} x2={c} y2={d} stroke={C.cream} strokeWidth={8} opacity={o} />;
         })}
-        <line x1={cx} y1={cy} x2={hx} y2={hy} stroke={ended ? C.red : C.cream} strokeWidth={12} strokeLinecap="round" />
-        <circle cx={cx} cy={cy} r={18} fill={ended ? C.red : C.cream} />
+        {frac > 0.002 && !ended && <circle cx={hx} cy={hy} r={30} fill={C.cream} stroke="#0A121E" strokeWidth={6} />}
       </svg>
       {marks.map((m, i) => {
         const at = when(s, m.cue, i, marks.length);
@@ -83,17 +82,17 @@ export const LeaseClock: Template = ({ s }) => {
           <div key={i} style={{ position: "absolute", left: rightSide ? x : undefined, right: rightSide ? undefined : l.W - x, top: y - 26, opacity: prog(t, at, 0.4), fontFamily: F.head, fontWeight: 800, fontSize: l.tall ? 34 : 34, color: C.cream, whiteSpace: "nowrap", textAlign: rightSide ? "left" : "right" }}>{m.label}</div>
         );
       })}
-      <div style={{ position: "absolute", left: cx - R * 0.7, width: R * 1.4, top: cy + R * 0.12, textAlign: "center", opacity: 1 - endShown }}>
+      <div style={{ position: "absolute", left: cx - R * 0.7, width: R * 1.4, top: cy - (l.tall ? 85 : 75), textAlign: "center", opacity: 1 - endShown }}>
         <div style={{ fontFamily: F.head, fontWeight: 900, fontSize: l.tall ? 120 : 112, color: warn ? C.yellow : C.cream, lineHeight: 1, fontVariantNumeric: "tabular-nums" }}>{left}</div>
         <div style={{ fontFamily: F.body, fontWeight: 800, fontSize: l.tall ? 34 : 30, color: C.muted, letterSpacing: 2, textTransform: "uppercase" }}>years left</div>
       </div>
       {p.endText && endShown > 0 && (
-        <div style={{ position: "absolute", left: cx - R, width: R * 2, top: cy + R * 0.1, textAlign: "center", opacity: endShown, transform: `scale(${lerp(1.3, 1, endShown)})` }}>
-          <div style={{ fontFamily: F.head, fontWeight: 900, fontSize: l.tall ? 64 : 58, color: C.red, lineHeight: 1.05 }}>{p.endText}</div>
+        <div style={{ position: "absolute", left: cx - R * 0.68, width: R * 1.36, top: cy, textAlign: "center", opacity: endShown, transform: `translateY(-50%) scale(${lerp(1.3, 1, endShown)})` }}>
+          <div style={{ fontFamily: F.head, fontWeight: 900, fontSize: l.tall ? 60 : 48, color: C.red, lineHeight: 1.08 }}>{p.endText}</div>
         </div>
       )}
       {(p.start || p.caption) && (
-        <div style={{ position: "absolute", left: l.x0, width: l.w, top: l.tall ? cy + R + 90 : cy + R + 52, textAlign: "center" }}>
+        <div style={{ position: "absolute", left: l.x0, width: l.w, top: l.tall ? cy + R + 90 : cy + R + 66, textAlign: "center" }}>
           <Rise at={s.t0 + 0.5}>
             <Body tone={s.tone} size={l.tall ? 36 : 32} style={{ color: ink(s.tone), fontWeight: 700 }}>
               {p.caption ?? `Lease began ${p.start} · ends ${p.start + total}`}

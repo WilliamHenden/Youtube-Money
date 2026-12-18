@@ -460,18 +460,18 @@
    "props": {
     "kicker": "Tiong Bahru, 1961",
     "left": {
-     "label": "One-room flats, half built on an old cemetery site",
+     "label": "One-room flats",
      "value": 904,
      "cue": "f904",
-     "caption": "finished that September",
+     "caption": "half built on an old cemetery site",
      "color": "cream"
     },
     "right": {
-     "label": "Went to families who lost their homes in the fire",
+     "label": "Given to fire families",
      "value": 700,
-     "prefix": "more than ",
+     "suffix": "+",
      "cue": "f700",
-     "caption": "",
+     "caption": "finished September 1961",
      "color": "yellow"
     }
    },
@@ -537,7 +537,7 @@
       "cue": "fcramp"
      },
      {
-      "icon": "people",
+      "icon": "person-walking",
       "label": "New faces",
       "text": "Most people in the new estate had never lived there before",
       "cue": "fnew"
@@ -600,11 +600,11 @@
      "show": "That's the *first part* of the answer."
     },
     {
-     "say": "Singapore didn't wait for private builders to decide that cheap homes were worth building.",
+     "say": "{fself}Singapore didn't wait for private builders to decide that cheap homes were worth building.",
      "show": "Singapore didn't wait for private builders to decide that *cheap homes* were worth building."
     },
     {
-     "say": "{fself}The government simply built them itself.",
+     "say": "The government simply built them itself.",
      "show": "The government simply *built them itself.*"
     }
    ]
@@ -696,6 +696,32 @@
    ]
   },
   {
+   "id": "o-hard",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "title": "Hardly anyone could afford one",
+    "titleCue": "ohardly",
+    "shots": [
+     {
+      "photo": "hdb-old-2"
+     },
+     {
+      "clip": "street-dusk",
+      "cue": "odep2",
+      "start": 8
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Even so, {ohardly}hardly anyone could afford to buy one, | {odep2}because saving up for a deposit while you're paying rent is hard on any wage.",
+     "show": "Even so, *hardly anyone* could afford to buy one, | because saving up for a deposit while you're paying rent is hard on *any wage.*"
+    }
+   ]
+  },
+  {
    "id": "o-few",
    "template": "number",
    "tone": "navy",
@@ -708,11 +734,7 @@
    },
    "lines": [
     {
-     "say": "Even so, hardly anyone could afford to buy one, | because saving up for a deposit while you're paying rent is hard on any wage.",
-     "show": "Even so, *hardly anyone* could afford to buy one, | because saving up for a deposit while you're paying rent is hard on *any wage.*"
-    },
-    {
-     "say": "In the first five years, | it sold only {o85}about eight and a half thousand flats.",
+     "say": "{o85}In the first five years, | it sold only about eight and a half thousand flats.",
      "show": "In the first five years, | it sold only about *8,500 flats.*"
     }
    ]
@@ -747,13 +769,13 @@
     "kicker": "Central Provident Fund (CPF)",
     "items": [
      {
-      "icon": "lock",
+      "icon": "locked",
       "label": "Compulsory",
       "text": "A savings scheme everyone in work pays into",
       "cue": "ocomp"
      },
      {
-      "icon": "people",
+      "icon": "dollar-banknote",
       "label": "From your pay",
       "text": "Part of your pay goes into your own account",
       "cue": "opay"
@@ -980,9 +1002,9 @@
     "zoomTo": {
      "center": [
       103.82,
-      1.36
+      1.4
      ],
-     "span": 1.1,
+     "span": 3.2,
      "cue": "ltiny",
      "dur": 2.4
     }
@@ -1045,6 +1067,7 @@
     "value": 33,
     "color": "yellow",
     "cue": "l33",
+    "fillDur": 1.6,
     "big": "1/3",
     "bigCue": "l33",
     "text": "of the whole country",
@@ -1066,6 +1089,7 @@
     "value": 90,
     "color": "yellow",
     "cue": "l90",
+    "fillDur": 1.8,
     "big": "~90%",
     "bigCue": "l90",
     "text": "by some estimates",
@@ -1209,7 +1233,7 @@
    "lines": [
     {
      "say": "In twenty twenty-five, {w1594}one thousand five hundred and ninety-four HDB flats were resold | for a million Singapore dollars or more.",
-     "show": "In *2025,* *1,594* HDB flats were resold | for *a million Singapore dollars* or more."
+     "show": "In *2025,* *1,594* HDB flats were resold | for *S$1 million* or more."
     },
     {
      "say": "That was a record, | and more than half as many again as the year before.",
@@ -1225,28 +1249,39 @@
    "props": {
     "title": "S$1,000,000",
     "titleCue": "wjoke",
+    "overlayUntil": "wbuy",
     "shots": [
      {
       "photo": "pinnacle",
       "move": "out"
      },
      {
+      "clip": "marina-night",
+      "cue": "wsell",
+      "start": 4
+     },
+     {
       "photo": "hdb-4",
       "cue": "wbuy"
+     },
+     {
+      "clip": "hdb-block",
+      "cue": "wclock",
+      "start": 20
      }
     ]
    },
    "lines": [
     {
-     "say": "{wjoke}A million-dollar flat built by the government sounds like a joke, | and for the people selling, it's been a very good year.",
-     "show": "A *million-dollar flat* built by the government sounds like a joke, | and for the people selling, it's been a *very good year.*"
+     "say": "{wjoke}A million-dollar flat built by the government sounds like a joke, | {wsell}and for the people selling, it's been a very good year.",
+     "show": "A *S$1 million* flat built by the government sounds like a joke, | and for the people selling, it's been a *very good year.*"
     },
     {
      "say": "{wbuy}But for the people buying, | it raises an awkward question about what exactly they're paying for.",
      "show": "But for the people buying, | it raises an awkward question about *what exactly they're paying for.*"
     },
     {
-     "say": "And that's where the clock comes in.",
+     "say": "{wclock}And that's where the clock comes in.",
      "show": "And that's where *the clock* comes in."
     }
    ]
@@ -1336,7 +1371,12 @@
     "titleCue": "kmarket",
     "shots": [
      {
-      "photo": "hdb-old"
+      "clip": "hdb-block",
+      "start": 26
+     },
+     {
+      "photo": "hdb-old",
+      "cue": "kfirst"
      },
      {
       "photo": "hdb-3",
@@ -1354,7 +1394,7 @@
      "show": "The government's answer has come in *two parts.*"
     },
     {
-     "say": "The first was a buy-back scheme.",
+     "say": "{kfirst}The first was a buy-back scheme.",
      "show": "The first was a *buy-back scheme.*"
     },
     {
@@ -1482,13 +1522,33 @@
     {
      "say": "{kcrit}Its critics point out that many families have put most of their savings into these flats.",
      "show": "Its critics point out that many families have put *most of their savings* into these flats."
-    },
+    }
+   ]
+  },
+  {
+   "id": "k-ifs",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "shots": [
+     {
+      "clip": "marina-dusk",
+      "start": 10
+     },
+     {
+      "photo": "hdb-skyline",
+      "cue": "kcrit2"
+     }
+    ]
+   },
+   "lines": [
     {
      "say": "If the government is right, | Singapore has simply been honest about what a home is for.",
      "show": "If the government is right, | Singapore has simply been *honest* about what a home is for."
     },
     {
-     "say": "If the critics are right, | a lot of people's retirement money is sitting in flats with a countdown.",
+     "say": "{kcrit2}If the critics are right, | a lot of people's retirement money is sitting in flats with a countdown.",
      "show": "If the critics are right, | a lot of people's *retirement money* is sitting in flats with a *countdown.*"
     }
    ]
@@ -1509,13 +1569,13 @@
       "cue": "abuilt"
      },
      {
-      "icon": "lock",
+      "icon": "world-map",
       "label": "Bought the land",
       "text": "most of the island",
       "cue": "aland"
      },
      {
-      "icon": "bank",
+      "icon": "money-bag",
       "label": "Forced savings",
       "text": "paid for the flats",
       "cue": "asave"
