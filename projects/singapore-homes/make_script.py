@@ -34,7 +34,7 @@ sc("h-fire", "photo", sound="none", props={"kicker": "Bukit Ho Swee, Singapore Â
     L("In May nineteen sixty-one, a fire swept through Bukit Ho Swee, {hwood}a village of wooden houses in Singapore, | and left {h16}around sixteen thousand people without a home.",
       "In May *1961,* a fire swept through *Bukit Ho Swee,* a village of wooden houses in Singapore, | and left around *16,000 people* without a home.")])
 sc("h-today", "photo", enter="fade", props={"kicker": "Singapore today", "title": "9 in 10 own their home", "titleCue": "h9",
-        "shots": [C("hdb-block"), P("hdb-green", "h9"), C("skyline-storm", "hcrowd")]}, lines=[
+        "shots": [C("hdb-block"), P("hdb-green", "h9"), C("flyer", "hcrowd")]}, lines=[
     L("Today, {h9}nine in ten households in Singapore own the home they live in, | in one of {hcrowd}the most crowded countries on the planet.",
       "Today, *nine in ten* households in Singapore own the home they live in, | in one of the *most crowded countries* on the planet.")])
 sc("h-clock", "leaseclock", props={"kicker": "Every government-built flat", "from": 0, "steps": [{"to": 62, "cue": "hclock", "dur": 3.2}],
@@ -175,7 +175,7 @@ sc("l-map", "map", enter="fade", props={"kicker": "Singapore", "center": [104.5,
     L("{ltiny}Singapore is tiny.", "Singapore is *tiny.*"),
     L("Today, about six million people live on an island of around seven hundred and thirty-six square kilometres, | which works out at {l8k}more than eight thousand people for every square kilometre.",
       "Today, about *6 million people* live on an island of around *736 square kilometres,* | which works out at more than *8,000 people* for every square kilometre.")])
-sc("l-act", "photo", props={"kicker": "1966", "title": "The Land Acquisition Act", "titleCue": "lact", "shots": [C("skyline-storm", start=6), C("flyer", "lact"), C("marina-night", "lpower")]}, lines=[
+sc("l-act", "photo", props={"kicker": "1966", "title": "The Land Acquisition Act", "titleCue": "lact", "shots": [C("cbd-drive", start=6), C("flyer", "lact"), C("marina-night", "lpower")]}, lines=[
     L("On an island that small, | land was always going to be the most expensive part of any home.", "On an island that small, | *land* was always going to be the most expensive part of any home."),
     L("So in nineteen sixty-six, a year after independence, | the government passed {lact}the Land Acquisition Act.", "So in *1966,* a year after independence, | the government passed the *Land Acquisition Act.*"),
     L("It gave the state {lpower}sweeping powers to buy private land for any public purpose, | whether the owner wanted to sell or not.",
@@ -289,10 +289,10 @@ sc("end", "end", props={"kicker": "Money Stories Forever", "title": "Subscribe t
 # There is no archive footage of the 1961 fire on Pixabay or Commons: fire clips are graded black and white and captioned
 # "Illustrative footage". Pixabay has little of Singapore's government blocks on video; photos fill the gaps.
 CLIPS = {
-    "fire": 2336, "fire-2": 21531, "fire-3": 88187, "fire-4": 192687,
-    "hdb-block": 43474, "skyline-storm": 41712, "marina-dusk": 162741, "marina-night": 256520, "flyer": 198477,
+    "fire": 21531, "fire-2": 46504, "fire-3": 224206, "fire-4": 192687,
+    "hdb-block": 43474, "marina-dusk": 162741, "marina-night": 256520, "flyer": 198477,
     "street-dusk": 41315, "cbd-drive": 41745, "skyline-sunrise": 25271,
-    "construction-bw": 216470, "construction": 1009, "construction-2": 85349, "school": 41314,
+    "construction-bw": 216470, "construction": 1009, "construction-2": 85349, "school": 87977,
     "calculator": 3928, "phone": 202987, "contract": 198890,
     # tall (9:16) clips for the Shorts
     "v-night-roads": 256521, "v-marina": 375518,

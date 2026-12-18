@@ -84,22 +84,19 @@
  },
  "clips": {
   "fire": {
-   "pixabay": 2336
-  },
-  "fire-2": {
    "pixabay": 21531
   },
+  "fire-2": {
+   "pixabay": 46504
+  },
   "fire-3": {
-   "pixabay": 88187
+   "pixabay": 224206
   },
   "fire-4": {
    "pixabay": 192687
   },
   "hdb-block": {
    "pixabay": 43474
-  },
-  "skyline-storm": {
-   "pixabay": 41712
   },
   "marina-dusk": {
    "pixabay": 162741
@@ -129,7 +126,7 @@
    "pixabay": 85349
   },
   "school": {
-   "pixabay": 41314
+   "pixabay": 87977
   },
   "calculator": {
    "pixabay": 3928
@@ -206,7 +203,7 @@
       "cue": "h9"
      },
      {
-      "clip": "skyline-storm",
+      "clip": "flyer",
       "cue": "hcrowd"
      }
     ]
@@ -1011,7 +1008,7 @@
     "titleCue": "lact",
     "shots": [
      {
-      "clip": "skyline-storm",
+      "clip": "cbd-drive",
       "start": 6
      },
      {
