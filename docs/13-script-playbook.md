@@ -128,6 +128,9 @@ Every Short gets its own script; it is never a cut-down of the long one. 30 to 5
 3. **The payoff is the last line,** and it closes the story ("But his name is now on the tallest building in the world."). Either it loops back into line one, or it gives a reason to watch the full video.
 4. **Every fact from the fact sheet,** worded as carefully as in the long video.
 5. **Different Shorts from one video start differently and cover different ground** (docs/05).
+6. **Hook, answer, outro (owner, 18 December 2026; permanent).** Every Short has a clear hook (line one), a clear answer that pays it off, and then a very short outro, about 3 seconds: "Subscribe for more money stories." with a Subscribe button on screen, before the loop. Reason: some Shorts got views but none turned viewers into subscribers. The outro is the only line after the payoff.
+7. **One idea, two or three numbers at most (18 December 2026, docs/19).** The Burj Short had six numbers in 48 seconds and felt fragmented. Cut every fact the payoff doesn't need. Aim for 25 to 45 seconds.
+8. **Never open on a dark card.** The first second is a striking moving picture with the hook words on it (docs/19).
 
 ## Sources
 
