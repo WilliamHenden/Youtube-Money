@@ -252,11 +252,11 @@ sc("k-fixed", "photo", enter="fade", props={"title": "A fixed end date", "titleC
     L("So for now, if you buy one of the older flats, | you're buying a home with {kfix}a fixed end date | and no promise of what happens before it.",
       "So for now, if you buy one of the older flats, | you're buying a home with a *fixed end date* | and *no promise* of what happens before it.")])
 sc("k-sides", "split", props={"kicker": "Two sides",
-        "left": {"label": "The government", "text": "A home for life", "caption": "not a fortune to pass on", "cue": "kgov", "color": "cream"},
+        "left": {"label": "The government", "text": "A home for life", "caption": "then the land goes to the next generation", "cue": "kgov", "color": "cream"},
         "right": {"label": "Its critics", "text": "Savings at risk", "caption": "many families' savings are in their flat", "cue": "kcrit", "color": "yellow"}}, lines=[
     L("There are two clear sides to the argument.", "There are *two clear sides* to the argument."),
-    L("{kgov}The government's view is that a flat was always meant to be a home for life, | not a fortune to pass on to your children.",
-      "The government's view is that a flat was always meant to be *a home for life,* | not a fortune to pass on to your children."),
+    L("{kgov}The government's view is that a flat was always meant to be a home for life, | and that the land must one day be freed up for the next generation.",
+      "The government's view is that a flat was always meant to be *a home for life,* | and that the land must one day be freed up for *the next generation.*"),
     L("{kcrit}Its critics point out that many families have put most of their savings into these flats.", "Its critics point out that many families have put *most of their savings* into these flats."),
     L("If the government is right, | Singapore has simply been honest about what a home is for.", "If the government is right, | Singapore has simply been *honest* about what a home is for."),
     L("If the critics are right, | a lot of people's retirement money is sitting in flats with a countdown.", "If the critics are right, | a lot of people's *retirement money* is sitting in flats with a *countdown.*")])

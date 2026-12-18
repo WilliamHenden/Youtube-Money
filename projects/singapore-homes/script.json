@@ -1458,7 +1458,7 @@
     "left": {
      "label": "The government",
      "text": "A home for life",
-     "caption": "not a fortune to pass on",
+     "caption": "then the land goes to the next generation",
      "cue": "kgov",
      "color": "cream"
     },
@@ -1476,8 +1476,8 @@
      "show": "There are *two clear sides* to the argument."
     },
     {
-     "say": "{kgov}The government's view is that a flat was always meant to be a home for life, | not a fortune to pass on to your children.",
-     "show": "The government's view is that a flat was always meant to be *a home for life,* | not a fortune to pass on to your children."
+     "say": "{kgov}The government's view is that a flat was always meant to be a home for life, | and that the land must one day be freed up for the next generation.",
+     "show": "The government's view is that a flat was always meant to be *a home for life,* | and that the land must one day be freed up for *the next generation.*"
     },
     {
      "say": "{kcrit}Its critics point out that many families have put most of their savings into these flats.",
