@@ -1,0 +1,74 @@
+{
+ "hdb-green": {
+  "title": "Pixabay photo 381837 by shermanhojw",
+  "author": "shermanhojw",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "shermanhojw / Pixabay",
+  "page": "https://pixabay.com/photos/singapore-hdb-southern-ridges-381837/",
+  "needs_credit": false
+ },
+ "hdb-old": {
+  "title": "Pixabay photo 5975700 by sriksc",
+  "author": "sriksc",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "sriksc / Pixabay",
+  "page": "https://pixabay.com/photos/apartment-singapore-hdb-5975700/",
+  "needs_credit": false
+ },
+ "hdb-old-2": {
+  "title": "Pixabay photo 5975699 by sriksc",
+  "author": "sriksc",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "sriksc / Pixabay",
+  "page": "https://pixabay.com/photos/apartment-singapore-hdb-5975699/",
+  "needs_credit": false
+ },
+ "hdb-3": {
+  "title": "Pixabay photo 5975697 by sriksc",
+  "author": "sriksc",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "sriksc / Pixabay",
+  "page": "https://pixabay.com/photos/apartment-singapore-hdb-5975697/",
+  "needs_credit": false
+ },
+ "hdb-4": {
+  "title": "Pixabay photo 807808 by cegoh",
+  "author": "cegoh",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "cegoh / Pixabay",
+  "page": "https://pixabay.com/photos/building-sky-blue-singapore-807808/",
+  "needs_credit": false
+ },
+ "hdb-skyline": {
+  "title": "Pixabay photo 219910 by PublicDomainPictures",
+  "author": "PublicDomainPictures",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "PublicDomainPictures / Pixabay",
+  "page": "https://pixabay.com/photos/singapore-apartment-building-flat-219910/",
+  "needs_credit": false
+ },
+ "pinnacle": {
+  "title": "Pixabay photo 2640724 by ScribblingGeek",
+  "author": "ScribblingGeek",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "ScribblingGeek / Pixabay",
+  "page": "https://pixabay.com/photos/the-pinnacle-singapore-2640724/",
+  "needs_credit": false
+ },
+ "flag": {
+  "title": "Pixabay photo 2559209 by StockSnap",
+  "author": "StockSnap",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "StockSnap / Pixabay",
+  "page": "https://pixabay.com/photos/architecture-building-infrastructure-2559209/",
+  "needs_credit": false
+ }
+}

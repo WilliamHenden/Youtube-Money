@@ -19,7 +19,7 @@ const Top: React.FC<{ s: any; text?: string }> = ({ s, text }) => {
 };
 
 /** A rubber stamp that slams down: big text in a bordered, slightly rotated box. */
-const Stamp: React.FC<{ at: number; text: string; color?: string; size: number; rot?: number; small?: string }> = ({ at, text, color = C.red, size, rot = -8, small }) => {
+export const Stamp: React.FC<{ at: number; text: string; color?: string; size: number; rot?: number; small?: string }> = ({ at, text, color = C.red, size, rot = -8, small }) => {
   const { t, fps } = useT();
   if (t < at) return null;
   const k = pop(t, fps, at, { damping: 12, stiffness: 260 });

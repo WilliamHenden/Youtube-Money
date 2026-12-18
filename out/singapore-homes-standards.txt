@@ -1,0 +1,20 @@
+Built check: singapore-homes / full  (564.9 s, 52 scenes)
+  PASS  No still held over about 7 s (use 'shots', footage first)
+  PASS  No scene over 20 s without a change of picture
+  PASS  Footage over photos: 22 scenes with footage, 2 with stills only
+  PASS  No part cards
+  PASS  Captions show numbers as digits (0 to check)
+  PASS  No placeholder scenes left
+  PASS  Long enough for mid-video adverts (9.4 min, 8 at least)
+  PASS  Length: 1531 words (aim 1330 to 1550, about 8 to 9 minutes)
+  PASS  Sentence length: average 15.6 words, 0 over 30
+  PASS  Banned phrases (docs/13 section 5): none
+  PASS  Dashes used as pauses: 0
+  PASS  One-word rhetorical questions: none
+  PASS  Questions in the story: 2 (2 at most)
+          > So how did one small island make almost everyone a homeowner, and what happens when the clock runs out?
+          > So does it work?
+  PASS  The opening question is never asked again
+  PASS  No chapter announcements
+  PASS  Outro: "Thanks for watching.", a beat, then "Subscribe to keep up with the latest money stories."
+standards check: 16 passed, 0 to look at, 0 failed

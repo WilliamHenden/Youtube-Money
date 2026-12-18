@@ -1,0 +1,2217 @@
+{
+ "id": "singapore-homes",
+ "title": "Singapore Made Everyone a Homeowner. There's a Catch.",
+ "channel": "MONEY STORIES FOREVER",
+ "status": "Script draft 2 approved by the owner (18 December 2026). In production: storyboard, footage, new graphics.",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice": "GrVxA7Ub86nJH91Viyiv",
+  "model": "eleven_v4"
+ },
+ "music": {
+  "underVoice": 21,
+  "parts": [
+   {
+    "at": "h-fire",
+    "track": "el-sg-hook"
+   },
+   {
+    "at": "ident",
+    "track": null
+   },
+   {
+    "at": "subscribe",
+    "track": "el-sg-sub",
+    "level": -2
+   },
+   {
+    "at": "l-map",
+    "track": null
+   },
+   {
+    "at": "k-lease",
+    "track": "el-sg-clock"
+   },
+   {
+    "at": "k-sers",
+    "track": null
+   },
+   {
+    "at": "a-answer",
+    "track": "el-sg-ending"
+   }
+  ],
+  "rests": [
+   {
+    "cue": "hclock2",
+    "before": 0.2,
+    "hold": 2
+   }
+  ]
+ },
+ "pauses": {
+  "line": 0.32,
+  "scene": 0.7,
+  "beat": 1.2
+ },
+ "leadIn": 0.5,
+ "tail": 2.4,
+ "photos": {
+  "hdb-green": {
+   "pixabay": 381837
+  },
+  "hdb-old": {
+   "pixabay": 5975700
+  },
+  "hdb-old-2": {
+   "pixabay": 5975699
+  },
+  "hdb-3": {
+   "pixabay": 5975697
+  },
+  "hdb-4": {
+   "pixabay": 807808
+  },
+  "hdb-skyline": {
+   "pixabay": 219910
+  },
+  "pinnacle": {
+   "pixabay": 2640724
+  },
+  "flag": {
+   "pixabay": 2559209
+  }
+ },
+ "clips": {
+  "fire": {
+   "pixabay": 21531
+  },
+  "fire-2": {
+   "pixabay": 46504
+  },
+  "fire-3": {
+   "pixabay": 224206
+  },
+  "fire-4": {
+   "pixabay": 192687
+  },
+  "hdb-block": {
+   "pixabay": 43474
+  },
+  "marina-dusk": {
+   "pixabay": 162741
+  },
+  "marina-night": {
+   "pixabay": 256520
+  },
+  "flyer": {
+   "pixabay": 198477
+  },
+  "street-dusk": {
+   "pixabay": 41315
+  },
+  "cbd-drive": {
+   "pixabay": 41745
+  },
+  "skyline-sunrise": {
+   "pixabay": 25271
+  },
+  "construction-bw": {
+   "pixabay": 216470
+  },
+  "construction": {
+   "pixabay": 1009
+  },
+  "construction-2": {
+   "pixabay": 85349
+  },
+  "school": {
+   "pixabay": 87977
+  },
+  "calculator": {
+   "pixabay": 3928
+  },
+  "phone": {
+   "pixabay": 202987
+  },
+  "contract": {
+   "pixabay": 198890
+  },
+  "v-night-roads": {
+   "pixabay": 256521
+  },
+  "v-marina": {
+   "pixabay": 375518
+  }
+ },
+ "notes": [
+  "Storyboard for script draft 2 (brief.md section 3). Words match the brief; only caption splits, cues and highlights are added.",
+  "New templates (templates-g.tsx): leaseclock (the 99-year lease as a clock face, the video's signature graphic) and cpf (the payslip with CPF).",
+  "No archive footage of the 1961 fire was found (Pixabay, Commons). Fire clips are graded black and white and captioned 'Illustrative footage'.",
+  "Opening: the hook goes straight into the story (no title card); the sting stays as a short bumper (quality review, docs/19)."
+ ],
+ "scenes": [
+  {
+   "id": "h-fire",
+   "template": "photo",
+   "tone": "navy",
+   "sound": "none",
+   "props": {
+    "kicker": "Bukit Ho Swee, Singapore · 25 May 1961",
+    "title": "16,000 homeless",
+    "titleCue": "h16",
+    "caption": "Illustrative footage",
+    "shots": [
+     {
+      "clip": "fire",
+      "old": true
+     },
+     {
+      "clip": "fire-2",
+      "cue": "hwood",
+      "old": true
+     },
+     {
+      "clip": "fire-3",
+      "cue": "h16",
+      "old": true
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "In May nineteen sixty-one, a fire swept through Bukit Ho Swee, {hwood}a village of wooden houses in Singapore, | and left {h16}around sixteen thousand people without a home.",
+     "show": "In May *1961,* a fire swept through *Bukit Ho Swee,* a village of wooden houses in Singapore, | and left around *16,000 people* without a home."
+    }
+   ]
+  },
+  {
+   "id": "h-today",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "kicker": "Singapore today",
+    "title": "9 in 10 own their home",
+    "titleCue": "h9",
+    "shots": [
+     {
+      "clip": "hdb-block"
+     },
+     {
+      "photo": "hdb-green",
+      "cue": "h9"
+     },
+     {
+      "clip": "flyer",
+      "cue": "hcrowd"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Today, {h9}nine in ten households in Singapore own the home they live in, | in one of {hcrowd}the most crowded countries on the planet.",
+     "show": "Today, *nine in ten* households in Singapore own the home they live in, | in one of the *most crowded countries* on the planet."
+    }
+   ]
+  },
+  {
+   "id": "h-clock",
+   "template": "leaseclock",
+   "tone": "navy",
+   "props": {
+    "kicker": "Every government-built flat",
+    "from": 0,
+    "steps": [
+     {
+      "to": 62,
+      "cue": "hclock",
+      "dur": 3.2
+     }
+    ],
+    "endCue": "hback",
+    "endText": "Back to the state",
+    "caption": "Sold on a 99-year lease"
+   },
+   "lines": [
+    {
+     "say": "But there's a catch that most people outside Singapore never hear about.",
+     "show": "But there's *a catch* that most people outside Singapore never hear about."
+    },
+    {
+     "say": "Every government-built flat comes with {hclock}a clock, | and when that clock runs out, {hback}the flat goes back to the state.",
+     "show": "Every government-built flat comes with *a clock,* | and when that clock runs out, the flat goes *back to the state.*"
+    }
+   ]
+  },
+  {
+   "id": "h-question",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "title": "What happens when the clock runs out?",
+    "titleCue": "hclock2",
+    "shots": [
+     {
+      "clip": "marina-dusk"
+     },
+     {
+      "clip": "hdb-block",
+      "cue": "hclock2",
+      "start": 12
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "So how did one small island make almost everyone a homeowner, | {hclock2}and what happens when the clock runs out?",
+     "show": "So how did one small island make almost everyone *a homeowner,* | and what happens when *the clock runs out?*",
+     "beat": 1.2
+    }
+   ]
+  },
+  {
+   "id": "ident",
+   "template": "ident",
+   "tone": "navy",
+   "major": true,
+   "sound": "sting",
+   "hold": 3.0,
+   "enter": "cut",
+   "props": {
+    "name": "MONEY STORIES FOREVER",
+    "tagline": "How money really works"
+   }
+  },
+  {
+   "id": "c-1959",
+   "template": "timeline",
+   "tone": "navy",
+   "props": {
+    "kicker": "Singapore's housing",
+    "events": [
+     {
+      "label": "1927–1959",
+      "text": "The old colonial housing body",
+      "cue": "cold"
+     },
+     {
+      "label": "1959",
+      "text": "Self-government",
+      "cue": "c59",
+      "highlight": true
+     },
+     {
+      "label": "1960",
+      "text": "A new housing board",
+      "cue": "cnew"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "In {c59}nineteen fifty-nine, Singapore got its first government that could run its own affairs, | and with it came a housing crisis.",
+     "show": "In *1959,* Singapore got its first government that could run its own affairs, | and with it came a *housing crisis.*"
+    }
+   ]
+  },
+  {
+   "id": "c-23k",
+   "template": "number",
+   "tone": "navy",
+   "props": {
+    "label": "Homes built by the old colonial housing body",
+    "value": 23000,
+    "cue": "c23",
+    "caption": "in 32 years",
+    "source": "The Singapore Improvement Trust, 1927 to 1959"
+   },
+   "lines": [
+    {
+     "say": "The old colonial housing body had built {c23}about twenty-three thousand homes in thirty-two years.",
+     "show": "The old colonial housing body had built about *23,000 homes* in *32 years.*"
+    }
+   ]
+  },
+  {
+   "id": "c-wood",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "caption": "Illustrative footage",
+    "shots": [
+     {
+      "clip": "fire-2",
+      "old": true,
+      "start": 4
+     },
+     {
+      "clip": "fire-4",
+      "cue": "cday",
+      "old": true
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "That was nowhere near fast enough for a city where people lived in wooden houses | {cday}that could burn down in a single day.",
+     "show": "That was nowhere near fast enough for a city where people lived in *wooden houses* | that could burn down in *a single day.*"
+    }
+   ]
+  },
+  {
+   "id": "c-hdb",
+   "template": "photo",
+   "tone": "navy",
+   "props": {
+    "kicker": "February 1960",
+    "title": "Housing and Development Board",
+    "titleCue": "chdb",
+    "shots": [
+     {
+      "clip": "construction-bw"
+     },
+     {
+      "clip": "construction",
+      "cue": "cfast"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "So in February nineteen sixty, the new government set up {chdb}the Housing and Development Board, | known as the HDB.",
+     "show": "So in *February 1960,* the new government set up the *Housing and Development Board,* | known as the *HDB.*"
+    },
+    {
+     "say": "It had one job, which was to build homes, | {cfast}and to build them fast.",
+     "show": "It had *one job,* which was to build homes, | and to build them *fast.*"
+    }
+   ]
+  },
+  {
+   "id": "c-test",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "kicker": "May 1961",
+    "title": "The first real test",
+    "titleCue": "ctest",
+    "caption": "Illustrative footage",
+    "shots": [
+     {
+      "clip": "fire-3",
+      "old": true,
+      "start": 3
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Fifteen months later, Bukit Ho Swee burned, | and the new board faced {ctest}its first real test.",
+     "show": "*Fifteen months later,* Bukit Ho Swee burned, | and the new board faced its *first real test.*"
+    }
+   ]
+  },
+  {
+   "id": "f-promise",
+   "template": "photo",
+   "tone": "navy",
+   "props": {
+    "kicker": "26 May 1961",
+    "title": "A promise",
+    "titleCue": "fpm",
+    "shots": [
+     {
+      "clip": "construction-bw",
+      "start": 20
+     },
+     {
+      "clip": "construction-2",
+      "cue": "fbuilt"
+     },
+     {
+      "clip": "school",
+      "cue": "fschool"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "The day after the fire, the prime minister, Lee Kuan Yew, {fpm}made a promise.",
+     "show": "The day after the fire, the prime minister, *Lee Kuan Yew,* made a *promise.*"
+    },
+    {
+     "say": "The families would be moved into new flats across the island, | {fbuilt}even though some of them were still being built.",
+     "show": "The families would be moved into *new flats* across the island, | even though some of them were *still being built.*"
+    },
+    {
+     "say": "While the builders worked, {fschool}nearby schools were turned into shelters.",
+     "show": "While the builders worked, nearby *schools* were turned into *shelters.*"
+    }
+   ]
+  },
+  {
+   "id": "f-tiong",
+   "template": "split",
+   "tone": "navy",
+   "props": {
+    "kicker": "Tiong Bahru, 1961",
+    "left": {
+     "label": "One-room flats",
+     "value": 904,
+     "cue": "f904",
+     "caption": "half built on an old cemetery site",
+     "color": "cream"
+    },
+    "right": {
+     "label": "Given to fire families",
+     "value": 700,
+     "suffix": "+",
+     "cue": "f700",
+     "caption": "finished September 1961",
+     "color": "yellow"
+    }
+   },
+   "lines": [
+    {
+     "say": "At Tiong Bahru, {f904}nine hundred and four one-room flats | were already half built on an old cemetery site.",
+     "show": "At *Tiong Bahru,* *904* one-room flats | were already half built on an old cemetery site."
+    },
+    {
+     "say": "They were finished that September, | and {f700}more than seven hundred of them went to families who had lost their homes in the fire.",
+     "show": "They were finished that *September,* | and more than *700* of them went to families who had lost their homes in the fire."
+    }
+   ]
+  },
+  {
+   "id": "f-rehouse",
+   "template": "timeline",
+   "tone": "navy",
+   "props": {
+    "kicker": "After the fire",
+    "events": [
+     {
+      "label": "May 1961",
+      "text": "The fire",
+      "cue": "fr0"
+     },
+     {
+      "label": "Sept 1961",
+      "text": "Tiong Bahru flats finished",
+      "cue": "fr1"
+     },
+     {
+      "label": "Feb 1962",
+      "text": "Last families rehoused",
+      "cue": "fr62",
+      "highlight": true
+     },
+     {
+      "label": "Then",
+      "text": "A new estate on the burnt ground",
+      "cue": "frnew"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "By {fr62}February nineteen sixty-two, the last of the families had been rehoused, | and on the burnt ground itself, {frnew}the HDB started building a whole new estate.",
+     "show": "By *February 1962,* the last of the families had been rehoused, | and on the burnt ground itself, the HDB started building a whole *new estate.*"
+    }
+   ]
+  },
+  {
+   "id": "f-unhappy",
+   "template": "icons",
+   "tone": "navy",
+   "props": {
+    "kicker": "What historians found",
+    "items": [
+     {
+      "icon": "house",
+      "label": "Cramped",
+      "text": "Many families were unhappy with the emergency flats",
+      "cue": "fcramp"
+     },
+     {
+      "icon": "person-walking",
+      "label": "New faces",
+      "text": "Most people in the new estate had never lived there before",
+      "cue": "fnew"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Not everyone was grateful, though.",
+     "show": "Not everyone was *grateful,* though."
+    },
+    {
+     "say": "Historians who later spoke to the families found that many of them were unhappy | {fcramp}with the cramped emergency flats.",
+     "show": "Historians who later spoke to the families found that many of them were unhappy | with the *cramped* emergency flats."
+    },
+    {
+     "say": "They also found that most of the people who eventually moved into the new estate on the fire site | {fnew}had never lived there before.",
+     "show": "They also found that most of the people who eventually moved into the new estate on the fire site | had *never lived there* before."
+    }
+   ]
+  },
+  {
+   "id": "f-showcase",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "shots": [
+     {
+      "photo": "hdb-old"
+     },
+     {
+      "photo": "hdb-old-2",
+      "cue": "fnot"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "The government got a showcase for its new housing, | {fnot}but not every family got back the home it had lost.",
+     "show": "The government got a *showcase* for its new housing, | but not every family got back *the home it had lost.*"
+    }
+   ]
+  },
+  {
+   "id": "f-answer",
+   "template": "answer",
+   "tone": "navy",
+   "major": true,
+   "sound": "reveal",
+   "props": {
+    "kicker": "The first part of the answer",
+    "text": "The government built the homes itself",
+    "sub": "It didn't wait for private builders",
+    "cue": "fself"
+   },
+   "lines": [
+    {
+     "say": "That's the first part of the answer.",
+     "show": "That's the *first part* of the answer."
+    },
+    {
+     "say": "{fself}Singapore didn't wait for private builders to decide that cheap homes were worth building.",
+     "show": "Singapore didn't wait for private builders to decide that *cheap homes* were worth building."
+    },
+    {
+     "say": "The government simply built them itself.",
+     "show": "The government simply *built them itself.*"
+    }
+   ]
+  },
+  {
+   "id": "f-race",
+   "template": "bars",
+   "tone": "navy",
+   "props": {
+    "kicker": "Homes built",
+    "bars": [
+     {
+      "label": "Old housing body, 32 years",
+      "value": 23000,
+      "display": "23,000",
+      "color": "muted",
+      "cue": "fold"
+     },
+     {
+      "label": "HDB, first 5 years",
+      "value": 54430,
+      "display": "54,000+",
+      "color": "yellow",
+      "highlight": true,
+      "cue": "f54"
+     }
+    ],
+    "note": "HDB's first five-year programme, 1960 to 1965"
+   },
+   "lines": [
+    {
+     "say": "In its first five years, the HDB finished {f54}more than fifty-four thousand flats, | which is more than twice what {fold}the old housing body had managed in thirty-two years.",
+     "show": "In its first five years, the HDB finished more than *54,000 flats,* | which is *more than twice* what the old housing body had managed in 32 years."
+    }
+   ]
+  },
+  {
+   "id": "f-rent",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "kicker": "The early flats",
+    "title": "Almost all for rent",
+    "titleCue": "frent",
+    "shots": [
+     {
+      "photo": "hdb-old-2"
+     },
+     {
+      "photo": "hdb-3",
+      "cue": "frent2"
+     },
+     {
+      "photo": "flag",
+      "cue": "fstake"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "There was a problem, though.",
+     "show": "There was *a problem,* though."
+    },
+    {
+     "say": "{frent}Almost all of those flats were for rent, | {frent2}and renting a home isn't the same as owning one.",
+     "show": "Almost all of those flats were *for rent,* | and renting a home isn't the same as *owning one.*"
+    },
+    {
+     "say": "Singapore's leaders wanted people to own their homes, | so that they would have {fstake}a real stake in the country they were building.",
+     "show": "Singapore's leaders wanted people to *own* their homes, | so that they would have *a real stake* in the country they were building."
+    }
+   ]
+  },
+  {
+   "id": "o-1964",
+   "template": "leaseclock",
+   "tone": "navy",
+   "props": {
+    "kicker": "On sale from 1964",
+    "from": 0,
+    "caption": "A 99-year lease, priced for people on low incomes"
+   },
+   "lines": [
+    {
+     "say": "In nineteen sixty-four, the HDB started selling its flats on ninety-nine-year leases, | at prices meant for people on low incomes.",
+     "show": "In *1964,* the HDB started selling its flats on *99-year leases,* | at prices meant for people on *low incomes.*"
+    }
+   ]
+  },
+  {
+   "id": "o-hard",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "title": "Hardly anyone could afford one",
+    "titleCue": "ohardly",
+    "shots": [
+     {
+      "photo": "hdb-old-2"
+     },
+     {
+      "clip": "street-dusk",
+      "cue": "odep2",
+      "start": 8
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Even so, {ohardly}hardly anyone could afford to buy one, | {odep2}because saving up for a deposit while you're paying rent is hard on any wage.",
+     "show": "Even so, *hardly anyone* could afford to buy one, | because saving up for a deposit while you're paying rent is hard on *any wage.*"
+    }
+   ]
+  },
+  {
+   "id": "o-few",
+   "template": "number",
+   "tone": "navy",
+   "props": {
+    "label": "HDB flats sold, 1964 to 1968",
+    "value": 8500,
+    "prefix": "about ",
+    "cue": "o85",
+    "caption": "in five whole years"
+   },
+   "lines": [
+    {
+     "say": "{o85}In the first five years, | it sold only about eight and a half thousand flats.",
+     "show": "In the first five years, | it sold only about *8,500 flats.*"
+    }
+   ]
+  },
+  {
+   "id": "o-1968",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "kicker": "1968",
+    "title": "The change that made it work",
+    "titleCue": "o68",
+    "shots": [
+     {
+      "clip": "skyline-sunrise"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Then, in nineteen sixty-eight, {o68}came the change that made the whole system work.",
+     "show": "Then, in *1968,* came the change that made the *whole system work.*"
+    }
+   ]
+  },
+  {
+   "id": "o-cpf",
+   "template": "icons",
+   "tone": "navy",
+   "props": {
+    "kicker": "Central Provident Fund (CPF)",
+    "items": [
+     {
+      "icon": "locked",
+      "label": "Compulsory",
+      "text": "A savings scheme everyone in work pays into",
+      "cue": "ocomp"
+     },
+     {
+      "icon": "dollar-banknote",
+      "label": "From your pay",
+      "text": "Part of your pay goes into your own account",
+      "cue": "opay"
+     },
+     {
+      "icon": "bank",
+      "label": "Plus your employer",
+      "text": "Your employer adds more on top",
+      "cue": "oemp"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Singapore already had {ocomp}a compulsory savings scheme called the Central Provident Fund, | or CPF for short.",
+     "show": "Singapore already had a compulsory savings scheme called the *Central Provident Fund,* | or *CPF* for short."
+    },
+    {
+     "say": "It works a bit like a pension.",
+     "show": "It works a bit like a *pension.*"
+    },
+    {
+     "say": "Every month, {opay}part of your pay goes into your own CPF account, | and {oemp}your employer adds more on top.",
+     "show": "Every month, part of your pay goes into your own *CPF account,* | and your employer adds *more on top.*"
+    }
+   ]
+  },
+  {
+   "id": "o-rule",
+   "template": "photo",
+   "tone": "navy",
+   "props": {
+    "kicker": "1968: the new rule",
+    "title": "CPF savings can buy a flat",
+    "titleCue": "orule",
+    "shots": [
+     {
+      "photo": "hdb-green"
+     },
+     {
+      "clip": "hdb-block",
+      "cue": "odep",
+      "start": 5
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "The government changed the rules | {orule}so that people could use those savings to buy a flat.",
+     "show": "The government changed the rules | so that people could use those savings to *buy a flat.*"
+    },
+    {
+     "say": "Suddenly, {odep}the deposit and the monthly payments could come out of money | that never reached your pay packet in the first place.",
+     "show": "Suddenly, the deposit and the monthly payments could come out of money | that *never reached your pay packet* in the first place."
+    }
+   ]
+  },
+  {
+   "id": "o-1969",
+   "template": "split",
+   "tone": "navy",
+   "props": {
+    "kicker": "Flats sold, before and after",
+    "left": {
+     "label": "1964 to 1968, five years",
+     "value": 8500,
+     "prefix": "~",
+     "caption": "flats sold",
+     "color": "muted"
+    },
+    "right": {
+     "label": "1969 alone",
+     "value": 8000,
+     "prefix": "~",
+     "caption": "signed up to buy",
+     "cue": "o69",
+     "color": "yellow"
+    }
+   },
+   "lines": [
+    {
+     "say": "In {o69}nineteen sixty-nine alone, | about eight thousand people signed up to buy.",
+     "show": "In *1969 alone,* | about *8,000 people* signed up to buy."
+    }
+   ]
+  },
+  {
+   "id": "o-today",
+   "template": "cpf",
+   "tone": "navy",
+   "props": {
+    "kicker": "CPF today, if you're 55 or under",
+    "salary": 5000,
+    "ownCue": "o20",
+    "empCue": "o17",
+    "totalCue": "o37",
+    "note": "Example monthly pay. Rates for employees aged 55 and under; contributions stop above a monthly pay ceiling"
+   },
+   "lines": [
+    {
+     "say": "Today, the numbers are much bigger.",
+     "show": "Today, the numbers are *much bigger.*"
+    },
+    {
+     "say": "If you're fifty-five or under, | {o20}twenty percent of your pay goes into your CPF account, | and your employer adds {o17}another seventeen percent on top.",
+     "show": "If you're 55 or under, | *20%* of your pay goes into your CPF account, | and your employer adds another *17%* on top."
+    },
+    {
+     "say": "That's {o37}thirty-seven percent in all, | saved every single month whether you like it or not.",
+     "show": "That's *37%* in all, | saved every single month whether you *like it or not.*"
+    }
+   ]
+  },
+  {
+   "id": "o-imagine",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "title": "A fifth of your pay, set aside",
+    "titleCue": "ofifth",
+    "shots": [
+     {
+      "clip": "street-dusk"
+     },
+     {
+      "photo": "hdb-4",
+      "cue": "ohard"
+     },
+     {
+      "clip": "hdb-block",
+      "cue": "osimply",
+      "start": 18
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Imagine opening your payslip | and finding that {ofifth}a fifth of it has already been set aside for you.",
+     "show": "Imagine opening your payslip | and finding that *a fifth* of it has already been set aside for you."
+    },
+    {
+     "say": "{ohard}In most countries, that would be a very hard sell.",
+     "show": "In most countries, that would be a *very hard sell.*"
+    },
+    {
+     "say": "{osimply}In Singapore, it's simply how most people buy their home.",
+     "show": "In Singapore, it's simply how most people *buy their home.*"
+    }
+   ]
+  },
+  {
+   "id": "o-tease",
+   "template": "clip",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "clip": "cbd-drive",
+    "move": "in"
+   },
+   "lines": [
+    {
+     "say": "But there was still one problem that money alone couldn't solve.",
+     "show": "But there was still one problem that *money alone* couldn't solve."
+    }
+   ]
+  },
+  {
+   "id": "subscribe",
+   "template": "subscribe",
+   "tone": "navy",
+   "sound": "pop",
+   "props": {
+    "line": "Enjoying the story?",
+    "sub": "Subscribing really helps a small channel grow.",
+    "cue": "sub"
+   },
+   "lines": [
+    {
+     "say": "If you're enjoying this story, | {sub}subscribing really helps a small channel like this one grow.",
+     "show": "If you're enjoying this story, | subscribing really helps a small channel like this one grow."
+    },
+    {
+     "say": "Now, back to Singapore.",
+     "show": "Now, back to *Singapore.*"
+    }
+   ]
+  },
+  {
+   "id": "l-map",
+   "template": "map",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "kicker": "Singapore",
+    "center": [
+     104.5,
+     2.5
+    ],
+    "span": 22,
+    "countries": [
+     {
+      "name": "Singapore",
+      "color": "yellow"
+     },
+     {
+      "name": "Malaysia",
+      "color": "muted"
+     },
+     {
+      "name": "Indonesia",
+      "color": "muted"
+     }
+    ],
+    "points": [
+     {
+      "lon": 103.82,
+      "lat": 1.35,
+      "label": "Singapore",
+      "cue": "ltiny",
+      "big": true
+     }
+    ],
+    "zoomTo": {
+     "center": [
+      103.82,
+      1.4
+     ],
+     "span": 3.2,
+     "cue": "ltiny",
+     "dur": 2.4
+    }
+   },
+   "lines": [
+    {
+     "say": "{ltiny}Singapore is tiny.",
+     "show": "Singapore is *tiny.*"
+    },
+    {
+     "say": "Today, about six million people live on an island of around seven hundred and thirty-six square kilometres, | which works out at {l8k}more than eight thousand people for every square kilometre.",
+     "show": "Today, about *6 million people* live on an island of around *736 square kilometres,* | which works out at more than *8,000 people* for every square kilometre."
+    }
+   ]
+  },
+  {
+   "id": "l-act",
+   "template": "photo",
+   "tone": "navy",
+   "props": {
+    "kicker": "1966",
+    "title": "The Land Acquisition Act",
+    "titleCue": "lact",
+    "shots": [
+     {
+      "clip": "cbd-drive",
+      "start": 6
+     },
+     {
+      "clip": "flyer",
+      "cue": "lact"
+     },
+     {
+      "clip": "marina-night",
+      "cue": "lpower"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "On an island that small, | land was always going to be the most expensive part of any home.",
+     "show": "On an island that small, | *land* was always going to be the most expensive part of any home."
+    },
+    {
+     "say": "So in nineteen sixty-six, a year after independence, | the government passed {lact}the Land Acquisition Act.",
+     "show": "So in *1966,* a year after independence, | the government passed the *Land Acquisition Act.*"
+    },
+    {
+     "say": "It gave the state {lpower}sweeping powers to buy private land for any public purpose, | whether the owner wanted to sell or not.",
+     "show": "It gave the state *sweeping powers* to buy private land for any public purpose, | whether the owner wanted to *sell or not.*"
+    }
+   ]
+  },
+  {
+   "id": "l-third",
+   "template": "grid",
+   "tone": "navy",
+   "props": {
+    "kicker": "Land the government acquired, 1959 to 1984",
+    "value": 33,
+    "color": "yellow",
+    "cue": "l33",
+    "fillDur": 1.6,
+    "big": "1/3",
+    "bigCue": "l33",
+    "text": "of the whole country",
+    "source": "About 43,700 acres. Source: NLB Infopedia, Land Acquisition Act 1966"
+   },
+   "lines": [
+    {
+     "say": "Between nineteen fifty-nine and nineteen eighty-four, | the government acquired {l33}about a third of the entire country.",
+     "show": "Between *1959* and *1984,* | the government acquired about *a third* of the entire country."
+    }
+   ]
+  },
+  {
+   "id": "l-most",
+   "template": "grid",
+   "tone": "navy",
+   "props": {
+    "kicker": "Land owned by the state today",
+    "value": 90,
+    "color": "yellow",
+    "cue": "l90",
+    "fillDur": 1.8,
+    "big": "~90%",
+    "bigCue": "l90",
+    "text": "by some estimates",
+    "source": "Estimate (OECD); official figures vary"
+   },
+   "lines": [
+    {
+     "say": "Today, the state owns most of Singapore's land, | and by some estimates, {l90}around nine-tenths of it.",
+     "show": "Today, the state owns *most* of Singapore's land, | and by some estimates, around *nine-tenths* of it."
+    }
+   ]
+  },
+  {
+   "id": "l-copy",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "title": "Cheap homes need cheap land",
+    "titleCue": "lcheap",
+    "shots": [
+     {
+      "clip": "flyer",
+      "start": 4
+     },
+     {
+      "photo": "hdb-skyline",
+      "cue": "lcheap"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "This is the part that other countries find hardest to copy.",
+     "show": "This is the part that other countries find *hardest to copy.*"
+    },
+    {
+     "say": "{lcheap}Cheap homes need cheap land, | and Singapore got its land by having the government buy most of the island.",
+     "show": "Cheap homes need *cheap land,* | and Singapore got its land by having the government *buy most of the island.*"
+    }
+   ]
+  },
+  {
+   "id": "w-works",
+   "template": "split",
+   "tone": "navy",
+   "props": {
+    "kicker": "Does it work?",
+    "left": {
+     "label": "Residents living in an HDB flat",
+     "text": "3 in 4",
+     "cue": "w34",
+     "color": "cream"
+    },
+    "right": {
+     "label": "Households that own their home, 2025",
+     "value": 91,
+     "suffix": "%",
+     "cue": "w91",
+     "color": "yellow"
+    },
+    "source": "HDB Key Statistics 2025/26; General Household Survey 2025"
+   },
+   "lines": [
+    {
+     "say": "So does it work?",
+     "show": "So does it *work?*"
+    },
+    {
+     "say": "By the numbers, it clearly does.",
+     "show": "By the numbers, it *clearly does.*"
+    },
+    {
+     "say": "{w34}About three in four Singapore residents live in a flat that the HDB built, | and in twenty twenty-five, {w91}ninety-one percent of households owned the home they lived in.",
+     "show": "About *three in four* Singapore residents live in a flat that the HDB built, | and in *2025,* *91%* of households owned the home they lived in."
+    }
+   ]
+  },
+  {
+   "id": "w-turn",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "shots": [
+     {
+      "clip": "fire",
+      "old": true,
+      "start": 5
+     },
+     {
+      "clip": "hdb-block",
+      "cue": "wturn",
+      "start": 24
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "For a country where a single fire once left sixteen thousand people homeless, | {wturn}that's a remarkable turnaround.",
+     "show": "For a country where a single fire once left *16,000 people* homeless, | that's a *remarkable turnaround.*"
+    }
+   ]
+  },
+  {
+   "id": "w-invest",
+   "template": "photo",
+   "tone": "navy",
+   "props": {
+    "title": "An investment",
+    "titleCue": "winv",
+    "shots": [
+     {
+      "photo": "pinnacle"
+     },
+     {
+      "clip": "marina-dusk",
+      "cue": "winv",
+      "start": 6
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "But over the years, those flats have turned into something the planners of nineteen sixty might not recognise, | {winv}and that's an investment.",
+     "show": "But over the years, those flats have turned into something the planners of *1960* might not recognise, | and that's *an investment.*"
+    }
+   ]
+  },
+  {
+   "id": "w-million",
+   "template": "number",
+   "tone": "navy",
+   "props": {
+    "label": "HDB flats resold for S$1 million or more, 2025",
+    "value": 1594,
+    "cue": "w1594",
+    "caption": "A record: up more than half on 2024",
+    "source": "Source: press reports of HDB resale data (EdgeProp)"
+   },
+   "lines": [
+    {
+     "say": "In twenty twenty-five, {w1594}one thousand five hundred and ninety-four HDB flats were resold | for a million Singapore dollars or more.",
+     "show": "In *2025,* *1,594* HDB flats were resold | for *S$1 million* or more."
+    },
+    {
+     "say": "That was a record, | and more than half as many again as the year before.",
+     "show": "That was *a record,* | and more than half as many again as the year before."
+    }
+   ]
+  },
+  {
+   "id": "w-joke",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "title": "S$1,000,000",
+    "titleCue": "wjoke",
+    "overlayUntil": "wbuy",
+    "shots": [
+     {
+      "photo": "pinnacle",
+      "move": "out"
+     },
+     {
+      "clip": "marina-night",
+      "cue": "wsell",
+      "start": 4
+     },
+     {
+      "photo": "hdb-4",
+      "cue": "wbuy"
+     },
+     {
+      "clip": "hdb-block",
+      "cue": "wclock",
+      "start": 20
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "{wjoke}A million-dollar flat built by the government sounds like a joke, | {wsell}and for the people selling, it's been a very good year.",
+     "show": "A *S$1 million* flat built by the government sounds like a joke, | and for the people selling, it's been a *very good year.*"
+    },
+    {
+     "say": "{wbuy}But for the people buying, | it raises an awkward question about what exactly they're paying for.",
+     "show": "But for the people buying, | it raises an awkward question about *what exactly they're paying for.*"
+    },
+    {
+     "say": "{wclock}And that's where the clock comes in.",
+     "show": "And that's where *the clock* comes in."
+    }
+   ]
+  },
+  {
+   "id": "k-lease",
+   "template": "leaseclock",
+   "tone": "navy",
+   "props": {
+    "kicker": "A 99-year lease",
+    "from": 0,
+    "steps": [
+     {
+      "to": 80,
+      "cue": "kuntil",
+      "dur": 3.4
+     }
+    ],
+    "endCue": "kback",
+    "endText": "Back to the HDB",
+    "caption": "Nothing is paid to the owner at the end"
+   },
+   "lines": [
+    {
+     "say": "Remember those ninety-nine-year leases.",
+     "show": "Remember those *99-year leases.*"
+    },
+    {
+     "say": "A flat in Singapore isn't owned forever.",
+     "show": "A flat in Singapore isn't owned *forever.*"
+    },
+    {
+     "say": "It's owned {kuntil}until the lease runs out, | and then {kback}it goes back to the HDB with nothing paid to the owner.",
+     "show": "It's owned until the lease *runs out,* | and then it goes back to the HDB with *nothing paid* to the owner."
+    },
+    {
+     "say": "A minister told parliament as much back in twenty fourteen.",
+     "show": "A minister told parliament as much back in *2014.*"
+    }
+   ]
+  },
+  {
+   "id": "k-oldest",
+   "template": "leaseclock",
+   "tone": "navy",
+   "props": {
+    "kicker": "The oldest flats on sale today",
+    "from": 0,
+    "steps": [
+     {
+      "to": 60,
+      "cue": "k40",
+      "dur": 2.6
+     }
+    ],
+    "marks": [
+     {
+      "at": 99,
+      "label": "2060s",
+      "cue": "k2060"
+     }
+    ],
+    "caption": "Leases from the mid-1960s run out in the 2060s"
+   },
+   "lines": [
+    {
+     "say": "For decades, that felt like a problem for the far future, | but it isn't far away anymore.",
+     "show": "For decades, that felt like a problem for the *far future,* | but it isn't far away *anymore.*"
+    },
+    {
+     "say": "The oldest flats still being sold today | have {k40}fewer than forty years left on their leases.",
+     "show": "The oldest flats still being sold today | have fewer than *40 years* left on their leases."
+    },
+    {
+     "say": "Those leases began in the mid-nineteen-sixties, | so they'll run out {k2060}in the twenty-sixties.",
+     "show": "Those leases began in the *mid-1960s,* | so they'll run out in the *2060s.*"
+    }
+   ]
+  },
+  {
+   "id": "k-sers",
+   "template": "photo",
+   "tone": "navy",
+   "props": {
+    "kicker": "Part one: buy-backs",
+    "title": "Bought back at market value",
+    "titleCue": "kmarket",
+    "shots": [
+     {
+      "clip": "hdb-block",
+      "start": 26
+     },
+     {
+      "photo": "hdb-old",
+      "cue": "kfirst"
+     },
+     {
+      "photo": "hdb-3",
+      "cue": "kmarket"
+     },
+     {
+      "photo": "hdb-green",
+      "cue": "knew"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "The government's answer has come in two parts.",
+     "show": "The government's answer has come in *two parts.*"
+    },
+    {
+     "say": "{kfirst}The first was a buy-back scheme.",
+     "show": "The first was a *buy-back scheme.*"
+    },
+    {
+     "say": "Every so often, it picked an old estate, | {kmarket}bought the flats back at market value | and {knew}offered the owners a new flat nearby.",
+     "show": "Every so often, it picked an old estate, | bought the flats back at *market value* | and offered the owners a *new flat nearby.*"
+    }
+   ]
+  },
+  {
+   "id": "k-four",
+   "template": "grid",
+   "tone": "navy",
+   "props": {
+    "kicker": "Flats ever picked for a buy-back",
+    "value": 4,
+    "color": "yellow",
+    "cue": "k4",
+    "fillDur": 0.8,
+    "big": "~4%",
+    "bigCue": "k4",
+    "text": "and no more are planned",
+    "source": "Government figures as reported; the scheme began in 1995"
+   },
+   "lines": [
+    {
+     "say": "But only {k4}about four percent of flats were ever picked, | and the government has since said it has no plans to pick any more.",
+     "show": "But only about *4%* of flats were ever picked, | and the government has since said it has *no plans* to pick any more."
+    }
+   ]
+  },
+  {
+   "id": "k-vote",
+   "template": "leaseclock",
+   "tone": "navy",
+   "props": {
+    "kicker": "Part two: a vote at about 70",
+    "from": 52,
+    "steps": [
+     {
+      "to": 70,
+      "cue": "k70",
+      "dur": 2.2
+     }
+    ],
+    "marks": [
+     {
+      "at": 70,
+      "label": "Vote?",
+      "cue": "k70"
+     }
+    ],
+    "caption": "First votes not expected until the early 2030s"
+   },
+   "lines": [
+    {
+     "say": "The second part is newer.",
+     "show": "The second part is *newer.*"
+    },
+    {
+     "say": "When an estate reaches {k70}about seventy years old, | its owners may get to vote on selling it back early, | though for less than the old scheme paid.",
+     "show": "When an estate reaches about *70 years old,* | its owners may get to *vote* on selling it back early, | though for *less* than the old scheme paid."
+    },
+    {
+     "say": "The first of those votes isn't expected until the early twenty-thirties.",
+     "show": "The first of those votes isn't expected until the *early 2030s.*"
+    }
+   ]
+  },
+  {
+   "id": "k-fixed",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "title": "A fixed end date",
+    "titleCue": "kfix",
+    "shots": [
+     {
+      "clip": "hdb-block",
+      "start": 8
+     },
+     {
+      "photo": "hdb-4",
+      "cue": "kfix"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "So for now, if you buy one of the older flats, | you're buying a home with {kfix}a fixed end date | and no promise of what happens before it.",
+     "show": "So for now, if you buy one of the older flats, | you're buying a home with a *fixed end date* | and *no promise* of what happens before it."
+    }
+   ]
+  },
+  {
+   "id": "k-sides",
+   "template": "split",
+   "tone": "navy",
+   "props": {
+    "kicker": "Two sides",
+    "left": {
+     "label": "The government",
+     "text": "A home for life",
+     "caption": "then the land goes to the next generation",
+     "cue": "kgov",
+     "color": "cream"
+    },
+    "right": {
+     "label": "Its critics",
+     "text": "Savings at risk",
+     "caption": "many families' savings are in their flat",
+     "cue": "kcrit",
+     "color": "yellow"
+    }
+   },
+   "lines": [
+    {
+     "say": "There are two clear sides to the argument.",
+     "show": "There are *two clear sides* to the argument."
+    },
+    {
+     "say": "{kgov}The government's view is that a flat was always meant to be a home for life, | and that the land must one day be freed up for the next generation.",
+     "show": "The government's view is that a flat was always meant to be *a home for life,* | and that the land must one day be freed up for *the next generation.*"
+    },
+    {
+     "say": "{kcrit}Its critics point out that many families have put most of their savings into these flats.",
+     "show": "Its critics point out that many families have put *most of their savings* into these flats."
+    }
+   ]
+  },
+  {
+   "id": "k-ifs",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "shots": [
+     {
+      "clip": "marina-dusk",
+      "start": 10
+     },
+     {
+      "photo": "hdb-skyline",
+      "cue": "kcrit2"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "If the government is right, | Singapore has simply been honest about what a home is for.",
+     "show": "If the government is right, | Singapore has simply been *honest* about what a home is for."
+    },
+    {
+     "say": "{kcrit2}If the critics are right, | a lot of people's retirement money is sitting in flats with a countdown.",
+     "show": "If the critics are right, | a lot of people's *retirement money* is sitting in flats with a *countdown.*"
+    }
+   ]
+  },
+  {
+   "id": "a-answer",
+   "template": "icons",
+   "tone": "navy",
+   "major": true,
+   "sound": "reveal",
+   "props": {
+    "kicker": "How Singapore did it",
+    "items": [
+     {
+      "icon": "house",
+      "label": "Built the homes",
+      "text": "itself, and fast",
+      "cue": "abuilt"
+     },
+     {
+      "icon": "world-map",
+      "label": "Bought the land",
+      "text": "most of the island",
+      "cue": "aland"
+     },
+     {
+      "icon": "money-bag",
+      "label": "Forced savings",
+      "text": "paid for the flats",
+      "cue": "asave"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "So that's how Singapore did it.",
+     "show": "So that's how *Singapore* did it."
+    },
+    {
+     "say": "{abuilt}The government built the homes itself, | and it built them fast.",
+     "show": "The government *built the homes* itself, | and it built them *fast.*"
+    },
+    {
+     "say": "{aland}It bought up most of the land.",
+     "show": "It *bought up* most of the land."
+    },
+    {
+     "say": "{asave}And it let people pay for their flats with savings they were made to put aside.",
+     "show": "And it let people pay for their flats with *savings* they were made to put aside."
+    },
+    {
+     "say": "A fifth of their pay goes there every month, | before they ever get the chance to spend it.",
+     "show": "*A fifth* of their pay goes there every month, | before they ever get the chance to *spend it.*"
+    }
+   ]
+  },
+  {
+   "id": "a-lesson",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "shots": [
+     {
+      "clip": "calculator"
+     },
+     {
+      "clip": "contract",
+      "cue": "acheck"
+     },
+     {
+      "clip": "phone",
+      "cue": "aleases"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "There's a lesson in that for your own money, wherever you live.",
+     "show": "There's a lesson in that for *your own money,* wherever you live."
+    },
+    {
+     "say": "{acheck}Whether it's a flat, a pension or an investment, | check what you're really buying, | and check when it ends.",
+     "show": "Whether it's a flat, a pension or an investment, | check what you're *really buying,* | and check *when it ends.*"
+    },
+    {
+     "say": "{aleases}Leases, fixed-rate mortgages and savings bonuses all have an end date somewhere in the small print, | and the headline price never tells you that.",
+     "show": "Leases, fixed-rate mortgages and savings bonuses all have an *end date* somewhere in the small print, | and the headline price *never tells you that.*"
+    }
+   ]
+  },
+  {
+   "id": "a-fire",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "caption": "Illustrative footage",
+    "shots": [
+     {
+      "clip": "fire-4",
+      "old": true,
+      "start": 2
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "The fire took a single day to destroy Bukit Ho Swee.",
+     "show": "The fire took *a single day* to destroy Bukit Ho Swee."
+    }
+   ]
+  },
+  {
+   "id": "a-last",
+   "template": "leaseclock",
+   "tone": "navy",
+   "props": {
+    "from": 70,
+    "endCue": "alast",
+    "endText": "99 years",
+    "caption": "Built to last a lifetime"
+   },
+   "lines": [
+    {
+     "say": "The flats that replaced it were built to last a lifetime, | {alast}and not a day longer.",
+     "show": "The flats that replaced it were built to last *a lifetime,* | and *not a day longer.*"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "template": "end",
+   "tone": "navy",
+   "props": {
+    "kicker": "Money Stories Forever",
+    "title": "Subscribe to keep up with the latest money stories",
+    "thanks": "Thanks for watching",
+    "titleCue": "esub"
+   },
+   "lines": [
+    {
+     "say": "Thanks for watching.",
+     "show": "Thanks for watching.",
+     "beat": 0.9
+    },
+    {
+     "say": "{esub}Subscribe to keep up with the latest money stories.",
+     "show": "Subscribe to keep up with the latest money stories."
+    }
+   ]
+  }
+ ],
+ "cuts": {
+  "short-fire": {
+   "format": "tall",
+   "about": "Short 1, one fire, sixteen thousand homeless (brief section 5). Opens on the fire with the hook words; ends on today's 9 in 10 and the subscribe line.",
+   "leadIn": 0.05,
+   "tail": 1.4,
+   "loop": false,
+   "pauses": {
+    "line": 0.22,
+    "scene": 0.3,
+    "beat": 0.9
+   },
+   "music": {
+    "track": "el-sg-hook",
+    "underVoice": 19,
+    "then": null,
+    "parts": null,
+    "rests": []
+   },
+   "hook": {
+    "text": "16,000 homeless in one day",
+    "accent": "16,000",
+    "until": 1.8
+   },
+   "scenes": [
+    {
+     "id": "x1-fire",
+     "template": "photo",
+     "tone": "navy",
+     "lines": [
+      {
+       "say": "In nineteen sixty-one, a single fire left {x1k}sixteen thousand people in Singapore without a home.",
+       "show": "In *1961,* a single fire left *16,000 people* in Singapore without a home."
+      }
+     ],
+     "props": {
+      "caption": "Illustrative footage",
+      "shots": [
+       {
+        "clip": "fire",
+        "move": "in",
+        "old": true
+       },
+       {
+        "clip": "fire-3",
+        "move": "in",
+        "cue": "x1k",
+        "old": true
+       }
+      ]
+     }
+    },
+    {
+     "id": "x1-village",
+     "template": "photo",
+     "tone": "navy",
+     "lines": [
+      {
+       "say": "It tore through Bukit Ho Swee, | a village of wooden houses.",
+       "show": "It tore through *Bukit Ho Swee,* | a village of *wooden houses.*"
+      }
+     ],
+     "props": {
+      "caption": "Illustrative footage",
+      "kicker": "25 May 1961",
+      "shots": [
+       {
+        "clip": "fire-2",
+        "move": "in",
+        "old": true
+       },
+       {
+        "clip": "fire-4",
+        "move": "in",
+        "cue": "x1wood",
+        "old": true
+       }
+      ]
+     }
+    },
+    {
+     "id": "x1-promise",
+     "template": "photo",
+     "tone": "navy",
+     "lines": [
+      {
+       "say": "The next day, the prime minister promised every family {x1new}a new flat, | even though some of those flats {x1still}were still being built.",
+       "show": "The next day, the prime minister promised every family *a new flat,* | even though some of those flats were *still being built.*"
+      }
+     ],
+     "props": {
+      "kicker": "26 May 1961",
+      "title": "A promise",
+      "titleCue": "x1new",
+      "shots": [
+       {
+        "clip": "construction-bw",
+        "move": "in"
+       },
+       {
+        "clip": "construction",
+        "move": "in",
+        "cue": "x1still"
+       }
+      ]
+     }
+    },
+    {
+     "id": "x1-months",
+     "template": "photo",
+     "tone": "navy",
+     "lines": [
+      {
+       "say": "Within months, the first families were moving into {x1flats}brand-new flats.",
+       "show": "Within months, the first families were moving into *brand-new flats.*"
+      }
+     ],
+     "props": {
+      "shots": [
+       {
+        "photo": "hdb-old",
+        "move": "in"
+       },
+       {
+        "photo": "hdb-old-2",
+        "cue": "x1flats",
+        "move": "in"
+       }
+      ]
+     }
+    },
+    {
+     "id": "x1-test",
+     "template": "photo",
+     "tone": "navy",
+     "lines": [
+      {
+       "say": "That fire was the first big test | for Singapore's new public housing board.",
+       "show": "That fire was the *first big test* | for Singapore's new public housing board."
+      }
+     ],
+     "props": {
+      "shots": [
+       {
+        "clip": "construction-2",
+        "move": "in"
+       }
+      ]
+     }
+    },
+    {
+     "id": "x1-today",
+     "template": "photo",
+     "tone": "navy",
+     "lines": [
+      {
+       "say": "Today, {x1nine}nine in ten households in Singapore own their home.",
+       "show": "Today, *nine in ten* households in Singapore *own their home.*"
+      }
+     ],
+     "props": {
+      "title": "9 in 10 own their home",
+      "titleCue": "x1nine",
+      "shots": [
+       {
+        "clip": "hdb-block",
+        "move": "in"
+       },
+       {
+        "clip": "v-marina",
+        "move": "in",
+        "cue": "x1nine"
+       }
+      ]
+     }
+    },
+    {
+     "id": "x1-sub",
+     "template": "subscribe",
+     "tone": "navy",
+     "lines": [
+      {
+       "say": "{xsub}Subscribe for more money stories.",
+       "show": "Subscribe for more money stories."
+      }
+     ],
+     "props": {
+      "line": "Subscribe for more money stories",
+      "cue": "xsub"
+     }
+    }
+   ]
+  },
+  "short-cpf": {
+   "format": "tall",
+   "about": "Short 2, a fifth of your pay, gone before payday (brief section 5). The CPF payslip graphic carries it.",
+   "leadIn": 0.05,
+   "tail": 1.4,
+   "loop": false,
+   "pauses": {
+    "line": 0.22,
+    "scene": 0.3,
+    "beat": 0.9
+   },
+   "music": {
+    "track": "el-sg-sub",
+    "underVoice": 19,
+    "then": null,
+    "parts": null,
+    "rests": []
+   },
+   "hook": {
+    "text": "20% gone before payday",
+    "accent": "20%",
+    "until": 1.8
+   },
+   "scenes": [
+    {
+     "id": "x2-open",
+     "template": "photo",
+     "tone": "navy",
+     "lines": [
+      {
+       "say": "In Singapore, {x2fifth}a fifth of your pay is gone before you ever see it.",
+       "show": "In Singapore, *a fifth of your pay* is gone before you ever see it."
+      }
+     ],
+     "props": {
+      "shots": [
+       {
+        "clip": "v-night-roads",
+        "move": "in"
+       },
+       {
+        "clip": "hdb-block",
+        "move": "in",
+        "cue": "x2fifth"
+       }
+      ]
+     }
+    },
+    {
+     "id": "x2-cpf",
+     "template": "cpf",
+     "tone": "navy",
+     "lines": [
+      {
+       "say": "If you're fifty-five or under, | {x220}twenty percent of your pay goes into a savings account | called the Central Provident Fund.",
+       "show": "If you're 55 or under, | *20%* of your pay goes into a savings account | called the *Central Provident Fund.*"
+      },
+      {
+       "say": "Then your employer adds {x217}another seventeen percent on top.",
+       "show": "Then your employer adds another *17%* on top."
+      }
+     ],
+     "props": {
+      "salary": 5000,
+      "ownCue": "x220",
+      "empCue": "x217",
+      "totalCue": "x217t",
+      "note": "Example monthly pay"
+     }
+    },
+    {
+     "id": "x2-spend",
+     "template": "photo",
+     "tone": "navy",
+     "lines": [
+      {
+       "say": "You can't spend that money on whatever you like, | {x2home}but you are allowed to spend it on a home.",
+       "show": "You can't spend that money on *whatever you like,* | but you *are* allowed to spend it on *a home.*"
+      }
+     ],
+     "props": {
+      "title": "Allowed: a home",
+      "titleCue": "x2home",
+      "shots": [
+       {
+        "clip": "street-dusk",
+        "move": "in"
+       },
+       {
+        "photo": "hdb-green",
+        "cue": "x2home",
+        "move": "in"
+       }
+      ]
+     }
+    },
+    {
+     "id": "x2-deposit",
+     "template": "photo",
+     "tone": "navy",
+     "lines": [
+      {
+       "say": "So most people pay their deposit and their mortgage | {x2never}with money that never reached their pay packet.",
+       "show": "So most people pay their *deposit* and their *mortgage* | with money that *never reached their pay packet.*"
+      }
+     ],
+     "props": {
+      "shots": [
+       {
+        "photo": "hdb-4",
+        "move": "in"
+       },
+       {
+        "clip": "hdb-block",
+        "move": "in",
+        "cue": "x2never",
+        "start": 12
+       }
+      ]
+     }
+    },
+    {
+     "id": "x2-how",
+     "template": "photo",
+     "tone": "navy",
+     "lines": [
+      {
+       "say": "That's how most people in Singapore end up owning a home, | {x2had}paid for with money they never had the chance to spend.",
+       "show": "That's how most people in Singapore end up *owning a home,* | paid for with money they *never had the chance to spend.*"
+      }
+     ],
+     "props": {
+      "shots": [
+       {
+        "clip": "v-marina",
+        "move": "in"
+       },
+       {
+        "photo": "pinnacle",
+        "cue": "x2had",
+        "move": "in"
+       }
+      ]
+     }
+    },
+    {
+     "id": "x2-sub",
+     "template": "subscribe",
+     "tone": "navy",
+     "lines": [
+      {
+       "say": "{xsub}Subscribe for more money stories.",
+       "show": "Subscribe for more money stories."
+      }
+     ],
+     "props": {
+      "line": "Subscribe for more money stories",
+      "cue": "xsub"
+     }
+    }
+   ]
+  },
+  "short-clock": {
+   "format": "tall",
+   "about": "Short 3, every flat has a countdown (brief section 5). The lease clock carries it.",
+   "leadIn": 0.05,
+   "tail": 1.4,
+   "loop": false,
+   "pauses": {
+    "line": 0.22,
+    "scene": 0.3,
+    "beat": 0.9
+   },
+   "music": {
+    "track": "el-sg-clock",
+    "underVoice": 19,
+    "then": null,
+    "parts": null,
+    "rests": []
+   },
+   "hook": {
+    "text": "Your home has an expiry date",
+    "accent": "expiry date",
+    "until": 1.8
+   },
+   "scenes": [
+    {
+     "id": "x3-open",
+     "template": "photo",
+     "tone": "navy",
+     "lines": [
+      {
+       "say": "Almost everyone in Singapore owns their home, | {x3back}but one day the state will take it back.",
+       "show": "Almost everyone in Singapore *owns their home,* | but one day the state will *take it back.*"
+      }
+     ],
+     "props": {
+      "shots": [
+       {
+        "clip": "hdb-block",
+        "move": "in"
+       },
+       {
+        "clip": "v-night-roads",
+        "move": "in",
+        "cue": "x3back"
+       }
+      ]
+     }
+    },
+    {
+     "id": "x3-lease",
+     "template": "leaseclock",
+     "tone": "navy",
+     "lines": [
+      {
+       "say": "Government flats in Singapore are sold on {x399}ninety-nine-year leases.",
+       "show": "Government flats in Singapore are sold on *99-year leases.*"
+      },
+      {
+       "say": "When the lease runs out, {x3end}the flat goes back to the state, | and the owner gets nothing for it.",
+       "show": "When the lease runs out, the flat goes *back to the state,* | and the owner gets *nothing* for it."
+      }
+     ],
+     "props": {
+      "from": 0,
+      "steps": [
+       {
+        "to": 70,
+        "cue": "x399",
+        "dur": 2.4
+       }
+      ],
+      "endCue": "x3end",
+      "endText": "Back to the state"
+     }
+    },
+    {
+     "id": "x3-forty",
+     "template": "leaseclock",
+     "tone": "navy",
+     "lines": [
+      {
+       "say": "For decades, that seemed a long way off, | but the oldest flats on sale today have {x340}fewer than forty years left.",
+       "show": "For decades, that seemed a long way off, | but the oldest flats on sale today have fewer than *40 years* left."
+      }
+     ],
+     "props": {
+      "kicker": "The oldest flats on sale",
+      "from": 0,
+      "steps": [
+       {
+        "to": 60,
+        "cue": "x340",
+        "dur": 2.0
+       }
+      ]
+     }
+    },
+    {
+     "id": "x3-vote",
+     "template": "photo",
+     "tone": "navy",
+     "lines": [
+      {
+       "say": "The government plans to let some owners {x3vote}vote to sell their estates back early, | but the first of those votes isn't expected until {x32030}the early twenty-thirties.",
+       "show": "The government plans to let some owners *vote* to sell their estates back early, | but the first of those votes isn't expected until the *early 2030s.*"
+      }
+     ],
+     "props": {
+      "title": "First votes: early 2030s",
+      "titleCue": "x32030",
+      "shots": [
+       {
+        "photo": "hdb-old",
+        "move": "in"
+       },
+       {
+        "photo": "hdb-3",
+        "cue": "x3vote",
+        "move": "in"
+       }
+      ]
+     }
+    },
+    {
+     "id": "x3-end",
+     "template": "leaseclock",
+     "tone": "navy",
+     "lines": [
+      {
+       "say": "So in Singapore, you can own your home, | {x3ever}but you can't own it forever.",
+       "show": "So in Singapore, you can *own your home,* | but you can't own it *forever.*"
+      }
+     ],
+     "props": {
+      "from": 80,
+      "endCue": "x3ever",
+      "endText": "99 years"
+     }
+    },
+    {
+     "id": "x3-sub",
+     "template": "subscribe",
+     "tone": "navy",
+     "lines": [
+      {
+       "say": "{xsub}Subscribe for more money stories.",
+       "show": "Subscribe for more money stories."
+      }
+     ],
+     "props": {
+      "line": "Subscribe for more money stories",
+      "cue": "xsub"
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,77 @@
+SOUND REPORT: singapore-homes (full), 564.9 seconds
+
+Music: scored, 21 LU under the voice: 0s el-sg-hook (starts again 1x), 38s silence, 276s el-sg-sub, 284s silence, 403s el-sg-clock, 436s silence, 509s el-sg-ending. Drops out for 1 key line(s): hclock2
+Effects played: 46 (one every 12s on average). Requests dropped by the rules: 5.
+
+Played:
+    time  role       file                          level  scene
+    11.0  transition whoosh-medium-soft           -3.0dB  h-today (scene change)
+    18.8  transition whoosh-slow-soft             -5.0dB  h-clock (scene change), under speech
+    30.5  transition reverse-whoosh-medium-soft   -6.0dB  h-question (scene change), under speech
+    38.4  sting      channel-sting                -1.0dB  ident (scene change)
+    49.5  transition whoosh-medium-medium         -3.0dB  c-23k (scene change)
+    56.1  transition swish-soft                   -3.0dB  c-wood (scene change)
+    63.3  transition whoosh-medium-soft           -3.0dB  c-hdb (scene change)
+    76.0  transition whoosh-slow-soft             -5.0dB  c-test (scene change), under speech
+    82.6  transition reverse-whoosh-medium-soft   -6.0dB  f-promise (scene change), under speech
+    98.2  transition whoosh-medium-medium         -3.0dB  f-tiong (scene change)
+   111.7  transition swish-soft                   -3.0dB  f-rehouse (scene change)
+   121.6  transition whoosh-medium-soft           -3.0dB  f-unhappy (scene change)
+   137.9  transition whoosh-slow-soft             -5.0dB  f-showcase (scene change), under speech
+   144.5  reveal     shimmer-medium-bright        -4.0dB  f-answer (scene change), under speech
+   154.8  transition reverse-whoosh-medium-soft   -6.0dB  f-race (scene change), under speech
+   165.3  transition whoosh-medium-medium         -3.0dB  f-rent (scene change)
+   179.8  transition swish-soft                   -3.0dB  o-1964 (scene change)
+   188.2  transition whoosh-medium-soft           -3.0dB  o-hard (scene change)
+   196.5  transition whoosh-slow-soft             -5.0dB  o-few (scene change), under speech
+   207.3  transition reverse-whoosh-medium-soft   -6.0dB  o-cpf (scene change), under speech
+   222.8  transition whoosh-medium-medium         -3.0dB  o-rule (scene change)
+   234.9  transition swish-soft                   -3.0dB  o-1969 (scene change)
+   258.2  transition whoosh-medium-soft           -3.0dB  o-imagine (scene change)
+   271.6  transition whoosh-slow-soft             -5.0dB  o-tease (scene change), under speech
+   283.8  transition reverse-whoosh-medium-soft   -6.0dB  l-map (scene change), under speech
+   297.4  transition whoosh-medium-medium         -3.0dB  l-act (scene change)
+   318.0  transition swish-soft                   -3.0dB  l-third (scene change)
+   324.8  transition whoosh-medium-soft           -3.0dB  l-most (scene change)
+   331.7  transition whoosh-slow-soft             -5.0dB  l-copy (scene change), under speech
+   342.3  transition reverse-whoosh-medium-soft   -6.0dB  w-works (scene change), under speech
+   357.4  transition whoosh-medium-medium         -3.0dB  w-turn (scene change)
+   365.0  transition swish-soft                   -3.0dB  w-invest (scene change)
+   373.5  transition whoosh-medium-soft           -3.0dB  w-million (scene change)
+   386.8  transition whoosh-slow-soft             -5.0dB  w-joke (scene change), under speech
+   402.6  transition reverse-whoosh-medium-soft   -6.0dB  k-lease (scene change), under speech
+   419.0  transition whoosh-medium-medium         -3.0dB  k-oldest (scene change)
+   436.3  transition swish-soft                   -3.0dB  k-sers (scene change)
+   449.5  transition whoosh-medium-soft           -3.0dB  k-four (scene change)
+   457.1  transition whoosh-slow-soft             -5.0dB  k-vote (scene change), under speech
+   472.7  transition reverse-whoosh-medium-soft   -6.0dB  k-fixed (scene change), under speech
+   481.0  transition whoosh-medium-medium         -3.0dB  k-sides (scene change)
+   497.7  transition swish-soft                   -3.0dB  k-ifs (scene change)
+   509.1  reveal     boom-hit-medium              -9.0dB  a-answer (scene change), under speech
+   528.1  transition whoosh-medium-soft           -3.0dB  a-lesson (scene change)
+   547.5  transition whoosh-slow-soft             -5.0dB  a-fire (scene change), under speech
+   557.3  transition reverse-whoosh-medium-soft   -6.0dB  end (scene change), under speech
+
+How often each file played:
+  9x  whoosh-medium-soft
+  9x  whoosh-slow-soft
+  9x  reverse-whoosh-medium-soft
+  8x  whoosh-medium-medium
+  8x  swish-soft
+  1x  channel-sting
+  1x  shimmer-medium-bright
+  1x  boom-hit-medium
+
+Dropped:
+    41.6  transition c-1959 (scene change): within 6s of the sting at 38.4s
+   201.7  transition o-1968 (scene change): within 6s of the transition at 196.5s
+   240.5  transition o-today (scene change): within 6s of the transition at 234.9s
+   276.0  pop        subscribe (scene change): within 6s of the transition at 271.6s
+   551.6  transition a-last (scene change): within 6s of the transition at 547.5s
+
+Checks:
+  PASS  No file repeated within 30 seconds (closest repeat 47s apart)
+  PASS  At most one sound every 6 seconds (closest two sounds 6.5s apart)
+  PASS  Reveal sounds only on major moments (3 reveal(s): ident at 38.4s, f-answer at 144.5s, a-answer at 509.1s)
+  PASS  Silence during every scripted beat (2 beat(s): 37.2-38.4s, 558.7-559.6s)
+  PASS  Counters silent (no tick sounds were asked for)
