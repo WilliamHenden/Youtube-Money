@@ -11,7 +11,7 @@
   3. Why 9 in 10 Singaporeans Own Their Home (For Now)
 - **Thumbnail (docs/05: it must hook without the title):** a tall government block of flats at dusk with a huge countdown clock face on it, the hands near the end, and **"99 YEARS"**. The words add the catch the title only hints at. Second idea for Test & Compare: the 1961 fire on the left fading into a wall of flats on the right, **"9 IN 10 OWN"**.
 - **The question the video answers:** How did one small island make almost everyone a homeowner, and what happens when the clock runs out?
-- **The answer, in two sentences:** The government built the homes itself, bought most of the land, and let people pay with compulsory savings (37% of every pay packet goes into the Central Provident Fund). But the flats are sold on 99-year leases that go back to the state when they run out, and the oldest now have fewer than 40 years left.
+- **The answer, in two sentences:** The government built the homes itself, bought most of the land, and let people pay with compulsory savings (20% of pay goes into the Central Provident Fund, and employers add 17%). But the flats are sold on 99-year leases that go back to the state when they run out, and the oldest now have fewer than 40 years left.
 - **Who it's for:** anyone who has wondered why homes cost so much and whether there's a better way. Singapore is the country people point to; this shows how it really works and the catch nobody mentions.
 - **Narrator:** James (owner, 18 December 2026).
 
@@ -53,7 +53,7 @@ The owner's rules still apply: two questions at most, the opening question isn't
 
 In May nineteen sixty-one, a fire swept through Bukit Ho Swee, a village of wooden houses in Singapore, and left around sixteen thousand people without a home.
 
-Today, nine in ten households in Singapore own the home they live in, on one of the most crowded islands on the planet.
+Today, nine in ten households in Singapore own the home they live in, in one of the most crowded countries on the planet.
 
 But there's a catch that most people outside Singapore never hear about. Every government-built flat comes with a clock, and when that clock runs out, the flat goes back to the state.
 
@@ -85,7 +85,7 @@ In nineteen sixty-four, the HDB started selling its flats on ninety-nine-year le
 
 Then, in nineteen sixty-eight, came the change that made the whole system work. Singapore already had a compulsory savings scheme called the Central Provident Fund, or CPF for short. It works a bit like a pension. Every month, part of your pay goes into your own CPF account, and your employer adds more on top. The government changed the rules so that people could use those savings to buy a flat. Suddenly, the deposit and the monthly payments could come out of money that never reached your pay packet in the first place. In nineteen sixty-nine alone, about eight thousand people signed up to buy.
 
-Today, the numbers are much bigger. If you're fifty-five or under, twenty percent of your pay goes into your CPF account, and your employer adds another seventeen percent on top. That's thirty-seven percent of a salary, saved every single month whether you like it or not. Imagine opening your payslip and finding that more than a third of it has already been set aside for you. In most countries, that would be a very hard sell. In Singapore, it's simply how most people buy their home.
+Today, the numbers are much bigger. If you're fifty-five or under, twenty percent of your pay goes into your CPF account, and your employer adds another seventeen percent on top. That's thirty-seven percent in all, saved every single month whether you like it or not. Imagine opening your payslip and finding that a fifth of it has already been set aside for you. In most countries, that would be a very hard sell. In Singapore, it's simply how most people buy their home.
 
 But there was still one problem that money alone couldn't solve.
 
@@ -111,19 +111,19 @@ And that's where the clock comes in.
 
 *(Music: the feature stretch, 30–50 s, under the start of this section.)*
 
-Remember those ninety-nine-year leases. A flat in Singapore isn't owned forever. It's owned until the lease runs out, and then it goes back to the HDB, and the owner gets nothing for it. The government has said exactly that in parliament.
+Remember those ninety-nine-year leases. A flat in Singapore isn't owned forever. It's owned until the lease runs out, and then it goes back to the HDB with nothing paid to the owner. A minister told parliament as much back in twenty fourteen.
 
-For decades, that felt like a problem for the far future, but it isn't far away anymore. The oldest flats still being sold today have fewer than forty years left on their leases. Those leases began in the late nineteen-sixties, so they'll run out in the twenty-sixties.
+For decades, that felt like a problem for the far future, but it isn't far away anymore. The oldest flats still being sold today have fewer than forty years left on their leases. Those leases began in the mid-nineteen-sixties, so they'll run out in the twenty-sixties.
 
-The government's answer comes in two parts. The first already exists. Every so often, it picks an old estate, buys the flats back at market value and offers the owners a new flat nearby. But only about four percent of flats have ever been picked.
+The government's answer has come in two parts. The first was a buy-back scheme. Every so often, it picked an old estate, bought the flats back at market value and offered the owners a new flat nearby. But only about four percent of flats were ever picked, and the government has since said it has no plans to pick any more.
 
-The second part is newer. When an estate reaches about seventy years old, its owners may get to vote on selling it back early, for less than a new flat would cost. The first of those votes isn't expected before the twenty-thirties. So for now, if you buy one of the older flats, you're buying a home with a fixed end date and no promise of what happens before it.
+The second part is newer. When an estate reaches about seventy years old, its owners may get to vote on selling it back early, though for less than the old scheme paid. The first of those votes isn't expected until the early twenty-thirties. So for now, if you buy one of the older flats, you're buying a home with a fixed end date and no promise of what happens before it.
 
 There are two clear sides to the argument. The government's view is that a flat was always meant to be a home for life, not a fortune to pass on to your children. Its critics point out that many families have put most of their savings into these flats. If the government is right, Singapore has simply been honest about what a home is for. If the critics are right, a lot of people's retirement money is sitting in flats with a countdown.
 
 ### The answer, and the takeaway
 
-So that's how Singapore did it. The government built the homes itself, and it built them fast. It bought up most of the land. And it let people pay for their flats with savings they were made to put aside. That's more than a third of every pay packet, before they ever had the chance to spend it.
+So that's how Singapore did it. The government built the homes itself, and it built them fast. It bought up most of the land. And it let people pay for their flats with savings they were made to put aside. A fifth of their pay goes there every month, before they ever get the chance to spend it.
 
 There's a lesson in that for your own money, wherever you live. Whether it's a flat, a pension or an investment, check what you're really buying, and check when it ends. Leases, fixed-rate mortgages and savings bonuses all have an end date somewhere in the small print, and the headline price never tells you that.
 
@@ -154,15 +154,15 @@ Each opens on a moving picture with the hook words, never a dark card. On upload
 
 **Short 1: "One fire, sixteen thousand homeless"** (about 35 s). Hook words: "16,000 HOMELESS IN ONE DAY"
 
-In nineteen sixty-one, a single fire left sixteen thousand people in Singapore without a home. It tore through Bukit Ho Swee, a village of wooden houses. The next day, the prime minister promised every family a new flat, even though some of those flats were still being built. Within months, the first families were moving in, and within a year, every family had been rehoused. That fire was the first big test for Singapore's new public housing board. Today, nine in ten households in Singapore own their home. Subscribe for more money stories.
+In nineteen sixty-one, a single fire left sixteen thousand people in Singapore without a home. It tore through Bukit Ho Swee, a village of wooden houses. The next day, the prime minister promised every family a new flat, even though some of those flats were still being built. Within months, the first families were moving into brand-new flats. That fire was the first big test for Singapore's new public housing board. Today, nine in ten households in Singapore own their home. Subscribe for more money stories.
 
-**Short 2: "A third of your pay, gone before payday"** (about 35 s). Hook words: "37% GONE BEFORE PAYDAY"
+**Short 2: "A fifth of your pay, gone before payday"** (about 35 s). Hook words: "20% GONE BEFORE PAYDAY"
 
-In Singapore, more than a third of your salary is gone before you ever see it. If you're fifty-five or under, twenty percent of your pay goes into a savings account called the Central Provident Fund. Then your employer adds another seventeen percent on top. You can't spend that money on whatever you like, but you are allowed to spend it on a home. So most people pay their deposit and their mortgage with money that never reached their pay packet. That's how most people in Singapore end up owning a home, paid for with money they never had the chance to spend. Subscribe for more money stories.
+In Singapore, a fifth of your pay is gone before you ever see it. If you're fifty-five or under, twenty percent of your pay goes into a savings account called the Central Provident Fund. Then your employer adds another seventeen percent on top. You can't spend that money on whatever you like, but you are allowed to spend it on a home. So most people pay their deposit and their mortgage with money that never reached their pay packet. That's how most people in Singapore end up owning a home, paid for with money they never had the chance to spend. Subscribe for more money stories.
 
 **Short 3: "Every flat has a countdown"** (about 40 s). Hook words: "YOUR HOME HAS AN EXPIRY DATE"
 
-Almost everyone in Singapore owns their home, but one day the state will take it back. Government flats in Singapore are sold on ninety-nine-year leases. When the lease runs out, the flat goes back to the state, and the owner gets nothing for it. For decades, that seemed a long way off, but the oldest flats on sale today have fewer than forty years left. The government plans to let some owners vote to sell their estates back early, but the first of those votes isn't expected before the twenty-thirties. So in Singapore, you can own your home, but you can't own it forever. Subscribe for more money stories.
+Almost everyone in Singapore owns their home, but one day the state will take it back. Government flats in Singapore are sold on ninety-nine-year leases. When the lease runs out, the flat goes back to the state, and the owner gets nothing for it. For decades, that seemed a long way off, but the oldest flats on sale today have fewer than forty years left. The government plans to let some owners vote to sell their estates back early, but the first of those votes isn't expected until the early twenty-thirties. So in Singapore, you can own your home, but you can't own it forever. Subscribe for more money stories.
 
 ## 6. Fact sheet
 
@@ -193,7 +193,7 @@ Researched 10 December 2026 by web search (the search read and quoted each named
 | 16 | Leaders wanted people to have "a stake in the country" | Official (search): the CPF Board's own history chapter is titled "A Stake in Singapore". ⚠ confirm the chapter says this was the aim | [CPF: Chapter 3, A Stake in Singapore](https://www.cpf.gov.sg/content/dam/web/member/infohub/cpf70/Chapter%203-%20A%20Stake%20in%20Singapore.pdf) |
 | 17 | About 8,500 flats sold in the five years 1964–1968; about 8,000 registered to buy in 1969 alone | Secondary (search). ⚠ confirm both numbers in the CPF chapter (row 16) or Mothership | [Mothership: CPF for public housing since 1968](https://mothership.sg/2018/05/cpf-public-housing-scheme-history), CPF chapter (row 16) |
 | 18 | From 1968 (CPF Amendment Act, in force 1 September 1968) CPF savings could be used to buy HDB flats | Official (search) | NLB Infopedia (row 6), CPF chapter (row 16) |
-| 19 | CPF: employee 20% + employer 17% = 37% for those 55 and under (2026) | Official (search) | [CPF Board: contribution rates](https://www.cpf.gov.sg/member/infohub/educational-resources/new-cpf-contribution-rates-for-senior-workers) |
+| 19 | CPF: employee 20% + employer 17% = 37% for those 55 and under (2026). Only the 20% comes out of pay, so the script says "a fifth" of pay; contributions stop above a monthly wage ceiling (S$8,000) and don't apply to foreign workers | Official (search; fact-checker confirmed 18 Dec) | [CPF Board: contribution rates](https://www.cpf.gov.sg/member/infohub/educational-resources/new-cpf-contribution-rates-for-senior-workers) |
 | 20 | "Imagine…over a third of it already spoken for": 37% is over a third | Arithmetic | row 19 |
 | 21 | Land Acquisition Act 1966, a year after independence (9 August 1965); broad powers to acquire land "for any public purpose" | Official (search) | [NLB Infopedia: Land Acquisition Act 1966](https://eresources.nlb.gov.sg/infopedia/articles/SIP_2014-04-09_112938.html), [Singapore Statutes Online](https://sso.agc.gov.sg/Act/LAA1966). ⚠ add a source row for independence (Infopedia) |
 | 21b | About six million people (6.11 million, June 2025) on about 736 km² (736.3 km², June 2025); density about 8,300 per km² | Official (search) | [SingStat: Population Trends 2025](https://www.singstat.gov.sg/-/media/files/publications/population/population2025.ashx), [SingStat environment data](https://www.singstat.gov.sg/find-data/explore-data-themes/society/environment/latest-news-data). ⚠ 6.21 million at June 2026 is out; use the newer figure if it says "about six million" still |
@@ -207,11 +207,14 @@ Researched 10 December 2026 by web search (the search read and quoted each named
 | 29 | The government's view: a flat is a home for life (for owners and their children), not an asset to pass on | Official (search). ⚠ check the exact framing on gov.sg | gov.sg (row 5) |
 | 30 | Critics: many families have most of their savings in their flat | Secondary. ⚠ find an IPS or academic source that says this | [IPS: Getting VERS right](https://lkyspp.nus.edu.sg/ips/publications/details/getting-vers-right-is-crucial-to-preserving-the-singaporean-idea-of-home) |
 | 31 | "Sixty-five years": 1961 → 2026 (used in planning, not said) | Arithmetic | |
+| 32 | The CPF is compulsory savings for retirement, housing and healthcare ("works a bit like a pension") | Official (search; fact-checker, 18 Dec). ⚠ add the page itself | Ministry of Manpower / CPF Board, "What is CPF" |
+| 33 | Singapore is about the third most densely populated country (after Macau and Monaco) | Secondary (fact-checker, 18 Dec): UN figures via the World Economic Forum. Script says "countries", not "islands" (tiny islands such as Malé are denser) | [WEF: the world's most densely populated places](https://www.weforum.org/stories/urban-transformation/these-are-the-world-s-most-densely-populated-places/) |
+| 34 | The government said in August 2025 it has no plans for more SERS; "about 4%" is Lawrence Wong's figure (2017) | Secondary (fact-checker, 18 Dec). ⚠ find the minister's statement or HDB's page | [ERA: SERS and VERS](https://www.era.com.sg/sers-vers/), [PropertyGuru, 2017](https://www.propertyguru.com.sg/property-management-news/2017/3/149316/wong-not-all-old-hdb-flats-are-eligible-for-sers) |
 
 ## 7. Notes for the owner
 
 - **Draft 2 is ready to approve or change.** It keeps James as the narrator, as you asked.
 - **Careful with the truth:** "the owner gets nothing" (row 5) is what the minister told parliament, but the voting scheme (row 28) means many owners will be paid something before the end; the script says both. The nine-tenths land figure (row 23) is from secondary sources only, so the script says "by some estimates".
-- **"One of the most crowded islands on the planet"** (hook) rests on row 21b (more than 8,000 people per square kilometre); the fact-checker should confirm Singapore ranks among the most densely populated countries.
+- **Fact check done (18 December):** five fixes applied: the buy-back scheme is now in the past tense (the government said in 2025 it plans no more); the voting scheme pays "less than the old scheme", not "less than a new flat"; "a minister told parliament as much" instead of "exactly that"; the oldest leases began in the mid-1960s; and the pay is "a fifth" (only 20% comes out of pay; the employer's 17% is on top), not "more than a third". "Islands" became "countries" (Singapore is about the third most densely populated). Short 1 no longer says every family was rehoused within a year. Rows still ⚠: 5 (Hansard), 11b, 11c, 12, 15b, 16, 17, 23, 29, 30, 32, 34; most need the NLB, SG101 and 99.co sites, which are blocked here.
 - **Britain:** rows 3, 4 and 4b are no longer used.
 - **Not done yet:** the `fact-checker` agent and the ⚠ rows; a listen to the hook in James's voice.
