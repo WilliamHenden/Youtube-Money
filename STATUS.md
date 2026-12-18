@@ -3,7 +3,7 @@ channel: Money Stories Forever
 handle: "@MoneyStoriesForever"
 repo: https://github.com/WilliamHenden/Youtube-Money
 ideas: docs/18-video-ideas.md
-updated: 2026-12-16
+updated: 2026-12-18
 shared_read: 2026-12-16
 ---
 # Money Stories Forever: status
@@ -13,7 +13,7 @@ shared_read: 2026-12-16
 ## Now (16 December)
 - **Dubai is published** (owner, 16 Dec), with the first Short; Shorts 2 and 3 scheduled. Thumbnails on Test & Compare.
 - **Next video: Singapore.** The script draft is waiting for the owner: `projects/singapore-homes/brief.md`.
-- **Voice credits:** about 4,500 left until about 31 December; a full narration needs about 9,000, so Singapore can be narrated after the reset (or after an upgrade).
+- **Voice credits:** reset on 17 December: 34,534 available (30,000 plus 4,534 carried over); next reset 17 January. Enough for Singapore's narration (about 9,000).
 - Around 20 December: check the America thumbnail test and the click-through rates.
 
 ## Video queue
@@ -37,7 +37,7 @@ shared_read: 2026-12-16
 - Owner: pick a narrator voice for video 4 (A, B, C or keep James) at https://claude.ai/artifact/LMfaWxRoE5U7zDoVdrApXt.
 - Owner: add the Dubai video to the America video's end screen, or leave both on "Best for viewer".
 - Owner: around 20 December, check the America thumbnail test; around 30 December, the Dubai one.
-- Claude, once the script is approved: fact-checker agent, check the ⚠ rows, then production; narration after the credit reset (about 31 December).
+- Claude, once the script is approved: fact-checker agent, check the ⚠ rows, then production.
 
 ## Ideas
 The full, ranked list is in `docs/18-video-ideas.md`.
