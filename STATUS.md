@@ -12,7 +12,7 @@ shared_read: 2026-12-16
 
 ## Now (18 December)
 - **Dubai is published** (owner, 16 Dec), with the first Short; Shorts 2 and 3 scheduled. Thumbnails on Test & Compare.
-- **Next video: Singapore. Script approved (18 Dec); narrated (9 min 24 s);** half-resolution draft rendering for the owner. One line changed to match the government's own page (see the brief).
+- **Next video: Singapore. Script approved (18 Dec); narrated (9 min 24 s);** half-resolution draft sent to the owner (18 Dec). One line changed to match the government's own page (see the brief).
 - **Voice credits:** reset on 17 December: 34,534 available (30,000 plus 4,534 carried over); next reset 17 January. Enough for Singapore's narration (about 9,000).
 - Around 20 December: check the America thumbnail test and the click-through rates.
 
@@ -28,7 +28,7 @@ shared_read: 2026-12-16
 - published: Short: The World's Tallest Building Changed Its Name on Opening Day (on 2026-12-16)
 - scheduled: Short: Dubai Has No Income Tax. Here's What It Charges You Instead (re-voiced 16 Dec; since 2026-12-16)
 - scheduled: Short: Dubai Isn't Rich Because of Oil (re-voiced 16 Dec; since 2026-12-16)
-- in production: Singapore Made Everyone a Homeowner. There's a Catch. (script draft 2 approved, narrator James; since 2026-12-18)
+- draft review: Singapore Made Everyone a Homeowner. There's a Catch. (half-resolution draft sent; since 2026-12-18; review: projects/singapore-homes/brief.md)
 - in production: Short: One Fire Left 16,000 People Homeless (since 2026-12-18)
 - in production: Short: A Fifth of Your Pay, Gone Before Payday (since 2026-12-18)
 - in production: Short: Every Flat in Singapore Has a Countdown (since 2026-12-18)
