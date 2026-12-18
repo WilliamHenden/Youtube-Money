@@ -12,7 +12,7 @@ shared_read: 2026-12-16
 
 ## Now (16 December)
 - **Dubai is published** (owner, 16 Dec), with the first Short; Shorts 2 and 3 scheduled. Thumbnails on Test & Compare.
-- **Next video: Singapore.** The script draft is waiting for the owner: `projects/singapore-homes/brief.md`.
+- **Next video: Singapore.** Draft 2 (no Britain, smoother sentences, CPF explained, new-style Shorts) is waiting for the owner: `projects/singapore-homes/brief.md`.
 - **Voice credits:** reset on 17 December: 34,534 available (30,000 plus 4,534 carried over); next reset 17 January. Enough for Singapore's narration (about 9,000).
 - Around 20 December: check the America thumbnail test and the click-through rates.
 
@@ -28,13 +28,13 @@ shared_read: 2026-12-16
 - published: Short: The World's Tallest Building Changed Its Name on Opening Day (on 2026-12-16)
 - scheduled: Short: Dubai Has No Income Tax. Here's What It Charges You Instead (re-voiced 16 Dec; since 2026-12-16)
 - scheduled: Short: Dubai Isn't Rich Because of Oil (re-voiced 16 Dec; since 2026-12-16)
-- scripting: Singapore Made Everyone a Homeowner. There's a Catch. (draft 1, proposed rules, waiting for the owner; since 2026-12-10; review: projects/singapore-homes/brief.md)
+- scripting: Singapore Made Everyone a Homeowner. There's a Catch. (draft 2 with the owner's notes, narrator James; since 2026-12-18; review: projects/singapore-homes/brief.md)
 - idea: Japan's debt, the test of "owing yourself" (ranked 3rd)
 - idea: Zimbabwe's $100 trillion note (ranked 4th)
 
 ## Next steps
-- Owner: read the Singapore draft; approve, change or reject it and the proposed rules (docs/13 §9).
-- Owner: pick a narrator voice for video 4 (A, B, C or keep James) at https://claude.ai/artifact/LMfaWxRoE5U7zDoVdrApXt.
+- Owner: read Singapore draft 2; approve or change it.
+- Owner: send YouTube Studio screenshots each week (impressions, click-through rate, average view duration, first-minute retention) for each video (docs/19).
 - Owner: add the Dubai video to the America video's end screen, or leave both on "Best for viewer".
 - Owner: around 20 December, check the America thumbnail test; around 30 December, the Dubai one.
 - Claude, once the script is approved: fact-checker agent, check the ⚠ rows, then production.

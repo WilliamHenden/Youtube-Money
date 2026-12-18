@@ -1,113 +1,109 @@
-# Video 4 (draft): Singapore Made Everyone a Homeowner. There's a Catch.
+# Video 4 (draft 2): Singapore Made Everyone a Homeowner. There's a Catch.
 
-> **Progress (10 December 2026, overnight while the owner slept):** topic picked by Claude at the owner's instruction (the 2nd-ranked idea in `docs/18-video-ideas.md`, told through homes, as the ranking suggested). Script **draft 1** written to the **PROPOSED** rules in `docs/13-script-playbook.md` §9 (the catchiness rules, not yet approved by the owner). Fact sheet below; ⚠ rows need checking. **Not narrated** (no voice credits used). **Next:** the owner reads it and approves, changes or rejects the topic, the script and the proposed rules; then the `fact-checker` agent, then production (a new narrator voice is planned from video 4; see `design/voice-options/`).
+> **Progress (18 December 2026):** the owner read draft 1 and likes the idea. **Draft 2** applies the owner's notes: no comparisons with Britain (the channel is for a wider audience); smoother sentences that read in one breath, not stop-start; every abbreviation said in full first (Central Provident Fund, Housing and Development Board); narrator stays **James**. It also applies the quality review (docs/19): the best twist (the lease clock) is planted in the hook, the hook goes straight into the story (no title card), more footage and fewer number screens, and three Shorts written to the new Shorts rule (hook, one idea, answer, subscribe outro). Draft 1 is in `archive/brief-draft-1.md`. **Next:** the owner approves or changes draft 2; then the `fact-checker` agent and the ⚠ rows; then production.
 
-**Status: SCRIPTING, draft 1, waiting for the owner.** Not approved; don't start production.
+**Status: SCRIPTING, draft 2, waiting for the owner.** Not approved; don't start production.
 
+- **Demand (checked 18 December with `tools/yt_search.py`):** "How Singapore Solved Housing" (PolyMatter) 2.7M views; Bloomberg 2.3M and 512K; Money & Macro 171K in six days. The 99-year-lease angle has far less coverage (the biggest, 81K and 92K), so our catch is the fresh part. Lead with it in the packaging.
 - **Title options (best first):**
-  1. **Singapore Made Everyone a Homeowner. There's a Catch.** It promises the twist (the lease clock) that the video pays off late, which is the open loop the proposed rules ask for.
-  2. Why 9 in 10 Singaporeans Own Their Home
-  3. How Singapore Solved Housing (And Why the Clock Is Ticking)
-- **Thumbnail idea:** a split picture: wooden huts on fire on the left, a wall of tall flats on the right, and "9 IN 10 OWN". The first line of the script is the fire, so the first second shows the thumbnail's picture (proposed rule 2).
-- **The question the video answers:** How did a small, crowded island make almost everyone a homeowner, when Britain, with far more room, can't?
-- **The answer, in two sentences:** The government built the homes itself, bought most of the land, and let people pay with compulsory savings (37% of every pay packet goes into the CPF). But the flats are 99-year leases that go back to the state when they run out, and the oldest are now about 60 years in.
-- **Why a British viewer would care:** home ownership and house prices are the money worry everyone has. Singapore is the country people point to; this shows how it really works, what it costs, and the catch.
-- **The "already knew that" test:** many viewers half-know "Singapore has public housing". Few know their pension pays for it, that the state owns about nine-tenths of the land, or that every flat has a countdown.
-- **Length:** 1,330 words (the check passes: 9 passed, 0 to look at), about 9 minutes at the current pace (to check with the new voice).
-- **Why this topic:** proven audience (Bloomberg 5M views on Singapore, docs/18); a natural fit for a British narrator; the homes angle is fresh. Before production: run `tools/yt_search.py "singapore housing"` to check recent competition.
+  1. **Singapore Made Everyone a Homeowner. There's a Catch.**
+  2. Singapore's Homes Have an Expiry Date
+  3. Why 9 in 10 Singaporeans Own Their Home (For Now)
+- **Thumbnail (docs/05: it must hook without the title):** a tall government block of flats at dusk with a huge countdown clock face on it, the hands near the end, and **"99 YEARS"**. The words add the catch the title only hints at. Second idea for Test & Compare: the 1961 fire on the left fading into a wall of flats on the right, **"9 IN 10 OWN"**.
+- **The question the video answers:** How did one small island make almost everyone a homeowner, and what happens when the clock runs out?
+- **The answer, in two sentences:** The government built the homes itself, bought most of the land, and let people pay with compulsory savings (37% of every pay packet goes into the Central Provident Fund). But the flats are sold on 99-year leases that go back to the state when they run out, and the oldest now have fewer than 40 years left.
+- **Who it's for:** anyone who has wondered why homes cost so much and whether there's a better way. Singapore is the country people point to; this shows how it really works and the catch nobody mentions.
+- **Narrator:** James (owner, 18 December 2026).
 
-## 1. How this draft follows the proposed rules (docs/13 §9)
+## 1. What changed from draft 1, and why
 
-| Proposed rule | Where |
+| Change | Why |
 |---|---|
-| 1. Hook about 80–90 words, a moment first, question by about 0:30 | The 1961 fire, then the stakes, the contradiction (the clock), the question. 91 words, about 36 s at James's pace |
-| 2. First line matches the thumbnail | The fire (left half of the thumbnail) |
-| 3. Climax planted by 1:00, paid off late | "Every government-built flat comes with a clock" (0:25) → the lease section (about 6:50) |
-| 4. A re-hook every 60–90 s, as statements | Marked with ⟶ and a time in the outline below; no gap over 90 s |
-| 5. No lecture transitions | None ("to understand…" never used); background is inside the fire and the payslip |
-| 6. Something at stake in every section | A fire and 16,000 homeless; flats nobody can afford; land; prices; the countdown |
-| 7. Fairness with an edge | The two camps on the leases, with what happens to the viewer's kind of family if each is right |
-| 8. One wry line about every 90 s | "…not a pace that beats a fire", the payslip "already spoken for", "a hard sell in Britain", the million-dollar flat, "and not a day longer" |
-| 9. Rhythm: 10–20 words, a short line to land a point | Throughout |
-| 10. End: payoff, answer, lesson, last line with a twist | The fire and the 99 years: "built to last a lifetime, and not a day longer." Then the fixed outro |
+| Every comparison with Britain, England and London is gone (hook, the payslip line, the ownership bars) | Owner: broaden the audience; the video is about Singapore |
+| Sentences rewritten to flow, with fewer commas and asides. For example, "How did a small, crowded island make almost everyone a homeowner, when Britain, with far more room, can't?" is now "So how did one small island make almost everyone a homeowner, and what happens when the clock runs out?" | Owner: draft 1 was too stop-start |
+| Abbreviations said in full first: "the Central Provident Fund, or CPF for short", "the Housing and Development Board, known as the HDB", and a line on what the CPF is ("It works like a pension…") | Owner: say what CPF stands for and explain it |
+| The hook goes straight into the story: no title card after the question. The channel sting stays, as a short bumper | Quality review (docs/19): the first 30 seconds decide who stays |
+| "Across town, at Tiong Bahru" became "At Tiong Bahru" | Tiong Bahru is next to Bukit Ho Swee, not across town |
+| "Nine-tenths of the land" is now "most of the land, by some estimates around nine-tenths" | Only secondary sources for the figure (row 23) |
+| The Shorts were rewritten: fire, CPF, countdown (the million-dollar flat stays in the long video only, so no two Shorts cover the lease) | New Shorts rule (docs/13 §10, 6–8) |
 
-The owner's earlier rules still apply: two questions at most (the hook's question and "So does it work?"), no chapter cards, the opening question isn't asked again, plain words, the fixed outro.
+The owner's rules still apply: two questions at most, the opening question isn't asked again, full sentences, no banned phrases, the fixed outro.
 
-## 2. Outline (⟶ = re-hook)
+## 2. Outline
 
-| Time | Section | Words | Re-hook |
-|---|---|---|---|
-| 0:00 | Hook: the fire, the 9-in-10, the clock, the question | 91 | plants the clock |
-| 0:36 | Sting, title | | |
-| 0:40 | 1959–60: the crisis, the HDB is formed | 95 | ⟶ 1:15 "the new board had its first real test" |
-| 1:20 | The fire and the rebuild; the first answer (the state builds) | 180 | ⟶ 2:30 "building homes isn't the same as owning them" |
-| 2:35 | 1964: selling flats nobody could afford; 1968: the CPF trick; 37% | 230 | ⟶ 4:00 "one problem money couldn't solve" |
-| 4:05 | Subscribe moment | 25 | |
-| 4:15 | The land: 1966 law, a third of the island, nine-tenths now | 120 | ⟶ 5:00 "the part other countries find hardest to copy" |
-| 5:05 | Does it work? 3 in 4, 91% against England's 65%, million-dollar flats | 170 | ⟶ 6:15 "And that's where the clock comes in." |
-| 6:20 | Feature stretch (music): the 99-year clock, SERS, VERS, the two camps | 290 | ⟶ 7:30 "It isn't far anymore." |
-| 8:15 | Answer, lesson, the last line | 120 | |
-| 9:05 | Outro (fixed) | 13 | |
+| Time | Section | Words |
+|---|---|---|
+| 0:00 | Hook: the fire, nine in ten, the clock, the question | 95 |
+| 0:38 | Sting (short) | |
+| 0:40 | 1959–60: the crisis; the HDB is formed | 120 |
+| 1:25 | The fire and the rebuild; the first answer (the state builds) | 270 |
+| 3:10 | 1964: flats nobody could afford; 1968: the CPF; 37% | 250 |
+| 4:50 | Subscribe moment | 25 |
+| 5:00 | The land: 1966 law, a third of the island, most of it today | 140 |
+| 5:55 | Does it work? Three in four, 91%, million-dollar flats | 170 |
+| 7:00 | Feature stretch (music): the 99-year clock, the two schemes, the two sides | 300 |
+| 9:00 | Answer, lesson, the last line | 125 |
+| 9:50 | Outro (fixed) | 13 |
 
-## 3. Script draft 1 (10 December 2026) — DRAFT, not approved, not narrated
+## 3. Script draft 2 (18 December 2026): DRAFT, not approved, not narrated
 
-*Written to the PROPOSED rules in docs/13 §9. `[beat]` marks a pause of about a second. Numbers are written as they will be spoken. Every fact is in the fact sheet (section 6); ⚠ rows must be checked before narration.*
+*`[beat]` marks a pause of about a second. Numbers are written as they will be spoken. Every fact is in the fact sheet (section 6); ⚠ rows must be checked before narration.*
 
 ### Hook
 
-On the twenty-fifth of May, nineteen sixty-one, a fire tore through Bukit Ho Swee, a village of wooden houses in Singapore. By the time it was out, around sixteen thousand people had lost their homes.
+In May nineteen sixty-one, a fire swept through Bukit Ho Swee, a village of wooden houses in Singapore, and left around sixteen thousand people without a home.
 
-Today, nine in ten households in Singapore own the home they live in. In England, it's about two in three, and a typical home costs more than seven years' pay.
+Today, nine in ten households in Singapore own the home they live in, on one of the most crowded islands on the planet.
 
-But every government-built flat in Singapore comes with a clock. When it runs out, the flat goes back to the state.
+But there's a catch that most people outside Singapore never hear about. Every government-built flat comes with a clock, and when that clock runs out, the flat goes back to the state.
 
-So how did a tiny island turn almost everyone into a homeowner? `[beat]`
+So how did one small island make almost everyone a homeowner, and what happens when the clock runs out? `[beat]`
 
 ### Intro sting
 
-*(The channel sting, then the title.)*
+*(The channel sting as a short bumper. No title card.)*
 
 ### The crisis
 
-In nineteen fifty-nine, Singapore got its first government that could run its own affairs. It also got a housing crisis. The old colonial housing body had built about twenty-three thousand homes in thirty-two years. That's not a pace that beats a fire.
+In nineteen fifty-nine, Singapore got its first government that could run its own affairs, and with it came a housing crisis. The old colonial housing body had built about twenty-three thousand homes in thirty-two years. That was nowhere near fast enough for a city where people lived in wooden houses that could burn down in a single day.
 
-So in February nineteen sixty, the new government set up the Housing and Development Board, the HDB, with one job: build homes, fast. Fifteen months later, Bukit Ho Swee burned, and the new board had its first real test.
+So in February nineteen sixty, the new government set up the Housing and Development Board, known as the HDB. It had one job, which was to build homes, and to build them fast. Fifteen months later, Bukit Ho Swee burned, and the new board faced its first real test.
 
 ### The fire, and the first answer
 
-The day after the fire, the prime minister, Lee Kuan Yew, announced where the families would go: into new flats across the island, some of them still being built. Schools were turned into shelters while the builders worked. Across town, at Tiong Bahru, nine hundred and four one-room flats were already half built on an old cemetery site. They were finished that September, and more than seven hundred went to families from the fire. By February nineteen sixty-two, the last of the families had been rehoused. And on the burnt ground itself, the HDB put up a whole new estate.
+The day after the fire, the prime minister, Lee Kuan Yew, made a promise. The families would be moved into new flats across the island, even though some of them were still being built. While the builders worked, nearby schools were turned into shelters. At Tiong Bahru, nine hundred and four one-room flats were already half built on an old cemetery site. They were finished that September, and more than seven hundred of them went to families who had lost their homes in the fire. By February nineteen sixty-two, the last of the families had been rehoused, and on the burnt ground itself, the HDB started building a whole new estate.
 
-Not everyone was grateful. Historians who later spoke to the families found many unhappy with the cramped emergency flats. And most of the people who eventually moved into the new estate on the fire site hadn't lived there before. The government got a showcase. Not every family got the home it had lost.
+Not everyone was grateful, though. Historians who later spoke to the families found that many of them were unhappy with the cramped emergency flats. They also found that most of the people who eventually moved into the new estate on the fire site had never lived there before. The government got a showcase for its new housing, but not every family got back the home it had lost.
 
-That's the first part of the answer. Singapore didn't wait for builders to decide homes were worth building. The government built them itself. In its first five years, the HDB finished more than fifty-four thousand flats. That's more than twice what the old body managed in thirty-two years.
+That's the first part of the answer. Singapore didn't wait for private builders to decide that cheap homes were worth building. The government simply built them itself. In its first five years, the HDB finished more than fifty-four thousand flats, which is more than twice what the old housing body had managed in thirty-two years.
 
-There was a catch, though. Almost all of those flats were for rent. Building homes isn't the same as people owning them, and Singapore's leaders wanted people to have a stake in the country.
+There was a problem, though. Almost all of those flats were for rent, and renting a home isn't the same as owning one. Singapore's leaders wanted people to own their homes, so that they would have a real stake in the country they were building.
 
 ### Owners, and the pay-packet trick
 
-In nineteen sixty-four, the HDB started selling its flats, on ninety-nine-year leases, at prices meant for people on low incomes. Even so, hardly anyone bought one. Saving up a deposit while paying rent is hard on any wage. In the first five years, it sold about eight and a half thousand.
+In nineteen sixty-four, the HDB started selling its flats on ninety-nine-year leases, at prices meant for people on low incomes. Even so, hardly anyone could afford to buy one, because saving up for a deposit while you're paying rent is hard on any wage. In the first five years, it sold only about eight and a half thousand flats.
 
-Then, in nineteen sixty-eight, came the change that made the whole system work. Singapore already had a compulsory savings scheme, the Central Provident Fund, or CPF. Every month, part of your pay goes into your own CPF account, and your employer adds more on top. The government changed the rules so you could spend those savings on a flat. Suddenly the deposit and the monthly payments came out of money you never saw in your pay packet. In nineteen sixty-nine alone, about eight thousand people signed up to buy.
+Then, in nineteen sixty-eight, came the change that made the whole system work. Singapore already had a compulsory savings scheme called the Central Provident Fund, or CPF for short. It works a bit like a pension. Every month, part of your pay goes into your own CPF account, and your employer adds more on top. The government changed the rules so that people could use those savings to buy a flat. Suddenly, the deposit and the monthly payments could come out of money that never reached your pay packet in the first place. In nineteen sixty-nine alone, about eight thousand people signed up to buy.
 
-Today, the numbers are bigger. If you're fifty-five or under, twenty percent of your pay goes into the CPF, and your employer adds another seventeen. That's thirty-seven percent of a salary, every month, saved whether you like it or not. Imagine opening your payslip and finding over a third of it already spoken for. In Britain, that would be a hard sell. In Singapore, it's how most people buy a home.
+Today, the numbers are much bigger. If you're fifty-five or under, twenty percent of your pay goes into your CPF account, and your employer adds another seventeen percent on top. That's thirty-seven percent of a salary, saved every single month whether you like it or not. Imagine opening your payslip and finding that more than a third of it has already been set aside for you. In most countries, that would be a very hard sell. In Singapore, it's simply how most people buy their home.
 
-There was still one problem that money couldn't solve.
+But there was still one problem that money alone couldn't solve.
 
 ### Subscribe moment
 
-If you're finding this useful, subscribing really helps a channel like this one grow. Right, back to Singapore.
+If you're enjoying this story, subscribing really helps a small channel like this one grow. Now, back to Singapore.
 
 ### The land
 
-Singapore is small. Today, about six million people live on an island of around seven hundred and thirty-six square kilometres, more than eight thousand people for every square kilometre. Land was always going to be the most expensive part of any home. So in nineteen sixty-six, a year after independence, the government passed the Land Acquisition Act. It gave the state wide powers to buy private land, whether the owner wanted to sell or not, for any public purpose.
+Singapore is tiny. Today, about six million people live on an island of around seven hundred and thirty-six square kilometres, which works out at more than eight thousand people for every square kilometre. On an island that small, land was always going to be the most expensive part of any home. So in nineteen sixty-six, a year after independence, the government passed the Land Acquisition Act. It gave the state sweeping powers to buy private land for any public purpose, whether the owner wanted to sell or not.
 
-Between nineteen fifty-nine and nineteen eighty-four, the government acquired about a third of the whole country. Today the state owns around nine-tenths of Singapore's land. That's the part other countries find hardest to copy. Cheap flats need cheap land, and Singapore got it by having the government buy most of the island.
+Between nineteen fifty-nine and nineteen eighty-four, the government acquired about a third of the entire country. Today, the state owns most of Singapore's land, and by some estimates, around nine-tenths of it. This is the part that other countries find hardest to copy. Cheap homes need cheap land, and Singapore got its land by having the government buy most of the island.
 
 ### Does it work?
 
-So does it work? By the numbers, it does. About three in four Singapore residents live in a flat the HDB built. In twenty twenty-five, ninety-one percent of households owned their home. In England, about sixty-five percent do, and in London, about half. In London, the typical home costs more than ten years' pay. In Kensington and Chelsea, it's over twenty-five. At that price, you're not saving for a deposit. You're saving for a different life.
+So does it work? By the numbers, it clearly does. About three in four Singapore residents live in a flat that the HDB built, and in twenty twenty-five, ninety-one percent of households owned the home they lived in. For a country where a single fire once left sixteen thousand people homeless, that's a remarkable turnaround.
 
-But the flats have turned into something the planners of nineteen sixty might not recognise: an investment. In twenty twenty-five, one thousand five hundred and ninety-four HDB flats were resold for a million Singapore dollars or more. That was a record, and over half as many again as the year before. A million-dollar flat, built by the government, sounds like a joke. For the people selling, it's a very good year. For the people buying, it's a reason to ask what exactly they're paying for.
+But over the years, those flats have turned into something the planners of nineteen sixty might not recognise, and that's an investment. In twenty twenty-five, one thousand five hundred and ninety-four HDB flats were resold for a million Singapore dollars or more. That was a record, and more than half as many again as the year before. A million-dollar flat built by the government sounds like a joke, and for the people selling, it's been a very good year. But for the people buying, it raises an awkward question about what exactly they're paying for.
 
 And that's where the clock comes in.
 
@@ -115,23 +111,23 @@ And that's where the clock comes in.
 
 *(Music: the feature stretch, 30–50 s, under the start of this section.)*
 
-Remember those ninety-nine-year leases. A Singapore flat isn't owned forever. It's owned until the lease runs out. Then it goes back to the HDB, and the owner gets nothing for it. The government has said so in parliament.
+Remember those ninety-nine-year leases. A flat in Singapore isn't owned forever. It's owned until the lease runs out, and then it goes back to the HDB, and the owner gets nothing for it. The government has said exactly that in parliament.
 
-For decades, that felt like a problem for the far future. It isn't far anymore. The oldest flats still being sold today have less than forty years left. Their leases began in the late nineteen-sixties, so they end in the twenty-sixties.
+For decades, that felt like a problem for the far future, but it isn't far away anymore. The oldest flats still being sold today have fewer than forty years left on their leases. Those leases began in the late nineteen-sixties, so they'll run out in the twenty-sixties.
 
-The government's answer comes in two parts. The first already exists. Now and then, it picks an old estate, buys the flats at market value, and offers the owners a new one nearby. But only about four percent of flats have ever been picked.
+The government's answer comes in two parts. The first already exists. Every so often, it picks an old estate, buys the flats back at market value and offers the owners a new flat nearby. But only about four percent of flats have ever been picked.
 
-The second is newer. When an estate reaches about seventy years old, its owners may get to vote on selling it back early, for less than a new flat would cost. The first of those votes isn't expected before the twenty-thirties. So for now, if you buy one of those older flats, you're buying a home with a firm end date and no promise of what happens before it.
+The second part is newer. When an estate reaches about seventy years old, its owners may get to vote on selling it back early, for less than a new flat would cost. The first of those votes isn't expected before the twenty-thirties. So for now, if you buy one of the older flats, you're buying a home with a fixed end date and no promise of what happens before it.
 
-The two sides of the argument are clear. The government's view is that a flat was always meant to be a home for life, not a fortune to pass on. Its critics point out that many families have put most of their savings into these flats. If the government is right, Singapore has simply been honest about what a home is for. If the critics are right, a lot of retirement money is sitting in flats with a countdown.
+There are two clear sides to the argument. The government's view is that a flat was always meant to be a home for life, not a fortune to pass on to your children. Its critics point out that many families have put most of their savings into these flats. If the government is right, Singapore has simply been honest about what a home is for. If the critics are right, a lot of people's retirement money is sitting in flats with a countdown.
 
 ### The answer, and the takeaway
 
-Singapore built the homes itself, and fast. It bought most of the land. And it let people pay with savings they were made to put aside, over a third of every pay packet, before they could spend it.
+So that's how Singapore did it. The government built the homes itself, and it built them fast. It bought up most of the land. And it let people pay for their flats with savings they were made to put aside. That's more than a third of every pay packet, before they ever had the chance to spend it.
 
-The lesson for your own money works anywhere. Whether it's a flat, a pension or a fund, check what you're really buying, and check when it ends. A lease, a fixed-rate mortgage, a savings bonus: almost everything you sign has an end date somewhere in the small print. The headline price never tells you that.
+There's a lesson in that for your own money, wherever you live. Whether it's a flat, a pension or an investment, check what you're really buying, and check when it ends. Leases, fixed-rate mortgages and savings bonuses all have an end date somewhere in the small print, and the headline price never tells you that.
 
-The fire took one day to burn Bukit Ho Swee. The flats that replaced it were built to last a lifetime, and not a day longer.
+The fire took a single day to destroy Bukit Ho Swee. The flats that replaced it were built to last a lifetime, and not a day longer.
 
 ### Outro
 
@@ -141,22 +137,32 @@ Subscribe to keep up with the latest money stories.
 
 ## 4. Visual plan (short; to expand once the script is approved)
 
-Footage first, graphics that explain (docs/05). No photo longer than about 7 seconds.
+Footage first, graphics that explain, fewer number screens, bigger text (docs/05, docs/19). No photo longer than about 7 seconds.
 
-- **Hook:** archive photos of the 1961 fire (National Archives of Singapore / Roots.gov.sg: check licences; else Wikimedia), cut every 2–3 s; then HDB towers (Pixabay); then a new **lease clock** graphic (a 99-year dial that starts ticking).
-- **1959–60:** archive street scenes; a counter: 23,000 homes in 32 years against 54,000 in 5 (**race bars**).
-- **The fire's rebuild:** before/after of Bukit Ho Swee (archive, if licensable).
-- **CPF:** reuse Dubai's **payslip** template: 20% and 17% slide off the top, "37%" stamped.
-- **The land:** the island map (Natural Earth outline) shading to "about a third, 1959–1984", then "about nine-tenths today".
-- **Does it work?:** **ownership bars** Singapore 91% · England 65% · London 51%; a price tag "S$1,000,000" stamped 1,594 times (a grid filling, like Norway's `grid`).
-- **The clock:** the lease dial again, at 60 years gone; a timeline 1966 → 2065; SERS "about 4%" as a grid; VERS "about 70 years" marked on the dial.
-- **Ending:** the fire photo cross-fades into the towers; the dial completes one turn on "and not a day longer."
+- **Hook:** opens on the strongest moving picture (archive film or photos of the 1961 fire, with a slow push-in; National Archives of Singapore or Wikimedia, licence to check), never a blank or dark frame. Then HDB towers (footage), then the **lease clock** (a 99-year dial on a block of flats that starts ticking) on "comes with a clock".
+- **1959–60:** archive street scenes; race bars: 23,000 homes in 32 years against 54,000 in 5.
+- **The fire's rebuild:** before and after of Bukit Ho Swee (archive, if licensable).
+- **CPF:** the payslip graphic from Dubai: 20% and 17% slide off the top, "37%" stamped.
+- **The land:** the island map shading to "about a third, 1959–1984", then "most of it today".
+- **Does it work?:** one big number, 91%, over footage of estates; then a price tag "S$1,000,000" stamped as the count climbs to 1,594.
+- **The clock:** the lease dial again, at 60 years gone; a timeline 1966 → 2066; "about 4%" as a grid; "about 70 years" marked on the dial.
+- **Ending:** the fire photo cross-fades into the towers; the dial completes one turn on "and not a day longer".
 
-## 5. Shorts (planned; each its own 30–50 s script, docs/13 §10)
+## 5. Shorts (new rule: hook, one idea, two or three numbers at most, answer, subscribe outro; 25–45 s; docs/13 §10)
 
-1. **"A third of your pay, gone before payday"** (the CPF): hook "In Singapore, a third of your salary is spent before you see it." Payoff: it buys most people a home.
-2. **"The million-dollar council flat"**: hook on the price tag; 1,594 in 2025; payoff: the lease clock (watch the full video).
-3. **"Every flat has a countdown"**: hook "Every government flat in Singapore will one day be worth nothing." Story: 99 years, the oldest are at 60; payoff: the two schemes and the vote.
+Each opens on a moving picture with the hook words, never a dark card. On upload, the full video is set as each Short's related video, with a pinned comment pointing to it.
+
+**Short 1: "One fire, sixteen thousand homeless"** (about 35 s). Hook words: "16,000 HOMELESS IN ONE DAY"
+
+In nineteen sixty-one, a single fire left sixteen thousand people in Singapore without a home. It tore through Bukit Ho Swee, a village of wooden houses. The next day, the prime minister promised every family a new flat, even though some of those flats were still being built. Within months, the first families were moving in, and within a year, every family had been rehoused. That fire was the first big test for Singapore's new public housing board. Today, nine in ten households in Singapore own their home. Subscribe for more money stories.
+
+**Short 2: "A third of your pay, gone before payday"** (about 35 s). Hook words: "37% GONE BEFORE PAYDAY"
+
+In Singapore, more than a third of your salary is gone before you ever see it. If you're fifty-five or under, twenty percent of your pay goes into a savings account called the Central Provident Fund. Then your employer adds another seventeen percent on top. You can't spend that money on whatever you like, but you are allowed to spend it on a home. So most people pay their deposit and their mortgage with money that never reached their pay packet. That's how most people in Singapore end up owning a home, paid for with money they never had the chance to spend. Subscribe for more money stories.
+
+**Short 3: "Every flat has a countdown"** (about 40 s). Hook words: "YOUR HOME HAS AN EXPIRY DATE"
+
+Almost everyone in Singapore owns their home, but one day the state will take it back. Government flats in Singapore are sold on ninety-nine-year leases. When the lease runs out, the flat goes back to the state, and the owner gets nothing for it. For decades, that seemed a long way off, but the oldest flats on sale today have fewer than forty years left. The government plans to let some owners vote to sell their estates back early, but the first of those votes isn't expected before the twenty-thirties. So in Singapore, you can own your home, but you can't own it forever. Subscribe for more money stories.
 
 ## 6. Fact sheet
 
@@ -204,7 +210,8 @@ Researched 10 December 2026 by web search (the search read and quoted each named
 
 ## 7. Notes for the owner
 
-- **This is a draft to read, not to approve tonight.** It's written to the proposed rules so you can judge them on a real script. If you prefer the old style, say so and it will be rewritten.
-- **Careful with the truth:** "the owner gets nothing" (row 5) is what the minister told parliament, but VERS (row 28) means many owners will be paid something before the end; the script says both. The nine-tenths land figure (row 23) is from secondary sources only.
-- **Britain:** the script compares with England's figures because the official UK numbers are by nation. If you'd rather say "Britain", we need UK-wide figures.
-- **Not done yet:** the `fact-checker` agent, `tools/yt_search.py`, and a listen to the hook in the new voice.
+- **Draft 2 is ready to approve or change.** It keeps James as the narrator, as you asked.
+- **Careful with the truth:** "the owner gets nothing" (row 5) is what the minister told parliament, but the voting scheme (row 28) means many owners will be paid something before the end; the script says both. The nine-tenths land figure (row 23) is from secondary sources only, so the script says "by some estimates".
+- **"One of the most crowded islands on the planet"** (hook) rests on row 21b (more than 8,000 people per square kilometre); the fact-checker should confirm Singapore ranks among the most densely populated countries.
+- **Britain:** rows 3, 4 and 4b are no longer used.
+- **Not done yet:** the `fact-checker` agent and the ⚠ rows; a listen to the hook in James's voice.

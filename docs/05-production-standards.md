@@ -49,7 +49,7 @@ The demo's weakness was the story, not the look. Viewers said "I already knew th
 
 **Audio first (owner, 17 November 2026).** Some viewers only listen, so the narration is close to continuous and the video must make sense with the screen off. Scripted pauses are about a second; the only longer gap is the three-second intro sting, which has music. A silence of five to ten seconds is allowed only where the picture is strong enough to carry it, and the default is not to have one.
 
-**The subject is the star (owner, 17 November 2026).** The hook is about what makes the subject itself remarkable, not about a comparison with someone else. A comparison (Britain, in the Norway video) is a segment inside the story.
+**Don't tie every video back to Britain (owner, 18 December 2026; permanent).** The channel is for a wide, international audience. A video is about its own subject; compare with another country only when the comparison is the story (as Norway against Britain was), never as a habit. **The subject is the star (owner, 17 November 2026).** The hook is about what makes the subject itself remarkable, not about a comparison with someone else. A comparison (Britain, in the Norway video) is a segment inside the story.
 
 **Order of the opening:** hook and its question, a short pause, the intro sting, the title, then straight back into the story.
 
