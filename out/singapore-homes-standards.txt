@@ -1,4 +1,4 @@
-Built check: singapore-homes / full  (564.9 s, 52 scenes)
+Built check: singapore-homes / full  (564.4 s, 52 scenes)
   PASS  No still held over about 7 s (use 'shots', footage first)
   PASS  No scene over 20 s without a change of picture
   PASS  Footage over photos: 22 scenes with footage, 2 with stills only
@@ -17,4 +17,5 @@ Built check: singapore-homes / full  (564.9 s, 52 scenes)
   PASS  The opening question is never asked again
   PASS  No chapter announcements
   PASS  Outro: "Thanks for watching.", a beat, then "Subscribe to keep up with the latest money stories."
-standards check: 16 passed, 0 to look at, 0 failed
+  PASS  description.txt is 4,564 characters (YouTube's limit is 5,000)
+standards check: 17 passed, 0 to look at, 0 failed
