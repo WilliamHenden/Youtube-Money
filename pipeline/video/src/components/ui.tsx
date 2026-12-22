@@ -165,7 +165,7 @@ export const useCount = (from: number, to: number, start: number, dur: number) =
 /* ---------- Captions ---------- */
 const renderShow = (show: string) =>
   show.split(/(\*[^*]+\*)/g).filter(Boolean).map((part, i) =>
-    part.startsWith("*") ? <span key={i} style={{ color: C.yellow }}>{part.slice(1, -1)}</span> : <span key={i}>{part}</span>
+    part.startsWith("*") ? <span key={i} style={{ color: C.yellow, whiteSpace: "nowrap" }}>{part.slice(1, -1)}</span> : <span key={i}>{part}</span>
   );
 export const Captions: React.FC = () => {
   const { t } = useT();
@@ -181,7 +181,7 @@ export const Captions: React.FC = () => {
       <div
         style={{
           fontFamily: F.body, fontWeight: 700, fontSize: tall ? 54 : 48, color: C.cream, background: "rgba(7,13,22,0.86)", padding: tall ? "18px 34px 20px" : "16px 34px 18px",
-          borderRadius: 20, lineHeight: 1.15, whiteSpace: tall ? "normal" : "nowrap", maxWidth: tall ? 840 : 1700, textAlign: "center", opacity: p, transform: `translateY(${(1 - p) * 10}px)`,
+          borderRadius: 20, lineHeight: 1.15, whiteSpace: "normal", textWrap: "balance", maxWidth: tall ? 840 : 1560, textAlign: "center", opacity: p, transform: `translateY(${(1 - p) * 10}px)`,
           boxShadow: "0 12px 30px rgba(0,0,0,0.3)",
         }}
       >

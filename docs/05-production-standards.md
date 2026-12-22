@@ -138,6 +138,7 @@ Owner feedback: the sounds worked as emphasis, but the same few were repeated un
 
 ## 6. Visuals
 
+- **Subtitles always fit and stay centred (owner, 22 December 2026).** A long subtitle wraps onto two balanced lines instead of running off the edge, and a highlighted name ("Bukit Ho Swee") is never split across the lines.
 - **Rotate between visual modes** so the kind of image changes every 20–40 seconds:
   1. Data graphics (charts, counters, comparisons)
   2. Maps and timelines
