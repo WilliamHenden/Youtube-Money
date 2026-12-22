@@ -3,14 +3,14 @@
 *Prepared 22 December 2026. Only after you have watched the final video and are happy with it.*
 
 ## Before uploading
-- [ ] Watch `singapore-homes.mp4` (sent in the chat) and the three Shorts. If you want changes, tell Claude first: small line or picture changes are quick.
+- [ ] Watch `singapore-homes.mp4` (in the project thread and Library) and the three Shorts. If you want changes, tell Claude first: small line or picture changes are quick.
 - [ ] Listen for these names: Bukit Ho Swee, Tiong Bahru, Central Provident Fund.
 - [ ] Save the video to the Drive folder "YouTube Business - Videos".
 
 ## Upload (YouTube Studio → Create → Upload video)
 1. **File:** `singapore-homes.mp4` (9:24, 1080p).
 2. **Title:** Singapore Made Everyone a Homeowner. There's a Catch. (other options in `packaging.md`).
-3. **Description:** paste all of `projects/singapore-homes/description.txt` (sent in the chat): the summary, the chapters, the sources and the credits.
+3. **Description:** paste all of `projects/singapore-homes/description.txt` (in the project thread and Library): the summary, the chapters, the sources and the credits.
 4. **Thumbnail:** Test & Compare with all three in `out/singapore-homes-thumbnails/` (`test-1-99-years.jpg`, `test-2-9-in-10.jpg`, `test-3-expiry.jpg`). If Test & Compare isn't offered, use `test-1-99-years.jpg`.
 5. **Audience:** "No, it's not made for kids."
 6. **Show more:**

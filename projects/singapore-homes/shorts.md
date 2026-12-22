@@ -2,7 +2,7 @@
 
 Each Short is its own mini-video with its own script (brief section 5), voiced by James: a hook in the first second, one idea, an answer, and the "Subscribe for more money stories." outro (docs/13 §10). The scripts are the `short-*` cuts in `make_script.py`.
 
-Files: `out/singapore-homes-short-fire.mp4`, `out/singapore-homes-short-cpf.mp4`, `out/singapore-homes-short-clock.mp4` (1080×1920, sent in the chat; not in the repo).
+Files: `out/singapore-homes-short-fire.mp4`, `out/singapore-homes-short-cpf.mp4`, `out/singapore-homes-short-clock.mp4` (1080×1920, in the project thread and Library; not in the repo).
 
 **How to upload each one** (YouTube Studio → Create → Upload, from the phone app or the website):
 1. The file, then the title and description below.

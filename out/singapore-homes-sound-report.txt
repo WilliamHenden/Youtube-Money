@@ -1,14 +1,14 @@
-SOUND REPORT: singapore-homes (full), 564.9 seconds
+SOUND REPORT: singapore-homes (full), 564.4 seconds
 
-Music: scored, 21 LU under the voice: 0s el-sg-hook (starts again 1x), 38s silence, 276s el-sg-sub, 284s silence, 403s el-sg-clock, 436s silence, 509s el-sg-ending. Drops out for 1 key line(s): hclock2
+Music: scored, 21 LU under the voice: 0s el-sg-hook (starts again 1x), 38s silence, 276s el-sg-sub, 283s silence, 402s el-sg-clock, 436s silence, 509s el-sg-ending. Drops out for 1 key line(s): hclock2
 Effects played: 4 (one every 141s on average). Requests dropped by the rules: 0.
 
 Played:
     time  role       file                          level  scene
     38.4  sting      channel-sting                -1.0dB  ident (scene change)
-   144.5  reveal     shimmer-medium-bright        -4.0dB  f-answer (scene change), under speech
-   276.0  pop        pop-medium-in                -3.0dB  subscribe (scene change)
-   509.1  reveal     boom-hit-medium              -9.0dB  a-answer (scene change), under speech
+   144.3  reveal     shimmer-medium-bright        -4.0dB  f-answer (scene change), under speech
+   275.7  pop        pop-medium-in                -3.0dB  subscribe (scene change)
+   508.7  reveal     boom-hit-medium              -9.0dB  a-answer (scene change), under speech
 
 How often each file played:
   1x  channel-sting
@@ -18,7 +18,7 @@ How often each file played:
 
 Checks:
   PASS  No file repeated within 30 seconds (no file played twice)
-  PASS  At most one sound every 6 seconds (closest two sounds 106.0s apart)
-  PASS  Reveal sounds only on major moments (3 reveal(s): ident at 38.4s, f-answer at 144.5s, a-answer at 509.1s)
-  PASS  Silence during every scripted beat (2 beat(s): 37.2-38.4s, 558.7-559.6s)
+  PASS  At most one sound every 6 seconds (closest two sounds 105.9s apart)
+  PASS  Reveal sounds only on major moments (3 reveal(s): ident at 38.4s, f-answer at 144.3s, a-answer at 508.7s)
+  PASS  Silence during every scripted beat (2 beat(s): 37.2-38.4s, 558.2-559.1s)
   PASS  Counters silent (no tick sounds were asked for)
