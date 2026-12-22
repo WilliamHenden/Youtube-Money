@@ -1961,7 +1961,7 @@
       "salary": 5000,
       "ownCue": "x220",
       "empCue": "x217",
-      "totalCue": "x217t",
+      "stamp": false,
       "note": "Example monthly pay"
      }
     },
@@ -2138,7 +2138,7 @@
      "tone": "navy",
      "lines": [
       {
-       "say": "For decades, that seemed a long way off, | but the oldest flats on sale today have {x340}fewer than forty years left.",
+       "say": "For decades, that seemed a long way off, | {x340}but the oldest flats on sale today have fewer than forty years left.",
        "show": "For decades, that seemed a long way off, | but the oldest flats on sale today have fewer than *40 years* left."
       }
      ],
@@ -2149,7 +2149,7 @@
        {
         "to": 60,
         "cue": "x340",
-        "dur": 2.0
+        "dur": 2.6
        }
       ]
      }
