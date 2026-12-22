@@ -12,7 +12,7 @@ shared_read: 2026-12-16
 
 ## Now (22 December)
 - **Dubai is published** (owner, 16 Dec), with the first Short; Shorts 2 and 3 scheduled. Thumbnails on Test & Compare.
-- **Next video: Singapore. Script approved (18 Dec); narrated (9 min 24 s);** owner reviewed the draft (22 Dec): no more changes. Fixed since: no swoosh between scenes (all videos), long subtitles wrap onto two lines, one fire shot swapped. Full-quality render and three Shorts rendering; thumbnails, description and upload pack done.
+- **Next video: Singapore. Script approved (18 Dec); narrated (9 min 24 s);** owner reviewed the draft (22 Dec): no more changes. Fixed since: no swoosh between scenes (all videos), long subtitles wrap onto two lines, one fire shot swapped. Thumbnails, description and upload pack done. Full-quality render and the three Shorts still to render (stopped by a container restart; continuing in the owner's new project).
 - **Voice credits:** reset on 17 December: 34,534 available (30,000 plus 4,534 carried over); next reset 17 January. Enough for Singapore's narration (about 9,000).
 - Around 20 December: check the America thumbnail test and the click-through rates.
 
@@ -28,10 +28,10 @@ shared_read: 2026-12-16
 - published: Short: The World's Tallest Building Changed Its Name on Opening Day (on 2026-12-16)
 - scheduled: Short: Dubai Has No Income Tax. Here's What It Charges You Instead (re-voiced 16 Dec; since 2026-12-16)
 - scheduled: Short: Dubai Isn't Rich Because of Oil (re-voiced 16 Dec; since 2026-12-16)
-- in production: Singapore Made Everyone a Homeowner. There's a Catch. (final render; since 2026-12-22; review: projects/singapore-homes/upload.md, projects/singapore-homes/packaging.md)
-- in production: Short: One Fire Made Singapore a Nation of Homeowners (rendering; since 2026-12-22; review: projects/singapore-homes/shorts.md)
-- in production: Short: In Singapore, 20% of Your Pay Is Gone Before Payday (rendering; since 2026-12-22; review: projects/singapore-homes/shorts.md)
-- in production: Short: In Singapore, Your Home Has an Expiry Date (rendering; since 2026-12-22; review: projects/singapore-homes/shorts.md)
+- in production: Singapore Made Everyone a Homeowner. There's a Catch. (final render to do; since 2026-12-22; review: projects/singapore-homes/upload.md, projects/singapore-homes/packaging.md)
+- in production: Short: One Fire Made Singapore a Nation of Homeowners (render to do; since 2026-12-22; review: projects/singapore-homes/shorts.md)
+- in production: Short: In Singapore, 20% of Your Pay Is Gone Before Payday (render to do; since 2026-12-22; review: projects/singapore-homes/shorts.md)
+- in production: Short: In Singapore, Your Home Has an Expiry Date (render to do; since 2026-12-22; review: projects/singapore-homes/shorts.md)
 - idea: Japan's debt, the test of "owing yourself" (ranked 3rd)
 - idea: Zimbabwe's $100 trillion note (ranked 4th)
 
