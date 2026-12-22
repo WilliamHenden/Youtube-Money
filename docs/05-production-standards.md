@@ -94,6 +94,7 @@ Owner feedback: the sounds worked as emphasis, but the same few were repeated un
 - **Reserve the big sounds.** The "reveal" sound plays only on the 2–4 biggest moments in a video. If everything dings, nothing does.
 - **Silence is a tool.** Drop the music and effects for the beat before a major payoff.
 - **Counters are quiet or silent** by default. No rattling on every number.
+- **Cold-open music that works (owner, 22 December 2026):** the owner liked Singapore's hook music as "ominous and intriguing". Use it as the model for every cold open: a low string drone, a soft deep pulse, a light crackle or texture, a sparse melody that hints at the place, building tension and settling before the sting (the prompt is in `pipeline/audio/library/music/tracks.json`, `el-sg-hook`).
 - **No transition sounds (owner, 22 December 2026).** The swoosh between scenes was too repetitive and annoying, so scene changes are silent. The pipeline drops any request for a transition sound. Sound is kept for the few moments that earn it (reveals, the sting, the subscribe pop, a landing number).
 - **Cooldown:** the same sound file cannot play twice within 30 seconds.
 
