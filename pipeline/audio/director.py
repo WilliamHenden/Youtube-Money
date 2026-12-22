@@ -8,7 +8,8 @@ and sound-report.txt next to them.
 The script never names a sound file. It asks for a ROLE at a moment, and this file applies the channel's rules
 (docs/05-production-standards.md, section 3):
 
-  roles        transition  a scene change. Asked for automatically; a scene can say "sound": "none".
+  roles        transition  NOT USED: the owner asked for no swoosh between scenes (22 December 2026). Scene changes are
+                           silent, and a request for this role is dropped and listed in the report.
                pop         something appears.            impact  something lands.
                draw        a line or border is drawn.    tick    a small step or number landing.
                reveal      reserved for the biggest moments. Only plays in a scene marked "major": true.
@@ -51,7 +52,7 @@ def plan_effects(tm, lib, cfg):
     cues, beats = tm["cues"], tm.get("beats", [])
     reqs = []
     for i, sc in enumerate(tm["scenes"]):
-        role = sc.get("sound", "transition" if i > 0 else "none")
+        role = sc.get("sound", "none")  # scene changes are silent (owner, 22 December 2026)
         if role != "none":
             reqs.append({"role": role, "at": sc["start"], "scene": sc["id"], "why": "scene change", "major": bool(sc.get("major"))})
         for s in sc.get("sounds", []):
@@ -68,6 +69,9 @@ def plan_effects(tm, lib, cfg):
         if r["role"] not in lib["roles"]:
             raise SystemExit(f"Unknown sound role \"{r['role']}\". Roles: {', '.join(lib['roles'])}")
     played, dropped = [], []
+    for r in [r for r in reqs if r["role"] == "transition"]:  # owner, 22 December 2026: no transition swooshes at all
+        reqs.remove(r)
+        dropped.append(dict(r, reason="transition sounds are switched off (owner, 22 December 2026)"))
     # 1. reveals only on major moments, and only a few per video
     keep = []
     for r in sorted(reqs, key=lambda r: r["at"]):

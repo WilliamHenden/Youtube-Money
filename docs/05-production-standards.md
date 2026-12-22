@@ -94,11 +94,11 @@ Owner feedback: the sounds worked as emphasis, but the same few were repeated un
 - **Reserve the big sounds.** The "reveal" sound plays only on the 2–4 biggest moments in a video. If everything dings, nothing does.
 - **Silence is a tool.** Drop the music and effects for the beat before a major payoff.
 - **Counters are quiet or silent** by default. No rattling on every number.
-- **Transitions:** a sound only on scene changes, rotating between several different ones. Small in-scene moves are silent.
+- **No transition sounds (owner, 22 December 2026).** The swoosh between scenes was too repetitive and annoying, so scene changes are silent. The pipeline drops any request for a transition sound. Sound is kept for the few moments that earn it (reveals, the sting, the subscribe pop, a landing number).
 - **Cooldown:** the same sound file cannot play twice within 30 seconds.
 
 ### 3.2 How the pipeline enforces it (built 13 November 2026)
-- Sounds are requested by **role** (reveal, pop, transition, impact, tick, draw), not by file. Each role has 3–5 variants and the pipeline rotates them.
+- Sounds are requested by **role** (reveal, pop, impact, tick, draw; transition is switched off), not by file. Each role has 3–5 variants and the pipeline rotates them.
 - `pipeline/audio/director.py` applies the rules on every build: at most one effect every 6 seconds, a 30-second cooldown per file, the reveal sound only in scenes marked `major` (4 a video at most), nothing during a scripted beat (the music drops out too), and silent counters. When two sounds collide, the less important one is dropped.
 - Every build prints a **sound report** and saves it to `out/<video>-sound-report.txt`: what played, what was dropped and why, and a pass or fail for each rule. A build that breaks a rule fails.
 
