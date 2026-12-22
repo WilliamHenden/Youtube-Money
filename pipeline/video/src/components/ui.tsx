@@ -163,9 +163,10 @@ export const useCount = (from: number, to: number, start: number, dur: number) =
 };
 
 /* ---------- Captions ---------- */
-const renderShow = (show: string) =>
+// Highlighted words stay on one line, unless the phrase is wider than the caption box (about 26 letters on a Short): then it wraps like the rest.
+const renderShow = (show: string, tall: boolean) =>
   show.split(/(\*[^*]+\*)/g).filter(Boolean).map((part, i) =>
-    part.startsWith("*") ? <span key={i} style={{ color: C.yellow, whiteSpace: "nowrap" }}>{part.slice(1, -1)}</span> : <span key={i}>{part}</span>
+    part.startsWith("*") ? <span key={i} style={{ color: C.yellow, whiteSpace: part.length - 2 > (tall ? 26 : 56) ? "normal" : "nowrap" }}>{part.slice(1, -1)}</span> : <span key={i}>{part}</span>
   );
 export const Captions: React.FC = () => {
   const { t } = useT();
@@ -185,7 +186,7 @@ export const Captions: React.FC = () => {
           boxShadow: "0 12px 30px rgba(0,0,0,0.3)",
         }}
       >
-        {renderShow(cur.show)}
+        {renderShow(cur.show, tall)}
       </div>
     </div>
   );
