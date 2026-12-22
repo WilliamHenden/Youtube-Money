@@ -294,7 +294,7 @@ sc("end", "end", props={"kicker": "Money Stories Forever", "title": "Subscribe t
 # There is no archive footage of the 1961 fire on Pixabay or Commons: fire clips are graded black and white and captioned
 # "Illustrative footage". Pixabay has little of Singapore's government blocks on video; photos fill the gaps.
 CLIPS = {
-    "fire": 21531, "fire-2": 46504, "fire-3": 224206, "fire-4": 192687,
+    "fire": 21531, "fire-2": 46504, "fire-3": 223848, "fire-4": 192687,
     "hdb-block": 43474, "marina-dusk": 162741, "marina-night": 256520, "flyer": 198477,
     "street-dusk": 41315, "cbd-drive": 41745, "skyline-sunrise": 25271,
     "construction-bw": 216470, "construction": 1009, "construction-2": 85349, "school": 87977,
