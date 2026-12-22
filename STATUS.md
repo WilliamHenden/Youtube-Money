@@ -3,16 +3,16 @@ channel: Money Stories Forever
 handle: "@MoneyStoriesForever"
 repo: https://github.com/WilliamHenden/Youtube-Money
 ideas: docs/18-video-ideas.md
-updated: 2026-12-18
+updated: 2026-12-22
 shared_read: 2026-12-16
 ---
 # Money Stories Forever: status
 
 *Read by the owner's YouTube HQ dashboard. Keep it short. Every session in this repo updates it when a video changes stage, the next step changes, or an idea is added. Queue lines use the form `- stage: Title (note)`, with stage one of: idea, scripting, script approved, in production, draft review, scheduled, published. In the note, separated by `;`: `since YYYY-MM-DD` when the stage changed, `due YYYY-MM-DD`, `on YYYY-MM-DD` for scheduled or published dates, `review: path, path` for files the owner should check. Each Short gets its own line, title starting `Short:`. Owner tasks under Next steps start `- Owner:` (HQ, 10 December).*
 
-## Now (18 December)
+## Now (22 December)
 - **Dubai is published** (owner, 16 Dec), with the first Short; Shorts 2 and 3 scheduled. Thumbnails on Test & Compare.
-- **Next video: Singapore. Script approved (18 Dec); narrated (9 min 24 s);** half-resolution draft sent to the owner (18 Dec). One line changed to match the government's own page (see the brief).
+- **Next video: Singapore. Script approved (18 Dec); narrated (9 min 24 s);** owner reviewed the draft (22 Dec): no more changes. Fixed since: no swoosh between scenes (all videos), long subtitles wrap onto two lines, one fire shot swapped. Full-quality render and three Shorts rendering; thumbnails, description and upload pack done.
 - **Voice credits:** reset on 17 December: 34,534 available (30,000 plus 4,534 carried over); next reset 17 January. Enough for Singapore's narration (about 9,000).
 - Around 20 December: check the America thumbnail test and the click-through rates.
 
@@ -28,10 +28,10 @@ shared_read: 2026-12-16
 - published: Short: The World's Tallest Building Changed Its Name on Opening Day (on 2026-12-16)
 - scheduled: Short: Dubai Has No Income Tax. Here's What It Charges You Instead (re-voiced 16 Dec; since 2026-12-16)
 - scheduled: Short: Dubai Isn't Rich Because of Oil (re-voiced 16 Dec; since 2026-12-16)
-- draft review: Singapore Made Everyone a Homeowner. There's a Catch. (half-resolution draft sent; since 2026-12-18; review: projects/singapore-homes/brief.md)
-- in production: Short: One Fire Left 16,000 People Homeless (since 2026-12-18)
-- in production: Short: A Fifth of Your Pay, Gone Before Payday (since 2026-12-18)
-- in production: Short: Every Flat in Singapore Has a Countdown (since 2026-12-18)
+- in production: Singapore Made Everyone a Homeowner. There's a Catch. (final render; since 2026-12-22; review: projects/singapore-homes/upload.md, projects/singapore-homes/packaging.md)
+- in production: Short: One Fire Made Singapore a Nation of Homeowners (rendering; since 2026-12-22; review: projects/singapore-homes/shorts.md)
+- in production: Short: In Singapore, 20% of Your Pay Is Gone Before Payday (rendering; since 2026-12-22; review: projects/singapore-homes/shorts.md)
+- in production: Short: In Singapore, Your Home Has an Expiry Date (rendering; since 2026-12-22; review: projects/singapore-homes/shorts.md)
 - idea: Japan's debt, the test of "owing yourself" (ranked 3rd)
 - idea: Zimbabwe's $100 trillion note (ranked 4th)
 
@@ -39,8 +39,7 @@ shared_read: 2026-12-16
 - Owner: send YouTube Studio screenshots each week (impressions, click-through rate, average view duration, first-minute retention) for each video (docs/19).
 - Owner: add the Dubai video to the America video's end screen, or leave both on "Best for viewer".
 - Owner: around 20 December, check the America thumbnail test; around 30 December, the Dubai one.
-- Owner: watch the Singapore draft and send changes (listen for "flat" in the hook, "old estate" and "two clear sides", which the listening check misheard).
-- Claude, after the owner's notes: fix, then the three Shorts (about 1,700 credits), thumbnails ("99 YEARS"), full-quality render and upload pack.
+- Owner: watch the final Singapore video and Shorts (sent in the chat), then upload with `projects/singapore-homes/upload.md`.
 
 ## Ideas
 The full, ranked list is in `docs/18-video-ideas.md`.
