@@ -196,8 +196,8 @@ sc("l-copy", "photo", enter="fade", props={"title": "Cheap homes need cheap land
 
 # ---------------- Does it work? ----------------
 sc("w-works", "split", props={"kicker": "Does it work?",
-        "left": {"label": "Residents living in an HDB flat", "text": "3 in 4", "cue": "w34", "color": "cream"},
-        "right": {"label": "Households that own their home, 2025", "value": 91, "suffix": "%", "cue": "w91", "color": "yellow"},
+        "left": {"label": "Live in an HDB flat", "text": "3 in 4", "cue": "w34", "color": "cream"},
+        "right": {"label": "Own their home, 2025", "value": 91, "suffix": "%", "cue": "w91", "color": "yellow"},
         "source": "HDB Key Statistics 2025/26; General Household Survey 2025"}, lines=[
     L("So does it work?", "So does it *work?*"),
     L("By the numbers, it clearly does.", "By the numbers, it *clearly does.*"),
@@ -231,7 +231,7 @@ sc("k-lease", "leaseclock", props={"kicker": "A 99-year lease", "from": 0, "step
       "It's owned until the lease *runs out,* | and then it goes back to the HDB with *nothing paid* to the owner."),
     L("A minister told parliament as much back in twenty fourteen.", "A minister told parliament as much back in *2014.*")])
 sc("k-oldest", "leaseclock", props={"kicker": "The oldest flats on sale today", "from": 0, "steps": [{"to": 60, "cue": "k40", "dur": 2.6}],
-        "marks": [{"at": 99, "label": "2060s", "cue": "k2060"}], "caption": "Leases from the mid-1960s run out in the 2060s"}, lines=[
+        "marks": [{"at": 99, "label": "", "cue": "k2060"}], "caption": "Leases from the mid-1960s run out in the 2060s"}, lines=[
     L("For decades, that felt like a problem for the far future, | but it isn't far away anymore.", "For decades, that felt like a problem for the *far future,* | but it isn't far away *anymore.*"),
     L("The oldest flats still being sold today | have {k40}fewer than forty years left on their leases.", "The oldest flats still being sold today | have fewer than *40 years* left on their leases."),
     L("Those leases began in the mid-nineteen-sixties, | so they'll run out {k2060}in the twenty-sixties.", "Those leases began in the *mid-1960s,* | so they'll run out in the *2060s.*")])

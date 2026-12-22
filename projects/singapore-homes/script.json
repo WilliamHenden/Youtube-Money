@@ -1139,13 +1139,13 @@
    "props": {
     "kicker": "Does it work?",
     "left": {
-     "label": "Residents living in an HDB flat",
+     "label": "Live in an HDB flat",
      "text": "3 in 4",
      "cue": "w34",
      "color": "cream"
     },
     "right": {
-     "label": "Households that own their home, 2025",
+     "label": "Own their home, 2025",
      "value": 91,
      "suffix": "%",
      "cue": "w91",
@@ -1340,7 +1340,7 @@
     "marks": [
      {
       "at": 99,
-      "label": "2060s",
+      "label": "",
       "cue": "k2060"
      }
     ],

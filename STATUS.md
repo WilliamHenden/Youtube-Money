@@ -4,7 +4,7 @@ handle: "@MoneyStoriesForever"
 repo: https://github.com/WilliamHenden/Youtube-Money
 ideas: docs/18-video-ideas.md
 updated: 2026-12-22
-shared_read: 2026-12-16
+shared_read: 2026-12-22
 ---
 # Money Stories Forever: status
 
@@ -12,8 +12,8 @@ shared_read: 2026-12-16
 
 ## Now (22 December)
 - **Norway, America and Dubai are all out, with their Shorts** (checked on YouTube, 22 Dec). Dubai's thumbnails are on Test & Compare.
-- **Next video: Singapore. Script approved (18 Dec); narrated (9 min 24 s);** owner reviewed the draft (22 Dec): no more changes. Fixed since: no swoosh between scenes (all videos), long subtitles wrap onto two lines, one fire shot swapped. Thumbnails, description and upload pack done. Full-quality render and the three Shorts still to render (stopped by a container restart; continuing in the owner's new project).
-- **Voice credits:** reset on 17 December: 34,534 available (30,000 plus 4,534 carried over); next reset 17 January. Enough for Singapore's narration (about 9,000).
+- **Next video: Singapore is finished and ready for the owner's final look** (22 Dec): the full-quality video (9 min 24 s), three Shorts, three remade thumbnails in the Dubai and America style, and the description. Nothing is uploaded yet.
+- **Voice credits:** about 29,000 left (22 Dec); next reset 17 January.
 - Around 20 December: check the America thumbnail test and the click-through rates.
 
 ## Video queue
@@ -28,10 +28,10 @@ shared_read: 2026-12-16
 - published: Short: The World's Tallest Building Changed Its Name on Opening Day (on 2026-12-16)
 - published: Short: Dubai Has No Income Tax. Here's What It Charges You Instead
 - published: Short: Dubai Isn't Rich Because of Oil
-- in production: Singapore Made Everyone a Homeowner. There's a Catch. (final render to do; since 2026-12-22; review: projects/singapore-homes/upload.md, projects/singapore-homes/packaging.md)
-- in production: Short: One Fire Made Singapore a Nation of Homeowners (render to do; since 2026-12-22; review: projects/singapore-homes/shorts.md)
-- in production: Short: In Singapore, 20% of Your Pay Is Gone Before Payday (render to do; since 2026-12-22; review: projects/singapore-homes/shorts.md)
-- in production: Short: In Singapore, Your Home Has an Expiry Date (render to do; since 2026-12-22; review: projects/singapore-homes/shorts.md)
+- draft review: Singapore Made Everyone a Homeowner. There's a Catch. (final video ready to check, then upload; since 2026-12-22; review: projects/singapore-homes/upload.md, projects/singapore-homes/packaging.md, out/singapore-homes-thumbnails/)
+- draft review: Short: One Fire Made Singapore a Nation of Homeowners (ready to check; since 2026-12-22; review: projects/singapore-homes/shorts.md)
+- draft review: Short: In Singapore, 20% of Your Pay Is Gone Before Payday (ready to check; since 2026-12-22; review: projects/singapore-homes/shorts.md)
+- draft review: Short: In Singapore, Your Home Has an Expiry Date (ready to check; since 2026-12-22; review: projects/singapore-homes/shorts.md)
 - idea: Japan's debt, the test of "owing yourself" (ranked 3rd)
 - idea: Zimbabwe's $100 trillion note (ranked 4th)
 
@@ -39,7 +39,7 @@ shared_read: 2026-12-16
 - Owner: send YouTube Studio screenshots each week (impressions, click-through rate, average view duration, first-minute retention) for each video (docs/19).
 - Owner: add the Dubai video to the America video's end screen, or leave both on "Best for viewer".
 - Owner: around 20 December, check the America thumbnail test; around 30 December, the Dubai one.
-- Owner: watch the final Singapore video and Shorts (sent in the chat), then upload with `projects/singapore-homes/upload.md`.
+- Owner: watch the final Singapore video and Shorts (in the project thread "Finish the Singapore video"), then upload with `projects/singapore-homes/upload.md`.
 
 ## Ideas
 The full, ranked list is in `docs/18-video-ideas.md`.
