@@ -108,7 +108,7 @@ export const LeaseClock: Template = ({ s }) => {
 /* =====================================================================================
    CPF          props: kicker, salary (monthly pay, a number), prefix (default "S$"), own (% taken from pay, default 20),
                        employer (% the employer adds, default 17), ownCue (your share slides off the payslip into the
-                       account), empCue (the employer's share drops in), totalCue (the total is stamped), note, fast (Shorts)
+                       account), empCue (the employer's share drops in), totalCue (the total is stamped; stamp: false leaves it out), note, fast (Shorts)
    An example payslip: part of the pay slides off into a "CPF account" box before it is paid, the employer adds more,
    and the total share is stamped. Wide: payslip left, account right. Tall: payslip above, account below.
    ===================================================================================== */
@@ -132,8 +132,8 @@ export const Cpf: Template = ({ s }) => {
   const tall = l.tall;
   const w = tall ? 860 : 820, fs = tall ? 40 : 38;
   const slipX = tall ? l.cx - w / 2 : l.x0 + 20, slipY = tall ? l.y0 + 80 : l.y0 + 70;
-  const boxW = tall ? 700 : 560, boxH = tall ? 380 : 420;
-  const boxX = tall ? l.cx - boxW / 2 : l.x0 + l.w - boxW - 20, boxY = tall ? slipY + 720 : slipY + 40;
+  const boxW = tall ? 700 : 560, boxH = tall ? 330 : 420;
+  const boxX = tall ? l.cx - boxW / 2 : l.x0 + l.w - boxW - 20, boxY = tall ? slipY + 520 : slipY + 40;
   const row = (label: string, value: React.ReactNode, color: string = C.navy, op = 1) => (
     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", padding: `${tall ? 20 : 18}px 0`, borderBottom: "2px dashed rgba(14,26,43,0.15)", opacity: op }}>
       <span style={{ fontFamily: F.body, fontWeight: 700, fontSize: fs, color: C.mutedDark }}>{label}</span>
@@ -173,14 +173,14 @@ export const Cpf: Template = ({ s }) => {
         <div style={{ fontFamily: F.body, fontWeight: 800, fontSize: tall ? 36 : 32, color: C.muted, letterSpacing: 2, textTransform: "uppercase" }}>Your CPF account</div>
         <div style={{ fontFamily: MONO_G, fontWeight: 700, fontSize: tall ? 96 : 84, color: C.cream, marginTop: 12 }}>{pre}{fmt(inBox)}</div>
         <div style={{ fontFamily: F.body, fontWeight: 700, fontSize: tall ? 30 : 26, color: C.muted, marginTop: 8 }}>every month</div>
-        <div style={{ position: "absolute", left: 0, right: 0, bottom: tall ? -90 : -100, display: "flex", justifyContent: "center" }}>
-          <Stamp at={totAt} text={`${own + emp}%`} size={tall ? 110 : 104} color={C.yellow} rot={-8} small="OF PAY, SAVED" />
+        <div style={tall ? { position: "absolute", right: -60, top: -95 } : { position: "absolute", left: 0, right: 0, bottom: -100, display: "flex", justifyContent: "center" }}>
+          {p.stamp !== false && <Stamp at={totAt} text={`${own + emp}%`} size={tall ? 110 : 104} color={C.yellow} rot={-8} small="OF PAY, SAVED" />}
         </div>
       </div>
       {chip(kOwn, `${own}%`, C.yellow, slipY + 200)}
       {chip(kEmp, `+${emp}%`, C.green, slipY + 340)}
       {p.note && (
-        <div style={{ position: "absolute", left: l.x0, width: l.w, top: tall ? boxY + boxH + 150 : l.y1 + 10, textAlign: "center", opacity: prog(t, s.t0 + 0.8, 0.5) }}>
+        <div style={{ position: "absolute", left: l.x0, width: l.w, top: tall ? slipY - 70 : l.y1 + 10, textAlign: "center", opacity: prog(t, s.t0 + 0.8, 0.5) }}>
           <Body tone={s.tone} size={tall ? 28 : 26} style={{ color: sub(s.tone) }}>{p.note}</Body>
         </div>
       )}
