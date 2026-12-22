@@ -86,6 +86,12 @@ The task, in order:
 - If the merge has conflicts or fails, do not force anything. Leave the pull request open and tell the owner plainly what happened.
 - Never force-push or rewrite history on the default branch.
 
+### Know where things stand before asking the owner (owner, 22 December 2026)
+- **At the start of a session, and before saying whether a video is out, run `python3 tools/live_check.py`.** It compares the live channel with `STATUS.md`. YouTube wins: fix `STATUS.md` yourself, and don't ask the owner about anything it already answers.
+- `STATUS.md` is the record of where each video stands. The dated "Current state" notes in this file are history and may be out of date.
+- When the owner says something is done, decided or changed, write it in `STATUS.md` in the same turn. Other chats can only see what's in the files, not what was said here.
+- Ask only when YouTube, `STATUS.md` and the docs don't have the answer, and say what you checked.
+
 ### Keep STATUS.md current (owner, 7 December 2026)
 - `STATUS.md` at the top of this repo is what the owner's YouTube HQ dashboard shows for this channel. Whenever a video changes stage, the next step changes, or an idea is added, update it in the same commit (keep it short; queue lines are `- stage: Title (note)`).
 
