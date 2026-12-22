@@ -11,23 +11,23 @@ shared_read: 2026-12-16
 *Read by the owner's YouTube HQ dashboard. Keep it short. Every session in this repo updates it when a video changes stage, the next step changes, or an idea is added. Queue lines use the form `- stage: Title (note)`, with stage one of: idea, scripting, script approved, in production, draft review, scheduled, published. In the note, separated by `;`: `since YYYY-MM-DD` when the stage changed, `due YYYY-MM-DD`, `on YYYY-MM-DD` for scheduled or published dates, `review: path, path` for files the owner should check. Each Short gets its own line, title starting `Short:`. Owner tasks under Next steps start `- Owner:` (HQ, 10 December).*
 
 ## Now (22 December)
-- **Dubai is published** (owner, 16 Dec), with the first Short; Shorts 2 and 3 scheduled. Thumbnails on Test & Compare.
+- **Norway, America and Dubai are all out, with their Shorts** (checked on YouTube, 22 Dec). Dubai's thumbnails are on Test & Compare.
 - **Next video: Singapore. Script approved (18 Dec); narrated (9 min 24 s);** owner reviewed the draft (22 Dec): no more changes. Fixed since: no swoosh between scenes (all videos), long subtitles wrap onto two lines, one fire shot swapped. Thumbnails, description and upload pack done. Full-quality render and the three Shorts still to render (stopped by a container restart; continuing in the owner's new project).
 - **Voice credits:** reset on 17 December: 34,534 available (30,000 plus 4,534 carried over); next reset 17 January. Enough for Singapore's narration (about 9,000).
 - Around 20 December: check the America thumbnail test and the click-through rates.
 
 ## Video queue
 - published: Norway's $2.3 Trillion Vs Britain's Nothing (on 2026-12-04)
-- published: Short: Norway Was Told There Was No Oil (on 2026-12-04)
+- published: Short: Norway Was Told There Was No Oil (not on the public Shorts page on a check; on 2026-12-04)
 - published: Short: Same Sea, Same Oil. Only Norway Kept the Money. (on 2026-12-04)
 - published: America's Infinite Money Glitch (on 2026-12-07; thumbnail A/B test; due 2026-12-20 to check it)
 - published: Short: Who Does America Actually Owe $40 Trillion To? (on 2026-12-07)
 - published: Short: The Only Year America Owed Nothing
-- scheduled: Short: America Spends $3 Billion a Day on Interest
+- published: Short: America Spends $3 Billion a Day on Interest
 - published: Dubai Charges No Income Tax. So Who's Paying? (on 2026-12-16; thumbnail Test & Compare with 3 options; due 2026-12-30 to check it)
 - published: Short: The World's Tallest Building Changed Its Name on Opening Day (on 2026-12-16)
-- scheduled: Short: Dubai Has No Income Tax. Here's What It Charges You Instead (re-voiced 16 Dec; since 2026-12-16)
-- scheduled: Short: Dubai Isn't Rich Because of Oil (re-voiced 16 Dec; since 2026-12-16)
+- published: Short: Dubai Has No Income Tax. Here's What It Charges You Instead
+- published: Short: Dubai Isn't Rich Because of Oil
 - in production: Singapore Made Everyone a Homeowner. There's a Catch. (final render to do; since 2026-12-22; review: projects/singapore-homes/upload.md, projects/singapore-homes/packaging.md)
 - in production: Short: One Fire Made Singapore a Nation of Homeowners (render to do; since 2026-12-22; review: projects/singapore-homes/shorts.md)
 - in production: Short: In Singapore, 20% of Your Pay Is Gone Before Payday (render to do; since 2026-12-22; review: projects/singapore-homes/shorts.md)
