@@ -14,6 +14,7 @@ shared_read: 2026-12-22
 - **Norway, America and Dubai are all out, with their Shorts** (checked on YouTube, 22 Dec). Dubai's thumbnails are on Test & Compare.
 - **Next video: Singapore. Owner watched it: "overall, I think this video is good"** (23 Dec); one repeated clip at 1:22 could be swapped before upload if the owner wants. Ready: the full-quality video (9 min 24 s), three Shorts, three remade thumbnails in the Dubai and America style, and the description. Nothing is uploaded yet.
 - **Uploading by Claude is built, not yet connected** (23 Dec): `tools/yt_upload.py`, tested against a stand-in for YouTube. Singapore's titles, descriptions and tags are ready in `projects/singapore-homes/upload.json`.
+- **Finished videos are approved on one page** (23 Dec): https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW (how it works: `docs/review-page/README.md`). The fire and 99-year Shorts are on it to approve; the main video and payday Short join once their repeated clips are swapped.
 - **Voice credits:** about 29,000 left (22 Dec); next reset 17 January.
 - Around 20 December: check the America thumbnail test and the click-through rates.
 
