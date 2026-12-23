@@ -15,6 +15,7 @@ shared_read: 2026-12-22
 - **Next video: Singapore. Owner watched it: "overall, I think this video is good"** (23 Dec). At the owner's request every clip that came back too soon was swapped for new footage (12 places in the video, one in the payday Short). Ready: the full-quality video (9 min 24 s), three Shorts, three remade thumbnails in the Dubai and America style, and the description. Nothing is uploaded yet.
 - **Uploading by Claude is built and connected** (23 Dec): `tools/yt_upload.py` signs in to the channel; no real upload has been made with it yet. Singapore's titles, descriptions and tags are ready in `projects/singapore-homes/upload.json`.
 - **Finished videos are approved on one page** (23 Dec): https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW (how it works: `docs/review-page/README.md`). The new Singapore video and all three Shorts are on it, waiting for the owner to approve.
+- **Subscribe line picked** (23 Dec): one fixed line and recording for every video after Singapore (docs/05 §5).
 - **Voice credits:** about 29,000 left (22 Dec); next reset 17 January.
 - Around 20 December: check the America thumbnail test and the click-through rates.
 

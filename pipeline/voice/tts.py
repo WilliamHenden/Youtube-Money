@@ -324,7 +324,8 @@ def main():
         key = hashlib.sha1(f"{eng.id}|{text}".encode()).hexdigest()[:16]
         path = os.path.join(cache, key + ".wav")
         kept = os.path.join(pdir, "voice-cache", key + ".flac")  # paid voices are kept in the repo, so a new machine doesn't pay again
-        for p in (path, kept):
+        fixed = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixed-lines", key + ".flac")  # said the same in every video
+        for p in (path, kept, fixed):
             if os.path.exists(p):
                 x, sr = sf.read(p, dtype="float32")
                 return x, sr

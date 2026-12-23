@@ -27,6 +27,7 @@ NUMBER_WORDS = re.compile(r"\b(hundred|thousand|million|billion|trillion|percent
 JARGON = ["securities", "security", "default", "deficit", "fiscal", "monetary", "yield", "liquidity",
           "central bank", "reserves", "sovereign", "gdp", "bond", "treasury", "trust fund", "inflation",
           "interest rate", "credit rating", "quantitative easing", "dividend", "equity", "portfolio"]
+SUBSCRIBE_LINE = "If you're enjoying this, you could always subscribe. It'll be the cheapest thing you do all day."
 PHOTO_MAX = 7.5     # seconds a still may stay on screen (owner, 3 Dec 2026: "about 7 seconds")
 PHOTO_FAIL = 10.0   # over this it is a clear breach (the Norway review: 15-25 s stills)
 REPEAT_GAP = 60.0  # seconds before the same clip or photo may be seen again
@@ -77,6 +78,9 @@ def check_words(paras, label, long_form=True):
     # Chapter announcements (owner, 1 Dec 2026: one continuous story).
     chap = [s for s in sents if re.match(r"(part|chapter) (one|two|three|four|\d)\b", s.lower())]
     out("PASS" if not chap else "FAIL", "No chapter announcements" + "".join(f"\n          > {s}" for s in chap))
+    # The fixed mid-video subscribe line (owner, 23 Dec 2026). A warning, because videos made before it have their own.
+    if outro_rule:
+        out("PASS" if SUBSCRIBE_LINE.lower() in low else "WARN", f'Subscribe moment uses the fixed line: "{SUBSCRIBE_LINE}"')
     # Separate outro (owner, 3 Dec 2026). Long videos only; a Short loops instead.
     if not outro_rule:
         return
