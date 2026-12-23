@@ -70,5 +70,50 @@
   "credit": "StockSnap / Pixabay",
   "page": "https://pixabay.com/photos/architecture-building-infrastructure-2559209/",
   "needs_credit": false
+ },
+ "hdb-night": {
+  "title": "Pixabay photo 2148190 by xegxef",
+  "author": "xegxef",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "xegxef / Pixabay",
+  "page": "https://pixabay.com/photos/singapore-urban-tower-cityscape-2148190/",
+  "needs_credit": false
+ },
+ "hdb-field": {
+  "title": "Pixabay photo 3650353 by cegoh",
+  "author": "cegoh",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "cegoh / Pixabay",
+  "page": "https://pixabay.com/photos/singapore-housing-architecture-3650353/",
+  "needs_credit": false
+ },
+ "river": {
+  "title": "Pixabay photo 815721 by cegoh",
+  "author": "cegoh",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "cegoh / Pixabay",
+  "page": "https://pixabay.com/photos/singapore-singapore-river-skyline-815721/",
+  "needs_credit": false
+ },
+ "hdb-balconies": {
+  "title": "Pixabay photo 2559114 by StockSnap",
+  "author": "StockSnap",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "StockSnap / Pixabay",
+  "page": "https://pixabay.com/photos/architecture-building-infrastructure-2559114/",
+  "needs_credit": false
+ },
+ "keys": {
+  "title": "Pixabay photo 6688945 by OleksandrPidvalnyi",
+  "author": "OleksandrPidvalnyi",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "OleksandrPidvalnyi / Pixabay",
+  "page": "https://pixabay.com/photos/real-estate-homeownership-homebuying-6688945/",
+  "needs_credit": false
  }
 }

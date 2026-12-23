@@ -92,6 +92,9 @@ The task, in order:
 - When the owner says something is done, decided or changed, write it in `STATUS.md` in the same turn. Other chats can only see what's in the files, not what was said here.
 - Ask only when YouTube, `STATUS.md` and the docs don't have the answer, and say what you checked.
 
+### The review page (owner, 23 December 2026)
+- **Every finished video and Short goes on the owner's one review page**, https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW, where the owner watches it and presses Approve or Ask for changes. How to add one and read the answers: `docs/review-page/README.md`. Don't leave finished videos scattered in chats.
+
 ### Uploading to YouTube (23 December 2026)
 - `tools/yt_upload.py` uploads finished videos and Shorts as private or scheduled. Read the top of the file first. What to upload is in `projects/<id>/upload.json` (write one for each new video, from `packaging.md` and `shorts.md`).
 - **Upload only when the owner has said yes, in words, to that video and its date.** Nothing goes straight to public. Commit `uploaded.json` and update `STATUS.md` right after each upload.
