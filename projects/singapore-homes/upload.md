@@ -2,6 +2,8 @@
 
 *Prepared 22 December 2026. Only after you have watched the final video and are happy with it.*
 
+**Two ways to upload.** By hand, with the steps below. Or, once YouTube is connected on the HQ dashboard, Claude uploads it (`tools/yt_upload.py`, details in `upload.json`) and you do only three things in Studio: Test & Compare (step 4), the end screen (step 7), and each Short's related video (`shorts.md`).
+
 ## Before uploading
 - [ ] Watch `singapore-homes.mp4` (in the project thread and Library) and the three Shorts. If you want changes, tell Claude first: small line or picture changes are quick.
 - [ ] Listen for these names: Bukit Ho Swee, Tiong Bahru, Central Provident Fund.

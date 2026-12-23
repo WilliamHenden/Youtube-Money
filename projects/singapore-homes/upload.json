@@ -1,0 +1,38 @@
+{
+  "shared_folder": "singapore-video",
+  "items": {
+    "main": {
+      "file": "singapore-homes.mp4",
+      "title": "Singapore Made Everyone a Homeowner. There's a Catch.",
+      "description_file": "description.txt",
+      "tags": ["Singapore", "Singapore housing", "HDB", "public housing", "99-year lease", "CPF", "home ownership", "economics", "money"],
+      "category": "Education",
+      "thumbnail": "out/singapore-homes-thumbnails/test-1-99-years.jpg",
+      "synthetic": false
+    },
+    "short-fire": {
+      "short": true,
+      "file": "singapore-homes-short-fire.mp4",
+      "title": "One Fire Made Singapore a Nation of Homeowners",
+      "description": "In 1961 a fire left 16,000 people in Singapore without a home. What happened next changed the country. The full story is on the channel. #Shorts #Singapore #Housing",
+      "category": "Education",
+      "synthetic": false
+    },
+    "short-cpf": {
+      "short": true,
+      "file": "singapore-homes-short-cpf.mp4",
+      "title": "In Singapore, 20% of Your Pay Is Gone Before Payday",
+      "description": "Singapore's Central Provident Fund takes 20% of your pay, and your employer adds 17%. Here's what it's for. Rates from the CPF Board (for workers 55 and under). The full story is on the channel. #Shorts #Singapore #Money",
+      "category": "Education",
+      "synthetic": false
+    },
+    "short-clock": {
+      "short": true,
+      "file": "singapore-homes-short-clock.mp4",
+      "title": "In Singapore, Your Home Has an Expiry Date",
+      "description": "Almost everyone in Singapore owns their flat, but only for 99 years. Then it goes back to the state. The full story is on the channel. #Shorts #Singapore #Housing",
+      "category": "Education",
+      "synthetic": false
+    }
+  }
+}
