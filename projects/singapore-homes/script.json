@@ -80,6 +80,21 @@
   },
   "flag": {
    "pixabay": 2559209
+  },
+  "hdb-night": {
+   "pixabay": 2148190
+  },
+  "hdb-field": {
+   "pixabay": 3650353
+  },
+  "river": {
+   "pixabay": 815721
+  },
+  "hdb-balconies": {
+   "pixabay": 2559114
+  },
+  "keys": {
+   "pixabay": 6688945
   }
  },
  "clips": {
@@ -136,6 +151,36 @@
   },
   "contract": {
    "pixabay": 198890
+  },
+  "stilt-houses": {
+   "pixabay": 33529
+  },
+  "fire-5": {
+   "pixabay": 43958
+  },
+  "forest-house": {
+   "pixabay": 145228
+  },
+  "rooftop-crew": {
+   "pixabay": 135892
+  },
+  "piggy-bank": {
+   "pixabay": 93550
+  },
+  "crossing": {
+   "pixabay": 41314
+  },
+  "sunrise-estate": {
+   "pixabay": 269354
+  },
+  "barrage": {
+   "pixabay": 277006
+  },
+  "old-hall": {
+   "pixabay": 45640
+  },
+  "towers-sunset": {
+   "pixabay": 138603
   },
   "v-night-roads": {
    "pixabay": 256521
@@ -257,9 +302,8 @@
       "clip": "marina-dusk"
      },
      {
-      "clip": "hdb-block",
-      "cue": "hclock2",
-      "start": 12
+      "photo": "hdb-night",
+      "cue": "hclock2"
      }
     ]
    },
@@ -343,9 +387,9 @@
     "caption": "Illustrative footage",
     "shots": [
      {
-      "clip": "fire-2",
+      "clip": "stilt-houses",
       "old": true,
-      "start": 4
+      "start": 2
      },
      {
       "clip": "fire-4",
@@ -402,9 +446,8 @@
     "caption": "Illustrative footage",
     "shots": [
      {
-      "clip": "fire-3",
-      "old": true,
-      "start": 3
+      "clip": "fire-5",
+      "old": true
      }
     ]
    },
@@ -425,8 +468,9 @@
     "titleCue": "fpm",
     "shots": [
      {
-      "clip": "construction-bw",
-      "start": 20
+      "clip": "rooftop-crew",
+      "old": true,
+      "start": 18
      },
      {
       "clip": "construction-2",
@@ -570,8 +614,10 @@
       "photo": "hdb-old"
      },
      {
-      "photo": "hdb-old-2",
-      "cue": "fnot"
+      "clip": "forest-house",
+      "cue": "fnot",
+      "old": true,
+      "start": 1.6
      }
     ]
    },
@@ -705,7 +751,7 @@
     "titleCue": "ohardly",
     "shots": [
      {
-      "photo": "hdb-old-2"
+      "clip": "piggy-bank"
      },
      {
       "clip": "street-dusk",
@@ -899,16 +945,15 @@
     "titleCue": "ofifth",
     "shots": [
      {
-      "clip": "street-dusk"
+      "clip": "crossing"
      },
      {
       "photo": "hdb-4",
       "cue": "ohard"
      },
      {
-      "clip": "hdb-block",
-      "cue": "osimply",
-      "start": 18
+      "clip": "sunrise-estate",
+      "cue": "osimply"
      }
     ]
    },
@@ -1030,8 +1075,11 @@
     "titleCue": "lact",
     "shots": [
      {
-      "clip": "cbd-drive",
-      "start": 6
+      "clip": "barrage"
+     },
+     {
+      "clip": "old-hall",
+      "cue": "lyear"
      },
      {
       "clip": "flyer",
@@ -1049,7 +1097,7 @@
      "show": "On an island that small, | *land* was always going to be the most expensive part of any home."
     },
     {
-     "say": "So in nineteen sixty-six, a year after independence, | the government passed {lact}the Land Acquisition Act.",
+     "say": "{lyear}So in nineteen sixty-six, a year after independence, | the government passed {lact}the Land Acquisition Act.",
      "show": "So in *1966,* a year after independence, | the government passed the *Land Acquisition Act.*"
     },
     {
@@ -1112,8 +1160,7 @@
     "titleCue": "lcheap",
     "shots": [
      {
-      "clip": "flyer",
-      "start": 4
+      "photo": "river"
      },
      {
       "photo": "hdb-skyline",
@@ -1181,9 +1228,8 @@
       "start": 5
      },
      {
-      "clip": "hdb-block",
-      "cue": "wturn",
-      "start": 24
+      "photo": "hdb-balconies",
+      "cue": "wturn"
      }
     ]
    },
@@ -1203,7 +1249,7 @@
     "titleCue": "winv",
     "shots": [
      {
-      "photo": "pinnacle"
+      "photo": "hdb-field"
      },
      {
       "clip": "marina-dusk",
@@ -1265,9 +1311,8 @@
       "cue": "wbuy"
      },
      {
-      "clip": "hdb-block",
-      "cue": "wclock",
-      "start": 20
+      "clip": "towers-sunset",
+      "cue": "wclock"
      }
     ]
    },
@@ -1473,8 +1518,7 @@
     "titleCue": "kfix",
     "shots": [
      {
-      "clip": "hdb-block",
-      "start": 8
+      "photo": "keys"
      },
      {
       "photo": "hdb-4",
@@ -2008,10 +2052,9 @@
         "move": "in"
        },
        {
-        "clip": "hdb-block",
-        "move": "in",
+        "photo": "hdb-balconies",
         "cue": "x2never",
-        "start": 12
+        "move": "in"
        }
       ]
      }
