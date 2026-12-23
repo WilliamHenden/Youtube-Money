@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Videos to review</title>
+<meta name="claude:search" content="A private review inbox for finished videos and Shorts. The owner picks a video from a list, watches it, reads its title and description, sees its thumbnails, then approves it or asks for changes with timed notes. Deep navy with a gold accent, a player beside a list. Also called a video approval page or review queue.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@800&display=swap">
+<style>
+:root { color-scheme: dark; --bg: #0d1829; --panel: #15243b; --lift: #1d3150; --line: #2c4365; --ink: #f5f0e6; --soft: #a9b8d0; --gold: #f6b83c; --red: #ff8478; --green: #7fd6a4; }
+* { box-sizing: border-box; min-width: 0; }
+[hidden] { display: none !important; }
+html, body { height: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 Inter, system-ui, sans-serif; overflow-x: clip; }
+h1, h2 { font-family: Montserrat, Inter, sans-serif; font-weight: 800; line-height: 1.12; margin: 0; }
+h3 { font-size: 16px; font-weight: 600; margin: 0 0 8px; }
+p { margin: 0; }
+button { font: 600 16px/1.2 Inter, system-ui, sans-serif; color: var(--ink); background: var(--lift); border: 1px solid var(--line); border-radius: 10px; min-height: 46px; padding: 10px 16px; cursor: pointer; }
+button:hover { border-color: var(--soft); }
+button:disabled { opacity: .5; cursor: default; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.app { min-height: 100%; display: grid; grid-template-columns: 340px minmax(0, 1fr); }
+.side { border-right: 1px solid var(--line); padding: 24px 16px; }
+.side h1 { font-size: 27px; padding: 0 8px; }
+.side > p { color: var(--soft); padding: 6px 8px 18px; }
+.side h2 { font: 600 14px Inter, sans-serif; color: var(--soft); padding: 18px 8px 6px; }
+.row { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 12px; align-items: center; width: 100%; text-align: left; background: none; border-color: transparent; padding: 8px; font-weight: 500; line-height: 1.3; }
+.row[aria-current=true] { background: var(--lift); border-color: var(--line); }
+.pic { width: 76px; height: 56px; border-radius: 6px; background: var(--panel); object-fit: cover; display: block; }
+.row small { display: block; color: var(--soft); font-size: 14px; font-weight: 400; margin-top: 3px; }
+.row small.go { color: var(--gold); } .row small.ok { color: var(--green); } .row small.fix { color: var(--red); }
+main { padding: 24px clamp(16px, 3vw, 44px) 60px; }
+.back { display: none; margin-bottom: 14px; }
+.item { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; max-width: 1080px; }
+.item.short { grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 24px 36px; align-items: start; }
+.item > section { display: grid; gap: 22px; align-content: start; }
+.head h2 { font-size: clamp(24px, 3vw, 34px); text-wrap: balance; }
+.head p { color: var(--soft); margin-top: 8px; }
+.player { background: #000; border-radius: 12px; overflow: hidden; position: relative; }
+.player video { display: block; width: 100%; aspect-ratio: 16/9; background: #000; }
+.short .player video { aspect-ratio: 9/16; }
+.player:fullscreen { display: flex; flex-direction: column; border-radius: 0; }
+.player:fullscreen video { flex: 1; aspect-ratio: auto; min-height: 0; }
+.bar { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; gap: 10px; align-items: center; padding: 8px 10px; background: var(--panel); }
+.bar button { min-height: 44px; padding: 8px 12px; font-size: 15px; }
+.bar input { width: 100%; height: 44px; margin: 0; accent-color: var(--gold); background: none; }
+.bar output { font-size: 14px; font-variant-numeric: tabular-nums; color: var(--soft); white-space: nowrap; }
+.short .bar { grid-template-columns: auto minmax(0, 1fr) auto; } .short .bar input { grid-row: 1; grid-column: 1 / -1; }
+.msg { background: var(--panel); border-radius: 12px; padding: 18px 20px; }
+.msg.err { color: var(--red); }
+.answer { background: var(--panel); border-radius: 12px; padding: 20px; display: grid; gap: 14px; }
+.answer h3 { font-size: 19px; margin: 0; }
+.answer textarea { width: 100%; min-height: 104px; resize: vertical; font: 16px/1.5 Inter, sans-serif; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+.answer label { color: var(--soft); }
+.btns { display: flex; flex-wrap: wrap; gap: 10px; }
+.btns .yes { background: var(--gold); border-color: var(--gold); color: #0d1829; }
+.state { font-weight: 600; } .state.ok { color: var(--green); } .state.fix { color: var(--red); }
+.thumbs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 14px; }
+.thumbs figure { margin: 0; } .thumbs img { width: 100%; display: block; border-radius: 8px; } figcaption { color: var(--soft); font-size: 14px; margin-top: 6px; }
+.desc { white-space: pre-wrap; overflow-wrap: anywhere; color: var(--soft); max-width: 70ch; }
+details summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; color: var(--gold); font-weight: 600; }
+@media (max-width: 860px) {
+  .app { grid-template-columns: minmax(0, 1fr); }
+  .side { border: 0; }
+  .open .side, .app:not(.open) main { display: none; }
+  .back { display: inline-block; }
+  .item.short { grid-template-columns: minmax(0, 1fr); }
+  .bar { grid-template-columns: auto minmax(0, 1fr) auto; } .bar input { grid-row: 1; grid-column: 1 / -1; }
+  .short .player { max-width: 340px; width: 100%; margin-inline: auto; }
+}
+</style>
+</head>
+<body>
+<div class="app" id="app">
+  <nav class="side" aria-label="Videos">
+    <h1>Videos to review</h1>
+    <p id="count">Loading…</p>
+    <div id="list"></div>
+  </nav>
+  <main id="main"></main>
+</div>
+<script>
+{
+  // Everything shown comes from the page's database, so a new video needs no change here.
+  //   items/<id>    written by Claude (see docs/review-page/README.md)
+  //   answers/<id>  written by the owner's buttons: {verdict, note, version, at}
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids.filter((k) => k != null)); return e; };
+  const blob = (id) => '/_blob/' + encodeURIComponent(id);
+  const clock = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+  let db = null, items = null, answers = null, shown = null, player = null, failed = '';
+
+  const answerOf = (it) => { const a = answers[it.id]; return a && a.version === (it.version || 1) ? a : null; };
+  const statusOf = (it) => {
+    if (it.state === 'uploaded') return ['done', it.note || 'On YouTube', ''];
+    if (it.state === 'redoing') return ['wait', 'Being redone', ''];
+    const a = answerOf(it);
+    if (!a) return ['you', (it.version || 1) > 1 ? 'New version, waiting for you' : 'Waiting for you', 'go'];
+    return a.verdict === 'approved' ? ['done', 'Approved', 'ok'] : ['done', 'You asked for changes', 'fix'];
+  };
+  const drafts = { // an unsent note survives closing the page, in this browser
+    key: (it) => `note-${it.id}-${it.version || 1}`,
+    get(it) { try { return localStorage.getItem(this.key(it)) || ''; } catch { return ''; } },
+    set(it, v) { try { v ? localStorage.setItem(this.key(it), v) : localStorage.removeItem(this.key(it)); } catch { /* fine */ } },
+  };
+
+  // ---------- list ----------
+  function drawList() {
+    if (failed) { $('count').textContent = failed; return; }
+    if (!items) return;
+    const groups = { you: ['Waiting for you', []], wait: ['Being redone', []], done: ['Answered', []] };
+    for (const it of items) groups[statusOf(it)[0]][1].push(it);
+    const n = groups.you[1].length;
+    $('count').textContent = n ? `${n} waiting for you` : items.length ? 'Nothing is waiting for you.' : 'No videos yet. Claude adds each one when it is finished.';
+    $('list').replaceChildren(...Object.values(groups).filter((g) => g[1].length).flatMap(([name, its]) => [el('h2', { textContent: name }), ...its.map((it) => {
+      const [, text, cls] = statusOf(it);
+      const b = el('button', { className: 'row', type: 'button', onclick: () => { location.hash = it.id; } },
+        it.poster ? el('img', { className: 'pic', src: blob(it.poster), alt: '' }) : el('span', { className: 'pic' }),
+        el('span', {}, String(it.title), el('small', { className: cls, textContent: [it.kind === 'short' ? 'Short' : 'Video', it.seconds ? clock(it.seconds) : null, text].filter(Boolean).join(' · ') })));
+      b.setAttribute('aria-current', String(shown === it.id));
+      return b;
+    })]));
+  }
+
+  // ---------- player: one timeline over a video stored in parts ----------
+  function makePlayer(it) {
+    const starts = []; let total = 0;
+    for (const p of it.parts) { starts.push(total); total += p.seconds; }
+    const video = el('video', { playsInline: true, preload: 'metadata' });
+    if (it.poster) video.poster = blob(it.poster);
+    const play = el('button', { type: 'button', textContent: 'Play' });
+    const seek = el('input', { type: 'range', id: 'seek', min: 0, max: total, step: 0.1, value: 0, ariaLabel: 'Position in the video' });
+    const time = el('output', { textContent: `0:00 / ${clock(total)}` });
+    const full = el('button', { type: 'button', textContent: 'Full screen' });
+    const box = el('div', { className: 'player' }, video, el('div', { className: 'bar' }, play, seek, time, full));
+    const ready = {}; // part -> a whole-file copy, used where the browser can't stream it
+    let part = -1, dragging = false, next = null;
+    const now = () => Math.min(total, starts[Math.max(part, 0)] + (video.currentTime || 0));
+    const show = () => { if (!dragging) seek.value = now(); time.textContent = `${clock(dragging ? +seek.value : now())} / ${clock(total)}`; };
+    const start = () => video.play().catch(() => { play.textContent = 'Play'; });
+    function load(i, at, go) {
+      part = i;
+      video.src = ready[i] || blob(it.parts[i].id);
+      video.addEventListener('loadedmetadata', () => { if (at) video.currentTime = at; if (go) start(); }, { once: true });
+      if (it.parts[i + 1] && !ready[i + 1]) next = el('video', { preload: 'auto', muted: true, src: blob(it.parts[i + 1].id) });
+    }
+    function goTo(t, go = !video.paused) {
+      t = Math.max(0, Math.min(total - 0.05, t));
+      const i = Math.max(0, starts.findLastIndex((s) => s <= t));
+      if (i === part) video.currentTime = t - starts[i]; else load(i, t - starts[i], go);
+    }
+    video.onerror = async () => {
+      const i = part, at = video.currentTime || 0;
+      if (ready[i]) { time.textContent = "Won't play here"; return; }
+      time.textContent = 'Loading…';
+      try {
+        const r = await fetch(blob(it.parts[i].id));
+        if (!r.ok) throw new Error(r.status);
+        ready[i] = URL.createObjectURL(await r.blob());
+        if (part === i) load(i, at, play.textContent === 'Pause');
+      } catch { time.textContent = "Couldn't load it"; }
+    };
+    video.ontimeupdate = show;
+    video.onplay = () => { play.textContent = 'Pause'; };
+    video.onpause = () => { if (!video.ended) play.textContent = 'Play'; };
+    video.onended = () => { if (part + 1 < it.parts.length) load(part + 1, 0, true); else { play.textContent = 'Play'; } };
+    video.onclick = play.onclick = () => {
+      if (!video.paused && !video.ended) return video.pause();
+      if (video.ended && part === it.parts.length - 1) return goTo(0, true);
+      start();
+    };
+    seek.oninput = () => { dragging = true; show(); };
+    seek.onchange = () => { dragging = false; goTo(+seek.value); };
+    full.onclick = () => {
+      if (document.fullscreenElement) return document.exitFullscreen();
+      if (box.requestFullscreen) return box.requestFullscreen().catch(() => {});
+      if (video.webkitEnterFullscreen) video.webkitEnterFullscreen();
+    };
+    load(0, 0, false);
+    return { box, now, stop() { video.pause(); video.removeAttribute('src'); if (next) next.removeAttribute('src'); Object.values(ready).forEach((u) => URL.revokeObjectURL(u)); } };
+  }
+
+  // ---------- one video ----------
+  function answerBox(it) {
+    const note = el('textarea', { id: 'note', value: drafts.get(it), placeholder: 'For example: 1:22 the building shot comes back too soon' });
+    note.oninput = () => drafts.set(it, note.value);
+    const state = el('p', { className: 'state', role: 'status' });
+    const stamp = el('button', { type: 'button', textContent: 'Add the time I\'m at', onclick: () => {
+      note.value += `${note.value && !note.value.endsWith('\n') ? '\n' : ''}${clock(player ? player.now() : 0)} `;
+      drafts.set(it, note.value); note.focus();
+    } });
+    const yes = el('button', { type: 'button', className: 'yes', textContent: 'Approve', onclick: () => save('approved') });
+    const no = el('button', { type: 'button', textContent: 'Ask for changes', onclick: () => save('changes') });
+    async function save(verdict) {
+      if (verdict === 'changes' && !note.value.trim()) { state.className = 'state fix'; state.textContent = 'Write what to change first.'; note.focus(); return; }
+      yes.disabled = no.disabled = true; state.className = 'state'; state.textContent = 'Saving…';
+      try {
+        if (!db) throw new Error('no db');
+        await db.doc(`answers/${it.id}`).set({ verdict, note: note.value.trim(), version: it.version || 1, at: new Date().toISOString() });
+      } catch {
+        state.className = 'state fix'; state.textContent = "That didn't save. Your note is still here: try again, or tell Claude in the chat.";
+      }
+      yes.disabled = no.disabled = false;
+    }
+    function refresh() {
+      const a = answerOf(it);
+      if (a) {
+        if (!drafts.get(it) && document.activeElement !== note) note.value = a.note || '';
+        state.className = 'state ' + (a.verdict === 'approved' ? 'ok' : 'fix');
+        state.textContent = a.verdict === 'approved' ? 'Approved. Tell Claude in the chat that you\'ve reviewed it.' : 'Changes asked for. Tell Claude in the chat that you\'ve reviewed it.';
+        yes.textContent = a.verdict === 'approved' ? 'Approved' : 'Approve instead';
+        no.textContent = a.verdict === 'approved' ? 'Ask for changes instead' : 'Update my changes';
+      }
+    }
+    const label = el('label', { htmlFor: 'note', textContent: 'Notes. Needed only if you want changes.' });
+    const old = answers[it.id];
+    const before = old && old.version !== (it.version || 1) && old.note ? el('p', { className: 'desc', textContent: `Last time you said: ${old.note}` }) : null;
+    refresh();
+    return { box: el('div', { className: 'answer' }, el('h3', { textContent: 'Is it ready to go out?' }), before, label, note, el('div', { className: 'btns' }, yes, no, stamp), state), refresh };
+  }
+
+  let answer = null, shownKey = '';
+  function drawItem() {
+    if (!items) return;
+    const wide = matchMedia('(min-width: 861px)').matches;
+    let it = items.find((x) => x.id === location.hash.slice(1));
+    if (!it && wide) it = items.find((x) => x.id === shown) || items.find((x) => statusOf(x)[0] === 'you') || items[0];
+    shown = it ? it.id : null;
+    $('app').classList.toggle('open', Boolean(it));
+    const key = it ? JSON.stringify(it) : '';
+    if (key && key === shownKey) { if (answer) answer.refresh(); return; } // don't disturb a playing video
+    shownKey = key;
+    if (player) player.stop();
+    player = answer = null;
+    if (!it) { $('main').replaceChildren(el('p', { className: 'msg', textContent: items.length ? 'Pick a video from the list.' : 'Finished videos will appear here.' })); return; }
+
+    const short = it.kind === 'short', kids = [];
+    const back = el('button', { type: 'button', className: 'back', textContent: 'All videos', onclick: () => { location.hash = 'all'; } });
+    const head = el('div', { className: 'head' }, el('h2', { textContent: it.title }), el('p', { textContent: [it.channel, short ? 'Short' : 'Video', it.seconds ? clock(it.seconds) : null].filter(Boolean).join(' · ') }));
+    const canPlay = it.state !== 'redoing' && Array.isArray(it.parts) && it.parts.length;
+    if (canPlay) player = makePlayer(it);
+    const screen = canPlay ? player.box : el('p', { className: 'msg', textContent: it.note || 'This one is being redone. The new version will appear here.' });
+    if (it.state === 'ready') answer = answerBox(it);
+    const thumbs = (it.thumbs || []).length ? el('div', {}, el('h3', { textContent: 'Thumbnails' }), el('div', { className: 'thumbs' }, ...it.thumbs.map((t) => el('figure', {}, el('img', { src: blob(t.id), alt: t.label || '', loading: 'lazy' }), el('figcaption', { textContent: t.label || '' }))))) : null;
+    const text = String(it.description || ''), cut = text.length > 500 ? text.indexOf('\n\n', 200) : -1;
+    const desc = text ? el('div', {}, el('h3', { textContent: 'Description on YouTube' }), el('p', { className: 'desc', textContent: cut > 0 ? text.slice(0, cut) : text }),
+      cut > 0 ? el('details', {}, el('summary', { textContent: 'Show the rest' }), el('p', { className: 'desc', textContent: text.slice(cut).trim() })) : null) : null;
+    kids.push(back);
+    const rest = [answer && answer.box, thumbs, desc];
+    kids.push(short && canPlay
+      ? el('div', { className: 'item short' }, el('section', {}, screen), el('section', {}, head, ...rest))
+      : el('div', { className: 'item' }, el('section', {}, head, screen, ...rest)));
+    $('main').replaceChildren(...kids);
+  }
+  const draw = () => { drawItem(); drawList(); };
+  addEventListener('hashchange', () => { draw(); if (shown) scrollTo(0, 0); });
+
+  // ---------- data ----------
+  (async () => {
+    const late = setTimeout(() => { if (!items) { failed = "Your videos didn't load. Check your connection and open the page again."; drawList(); } }, 12000);
+    db = window.claude && window.claude.use ? await window.claude.use('db') : null;
+    if (!db) { clearTimeout(late); failed = 'Sign in to Claude to see your videos.'; drawList(); return; }
+    const oops = () => { if (!items) { clearTimeout(late); failed = "Your videos didn't load. Open the page again."; drawList(); } };
+    let list = null;
+    const both = () => { if (!list || !answers) return; clearTimeout(late); failed = ''; items = list; draw(); };
+    db.collection('answers').onSnapshot((s) => { answers = Object.fromEntries(s.docs.map((d) => [d.id, d.data()])); both(); }, oops);
+    db.collection('items').onSnapshot((s) => {
+      if (!s.docs.length && s.metadata && s.metadata.fromCache) return;
+      list = s.docs.map((d) => ({ ...d.data(), id: d.id })).sort((a, b) => (a.order || 0) - (b.order || 0));
+      both();
+    }, oops);
+  })();
+}
+</script>
+</body>
+</html>
