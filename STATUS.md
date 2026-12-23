@@ -14,7 +14,7 @@ shared_read: 2026-12-22
 - **Norway, America and Dubai are all out, with their Shorts** (checked on YouTube, 22 Dec). Dubai's thumbnails are on Test & Compare.
 - **Next video: Singapore. Owner watched it: "overall, I think this video is good"** (23 Dec). At the owner's request every clip that came back too soon was swapped for new footage (12 places in the video, one in the payday Short). Ready: the full-quality video (9 min 24 s), three Shorts, three remade thumbnails in the Dubai and America style, and the description. Nothing is uploaded yet.
 - **Uploading by Claude is built and connected** (23 Dec): `tools/yt_upload.py` signs in to the channel; no real upload has been made with it yet. Singapore's titles, descriptions and tags are ready in `projects/singapore-homes/upload.json`.
-- **Finished videos are approved on one page** (23 Dec): https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW (how it works: `docs/review-page/README.md`). The fire and 99-year Shorts are on it to approve; the main video and payday Short join once their repeated clips are swapped.
+- **Finished videos are approved on one page** (23 Dec): https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW (how it works: `docs/review-page/README.md`). The new Singapore video and all three Shorts are on it, waiting for the owner to approve.
 - **Voice credits:** about 29,000 left (22 Dec); next reset 17 January.
 - Around 20 December: check the America thumbnail test and the click-through rates.
 
@@ -41,7 +41,7 @@ shared_read: 2026-12-22
 - Owner: send YouTube Studio screenshots each week (impressions, click-through rate, average view duration, first-minute retention) for each video (docs/19).
 - Owner: add the Dubai video to the America video's end screen, or leave both on "Best for viewer".
 - Owner: around 20 December, check the America thumbnail test; around 30 December, the Dubai one.
-- Owner: watch the final Singapore video and Shorts (in the project thread "Finish the Singapore video"), then say yes and a date. Claude uploads it.
+- Owner: watch the final Singapore video and Shorts on the review page (link above), then say yes and a date. Claude uploads it.
 
 ## Ideas
 The full, ranked list is in `docs/18-video-ideas.md`.

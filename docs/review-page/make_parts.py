@@ -13,7 +13,7 @@ LIMIT = 32 * 1024 * 1024
 
 def probe(path, entries):
     return subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", entries, "-of", "csv=p=0", path],
-                          capture_output=True, text=True, check=True).stdout.strip()
+                          capture_output=True, text=True, check=True).stdout.strip().rstrip(",")
 
 
 def pauses(path):
