@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Subscribe line samples</title>
+<meta name="claude:search" content="Four short, dry subscribe lines for a money documentary channel, each read aloud by the narrator. Press play to hear one, with its words shown large beside it. Navy page with gold play buttons; an audio audition or voice sample picker.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F4EFE6,#0E1A2B);--ink:light-dark(#0E1A2B,#F4EFE6);--soft:light-dark(#55627A,#9FAEC4);--line:light-dark(#D9CFBB,#2B405F)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif}
+header{background:#0E1A2B;color:#F4EFE6;padding:28px max(5vw,16px) 26px}
+h1{font:800 clamp(30px,6vw,46px)/1.05 Montserrat,"Arial Black",Arial,sans-serif;margin:0 0 10px;text-wrap:balance}
+header p{margin:0;max-width:56ch;color:#C5CFDE}
+main{max-width:860px;margin:auto;padding:0 max(5vw,16px) 40px}
+article{display:grid;grid-template-columns:72px minmax(0,1fr);gap:18px;padding:26px 0;border-bottom:1px solid var(--line);align-items:start}
+button{width:72px;height:72px;border:0;border-radius:50%;background:#F5B83D;color:#0E1A2B;cursor:pointer;display:grid;place-items:center}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+button svg{width:30px;height:30px;fill:currentColor}
+button .b,.on button .a{display:none}.on button .b{display:block}
+h2{font-size:15px;font-weight:600;margin:0 0 4px;color:var(--soft)}
+blockquote{margin:0;font-size:clamp(20px,3.6vw,26px);line-height:1.35;font-weight:600;text-wrap:pretty}
+.bar{height:4px;background:var(--line);margin-top:14px;border-radius:2px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:#F5B83D}
+footer{color:var(--soft);padding-top:22px;max-width:62ch}
+</style></head><body>
+<header><h1>Pick the subscribe line</h1><p>Four options, all read by James. Tap a gold button to listen, then choose A, B, C or D in the chat. The one you pick goes in every video.</p></header>
+<main><div id="list"></div>
+<footer>This is the voice on its own. In a video, the subscribe card and its short piece of music play with it.</footer></main>
+<script>{
+const D=/*DATA*/;
+const list=document.getElementById('list');
+list.innerHTML=D.map(d=>`<article><button id="play-${d.id}" aria-label="Play option ${d.id}"><svg class="a" viewBox="0 0 24 24"><path d="M7 4l14 8-14 8z"/></svg><svg class="b" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button><div><h2>${d.id}. ${d.name}, ${d.secs} seconds</h2><blockquote>${d.say}</blockquote><div class="bar"><i></i></div></div></article>`).join('');
+const all=[...list.children].map((el,i)=>{
+  const a=new Audio(D[i].src),bar=el.querySelector('i');
+  a.onplay=()=>{all.forEach(o=>{if(o!==a){o.pause();o.currentTime=0}});el.classList.add('on')};
+  a.onpause=()=>el.classList.remove('on');
+  a.ontimeupdate=()=>bar.style.width=(a.duration?a.currentTime/a.duration*100:0)+'%';
+  a.onended=()=>{el.classList.remove('on');bar.style.width=0};
+  el.querySelector('button').onclick=()=>a.paused?a.play().catch(()=>{}):a.pause();
+  return a});
+}</script></body></html>

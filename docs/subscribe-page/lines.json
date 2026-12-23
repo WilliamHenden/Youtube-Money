@@ -1,0 +1,6 @@
+[
+ {"id": "A", "name": "Your favourite", "say": "If you've made it this far, you might as well subscribe. It's free, which is rare for anything in a money story."},
+ {"id": "B", "name": "Financial advice", "say": "The only financial advice you'll get from this channel: subscribe. It's free."},
+ {"id": "C", "name": "The tax one", "say": "The subscribe button is free. So far, nobody has found a way to tax it."},
+ {"id": "D", "name": "Cheapest thing", "say": "If you're enjoying this, you could always subscribe. It'll be the cheapest thing you do all day."}
+]
