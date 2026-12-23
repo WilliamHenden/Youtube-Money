@@ -6,6 +6,7 @@
 
 | Date | The owner's note | Rule now | Checked |
 |---|---|---|---|
+| 23 Dec | Voice: mostly calm and natural, with perhaps a little direction on the odd line that needs it. Test it on a Short first | docs/13 §7 "Directed lines" (blind test, not yet a rule) | ear (owner) |
 | 17 Nov | Some people only listen: the video must work with the screen off | docs/13 §2 | eye |
 | 1 Dec | Too many questions, and the puzzled "how on earth?" delivery | Question → pause at most twice; statements instead (docs/13 §2) | auto |
 | 1 Dec | Don't ask the opening question again before the answer | docs/13 §1.7 | auto |
