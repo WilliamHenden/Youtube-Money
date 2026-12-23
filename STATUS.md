@@ -3,16 +3,17 @@ channel: Money Stories Forever
 handle: "@MoneyStoriesForever"
 repo: https://github.com/WilliamHenden/Youtube-Money
 ideas: docs/18-video-ideas.md
-updated: 2026-12-22
+updated: 2026-12-23
 shared_read: 2026-12-22
 ---
 # Money Stories Forever: status
 
 *Read by the owner's YouTube HQ dashboard. Keep it short. Every session in this repo updates it when a video changes stage, the next step changes, or an idea is added. Queue lines use the form `- stage: Title (note)`, with stage one of: idea, scripting, script approved, in production, draft review, scheduled, published. In the note, separated by `;`: `since YYYY-MM-DD` when the stage changed, `due YYYY-MM-DD`, `on YYYY-MM-DD` for scheduled or published dates, `review: path, path` for files the owner should check. Each Short gets its own line, title starting `Short:`. Owner tasks under Next steps start `- Owner:` (HQ, 10 December).*
 
-## Now (22 December)
+## Now (23 December)
 - **Norway, America and Dubai are all out, with their Shorts** (checked on YouTube, 22 Dec). Dubai's thumbnails are on Test & Compare.
 - **Next video: Singapore is finished and ready for the owner's final look** (22 Dec): the full-quality video (9 min 24 s), three Shorts, three remade thumbnails in the Dubai and America style, and the description. Nothing is uploaded yet.
+- **Uploading by Claude is built, not yet connected** (23 Dec): `tools/yt_upload.py`, tested against a stand-in for YouTube. Singapore's titles, descriptions and tags are ready in `projects/singapore-homes/upload.json`.
 - **Voice credits:** about 29,000 left (22 Dec); next reset 17 January.
 - Around 20 December: check the America thumbnail test and the click-through rates.
 
@@ -39,7 +40,8 @@ shared_read: 2026-12-22
 - Owner: send YouTube Studio screenshots each week (impressions, click-through rate, average view duration, first-minute retention) for each video (docs/19).
 - Owner: add the Dubai video to the America video's end screen, or leave both on "Best for viewer".
 - Owner: around 20 December, check the America thumbnail test; around 30 December, the Dubai one.
-- Owner: watch the final Singapore video and Shorts (in the project thread "Finish the Singapore video"), then upload with `projects/singapore-homes/upload.md`.
+- Owner: watch the final Singapore video and Shorts (in the project thread "Finish the Singapore video"), then say yes and a date. Claude uploads it if YouTube is connected; otherwise upload by hand with `projects/singapore-homes/upload.md`.
+- Owner: connect YouTube once: HQ dashboard → Money Stories Forever → Now & next → "Connect YouTube uploads".
 
 ## Ideas
 The full, ranked list is in `docs/18-video-ideas.md`.
