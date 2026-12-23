@@ -1,6 +1,7 @@
 Built check: singapore-homes / short-cpf  (36.8 s, 6 scenes)
   PASS  No still held over about 7 s (use 'shots', footage first)
   PASS  No scene over 20 s without a change of picture
+  PASS  No clip or photo comes back within 60 s of cutting away from it
   PASS  No part cards
   PASS  Captions show numbers as digits (0 to check)
   PASS  No placeholder scenes left
@@ -11,5 +12,5 @@ Built check: singapore-homes / short-cpf  (36.8 s, 6 scenes)
   PASS  One-word rhetorical questions: none
   PASS  Questions in the story: 0 (2 at most)
   PASS  No chapter announcements
-  PASS  description.txt is 4,564 characters (YouTube's limit is 5,000)
-standards check: 13 passed, 0 to look at, 0 failed
+  PASS  description.txt is 4,592 characters (YouTube's limit is 5,000)
+standards check: 14 passed, 0 to look at, 0 failed

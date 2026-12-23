@@ -43,7 +43,7 @@ sc("h-clock", "leaseclock", props={"kicker": "Every government-built flat", "fro
     L("Every government-built flat comes with {hclock}a clock, | and when that clock runs out, {hback}the flat goes back to the state.",
       "Every government-built flat comes with *a clock,* | and when that clock runs out, the flat goes *back to the state.*")])
 sc("h-question", "photo", enter="fade", props={"title": "What happens when the clock runs out?", "titleCue": "hclock2",
-        "shots": [C("marina-dusk"), C("hdb-block", "hclock2", start=12)]}, lines=[
+        "shots": [C("marina-dusk"), P("hdb-night", "hclock2")]}, lines=[
     L("So how did one small island make almost everyone a homeowner, | {hclock2}and what happens when the clock runs out?",
       "So how did one small island make almost everyone *a homeowner,* | and what happens when *the clock runs out?*", beat=1.2)])
 sc("ident", "ident", major=True, sound="sting", hold=3.0, enter="cut", props={"name": "MONEY STORIES FOREVER", "tagline": "How money really works"})
@@ -59,7 +59,7 @@ sc("c-23k", "number", props={"label": "Homes built by the old colonial housing b
         "source": "The Singapore Improvement Trust, 1927 to 1959"}, lines=[
     L("The old colonial housing body had built {c23}about twenty-three thousand homes in thirty-two years.",
       "The old colonial housing body had built about *23,000 homes* in *32 years.*")])
-sc("c-wood", "photo", enter="fade", props={"caption": ILLUS, "shots": [C("fire-2", old=True, start=4), C("fire-4", "cday", old=True)]}, lines=[
+sc("c-wood", "photo", enter="fade", props={"caption": ILLUS, "shots": [C("stilt-houses", old=True, start=2), C("fire-4", "cday", old=True)]}, lines=[
     L("That was nowhere near fast enough for a city where people lived in wooden houses | {cday}that could burn down in a single day.",
       "That was nowhere near fast enough for a city where people lived in *wooden houses* | that could burn down in *a single day.*")])
 sc("c-hdb", "photo", props={"kicker": "February 1960", "title": "Housing and Development Board", "titleCue": "chdb",
@@ -68,13 +68,13 @@ sc("c-hdb", "photo", props={"kicker": "February 1960", "title": "Housing and Dev
       "So in *February 1960,* the new government set up the *Housing and Development Board,* | known as the *HDB.*"),
     L("It had one job, which was to build homes, | {cfast}and to build them fast.", "It had *one job,* which was to build homes, | and to build them *fast.*")])
 sc("c-test", "photo", enter="fade", props={"kicker": "May 1961", "title": "The first real test", "titleCue": "ctest", "caption": ILLUS,
-        "shots": [C("fire-3", old=True, start=3)]}, lines=[
+        "shots": [C("fire-5", old=True)]}, lines=[
     L("Fifteen months later, Bukit Ho Swee burned, | and the new board faced {ctest}its first real test.",
       "*Fifteen months later,* Bukit Ho Swee burned, | and the new board faced its *first real test.*")])
 
 # ---------------- The fire, and the first answer ----------------
 sc("f-promise", "photo", props={"kicker": "26 May 1961", "title": "A promise", "titleCue": "fpm",
-        "shots": [C("construction-bw", start=20), C("construction-2", "fbuilt"), C("school", "fschool")]}, lines=[
+        "shots": [C("rooftop-crew", old=True, start=18), C("construction-2", "fbuilt"), C("school", "fschool")]}, lines=[
     L("The day after the fire, the prime minister, Lee Kuan Yew, {fpm}made a promise.", "The day after the fire, the prime minister, *Lee Kuan Yew,* made a *promise.*"),
     L("The families would be moved into new flats across the island, | {fbuilt}even though some of them were still being built.",
       "The families would be moved into *new flats* across the island, | even though some of them were *still being built.*"),
@@ -101,7 +101,7 @@ sc("f-unhappy", "icons", props={"kicker": "What historians found", "items": [
       "Historians who later spoke to the families found that many of them were unhappy | with the *cramped* emergency flats."),
     L("They also found that most of the people who eventually moved into the new estate on the fire site | {fnew}had never lived there before.",
       "They also found that most of the people who eventually moved into the new estate on the fire site | had *never lived there* before.")])
-sc("f-showcase", "photo", enter="fade", props={"shots": [P("hdb-old"), P("hdb-old-2", "fnot")]}, lines=[
+sc("f-showcase", "photo", enter="fade", props={"shots": [P("hdb-old"), C("forest-house", "fnot", old=True, start=1.6)]}, lines=[
     L("The government got a showcase for its new housing, | {fnot}but not every family got back the home it had lost.",
       "The government got a *showcase* for its new housing, | but not every family got back *the home it had lost.*")])
 sc("f-answer", "answer", major=True, sound="reveal", props={"kicker": "The first part of the answer", "text": "The government built the homes itself", "sub": "It didn't wait for private builders", "cue": "fself"}, lines=[
@@ -125,7 +125,7 @@ sc("f-rent", "photo", enter="fade", props={"kicker": "The early flats", "title":
 sc("o-1964", "leaseclock", props={"kicker": "On sale from 1964", "from": 0, "caption": "A 99-year lease, priced for people on low incomes"}, lines=[
     L("In nineteen sixty-four, the HDB started selling its flats on ninety-nine-year leases, | at prices meant for people on low incomes.",
       "In *1964,* the HDB started selling its flats on *99-year leases,* | at prices meant for people on *low incomes.*")])
-sc("o-hard", "photo", enter="fade", props={"title": "Hardly anyone could afford one", "titleCue": "ohardly", "shots": [P("hdb-old-2"), C("street-dusk", "odep2", start=8)]}, lines=[
+sc("o-hard", "photo", enter="fade", props={"title": "Hardly anyone could afford one", "titleCue": "ohardly", "shots": [C("piggy-bank"), C("street-dusk", "odep2", start=8)]}, lines=[
     L("Even so, {ohardly}hardly anyone could afford to buy one, | {odep2}because saving up for a deposit while you're paying rent is hard on any wage.",
       "Even so, *hardly anyone* could afford to buy one, | because saving up for a deposit while you're paying rent is hard on *any wage.*"),
 ])
@@ -157,7 +157,7 @@ sc("o-today", "cpf", props={"kicker": "CPF today, if you're 55 or under", "salar
     L("If you're fifty-five or under, | {o20}twenty percent of your pay goes into your CPF account, | and your employer adds {o17}another seventeen percent on top.",
       "If you're 55 or under, | *20%* of your pay goes into your CPF account, | and your employer adds another *17%* on top."),
     L("That's {o37}thirty-seven percent in all, | saved every single month whether you like it or not.", "That's *37%* in all, | saved every single month whether you *like it or not.*")])
-sc("o-imagine", "photo", enter="fade", props={"title": "A fifth of your pay, set aside", "titleCue": "ofifth", "shots": [C("street-dusk"), P("hdb-4", "ohard"), C("hdb-block", "osimply", start=18)]}, lines=[
+sc("o-imagine", "photo", enter="fade", props={"title": "A fifth of your pay, set aside", "titleCue": "ofifth", "shots": [C("crossing"), P("hdb-4", "ohard"), C("sunrise-estate", "osimply")]}, lines=[
     L("Imagine opening your payslip | and finding that {ofifth}a fifth of it has already been set aside for you.", "Imagine opening your payslip | and finding that *a fifth* of it has already been set aside for you."),
     L("{ohard}In most countries, that would be a very hard sell.", "In most countries, that would be a *very hard sell.*"),
     L("{osimply}In Singapore, it's simply how most people buy their home.", "In Singapore, it's simply how most people *buy their home.*")])
@@ -177,9 +177,9 @@ sc("l-map", "map", enter="fade", props={"kicker": "Singapore", "center": [104.5,
     L("{ltiny}Singapore is tiny.", "Singapore is *tiny.*"),
     L("Today, about six million people live on an island of around seven hundred and thirty-six square kilometres, | which works out at {l8k}more than eight thousand people for every square kilometre.",
       "Today, about *6 million people* live on an island of around *736 square kilometres,* | which works out at more than *8,000 people* for every square kilometre.")])
-sc("l-act", "photo", props={"kicker": "1966", "title": "The Land Acquisition Act", "titleCue": "lact", "shots": [C("cbd-drive", start=6), C("flyer", "lact"), C("marina-night", "lpower")]}, lines=[
+sc("l-act", "photo", props={"kicker": "1966", "title": "The Land Acquisition Act", "titleCue": "lact", "shots": [C("barrage"), C("old-hall", "lyear"), C("flyer", "lact"), C("marina-night", "lpower")]}, lines=[
     L("On an island that small, | land was always going to be the most expensive part of any home.", "On an island that small, | *land* was always going to be the most expensive part of any home."),
-    L("So in nineteen sixty-six, a year after independence, | the government passed {lact}the Land Acquisition Act.", "So in *1966,* a year after independence, | the government passed the *Land Acquisition Act.*"),
+    L("{lyear}So in nineteen sixty-six, a year after independence, | the government passed {lact}the Land Acquisition Act.", "So in *1966,* a year after independence, | the government passed the *Land Acquisition Act.*"),
     L("It gave the state {lpower}sweeping powers to buy private land for any public purpose, | whether the owner wanted to sell or not.",
       "It gave the state *sweeping powers* to buy private land for any public purpose, | whether the owner wanted to *sell or not.*")])
 sc("l-third", "grid", props={"kicker": "Land the government acquired, 1959 to 1984", "value": 33, "color": "yellow", "cue": "l33", "fillDur": 1.6, "big": "1/3", "bigCue": "l33",
@@ -189,7 +189,7 @@ sc("l-third", "grid", props={"kicker": "Land the government acquired, 1959 to 19
 sc("l-most", "grid", props={"kicker": "Land owned by the state today", "value": 90, "color": "yellow", "cue": "l90", "fillDur": 1.8, "big": "~90%", "bigCue": "l90",
         "text": "by some estimates", "source": "Estimate (OECD); official figures vary"}, lines=[
     L("Today, the state owns most of Singapore's land, | and by some estimates, {l90}around nine-tenths of it.", "Today, the state owns *most* of Singapore's land, | and by some estimates, around *nine-tenths* of it.")])
-sc("l-copy", "photo", enter="fade", props={"title": "Cheap homes need cheap land", "titleCue": "lcheap", "shots": [C("flyer", start=4), P("hdb-skyline", "lcheap")]}, lines=[
+sc("l-copy", "photo", enter="fade", props={"title": "Cheap homes need cheap land", "titleCue": "lcheap", "shots": [P("river"), P("hdb-skyline", "lcheap")]}, lines=[
     L("This is the part that other countries find hardest to copy.", "This is the part that other countries find *hardest to copy.*"),
     L("{lcheap}Cheap homes need cheap land, | and Singapore got its land by having the government buy most of the island.",
       "Cheap homes need *cheap land,* | and Singapore got its land by having the government *buy most of the island.*")])
@@ -203,10 +203,10 @@ sc("w-works", "split", props={"kicker": "Does it work?",
     L("By the numbers, it clearly does.", "By the numbers, it *clearly does.*"),
     L("{w34}About three in four Singapore residents live in a flat that the HDB built, | and in twenty twenty-five, {w91}ninety-one percent of households owned the home they lived in.",
       "About *three in four* Singapore residents live in a flat that the HDB built, | and in *2025,* *91%* of households owned the home they lived in.")])
-sc("w-turn", "photo", enter="fade", props={"shots": [C("fire", old=True, start=5), C("hdb-block", "wturn", start=24)]}, lines=[
+sc("w-turn", "photo", enter="fade", props={"shots": [C("fire", old=True, start=5), P("hdb-balconies", "wturn")]}, lines=[
     L("For a country where a single fire once left sixteen thousand people homeless, | {wturn}that's a remarkable turnaround.",
       "For a country where a single fire once left *16,000 people* homeless, | that's a *remarkable turnaround.*")])
-sc("w-invest", "photo", props={"title": "An investment", "titleCue": "winv", "shots": [P("pinnacle"), C("marina-dusk", "winv", start=6)]}, lines=[
+sc("w-invest", "photo", props={"title": "An investment", "titleCue": "winv", "shots": [P("hdb-field"), C("marina-dusk", "winv", start=6)]}, lines=[
     L("But over the years, those flats have turned into something the planners of nineteen sixty might not recognise, | {winv}and that's an investment.",
       "But over the years, those flats have turned into something the planners of *1960* might not recognise, | and that's *an investment.*")])
 sc("w-million", "number", props={"label": "HDB flats resold for S$1 million or more, 2025", "value": 1594, "cue": "w1594", "caption": "A record: up more than half on 2024",
@@ -215,7 +215,7 @@ sc("w-million", "number", props={"label": "HDB flats resold for S$1 million or m
       "In *2025,* *1,594* HDB flats were resold | for *S$1 million* or more."),
     L("That was a record, | and more than half as many again as the year before.", "That was *a record,* | and more than half as many again as the year before.")])
 sc("w-joke", "photo", enter="fade", props={"title": "S$1,000,000", "titleCue": "wjoke", "overlayUntil": "wbuy",
-        "shots": [P("pinnacle", move="out"), C("marina-night", "wsell", start=4), P("hdb-4", "wbuy"), C("hdb-block", "wclock", start=20)]}, lines=[
+        "shots": [P("pinnacle", move="out"), C("marina-night", "wsell", start=4), P("hdb-4", "wbuy"), C("towers-sunset", "wclock")]}, lines=[
     L("{wjoke}A million-dollar flat built by the government sounds like a joke, | {wsell}and for the people selling, it's been a very good year.",
       "A *S$1 million* flat built by the government sounds like a joke, | and for the people selling, it's been a *very good year.*"),
     L("{wbuy}But for the people buying, | it raises an awkward question about what exactly they're paying for.",
@@ -251,7 +251,7 @@ sc("k-vote", "leaseclock", props={"kicker": "Part two: a vote at about 70", "fro
     L("When an estate reaches {k70}about seventy years old, | its owners may get to vote on selling it back early, | though for less than the old scheme paid.",
       "When an estate reaches about *70 years old,* | its owners may get to *vote* on selling it back early, | though for *less* than the old scheme paid."),
     L("The first of those votes isn't expected until the early twenty-thirties.", "The first of those votes isn't expected until the *early 2030s.*")])
-sc("k-fixed", "photo", enter="fade", props={"title": "A fixed end date", "titleCue": "kfix", "shots": [C("hdb-block", start=8), P("hdb-4", "kfix")]}, lines=[
+sc("k-fixed", "photo", enter="fade", props={"title": "A fixed end date", "titleCue": "kfix", "shots": [P("keys"), P("hdb-4", "kfix")]}, lines=[
     L("So for now, if you buy one of the older flats, | you're buying a home with {kfix}a fixed end date | and no promise of what happens before it.",
       "So for now, if you buy one of the older flats, | you're buying a home with a *fixed end date* | and *no promise* of what happens before it.")])
 sc("k-sides", "split", props={"kicker": "Two sides",
@@ -299,11 +299,15 @@ CLIPS = {
     "street-dusk": 41315, "cbd-drive": 41745, "skyline-sunrise": 25271,
     "construction-bw": 216470, "construction": 1009, "construction-2": 85349, "school": 87977,
     "calculator": 3928, "phone": 202987, "contract": 198890,
+    # 23 Dec: one new clip or photo per repeat (docs/05: nothing comes back within a minute)
+    "stilt-houses": 33529, "fire-5": 43958, "forest-house": 145228, "rooftop-crew": 135892, "piggy-bank": 93550, "crossing": 41314,
+    "sunrise-estate": 269354, "barrage": 277006, "old-hall": 45640, "towers-sunset": 138603,
     # tall (9:16) clips for the Shorts
     "v-night-roads": 256521, "v-marina": 375518,
 }
 PHOTOS = {"hdb-green": 381837, "hdb-old": 5975700, "hdb-old-2": 5975699, "hdb-3": 5975697, "hdb-4": 807808, "hdb-skyline": 219910,
-          "pinnacle": 2640724, "flag": 2559209}
+          "pinnacle": 2640724, "flag": 2559209,
+          "hdb-night": 2148190, "hdb-field": 3650353, "river": 815721, "hdb-balconies": 2559114, "keys": 6688945}
 
 # ---------------- Shorts: each its own mini-script (docs/13 §10: hook, one idea, answer, subscribe outro) ----------------
 def T(id, template, lines, props=None, tone="navy", **kw):
@@ -348,7 +352,7 @@ CUTS = {
         T("x2-spend", "photo", [L("You can't spend that money on whatever you like, | {x2home}but you are allowed to spend it on a home.", "You can't spend that money on *whatever you like,* | but you *are* allowed to spend it on *a home.*")],
           {"title": "Allowed: a home", "titleCue": "x2home", "shots": [V("street-dusk"), dict(P("hdb-green", "x2home"), move="in")]}),
         T("x2-deposit", "photo", [L("So most people pay their deposit and their mortgage | {x2never}with money that never reached their pay packet.", "So most people pay their *deposit* and their *mortgage* | with money that *never reached their pay packet.*")],
-          {"shots": [dict(P("hdb-4"), move="in"), V("hdb-block", cue="x2never", start=12)]}),
+          {"shots": [dict(P("hdb-4"), move="in"), dict(P("hdb-balconies", "x2never"), move="in")]}),
         T("x2-how", "photo", [L("That's how most people in Singapore end up owning a home, | {x2had}paid for with money they never had the chance to spend.",
                                 "That's how most people in Singapore end up *owning a home,* | paid for with money they *never had the chance to spend.*")],
           {"shots": [V("v-marina"), dict(P("pinnacle", "x2had"), move="in")]}),
