@@ -19,7 +19,7 @@
 | 5 Dec | Fixed sign-off: "Subscribe to keep up with the latest money stories." | docs/05, docs/13 §1.7 | auto |
 | 5 Dec | Talk to the viewer, not like a documentary: react, relate it to their life, at the start and key moments | docs/13 §4 | ear |
 | 5 Dec | Don't overuse the title's hook word ("glitch") | Say it once, in the hook (docs/13 §4) | ear (count it) |
-| 5 Dec | Mid-video subscribe line: new words every video, or it gives away that it's automated | docs/05 | eye (compare with earlier videos) |
+| 23 Dec | Mid-video subscribe line: the same one in every video, short and dry. Picked D by ear: "If you're enjoying this, you could always subscribe. It'll be the cheapest thing you do all day." (replaces the 5 December wish for new words each time) | docs/05 §5; recording in pipeline/voice/fixed-lines | auto (`check.py` warns if it's missing) |
 | 5 Dec | Hard parts need help on screen (didn't follow the credit-rating part) | Picture or labelled graphic for every idea a viewer could lose; name cards, not logos (docs/05) | eye |
 | 5 Dec | Explain technical words, or use plain ones | docs/13 §4; jargon list | auto (lists jargon) + eye |
 | 5 Dec | Footage is judged by watching the draft, not from a picks sheet | Skip the veto sheet; pick footage and show it in the draft (docs/05) | n/a |
