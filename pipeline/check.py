@@ -29,6 +29,7 @@ JARGON = ["securities", "security", "default", "deficit", "fiscal", "monetary", 
           "interest rate", "credit rating", "quantitative easing", "dividend", "equity", "portfolio"]
 PHOTO_MAX = 7.5     # seconds a still may stay on screen (owner, 3 Dec 2026: "about 7 seconds")
 PHOTO_FAIL = 10.0   # over this it is a clear breach (the Norway review: 15-25 s stills)
+REPEAT_GAP = 60.0  # seconds before the same clip or photo may be seen again
 SCENE_MAX = 20.0    # any single picture longer than this is flagged
 WORDS_MIN, WORDS_MAX = 1330, 1550   # docs/13 section 7: 8 minutes is the advert floor
 
@@ -139,6 +140,31 @@ def check_built(pid, cut):
     n_photo = sum(1 for sc in t["scenes"] if sc.get("template") == "photo" and not any("clip" in s for s in sc.get("props", {}).get("shots", [])))
     if not tall:
         out("PASS" if n_clip >= n_photo else "WARN", f"Footage over photos: {n_clip} scenes with footage, {n_photo} with stills only")
+
+    # Never cut away from a clip or photo and back to it (owner, 23 Dec 2026): it looks like the footage ran out.
+    seq = []   # (picture or None for a coded graphic, start, end)
+    for sc in t["scenes"]:
+        p = sc.get("props", {})
+        shots = p.get("shots") or ([p] if p.get("clip") or p.get("photo") else [{}])
+        starts = [sc["start"]] + [cues.get(s.get("cue"), sc["start"]) for s in shots[1:]]
+        for s, a, b in zip(shots, starts, starts[1:] + [sc["end"]]):
+            pic = s.get("clip") or s.get("photo")
+            if pic and seq and seq[-1][0] == pic:
+                seq[-1] = (pic, seq[-1][1], b)
+            else:
+                seq.append((pic, a, b))
+    mmss = lambda x: f"{int(x) // 60}:{int(x) % 60:02d}"
+    back, soon, last = [], [], {}
+    for i, (pic, a, b) in enumerate(seq):
+        if pic and pic in last:
+            j = last[pic]
+            line = f"'{pic}' at {mmss(seq[j][1])} comes back at {mmss(a)}"
+            if a - seq[j][2] < REPEAT_GAP:
+                (back if any(x[0] for x in seq[j + 1:i]) else soon).append(line)
+        if pic:
+            last[pic] = i
+    out("FAIL" if back else ("WARN" if soon else "PASS"), f"No clip or photo comes back within {REPEAT_GAP:.0f} s of cutting away from it"
+        + "".join(f"\n          > {x} (other footage in between)" for x in back) + "".join(f"\n          > {x} (only graphics in between)" for x in soon))
 
     # No chapters / part cards (owner, 1 Dec 2026).
     cards = [sc["id"] for sc in t["scenes"] if sc.get("template") in ("part", "chapter")]
