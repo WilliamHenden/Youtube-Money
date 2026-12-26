@@ -2,7 +2,7 @@
 
 *Prepared 22 December 2026. Only after you have watched the final video and are happy with it.*
 
-**Two ways to upload.** By hand, with the steps below. Or, once YouTube is connected on the HQ dashboard, Claude uploads it (`tools/yt_upload.py`, details in `upload.json`) and you do only three things in Studio: Test & Compare (step 4), the end screen (step 7), and each Short's related video (`shorts.md`).
+**Two ways to upload.** By hand, with the steps below. Or, once YouTube is connected on the HQ dashboard, Claude uploads it (`tools/yt_upload.py`, details in `upload.json`) and you do only two things in Studio: the end screen (step 7), and each Short's related video (`shorts.md`).
 
 ## Dates proposed to the owner (26 December 2026, not agreed yet)
 | What | UK time | US Eastern |
@@ -15,7 +15,7 @@
 Why: write-ups of Buffer's 2026 study (1.8M videos) put long videos best on Sunday at 10:00 and Shorts on Friday at 16:00; other studies (SocialPilot, 301k videos) prefer weekday afternoons, so this is a starting guess, not a proven time. The channel is too small (1,367 views) for its own figures to say. The three Dubai Shorts went out within 40 minutes of each other; spacing them follows `shorts.md`.
 
 The owner's steps in YouTube Studio, on a computer (they want to do them ahead of time where possible, 26 December):
-1. **As soon as it's uploaded and scheduled:** the end screen, and try the thumbnail test (**A/B Testing** under Thumbnail). YouTube's help says it can be set up while uploading a new video but not on a private one, so a scheduled video may or may not show the button. If it doesn't, do it once the video is live.
+1. **As soon as it's uploaded and scheduled:** the end screen. (No thumbnail or title test: the owner picks one, 26 December.)
 2. **After the main video goes live, before the first Short at 20:00:** the related video on all three Shorts in one go (YouTube only accepts a public or unlisted video).
 
 ## Before uploading
@@ -27,7 +27,7 @@ The owner's steps in YouTube Studio, on a computer (they want to do them ahead o
 1. **File:** `singapore-homes.mp4` (9:24, 1080p).
 2. **Title:** Singapore Made Everyone a Homeowner. There's a Catch. (other options in `packaging.md`).
 3. **Description:** paste all of `projects/singapore-homes/description.txt` (in the project thread and Library): the summary, the chapters, the sources and the credits.
-4. **Thumbnail:** Test & Compare with all three in `out/singapore-homes-thumbnails/` (`test-1-99-years.jpg`, `test-2-9-in-10.jpg`, `test-3-expiry.jpg`). If Test & Compare isn't offered, use `test-1-99-years.jpg`.
+4. **Thumbnail:** the one the owner picks from `out/singapore-homes-thumbnails/` (asked 26 December). Set it as `thumbnail` in `upload.json` before uploading the main video.
 5. **Audience:** "No, it's not made for kids."
 6. **Show more:**
    - **Paid promotion:** leave unticked.
