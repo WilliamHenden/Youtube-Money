@@ -7,6 +7,7 @@
 | Date | The owner's note | Rule now | Checked |
 |---|---|---|---|
 | 23 Dec | Voice: mostly calm and natural, with perhaps a little direction on the odd line that needs it. Test it on a Short first | docs/13 §7 "Directed lines" (blind test, not yet a rule) | ear (owner) |
+| 26 Dec | Not worried about A/B testing thumbnails or titles: one option is usually clearly the best, so the owner picks | Show the options and ask for a pick before uploading; no test in the upload steps (docs/05, CLAUDE.md) | manual |
 | 26 Dec | Singapore Shorts approved: "a more premium feel", better background music, a "nice clear consistent feel", "way more catchy" than earlier ones. The fire Short has the most dramatic hook, captivating within the first sentence or two | These three are the standard for new Shorts; open like the fire Short (docs/13 §10, rule 9) | eye + ear |
 | 17 Nov | Some people only listen: the video must work with the screen off | docs/13 §2 | eye |
 | 1 Dec | Too many questions, and the puzzled "how on earth?" delivery | Question → pause at most twice; statements instead (docs/13 §2) | auto |

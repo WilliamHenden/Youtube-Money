@@ -99,7 +99,7 @@ The task, in order:
 - `tools/yt_upload.py` uploads finished videos and Shorts as private or scheduled. Read the top of the file first. What to upload is in `projects/<id>/upload.json` (write one for each new video, from `packaging.md` and `shorts.md`).
 - **Upload only when the owner has said yes, in words, to that video and its date.** Nothing goes straight to public. Commit `uploaded.json` and update `STATUS.md` right after each upload.
 - It needs the key `YOUTUBE_KEY_MONEYSTORIESFOREVER` in the cloud environment (the owner makes it on the HQ dashboard; a new session picks it up). Never print it or ask for it in the chat.
-- The owner still does three things in YouTube Studio, because no API exists: Test & Compare, the end screen, and each Short's related video.
+- The owner still does two things in YouTube Studio, because no API exists: the end screen (can be done while the video is scheduled) and each Short's related video (only once the main video is public or unlisted). No A/B tests of thumbnails or titles unless the owner asks: show the options and let them pick (26 December).
 - Google's audit isn't needed (rule dropped 2 November 2026). Until the first upload has worked, treat that as untested: check the tool's answer shows the publish time.
 
 ### Keep STATUS.md current (owner, 7 December 2026)
