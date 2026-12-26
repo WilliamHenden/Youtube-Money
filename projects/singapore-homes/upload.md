@@ -27,7 +27,7 @@ The owner's steps in YouTube Studio, on a computer (they want to do them ahead o
 1. **File:** `singapore-homes.mp4` (9:24, 1080p).
 2. **Title:** Singapore Made Everyone a Homeowner. There's a Catch. (other options in `packaging.md`).
 3. **Description:** paste all of `projects/singapore-homes/description.txt` (in the project thread and Library): the summary, the chapters, the sources and the credits.
-4. **Thumbnail:** the one the owner picks from `out/singapore-homes-thumbnails/` (asked 26 December). Set it as `thumbnail` in `upload.json` before uploading the main video.
+4. **Thumbnail:** `out/singapore-homes-thumbnails/test-1-99-years.jpg` (owner's pick, 26 December; already set in `upload.json`).
 5. **Audience:** "No, it's not made for kids."
 6. **Show more:**
    - **Paid promotion:** leave unticked.
