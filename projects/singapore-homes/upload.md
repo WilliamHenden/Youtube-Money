@@ -14,7 +14,9 @@
 
 Why: write-ups of Buffer's 2026 study (1.8M videos) put long videos best on Sunday at 10:00 and Shorts on Friday at 16:00; other studies (SocialPilot, 301k videos) prefer weekday afternoons, so this is a starting guess, not a proven time. The channel is too small (1,367 views) for its own figures to say. The three Dubai Shorts went out within 40 minutes of each other; spacing them follows `shorts.md`.
 
-Order in YouTube Studio, on a computer, after the main video goes live and before the first Short at 20:00: thumbnail test (not possible while a video is private), end screen, then each Short's related video (YouTube only accepts a public or unlisted one).
+The owner's steps in YouTube Studio, on a computer (they want to do them ahead of time where possible, 26 December):
+1. **As soon as it's uploaded and scheduled:** the end screen, and try the thumbnail test (**A/B Testing** under Thumbnail). YouTube's help says it can be set up while uploading a new video but not on a private one, so a scheduled video may or may not show the button. If it doesn't, do it once the video is live.
+2. **After the main video goes live, before the first Short at 20:00:** the related video on all three Shorts in one go (YouTube only accepts a public or unlisted video).
 
 ## Before uploading
 - [ ] Watch `singapore-homes.mp4` (in the project thread and Library) and the three Shorts. If you want changes, tell Claude first: small line or picture changes are quick.
