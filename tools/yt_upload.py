@@ -12,6 +12,8 @@ The key is the environment variable YOUTUBE_KEY_MONEYSTORIESFOREVER, made by the
 dashboard's "Connect YouTube uploads" page. Never print it. It can upload and read, not edit or delete,
 and it only works for the channel named in STATUS.md.
 
+After uploading it reads the settings back from YouTube and lists any that aren't what we asked for.
+
 Only YouTube Studio can do these (no API for them): Test & Compare, end screens, a Short's related video.
 """
 import argparse, base64, datetime as dt, json, os, re, subprocess, sys, time
@@ -118,7 +120,30 @@ def video_body(item, publish_at):
     return {"snippet": {"title": item["title"], "description": item["description"], "tags": item["tags"],
                         "categoryId": CATEGORIES[item["category"]], "defaultLanguage": "en",
                         "defaultAudioLanguage": "en"},
-            "status": status}
+            "status": status,
+            "paidProductPlacementDetails": {"hasPaidProductPlacement": False}}
+
+
+def same_time(a, b):
+    return bool(a and b) and dt.datetime.fromisoformat(a) == dt.datetime.fromisoformat(b)
+
+
+def differences(asked, reply, live):
+    """Settings YouTube has that aren't what we asked for. `reply` is its answer to the upload, `live` a fresh look."""
+    wrong = []
+    for part in ("snippet", "status", "paidProductPlacementDetails"):
+        for name, want in asked[part].items():
+            # YouTube only repeats the AI answer in its reply to the upload, never afterwards
+            got = (reply if name == "containsSyntheticMedia" else live).get(part, {}).get(name)
+            if name == "tags":
+                ok = sorted(got or []) == sorted(want)
+            elif name == "publishAt":
+                ok = same_time(got, want)
+            else:
+                ok = got == want
+            if not ok:
+                wrong.append(f"{name}: asked for {str(want)[:80]!r}, YouTube has {str(got)[:80]!r}")
+    return wrong
 
 
 # ---------- talking to YouTube ----------
@@ -191,7 +216,7 @@ class YouTube:
         """Sends the file in pieces, carrying on from where it stopped after a dropped connection."""
         size = os.path.getsize(path)
         status, headers, raw = request(
-            "POST", f"{API}/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", json.dumps(body).encode(),
+            "POST", f"{API}/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status,paidProductPlacementDetails", json.dumps(body).encode(),
             {**self.auth(), "Content-Type": "application/json; charset=UTF-8",
              "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)})
         if status != 200:
@@ -225,6 +250,12 @@ class YouTube:
                     time.sleep(min(2 ** tries, 60))
                 else:
                     raise Stop(f"YouTube refused the upload ({status}): {reason(raw)}")
+
+    def video(self, video_id):
+        items = self.get("videos", part="snippet,status,paidProductPlacementDetails", id=video_id).get("items", [])
+        if not items:
+            raise Stop("YouTube doesn't list the video yet.")
+        return items[0]
 
     def thumbnail(self, video_id, path):
         kind = "image/png" if path.endswith(".png") else "image/jpeg"
@@ -285,7 +316,8 @@ def main(argv=None):
         raise Stop(f"The key belongs to {who['title']} ({who.get('customUrl')}), not {handle}. Nothing was uploaded.")
 
     print(f"Uploading to {who['title']}, {'scheduled for ' + publish_at if publish_at else 'private'}…")
-    video = yt.upload(item["path"], video_body(item, publish_at))
+    body = video_body(item, publish_at)
+    video = yt.upload(item["path"], body)
     # Written down before anything else can fail, so it can never go up twice.
     log[args.item] = {"id": video["id"], "url": f"https://youtu.be/{video['id']}", "title": item["title"],
                       "uploaded": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "publish_at": publish_at}
@@ -293,12 +325,16 @@ def main(argv=None):
         json.dump(log, f, indent=2, ensure_ascii=False)
         f.write("\n")
 
-    got = video.get("status", {})
-    print(f"Uploaded: {log[args.item]['url']} (YouTube says: {got.get('privacyStatus')}, "
-          f"publishes {got.get('publishAt') or 'when you publish it'})")
+    print(f"Uploaded: {log[args.item]['url']}")
     problem = 0
-    if publish_at and not got.get("publishAt"):
-        print("YouTube did NOT keep the publish time: schedule it in YouTube Studio.")
+    try:
+        wrong = differences(body, video, yt.video(video["id"]))
+        print("Settings read back from YouTube: all as asked." if not wrong else "NOT as asked, fix in YouTube Studio:")
+        for line in wrong:
+            print("  -", line)
+        problem = bool(wrong)
+    except (Stop, OSError) as e:
+        print(f"Couldn't read the settings back ({e}): check them in YouTube Studio.")
         problem = 1
     if item.get("thumbnail_path"):
         error = yt.thumbnail(video["id"], item["thumbnail_path"])
