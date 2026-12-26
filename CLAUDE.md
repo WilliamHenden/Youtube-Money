@@ -100,7 +100,8 @@ The task, in order:
 - **Upload only when the owner has said yes, in words, to that video and its date.** Nothing goes straight to public. Commit `uploaded.json` and update `STATUS.md` right after each upload.
 - It needs the key `YOUTUBE_KEY_MONEYSTORIESFOREVER` in the cloud environment (the owner makes it on the HQ dashboard; a new session picks it up). Never print it or ask for it in the chat.
 - The owner still does two things in YouTube Studio, because no API exists: the end screen (can be done while the video is scheduled) and each Short's related video (only once the main video is public or unlisted). No A/B tests of thumbnails or titles unless the owner asks: show the options and let them pick (26 December).
-- Google's audit isn't needed (rule dropped 2 November 2026). Until the first upload has worked, treat that as untested: check the tool's answer shows the publish time.
+- Google's audit isn't needed (rule dropped 2 November 2026). Until the first upload has worked, treat that as untested. The tool reads the settings back after each upload and lists any that differ.
+- **YouTube's "AI use" question:** its help page lists AI-generated music as something to disclose, so the earlier "No" for videos with ElevenLabs music looks wrong. "Yes" was proposed to the owner on 26 December; check `STATUS.md` for the answer.
 
 ### Keep STATUS.md current (owner, 7 December 2026)
 - `STATUS.md` at the top of this repo is what the owner's YouTube HQ dashboard shows for this channel. Whenever a video changes stage, the next step changes, or an idea is added, update it in the same commit (keep it short; queue lines are `- stage: Title (note)`).

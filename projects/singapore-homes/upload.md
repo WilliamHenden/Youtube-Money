@@ -31,7 +31,7 @@ The owner's steps in YouTube Studio, on a computer (they want to do them ahead o
 5. **Audience:** "No, it's not made for kids."
 6. **Show more:**
    - **Paid promotion:** leave unticked.
-   - **Altered or synthetic content:** **No**, as for the earlier videos: real footage, our own graphics and an AI voice reading our own script. (The fire footage is labelled "Illustrative footage" on screen.) Ticking "Yes" is allowed if you'd rather be extra safe.
+   - **AI use (altered or synthetic content):** **Yes** (proposed 26 December, waiting for the owner). YouTube's help page ("Disclosing use of GenAI content") lists "AI generated music" among what must be disclosed, and this video's music is from ElevenLabs. It also says a file with content-credentials data, which our shared-folder copies carry, may be labelled automatically with no way to remove it. YouTube says the label doesn't limit audience or earnings.
    - **Tags:** Singapore, Singapore housing, HDB, public housing, 99-year lease, CPF, home ownership, economics, money.
    - **Language:** English. **Captions:** let YouTube make them, then check "Bukit Ho Swee", "HDB" and "CPF".
    - **Category:** Education.

@@ -22,6 +22,11 @@ class FakeYouTube(http.server.BaseHTTPRequestHandler):
         return self.rfile.read(int(self.headers.get("Content-Length", 0)))
 
     def do_GET(self):
+        if "/videos?" in self.path:
+            live = json.loads(json.dumps(self.server.meta))
+            live["status"].pop("containsSyntheticMedia")  # as the real one: never listed afterwards
+            live["status"].update(self.server.changed)
+            return self.answer(200, {"items": [live]})
         self.answer(200, {"items": [{"snippet": {"title": "Test", "customUrl": self.server.handle_name}}]})
 
     def do_POST(self):
@@ -46,7 +51,7 @@ class FakeYouTube(http.server.BaseHTTPRequestHandler):
             assert int(re.match(r"bytes (\d+)-", rng).group(1)) == len(s.data), "sent the wrong piece"
             s.data += raw
         if len(s.data) == size:
-            return self.answer(200, {"id": "abc123", "status": {**s.meta["status"]}})
+            return self.answer(200, {"id": "abc123", **s.meta})
         self.answer(308, Range=f"bytes=0-{len(s.data) - 1}")
 
 
@@ -66,6 +71,7 @@ class Upload(unittest.TestCase):
         self.save()
         self.srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), FakeYouTube)
         self.srv.handle_name, self.srv.data, self.srv.puts, self.srv.meta, self.srv.thumb = "@demochannel", b"", 0, None, None
+        self.srv.changed = {}
         threading.Thread(target=self.srv.serve_forever, daemon=True).start()
         self.addCleanup(self.srv.server_close)
         self.addCleanup(self.srv.shutdown)
@@ -95,6 +101,7 @@ class Upload(unittest.TestCase):
         when = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(days=2)).isoformat()
         code, out = self.run_tool("--item", "main", "--go", "--publish-at", when)
         self.assertEqual(code, 0, out)
+        self.assertIn("all as asked", out)
         self.assertEqual(self.srv.data, open(os.path.join(self.tmp.name, "v.mp4"), "rb").read())
         self.assertEqual(self.srv.meta["status"]["privacyStatus"], "private")
         self.assertTrue(self.srv.meta["status"]["publishAt"].endswith("Z"))
@@ -102,6 +109,15 @@ class Upload(unittest.TestCase):
         self.assertEqual(json.load(open(os.path.join(self.folder, "uploaded.json")))["main"]["id"], "abc123")
         with self.assertRaisesRegex(up.Stop, "Already uploaded"):
             self.run_tool("--item", "main", "--go", "--private")
+
+    def test_says_when_youtube_changed_a_setting(self):
+        self.srv.changed = {"selfDeclaredMadeForKids": True, "publishAt": None}
+        when = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(days=2)).isoformat()
+        code, out = self.run_tool("--item", "main", "--go", "--publish-at", when)
+        self.assertEqual(code, 1)
+        self.assertIn("selfDeclaredMadeForKids: asked for 'False', YouTube has 'True'", out)
+        self.assertIn("publishAt: asked for", out)
+        self.assertTrue(os.path.exists(os.path.join(self.folder, "uploaded.json")))
 
     def test_refuses_the_wrong_channel(self):
         self.srv.handle_name = "@someoneelse"
