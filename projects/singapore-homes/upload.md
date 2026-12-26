@@ -4,7 +4,7 @@
 
 **Two ways to upload.** By hand, with the steps below. Or, once YouTube is connected on the HQ dashboard, Claude uploads it (`tools/yt_upload.py`, details in `upload.json`) and you do only two things in Studio: the end screen (step 7), and each Short's related video (`shorts.md`).
 
-## Dates proposed to the owner (26 December 2026, not agreed yet)
+## Dates (agreed by the owner, 26 December 2026)
 | What | UK time | US Eastern |
 |---|---|---|
 | Main video | Sun 27 Dec, 15:00 | 10:00 |

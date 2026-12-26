@@ -100,7 +100,7 @@ The task, in order:
 - **Upload only when the owner has said yes, in words, to that video and its date.** Nothing goes straight to public. Commit `uploaded.json` and update `STATUS.md` right after each upload.
 - It needs the key `YOUTUBE_KEY_MONEYSTORIESFOREVER` in the cloud environment (the owner makes it on the HQ dashboard; a new session picks it up). Never print it or ask for it in the chat.
 - The owner still does two things in YouTube Studio, because no API exists: the end screen (can be done while the video is scheduled) and each Short's related video (only once the main video is public or unlisted). No A/B tests of thumbnails or titles unless the owner asks: show the options and let them pick (26 December).
-- Google's audit isn't needed (rule dropped 2 November 2026). Until the first upload has worked, treat that as untested. The tool reads the settings back after each upload and lists any that differ.
+- Google's audit isn't needed (rule dropped 2 November 2026). The first real upload worked (Singapore, 26 December); going public on time is confirmed once 27 December has passed. The tool can't change a video after uploading, so settle the dates first. It reads the settings back after each upload and lists any that differ.
 - **YouTube's "AI use" question: No** (owner's preference, 26 December), as long as the AI music stays background, every clip is real footage and no real person is imitated. Check those three for each video (Pixabay marks AI items as `isAiGenerated`), and answer Yes if one fails. Reasons and the remaining risk: `projects/singapore-homes/upload.md`.
 
 ### Keep STATUS.md current (owner, 7 December 2026)
