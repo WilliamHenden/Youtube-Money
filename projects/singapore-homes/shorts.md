@@ -7,7 +7,7 @@ Files: `out/singapore-homes-short-fire.mp4`, `out/singapore-homes-short-cpf.mp4`
 **How to upload each one** (YouTube Studio → Create → Upload, from the phone app or the website):
 1. The file, then the title and description below.
 2. **Related video:** the Singapore video (this sends Shorts viewers to the full story).
-3. Not made for kids; AI use: Yes, as for the long video (reason in `upload.md`; waiting for the owner).
+3. Not made for kids; AI use: No, as for the long video (reasons in `upload.md`).
 4. Pin a comment: "The full story is on the channel: Singapore Made Everyone a Homeowner. There's a Catch."
 5. Space them out: one the day the long video goes up, then one every two or three days.
 

@@ -31,7 +31,11 @@ The owner's steps in YouTube Studio, on a computer (they want to do them ahead o
 5. **Audience:** "No, it's not made for kids."
 6. **Show more:**
    - **Paid promotion:** leave unticked.
-   - **AI use (altered or synthetic content):** **Yes** (proposed 26 December, waiting for the owner). YouTube's help page ("Disclosing use of GenAI content") lists "AI generated music" among what must be disclosed, and this video's music is from ElevenLabs. It also says a file with content-credentials data, which our shared-folder copies carry, may be labelled automatically with no way to remove it. YouTube says the label doesn't limit audience or earnings.
+   - **AI use (altered or synthetic content):** **No** (owner's preference, 26 December). Checked against YouTube's help page, "Disclosing use of GenAI content":
+     - Music: the rule covers AI music that's "the main focus of the video"; ours sits behind the narration. (An example lower on the page just says "AI generated music", so this is a fair reading, not a certainty.)
+     - Pictures: all 43 clips and photos are marked by Pixabay as not AI-made; the rest is our own graphics. The AI-made thumbnail backgrounds are exempt.
+     - Voice: James is ElevenLabs' licensed copy of a real narrator's voice, not presented as any named person. The page only mentions copying your *own* voice (exempt), so it doesn't settle this case.
+     - YouTube can still add a label itself. The files in the shared folder carry a content-credentials tag naming Claude (it says "may have created or modified", origin "unknown"; it doesn't say AI-generated). YouTube says a label from such a tag can't be removed. Don't strip the tag to avoid a label.
    - **Tags:** Singapore, Singapore housing, HDB, public housing, 99-year lease, CPF, home ownership, economics, money.
    - **Language:** English. **Captions:** let YouTube make them, then check "Bukit Ho Swee", "HDB" and "CPF".
    - **Category:** Education.
