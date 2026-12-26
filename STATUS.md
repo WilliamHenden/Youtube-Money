@@ -44,7 +44,6 @@ shared_read: 2026-12-22
 - Owner: send YouTube Studio screenshots each week (impressions, click-through rate, average view duration, first-minute retention) for each video (docs/19).
 - Owner: add the Dubai video to the America video's end screen, or leave both on "Best for viewer".
 - Owner: around 20 December, check the America thumbnail test; around 30 December, the Dubai one.
-- Owner: answer "Yes" or "No" to YouTube's AI question for Singapore (YouTube's help page points to Yes, because the music is AI-made); America and Dubai went out as "No" and have AI-made music too.
 - Owner: say yes to the Singapore dates and pick its thumbnail. Claude uploads all four as scheduled. Then, on a computer: the end screen (any time after the upload), and each Short's related video (once the main video is live).
 
 ## Ideas
