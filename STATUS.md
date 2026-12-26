@@ -3,25 +3,26 @@ channel: Money Stories Forever
 handle: "@MoneyStoriesForever"
 repo: https://github.com/WilliamHenden/Youtube-Money
 ideas: docs/18-video-ideas.md
-updated: 2026-12-23
+updated: 2026-12-26
 shared_read: 2026-12-22
 ---
 # Money Stories Forever: status
 
 *Read by the owner's YouTube HQ dashboard. Keep it short. Every session in this repo updates it when a video changes stage, the next step changes, or an idea is added. Queue lines use the form `- stage: Title (note)`, with stage one of: idea, scripting, script approved, in production, draft review, scheduled, published. In the note, separated by `;`: `since YYYY-MM-DD` when the stage changed, `due YYYY-MM-DD`, `on YYYY-MM-DD` for scheduled or published dates, `review: path, path` for files the owner should check. Each Short gets its own line, title starting `Short:`. Owner tasks under Next steps start `- Owner:` (HQ, 10 December).*
 
-## Now (23 December)
+## Now (26 December)
 - **Norway, America and Dubai are all out, with their Shorts** (checked on YouTube, 22 Dec). Dubai's thumbnails are on Test & Compare.
 - **Next video: Singapore. Owner watched it: "overall, I think this video is good"** (23 Dec). At the owner's request every clip that came back too soon was swapped for new footage (12 places in the video, one in the payday Short). Ready: the full-quality video (9 min 24 s), three Shorts, three remade thumbnails in the Dubai and America style, and the description. Nothing is uploaded yet.
 - **Uploading by Claude is built and connected** (23 Dec): `tools/yt_upload.py` signs in to the channel; no real upload has been made with it yet. Singapore's titles, descriptions and tags are ready in `projects/singapore-homes/upload.json`.
-- **Finished videos are approved on one page** (23 Dec): https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW (how it works: `docs/review-page/README.md`). The new Singapore video and all three Shorts are on it, waiting for the owner to approve.
+- **Finished videos are approved on one page** (23 Dec): https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW (how it works: `docs/review-page/README.md`).
+- **Owner approved the Singapore video and all three Shorts** (26 Dec, in the chat). Dates proposed, waiting for a yes: video Sun 27 Dec 15:00 UK; Shorts at 20:00 UK, fire Sun 27 Dec, payday Tue 29 Dec, 99-year Fri 1 Jan (reasons: `projects/singapore-homes/upload.md`).
 - **Subscribe line picked** (23 Dec): one fixed line and recording for every video after Singapore (docs/05 §5).
 - **Voice credits:** about 29,000 left (22 Dec); next reset 17 January.
 - Around 20 December: check the America thumbnail test and the click-through rates.
 
 ## Video queue
 - published: Norway's $2.3 Trillion Vs Britain's Nothing (on 2026-12-04)
-- published: Short: Norway Was Told There Was No Oil (not on the public Shorts page on a check; on 2026-12-04)
+- draft review: Short: Norway Was Told There Was No Oil (made 4 Dec but not on the channel at all, checked through YouTube 26 Dec; ask the owner whether to upload it)
 - published: Short: Same Sea, Same Oil. Only Norway Kept the Money. (on 2026-12-04)
 - published: America's Infinite Money Glitch (on 2026-12-07; thumbnail A/B test; due 2026-12-20 to check it)
 - published: Short: Who Does America Actually Owe $40 Trillion To? (on 2026-12-07)
@@ -31,10 +32,10 @@ shared_read: 2026-12-22
 - published: Short: The World's Tallest Building Changed Its Name on Opening Day (on 2026-12-16)
 - published: Short: Dubai Has No Income Tax. Here's What It Charges You Instead
 - published: Short: Dubai Isn't Rich Because of Oil
-- draft review: Singapore Made Everyone a Homeowner. There's a Catch. (final video ready to check, then upload; repeated clips swapped 23 Dec; since 2026-12-22; review: projects/singapore-homes/upload.md, projects/singapore-homes/packaging.md, out/singapore-homes-thumbnails/)
-- draft review: Short: One Fire Made Singapore a Nation of Homeowners (ready to check; since 2026-12-22; review: projects/singapore-homes/shorts.md)
-- draft review: Short: In Singapore, 20% of Your Pay Is Gone Before Payday (ready to check; repeated clips swapped 23 Dec; since 2026-12-22; review: projects/singapore-homes/shorts.md)
-- draft review: Short: In Singapore, Your Home Has an Expiry Date (ready to check; since 2026-12-22; review: projects/singapore-homes/shorts.md)
+- draft review: Singapore Made Everyone a Homeowner. There's a Catch. (approved 26 Dec, waiting for a date; repeated clips swapped 23 Dec; since 2026-12-22; review: projects/singapore-homes/upload.md, projects/singapore-homes/packaging.md, out/singapore-homes-thumbnails/)
+- draft review: Short: One Fire Made Singapore a Nation of Homeowners (approved 26 Dec, waiting for a date; since 2026-12-22; review: projects/singapore-homes/shorts.md)
+- draft review: Short: In Singapore, 20% of Your Pay Is Gone Before Payday (approved 26 Dec, waiting for a date; repeated clips swapped 23 Dec; since 2026-12-22; review: projects/singapore-homes/shorts.md)
+- draft review: Short: In Singapore, Your Home Has an Expiry Date (approved 26 Dec, waiting for a date; since 2026-12-22; review: projects/singapore-homes/shorts.md)
 - idea: Japan's debt, the test of "owing yourself" (ranked 3rd)
 - idea: Zimbabwe's $100 trillion note (ranked 4th)
 
@@ -43,7 +44,7 @@ shared_read: 2026-12-22
 - Owner: send YouTube Studio screenshots each week (impressions, click-through rate, average view duration, first-minute retention) for each video (docs/19).
 - Owner: add the Dubai video to the America video's end screen, or leave both on "Best for viewer".
 - Owner: around 20 December, check the America thumbnail test; around 30 December, the Dubai one.
-- Owner: watch the final Singapore video and Shorts on the review page (link above), then say yes and a date. Claude uploads it.
+- Owner: say yes to the Singapore dates. Claude uploads all four as scheduled. Then, on a computer once the video is live: thumbnail test, end screen, and each Short's related video.
 
 ## Ideas
 The full, ranked list is in `docs/18-video-ideas.md`.

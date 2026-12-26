@@ -134,6 +134,7 @@ Every Short gets its own script; it is never a cut-down of the long one. 30 to 5
 6. **Hook, answer, outro (owner, 18 December 2026; permanent).** Every Short has a clear hook (line one), a clear answer that pays it off, and then a very short outro, about 3 seconds: "Subscribe for more money stories." with a Subscribe button on screen, before the loop. Reason: some Shorts got views but none turned viewers into subscribers. The outro is the only line after the payoff.
 7. **One idea, two or three numbers at most (18 December 2026, docs/19).** The Burj Short had six numbers in 48 seconds and felt fragmented. Cut every fact the payoff doesn't need. Aim for 25 to 45 seconds.
 8. **Never open on a dark card.** The first second is a striking moving picture with the hook words on it (docs/19).
+9. **The Singapore Shorts are the standard (owner, 26 December 2026).** Keep their music, pace and consistent look. The owner's favourite hook is the fire Short's: "In 1961, a single fire left 16,000 people in Singapore without a home." It opens on a real event, with people and one big number, over moving footage. Look for that kind of opening first.
 
 ## Sources
 

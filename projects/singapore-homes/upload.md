@@ -4,6 +4,18 @@
 
 **Two ways to upload.** By hand, with the steps below. Or, once YouTube is connected on the HQ dashboard, Claude uploads it (`tools/yt_upload.py`, details in `upload.json`) and you do only three things in Studio: Test & Compare (step 4), the end screen (step 7), and each Short's related video (`shorts.md`).
 
+## Dates proposed to the owner (26 December 2026, not agreed yet)
+| What | UK time | US Eastern |
+|---|---|---|
+| Main video | Sun 27 Dec, 15:00 | 10:00 |
+| Short: fire | Sun 27 Dec, 20:00 | 15:00 |
+| Short: payday | Tue 29 Dec, 20:00 | 15:00 |
+| Short: 99 years | Fri 1 Jan, 20:00 | 15:00 |
+
+Why: write-ups of Buffer's 2026 study (1.8M videos) put long videos best on Sunday at 10:00 and Shorts on Friday at 16:00; other studies (SocialPilot, 301k videos) prefer weekday afternoons, so this is a starting guess, not a proven time. The channel is too small (1,367 views) for its own figures to say. The three Dubai Shorts went out within 40 minutes of each other; spacing them follows `shorts.md`.
+
+Order in YouTube Studio, on a computer, after the main video goes live and before the first Short at 20:00: thumbnail test (not possible while a video is private), end screen, then each Short's related video (YouTube only accepts a public or unlisted one).
+
 ## Before uploading
 - [ ] Watch `singapore-homes.mp4` (in the project thread and Library) and the three Shorts. If you want changes, tell Claude first: small line or picture changes are quick.
 - [ ] Listen for these names: Bukit Ho Swee, Tiong Bahru, Central Provident Fund.
