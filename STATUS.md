@@ -12,10 +12,9 @@ shared_read: 2026-12-22
 
 ## Now (27 December)
 - **Norway, America and Dubai are all out, with their Shorts** (checked on YouTube, 22 Dec). Dubai's thumbnails are on Test & Compare.
-- **Next video: Singapore. Owner watched it: "overall, I think this video is good"** (23 Dec). At the owner's request every clip that came back too soon was swapped for new footage (12 places in the video, one in the payday Short). Ready: the full-quality video (9 min 24 s), three Shorts, three remade thumbnails in the Dubai and America style, and the description. Nothing is uploaded yet.
-- **Claude uploads to YouTube** (first real upload 26 Dec: settings, thumbnail and schedule all confirmed): `tools/yt_upload.py`.
+- **Claude uploads to YouTube**: `tools/yt_upload.py`. Proven end to end with Singapore, including going public on time (27 Dec).
 - **Finished videos are approved on one page** (23 Dec): https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW (how it works: `docs/review-page/README.md`).
-- **Singapore is scheduled** (26 Dec): the owner approved the video, Shorts, thumbnail and dates. The main video (Sun 27 Dec 15:00 UK) and the fire Short (20:00) are uploaded. Payday (Tue 29 Dec 20:00) and 99-year (Fri 1 Jan 20:00) are held until Sunday 15:05 in case the owner wants them sooner; otherwise they go up on those dates.
+- **Singapore is out** (public Sun 27 Dec 15:00 UK, on time). Its three Shorts are all uploaded and scheduled on the dates the owner approved: fire tonight 20:00, payday Tue 29 Dec 20:00, 99-year Fri 1 Jan 20:00.
 - **Subscribe line picked** (23 Dec): one fixed line and recording for every video after Singapore (docs/05 §5).
 - **Voice credits:** about 29,000 left (22 Dec); next reset 17 January.
 - Around 20 December: check the America thumbnail test and the click-through rates.
@@ -32,10 +31,10 @@ shared_read: 2026-12-22
 - published: Short: The World's Tallest Building Changed Its Name on Opening Day (on 2026-12-16)
 - published: Short: Dubai Has No Income Tax. Here's What It Charges You Instead
 - published: Short: Dubai Isn't Rich Because of Oil
-- scheduled: Singapore Made Everyone a Homeowner. There's a Catch. (15:00 UK; https://youtu.be/8q-HOqIXSCY; on 2026-12-27)
+- published: Singapore Made Everyone a Homeowner. There's a Catch. (https://youtu.be/8q-HOqIXSCY; on 2026-12-27)
 - scheduled: Short: One Fire Made Singapore a Nation of Homeowners (20:00 UK; https://youtu.be/f-gNirHOfNg; on 2026-12-27)
-- draft review: Short: In Singapore, 20% of Your Pay Is Gone Before Payday (approved 26 Dec, waiting for a date; repeated clips swapped 23 Dec; since 2026-12-22; review: projects/singapore-homes/shorts.md)
-- draft review: Short: In Singapore, Your Home Has an Expiry Date (approved 26 Dec, waiting for a date; since 2026-12-22; review: projects/singapore-homes/shorts.md)
+- scheduled: Short: In Singapore, 20% of Your Pay Is Gone Before Payday (20:00 UK; https://youtu.be/DKKnCCImqjI; on 2026-12-29)
+- scheduled: Short: In Singapore, Your Home Has an Expiry Date (20:00 UK; https://youtu.be/tumVowqDxwI; on 2027-01-01)
 - scripting: The Pepsi Riots: A Deadly Jackpot (script draft 1 and fact sheet written 27 Dec, 1993 newspaper stories read, waiting for the owner to approve; no voice credits used; since 2026-12-27; review: projects/pepsi-riots/brief.md)
 - idea: Japan's debt, the test of "owing yourself" (ranked 3rd)
 - idea: Zimbabwe's $100 trillion note (ranked 4th)
@@ -46,7 +45,7 @@ shared_read: 2026-12-22
 - Owner: send YouTube Studio screenshots each week (impressions, click-through rate, average view duration, first-minute retention) for each video (docs/19).
 - Owner: add the Dubai video to the America video's end screen, or leave both on "Best for viewer".
 - Owner: around 20 December, check the America thumbnail test; around 30 December, the Dubai one.
-- Owner, on a computer: each Singapore Short's related video, once the main video is live (Sunday 27 Dec, 15:00). The end screen is done (27 Dec).
+- Owner, on a computer: set each Singapore Short's related video to the Singapore video (possible now, all three are uploaded).
 
 ## Ideas
 The full, ranked list is in `docs/18-video-ideas.md`. New direction (owner, 27 Dec): more dramatic, title first, and the title must hold up. Its new top 10 leads the list.
