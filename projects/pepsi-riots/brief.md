@@ -2,7 +2,7 @@
 
 > **The owner reads the script here:** https://claude.ai/artifact/Mqqra8u36muZ5hV1q4Gfnz (a Claude Doc; check it for comments and edits before changing this file).
 >
-> **Progress (27 December 2026):** fact sheet and script draft 1 written; the `fact-checker` agent's findings are applied. No voice, footage or renders made. **Next:** the owner approves or changes the script; then the rows marked ⚠ that can be opened; then narration.
+> **Progress (27 December 2026):** fact sheet and script draft 1 written; the `fact-checker` agent's findings are applied, then the 1993 newspaper stories were read and the script improved from them. No voice, footage or renders made. **Next:** the owner approves or changes the script; then the rows marked ⚠ that can be opened; then narration.
 
 **Status: SCRIPT DRAFT 1, WAITING FOR THE OWNER.**
 
@@ -64,7 +64,7 @@ So how did a competition on a bottle of Pepsi turn deadly? `[beat]`
 
 One of those bottle caps belonged to a woman called Victoria Angelo. She was a mother of five, she was out of work, and she lived in a shack with a tin roof in one of the poorest parts of Manila. Her husband, Juanito, pedalled passengers around in a three-wheeled cab, and he made about four dollars a day.
 
-An American newspaper told their story in nineteen ninety-three. Pepsi's adverts had drawn the whole family in. They drank Pepsi with every meal, and every morning they prayed for the right bottle cap.
+An American newspaper told their story in nineteen ninety-three. Pepsi's adverts said, "Today, you could be a millionaire," and the whole family was hooked. They drank Pepsi with every meal, and every morning they prayed for the right bottle cap. Every night, they crowded around a small television with their neighbours to see if they'd won.
 
 The top prize was a million pesos, which was worth about forty thousand dollars at the time. If Juanito had pedalled every single day, it would have taken him about twenty-seven years to earn that much. Pepsi was offering it for the price of a drink.
 
@@ -84,15 +84,13 @@ Three four nine was one of the duds, and it was already on hundreds of thousands
 
 On the twenty-fifth of May, the evening news announced the next winning number, and it was three four nine.
 
-In that shack in Manila, Victoria Angelo spread her collection of caps out on the table, and there it was. She screamed, "We are a millionaire!"
-
-A grandmother called Gina Cruz had been buying several bottles a day for months. When she checked her caps, she had the winning number twice, and she promptly fainted.
+In that shack in Manila, Victoria Angelo spread her collection of caps out on the table and screamed, "We are a millionaire!" She told her children that they could finish school and go to college. She told her husband that he could buy a jeep and carry passengers in that instead. And she told herself that they could finally buy a real house.
 
 But the same thing was happening in homes all over the country. Only two caps with that number were reportedly meant to win. Nobody knows exactly how many were really out there, but estimates run from six hundred thousand to eight hundred thousand. If Pepsi had paid a million pesos on every one of them, the bill could have reached thirty-two billion dollars. That's more than half of everything the Philippine economy produced that year. Pepsi's budget for the prizes was two million.
 
 ### The gates
 
-That same night, a manager at Pepsi told a government official that there'd been a mistake. The next morning, newspapers printed a different winning number, which was one three four. But it was far too late for that. Thousands of people were already turning up at Pepsi's bottling plants to collect their money. The company locked its gates and put up barbed wire, and some of the crowds rioted.
+That same night, a manager at Pepsi told a government official that there'd been a mistake. But it was far too late for that. By the next morning, thousands of people were turning up at Pepsi's bottling plants to collect their money. The company locked its gates and put up barbed wire, and some of the crowds rioted.
 
 Imagine standing in that crowd. You've got the number they read out on television, and you've spent the night deciding what to do with the money. Then you're told that you've got the right number on the wrong cap.
 
@@ -100,7 +98,7 @@ That was Pepsi's position. It blamed a computer error, and it said that a cap wi
 
 At three o'clock in the morning on the twenty-seventh of May, Pepsi's executives held an emergency meeting, and they came up with an offer. Anyone with a three four nine cap could have five hundred pesos, as a gesture of goodwill. That was about twenty dollars. For a family like the Angelos, twenty-seven years of work had just turned into about five days.
 
-Plenty of people took it. Pepsi paid out on more than four hundred and eighty-six thousand claims, at a cost of nearly nine million dollars, which was more than four times its whole prize budget. But thousands of others refused, because as far as they were concerned, Pepsi owed them the prize on the cap.
+One Pepsi official later said that you should never make a decision at three in the morning, and that his bosses had expected a few thousand people at most. More than four hundred and eighty-six thousand turned up. It cost Pepsi nearly nine million dollars, which was more than four times its whole prize budget. But thousands of others refused, because as far as they were concerned, Pepsi owed them the prize on the cap.
 
 ### Subscribe moment
 
@@ -110,6 +108,8 @@ If you're enjoying this, you could always subscribe. It'll be the cheapest thing
 
 The people who refused got organised. They formed groups with names like Coalition Three Four Nine, they called for a boycott, and they marched outside Pepsi's offices. Most of those protests were peaceful, but not all of them. More than thirty of Pepsi's delivery trucks were stoned, tipped over or set on fire. Homemade bombs were thrown at its plants and offices, and its executives had so many death threats that they needed bodyguards around the clock.
 
+Paciencia Salem was sixty-four, and she said her husband had died of heart failure at one of the rallies. She was still going to them. "Even if I die here," she told a reporter, "my ghost will come to fight Pepsi."
+
 Then, on the thirteenth of February nineteen ninety-three, somebody threw a grenade at a Pepsi truck that was parked in a suburb of Manila. It bounced off the truck. The explosion killed a schoolteacher and a five-year-old girl, and it wounded six other people.
 
 Three months later, in the southern city of Davao, somebody threw another grenade into a Pepsi warehouse. That one killed three people who worked there.
@@ -118,15 +118,15 @@ That's at least five people dead, and it had all started with a competition to s
 
 ### Who did it
 
-The obvious suspects were the angry cap holders, and Pepsi's lawyer said there was enough evidence to charge the leaders of one protest group. But in December nineteen ninety-three, a police report pointed the other way. It accused Pepsi's company in the Philippines of attacking its own property, to make the protesters look bad. The report said men had confessed to being hired by the company.
+The obvious suspects were the angry cap holders, and police arrested several leaders of one protest group. But in December nineteen ninety-three, investigators said they'd been fooled by a key witness, who turned out to be a Pepsi security guard. Their new report accused Pepsi's company in the Philippines of hiring men to attack its own property, so that the protesters would get the blame. According to the investigators, three men had confessed.
 
-Pepsi's lawyer dismissed the report. A senator called Gloria Macapagal Arroyo, who later became the country's president, had another theory. She suggested that rival drinks companies could be behind the attacks.
+Pepsi's lawyer dismissed the report, and said there was already a case against the protest leaders. One senator had another theory, which was that rival drinks companies could be behind the attacks.
 
 As far as we can find, none of those claims was ever proven, and we couldn't find a record of anyone being convicted of the killings. More than thirty years later, the worst part of this story still doesn't have an ending.
 
 ### Fourteen years in court
 
-The fight over the money was settled in the end, but it took fourteen years. About twenty-two thousand people took legal action against Pepsi, and at first, things seemed to be going their way. A Senate committee accused Pepsi of gross negligence, and pointed out that a Pepsi promotion in Chile had announced a wrong number only a month before. The government also fined the company for breaking the rules of its own competition. But the fine was a hundred and fifty thousand pesos, which is less than a sixth of one jackpot.
+The fight over the money was settled in the end, but it took fourteen years. About twenty-two thousand people took legal action against Pepsi, and at first, things seemed to be going their way. A Senate committee accused Pepsi of gross negligence. The government also fined the company a hundred and fifty thousand pesos, which was the most that the law allowed. It was less than a sixth of one jackpot.
 
 In June two thousand and six, the Supreme Court of the Philippines cleared Pepsi. It found no proof of negligence, and it said the company didn't owe anyone a million pesos for a cap without the right code.
 
@@ -140,7 +140,7 @@ So that's how a bottle cap turned deadly. A losing number was printed hundreds o
 
 There's a lesson in it for the rest of us, and it's in that security code. When somebody offers you a prize, a bonus or a guaranteed return, the big number is always in the advert. The part that decides whether you'll ever see the money is in the small print, so read that part first. And remember that a jackpot can only be that big because almost everybody loses.
 
-As for Victoria Angelo, the last trace of her we can find is that newspaper story from nineteen ninety-three. We don't know if she ever took the five hundred pesos. But for one night in May, she was a millionaire. The trouble was, so was everybody else.
+As for Victoria Angelo, the last trace of her we can find is that newspaper story from nineteen ninety-three. We don't know if she ever took the five hundred pesos, or if she ever got her real house. But for one night in May, she was a millionaire. The trouble was, so was everybody else.
 
 ### Outro
 
@@ -174,11 +174,11 @@ Victoria Angelo thought a Pepsi bottle cap had just made her a millionaire. She 
 
 **Short 3: "Who threw the grenades?"** (about 40 s). Hook words: "WHO THREW THE GRENADES?"
 
-At least five people were killed after a Pepsi competition went wrong, and we still don't know who did it. In nineteen ninety-two, Pepsi announced the wrong winning number in the Philippines, and then it refused to pay the jackpots. Its trucks were burned. Then somebody threw a grenade at one, and it killed a teacher and a five-year-old girl. Another grenade killed three Pepsi workers. Pepsi's lawyer said there was enough evidence to charge the leaders of a protest group. A police report accused Pepsi's Philippine company of attacking its own property, and the lawyer dismissed it. As far as we can find, nobody was ever convicted. Subscribe for more money stories.
+At least five people were killed after a Pepsi competition went wrong, and we still don't know who did it. In nineteen ninety-two, Pepsi announced the wrong winning number in the Philippines, and then it refused to pay the jackpots. Its trucks were burned. Then somebody threw a grenade at one, and it killed a teacher and a five-year-old girl. Another grenade killed three Pepsi workers. Police arrested the leaders of a protest group. Then investigators accused Pepsi's Philippine company of hiring men to attack its own property, and its lawyer dismissed that. As far as we can find, nobody was ever convicted. Subscribe for more money stories.
 
 ## 6. Fact sheet
 
-Researched 27 December 2026. **Read** = the page was opened and says this. **Search** = a search tool read the named page and quoted it, but the page itself is blocked on this machine. **⚠** = search level or a single source; open the page before narration if it can be reached.
+Researched 27 December 2026; the 1993 newspaper stories were opened later the same day. The Supreme Court library's pages answer "not found" to this machine, so rulings are quoted from the Philippine Star. **Read** = the page was opened and says this. **Search** = a search tool read the named page and quoted it, but the page itself is blocked on this machine. **⚠** = search level or a single source; open the page before narration if it can be reached.
 
 | # | Claim in the script | Status | Source |
 |---|---|---|---|
@@ -186,7 +186,7 @@ Researched 27 December 2026. **Read** = the page was opened and says this. **Sea
 | 2 | Top prize 1 million pesos, about $40,000; prizes from 100 pesos | Read | [Time, 9 Aug 1993](https://time.com/archive/6723666/numbers-nigtmare/); Wikipedia. Other papers say $37,000 (Washington Post, Christian Science Monitor) |
 | 3 | 600,000 to 800,000 caps | Read (800,000: Time; [AV Club](https://www.avclub.com/in-1992-pepsi-fever-turned-deadly-1846687468); over 600,000: [Wikipedia, 1992 in the Philippines](https://en.wikipedia.org/wiki/1992_in_the_Philippines)) | Bloomberg Businessweek (2020) also says over 600,000 (search) |
 | 4 | "at least five people were killed" | Read | Wikipedia ("at least five"); AV Club (3 + 2) |
-| 5 | Victoria Angelo: unemployed mother of five, tin-roofed shack in one of Manila's poorest slums; husband Juanito pedals a three-wheeled cab, about $4 a day; drawn in by the adverts; caps spread on a table; Pepsi with every meal; prayed each morning; "We are a millionaire!" | Search ⚠ | Bob Drogin, Los Angeles Times, 26 Jul 1993, as carried by the [Baltimore Sun](https://www.baltimoresun.com/1993/07/26/in-philippines-they-got-wrong-one-baby/) and [Seattle Times](https://archive.seattletimes.com/archive/19930726/1712840/pepsi-cola-uncaps-a-lottery-nightmare----bombings-threats-follow-contest-with-too-many-winners) |
+| 5 | Victoria Angelo: unemployed mother of five, tin-roofed shack in a Manila slum; Juanito pedals a three-wheeled cab, about $4 a day; the advert "Today, you could be a millionaire!"; Pepsi with every meal; prayers each morning; the small TV with neighbours each night; caps on a table; "We are a millionaire!"; school and college, a passenger jeep, "a real house" | Read | Bob Drogin, Los Angeles Times, July 1993, in the [Seattle Times](https://archive.seattletimes.com/archive/19930726/1712840/pepsi-cola-uncaps-a-lottery-nightmare----bombings-threats-follow-contest-with-too-many-winners), [Baltimore Sun, 26 Jul](https://www.baltimoresun.com/1993/07/26/in-philippines-they-got-wrong-one-baby/) and [27 Jul](https://www.baltimoresun.com/1993/07/27/blunder-turns-to-anti-pepsi-fever-as-filipinos-demand-their-contest-prizes/) |
 | 6 | About 27 years (about 25 at the lower $37,000 figure); "five days" | Arithmetic: $40,000 ÷ $4 = 10,000 days = 27.4 years; about $20 ÷ $4 = 5 days | rows 2, 5, 15 |
 | 7 | Began February 1992 (17 Feb to 8 May), extended five weeks (10 May to 12 June); caps of Pepsi, 7 Up, Mountain Dew and Mirinda; numbers announced nightly on TV | Read | Philstar 2005; Wikipedia |
 | 8 | Monthly sales from $10 million to $14 million | Read on Wikipedia, which cites Bloomberg ⚠ | Wikipedia |
@@ -197,27 +197,28 @@ Researched 27 December 2026. **Read** = the page was opened and says this. **Sea
 | 13 | Only two caps with 349 were reportedly meant to win | Read | Wikipedia; Mental Floss (search). Time says 18 winners, which looks like the total for the whole promotion |
 | 13b | Each cap showed a prize amount as well as the number, so not every 349 cap said a million | Search ⚠ | Supreme Court, G.R. 150394 ("the amounts printed on the crowns") |
 | 13c | "A dud could be printed as many times as Pepsi liked" | Our plain-words explanation of a non-winning number (rows 10, 12) | n/a |
-| 14 | Gina Cruz, Manila grandmother, several bottles a day for months, two 349 caps, "promptly fainted" | Read | Time |
+| 14 | Not in the script: Gina Cruz, Manila grandmother, several bottles a day for months, two 349 caps, "promptly fainted" | Read | Time |
 | 15 | $32 billion if all were paid; prize budget $2 million | Read | Time ($32 billion); AV Club, Wikipedia ($2 million) |
 | 16 | More than half of the Philippine economy: GDP about $53 billion in 1992, so $32 billion is about 60% (about 53% on newer, higher GDP figures). Only true near 800,000 caps, so the script says "could have reached". Don't show the $53 billion on screen until the World Bank figure is checked | Search ⚠ | [APEC energy statistics, Philippines](https://www.egeda.ewg.apec.org/egeda/general/info/pdf/Phi.pdf) (52.98) |
 | 17 | That night Pepsi's marketing services manager told a trade department director there'd been a mistake | Read | Philstar 2005 |
-| 18 | Next morning's papers gave 134 | Read | Wikipedia (citing Bloomberg); a case digest also says 134 replaced 349 (search) |
-| 19 | By next morning thousands besieged the plants; gates locked, barbed wire | Search ⚠; thousands rushed to the plants (read, Wikipedia) | Seattle Times and Baltimore Sun, July 1993 |
-| 19b | Some of the crowds rioted before the 500-peso offer | Search ⚠; riots read on Wikipedia | [Baltimore Sun, 27 Jul 1993](https://www.baltimoresun.com/1993/07/27/blunder-turns-to-anti-pepsi-fever-as-filipinos-demand-their-contest-prizes/) |
-| 20 | 3 a.m. meeting on 27 May; 500 pesos as a "gesture of goodwill"; about $18 to $20 | Read | Wikipedia; Time ($20) |
+| 18 | Not in the script: next morning's papers gave 134 | Read | Wikipedia (citing Bloomberg); a case digest also says 134 replaced 349 (search) |
+| 19 | By next morning thousands besieged the plants; gates locked, barbed wire | Read | [Seattle Times, 26 Jul 1993](https://archive.seattletimes.com/archive/19930726/1712840/pepsi-cola-uncaps-a-lottery-nightmare----bombings-threats-follow-contest-with-too-many-winners) |
+| 19b | "Mobs rioted after the bottle-cap error was announced", before the 500-peso offer | Read | as row 19 |
+| 20 | 3 a.m. meeting on 27 May; 500 pesos as a "gesture of goodwill"; about $18 to $20; an unnamed official: "You should never make a decision at 3 a.m. And they thought it was a few thousand people at most" | Read | Wikipedia; Time ($20); quotation: Seattle Times, 26 Jul 1993 |
 | 21 | 486,170 accepted; $8.9 million | Read | Wikipedia (citing the Supreme Court ruling); AV Club. Time says $10 million |
 | 22 | Coalition 349; boycott; rallies; "most protests were peaceful" | Read (Wikipedia: 349 Alliance, peaceful; AV Club); Coalition 349 name (search: Seattle Times, Mental Floss) | as named |
 | 23 | More than 30 trucks stoned, overturned or burned | Read: 37 (Wikipedia, Philstar); Pepsi's records in July 1993: at least 32 (search) | as named |
-| 24 | Bombs thrown at plants and offices; death threats, round-the-clock bodyguards | Search ⚠; death threats read on Wikipedia | Seattle Times, 26 Jul 1993 |
-| 25 | Not in the script: "We will not be held hostage to extortion and terrorism" (Kenneth Ross, Pepsi-Cola International, by phone from Purchase, New York) | Search ⚠ | Baltimore Sun, 26 Jul 1993 |
-| 26 | 13 Feb 1993: a grenade thrown at a parked Pepsi truck in a Manila suburb bounced off, killing a schoolteacher and a 5-year-old girl and wounding six | Date and deaths read (Wikipedia); details search ⚠ | Seattle Times, 26 Jul 1993. AV Club calls them "a mother and child" |
+| 24 | Bombs thrown at plants and offices; death threats, round-the-clock bodyguards | Read | Seattle Times, 26 Jul 1993 |
+| 25 | Not in the script: "We will not be held hostage to extortion and terrorism" (Kenneth Ross, Pepsi-Cola International) | Read | Baltimore Sun, 26 Jul 1993 |
+| 25b | Paciencia Salem, 64: husband died of heart failure at a rally; "Even if I die here, my ghost will come to fight Pepsi" | Read | Seattle Times, 26 Jul 1993 (the Baltimore Sun version says after a rally) |
+| 26 | 13 Feb 1993: a grenade thrown at a parked Pepsi truck in a Manila suburb bounced off, killing a schoolteacher and a 5-year-old girl and wounding six | Read | Seattle Times, 26 Jul 1993. AV Club calls them "a mother and child" |
 | 27 | May 1993: a grenade in a Pepsi warehouse in Davao killed three employees | Read | Wikipedia; Philstar 2006 (three killed); [AP in the Phnom Penh Post, 13 Aug 1993](https://www.phnompenhpost.com/national/botched-cap-promotion-haunts-pepsi) (a supervisor and two employees; search) |
-| 28 | **Open this story before narration.** Reports differ (three men confessed, or one of three claimed it), and the police said they'd been misled by a key witness who turned out to be a Pepsi security guard. Not confirmed that the report covered the two fatal grenades. December 1993 police report accused Pepsi's Philippine company of attacking its own property to discredit Alliance 349; three men confessed to being hired; Pepsi's lawyer Dante Diaz dismissed it and said there was a prima facie case against Alliance 349's officers | Search ⚠; the claim itself read on Wikipedia | [Seattle Times (Chicago Tribune), 20 Dec 1993](https://archive.seattletimes.com/archive/19931220/1738016/pepsi-accused-of-faking-sabotage----philippine-police-allege-company-was-involved) |
-| 29 | Senator Gloria Macapagal Arroyo suggested rival bottlers; later president (2001 to 2010) | Read | Wikipedia |
+| 28 | 1993: police arrested several Alliance 349 leaders; December report by the National Bureau of Investigation (Artemio Sacaguing): investigators duped by a key witness who was a Pepsi security guard; three men confessed to being hired; attacks on Pepsi property staged so the Alliance would be blamed; Pepsi's lawyer Dante Diaz dismissed it ("a prima facie case against the Alliance 349 officers") | Read. The article is about attacks on property; it doesn't say the report covered the two fatal grenades, so neither do we | [Seattle Times (Chicago Tribune), 20 Dec 1993](https://archive.seattletimes.com/archive/19931220/1738016/pepsi-accused-of-faking-sabotage----philippine-police-allege-company-was-involved) |
+| 29 | A senator (Gloria Macapagal Arroyo, not named in the script) suggested rival bottlers | Read | Wikipedia |
 | 30 | No conviction found | Our own search found none (27 Dec 2026). Always worded "as far as we can find" | n/a |
 | 31 | About 22,000 people took legal action (689 civil suits, 5,200 criminal complaints) | Read | Time; Wikipedia |
-| 32 | Senate committee: "gross negligence"; a similar fiasco in Chile a month earlier (wrong number announced) | Read | Time; Wikipedia |
-| 33 | Fine of 150,000 pesos, January 1993, for breaking the promotion's approved conditions; under a sixth of one jackpot (15%) | Read | Wikipedia (citing Bloomberg) |
+| 32 | Senate committee: "gross negligence" (Chile mix-up no longer in the script) | Read | Time; Wikipedia |
+| 33 | Fine of 150,000 pesos, about $6,000, "the maximum penalty under the law"; under a sixth of one jackpot (15%) | Read | Wikipedia; Baltimore Sun, 26 Jul 1993 |
 | 34 | June 2006: the Supreme Court cleared Pepsi, "no proof of negligence", caps lacked the proper code; issues "laid to rest" | Read | Philstar, 21 and 26 Jun 2006. The case is Pepsico v. Lacanilao, G.R. 146007 |
 | 35 | Not in the script: another group's 10,000 pesos each (1996) was struck out in June 2007 | Read on Wikipedia; date and reversal from the ruling (search) | [G.R. 150394, 26 June 2007](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/44023) |
 | 36 | Claimants said the error wasn't theirs | Read | [Philstar, 26 Jun 2006](https://www.philstar.com/cebu-news/2006/06/26/344000/sc-decides-finality-pepsi-349-case) |
