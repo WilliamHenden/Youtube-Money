@@ -6,6 +6,7 @@
 
 | Date | The owner's note | Rule now | Checked |
 |---|---|---|---|
+| 27 Dec | Pepsi title: keep "death" or "deadly" in it, "as that's the hook". Picked "The Pepsi Riots: A Deadly Jackpot" | Lead a dramatic story with its real stakes, in the title and the first 30 seconds, and never claim more than the sources say about who was to blame | fact-checker agent + judgement |
 | 27 Dec | "We need to be more dramatic and click baity": think of the titles first, then find which are true or almost true | docs/18 (100 titles, top 10), docs/13 §6 | judgement (does the video deliver the title?) |
 | 23 Dec | Voice: mostly calm and natural, with perhaps a little direction on the odd line that needs it. Test it on a Short first | docs/13 §7 "Directed lines" (blind test, not yet a rule) | ear (owner) |
 | 26 Dec | Aim: about 3 full videos a week, each with 1 to 3 Shorts, depending on how many good ones it gives. Why were the Singapore Shorts so spaced out? | Suggested, not yet confirmed: about one Short a day; the first on the video's day, the rest one a day after, never all at once. Wider spacing only when no video follows (Singapore) | manual |
