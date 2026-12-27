@@ -36,7 +36,7 @@ shared_read: 2026-12-22
 - scheduled: Short: One Fire Made Singapore a Nation of Homeowners (20:00 UK; https://youtu.be/f-gNirHOfNg; on 2026-12-27)
 - draft review: Short: In Singapore, 20% of Your Pay Is Gone Before Payday (approved 26 Dec, waiting for a date; repeated clips swapped 23 Dec; since 2026-12-22; review: projects/singapore-homes/shorts.md)
 - draft review: Short: In Singapore, Your Home Has an Expiry Date (approved 26 Dec, waiting for a date; since 2026-12-22; review: projects/singapore-homes/shorts.md)
-- scripting: The Pepsi Riots: A Deadly Jackpot (script draft 1 and fact sheet written 27 Dec, waiting for the owner to approve; no voice credits used; since 2026-12-27; review: projects/pepsi-riots/brief.md)
+- scripting: The Pepsi Riots: A Deadly Jackpot (script draft 1 and fact sheet written 27 Dec, 1993 newspaper stories read, waiting for the owner to approve; no voice credits used; since 2026-12-27; review: projects/pepsi-riots/brief.md)
 - idea: Japan's debt, the test of "owing yourself" (ranked 3rd)
 - idea: Zimbabwe's $100 trillion note (ranked 4th)
 
