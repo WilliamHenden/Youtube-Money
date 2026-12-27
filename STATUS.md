@@ -44,7 +44,7 @@ shared_read: 2026-12-22
 - Owner: send YouTube Studio screenshots each week (impressions, click-through rate, average view duration, first-minute retention) for each video (docs/19).
 - Owner: add the Dubai video to the America video's end screen, or leave both on "Best for viewer".
 - Owner: around 20 December, check the America thumbnail test; around 30 December, the Dubai one.
-- Owner, on a computer: Singapore's end screen (now, before Sunday 15:00), then each Short's related video (once the main video is live).
+- Owner, on a computer: each Singapore Short's related video, once the main video is live (Sunday 27 Dec, 15:00). The end screen is done (27 Dec).
 
 ## Ideas
 The full, ranked list is in `docs/18-video-ideas.md`.
