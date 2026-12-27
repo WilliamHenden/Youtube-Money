@@ -1,5 +1,7 @@
 # Video 5 (draft 1): The Pepsi Riots: A Deadly Jackpot
 
+> **The owner reads the script here:** https://claude.ai/artifact/Mqqra8u36muZ5hV1q4Gfnz (a Claude Doc; check it for comments and edits before changing this file).
+>
 > **Progress (27 December 2026):** fact sheet and script draft 1 written; the `fact-checker` agent's findings are applied. No voice, footage or renders made. **Next:** the owner approves or changes the script; then the rows marked ⚠ that can be opened; then narration.
 
 **Status: SCRIPT DRAFT 1, WAITING FOR THE OWNER.**
