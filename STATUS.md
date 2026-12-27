@@ -3,14 +3,14 @@ channel: Money Stories Forever
 handle: "@MoneyStoriesForever"
 repo: https://github.com/WilliamHenden/Youtube-Money
 ideas: docs/18-video-ideas.md
-updated: 2026-12-26
+updated: 2026-12-27
 shared_read: 2026-12-22
 ---
 # Money Stories Forever: status
 
 *Read by the owner's YouTube HQ dashboard. Keep it short. Every session in this repo updates it when a video changes stage, the next step changes, or an idea is added. Queue lines use the form `- stage: Title (note)`, with stage one of: idea, scripting, script approved, in production, draft review, scheduled, published. In the note, separated by `;`: `since YYYY-MM-DD` when the stage changed, `due YYYY-MM-DD`, `on YYYY-MM-DD` for scheduled or published dates, `review: path, path` for files the owner should check. Each Short gets its own line, title starting `Short:`. Owner tasks under Next steps start `- Owner:` (HQ, 10 December).*
 
-## Now (26 December)
+## Now (27 December)
 - **Norway, America and Dubai are all out, with their Shorts** (checked on YouTube, 22 Dec). Dubai's thumbnails are on Test & Compare.
 - **Next video: Singapore. Owner watched it: "overall, I think this video is good"** (23 Dec). At the owner's request every clip that came back too soon was swapped for new footage (12 places in the video, one in the payday Short). Ready: the full-quality video (9 min 24 s), three Shorts, three remade thumbnails in the Dubai and America style, and the description. Nothing is uploaded yet.
 - **Claude uploads to YouTube** (first real upload 26 Dec: settings, thumbnail and schedule all confirmed): `tools/yt_upload.py`.
@@ -36,6 +36,7 @@ shared_read: 2026-12-22
 - scheduled: Short: One Fire Made Singapore a Nation of Homeowners (20:00 UK; https://youtu.be/f-gNirHOfNg; on 2026-12-27)
 - draft review: Short: In Singapore, 20% of Your Pay Is Gone Before Payday (approved 26 Dec, waiting for a date; repeated clips swapped 23 Dec; since 2026-12-22; review: projects/singapore-homes/shorts.md)
 - draft review: Short: In Singapore, Your Home Has an Expiry Date (approved 26 Dec, waiting for a date; since 2026-12-22; review: projects/singapore-homes/shorts.md)
+- idea: Pepsi Told 800,000 People They'd Won a Fortune. Then the Riots Started. (suggested as the next video, waiting for the owner's pick)
 - idea: Japan's debt, the test of "owing yourself" (ranked 3rd)
 - idea: Zimbabwe's $100 trillion note (ranked 4th)
 
@@ -47,4 +48,4 @@ shared_read: 2026-12-22
 - Owner, on a computer: each Singapore Short's related video, once the main video is live (Sunday 27 Dec, 15:00). The end screen is done (27 Dec).
 
 ## Ideas
-The full, ranked list is in `docs/18-video-ideas.md`.
+The full, ranked list is in `docs/18-video-ideas.md`. New direction (owner, 27 Dec): more dramatic, title first, and the title must hold up. Its new top 10 leads the list.

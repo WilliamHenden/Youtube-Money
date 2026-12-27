@@ -76,6 +76,7 @@ Never use these. One alone is harmless; a cluster is what listeners notice.
 
 ## 6. Truth in hooks and titles
 
+- **Title first, and dramatic (owner, 27 December 2026).** Start from the most dramatic title, then check whether it's true or nearly true, and reword it until the video can deliver it. Test: one surprising sentence, real people in a real event, and a twist (`docs/18-video-ideas.md`).
 - Curiosity comes from **true, specific facts**. If a claim needs "technically", it doesn't go in a title or a hook.
 - A superlative ("biggest", "richest", "first") needs a source in the fact sheet and must be worded as narrowly as the source ("no country has a bigger fund", not "the richest country").
 - When a fact can't be confirmed for today, write it in the tense that is confirmed ("began flowing", not "earns").

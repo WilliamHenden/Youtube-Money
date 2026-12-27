@@ -39,5 +39,26 @@ Three loose series, so the channel builds recognisable formats:
 | 9 | **Cayman** (#6) | Crowded | Same: fold it into a wider video (for example "Where the world's money hides"), told through one company's paperwork trail |
 | 10 | **Venezuela** (#2) | Crowded, even with our exact title | Park it. If it comes back, as a direct pair with Norway ("same oil, opposite choices") on the Norway video's end screen, with a different title |
 
+## Dramatic titles, title first (27 December 2026)
+
+**Owner's direction (27 December): "we need to be more dramatic and click baity".** The method: write the titles first, pick the most dramatic, then keep only the ones that turn out to be true or nearly true (reworded until the video can deliver the title). Mix three kinds: countries, money disasters, and everyday things with a hidden story. Go easy on abstract topics such as government debt unless there is a strong human story. All 100 titles, the sources and the ones that failed: https://claude.ai/artifact/6tPyKvggP3uCSX1DjwX8Hq
+
+The top 10, checked from search results only (the source pages are blocked on this machine; do the full fact sheet before a script). Views are the biggest video found on YouTube on 27 December.
+
+| # | Title | True? | Views | To settle in the fact sheet |
+|---|---|---|---|---|
+| 1 | Pepsi Told 800,000 People They'd Won a Fortune. Then the Riots Started. | Almost | 12.6M | How many caps (600,000 to 800,000) and how many people held them; deaths; the 2006 court ruling cleared Pepsi, so say so |
+| 2 | She Stole $53 Million From a Town of 15,000. Nobody Noticed for 22 Years. | True | 1.7M in two weeks | How she was caught. A living person: court facts only |
+| 3 | A Whole Country Fell for a Pyramid Scheme. Then Came the Guns. | Almost | 1.6M | Albania 1997: several schemes, about two thirds of people, about 2,000 killed |
+| 4 | The Man Who Printed Real Money and Broke a Country | Almost | 28k | Portugal 1925: how it was found out; whether "broke" holds |
+| 5 | $1 Billion Vanished From This Country in Three Days | True | 251k | Moldova 2014: share of GDP (10% to 12.5%). Living people: court facts only |
+| 6 | He Sold a Country That Didn't Exist | True | 517k | Poyais: number of settlers and deaths |
+| 7 | The Dictator Who Cancelled His Country's Money for a Lucky Number | Almost | 2.4k | Burma 1987: share of cash (75% to 80%); how firm the lucky-number story is |
+| 8 | Everyone Was a Billionaire. Nobody Could Buy Bread. | Almost | 1M | Hungary 1946: bread price; prices doubling every 11 or 15 hours |
+| 9 | The Tiny Island That Got Rich, Then Lost Everything | Almost | 5.3M | Nauru: fund peak and fall; it isn't broke today |
+| 10 | £50 Billion in Banknotes Is Missing. Nobody Knows Where. | True | 736k | Newer Bank of England figures and its reply to MPs |
+
+Reserves: Canada's 14 years of fixed bread prices; the misspelt $1 billion bank heist; Hoover's free flights; the Nazi forged pounds; Haiti's payment to France.
+
 ## Later ideas
 (Add here as they come up.)
