@@ -58,6 +58,8 @@ The top 10, checked from search results only (the source pages are blocked on th
 | 9 | The Tiny Island That Got Rich, Then Lost Everything | Almost | 5.3M | Nauru: fund peak and fall; it isn't broke today |
 | 10 | £50 Billion in Banknotes Is Missing. Nobody Knows Where. | True | 736k | Newer Bank of England figures and its reply to MPs |
 
+**Picked: number 1 (owner, 27 December), titled "The Pepsi Riots: A Deadly Jackpot".** The owner wants the deaths in the title, as that's the hook. Thumbnail idea, not yet agreed: a bottle cap with "YOU WON!" in huge letters and a riot behind it. Several tiny channels have posted this story in recent weeks, so it needs its own angle: follow one real, documented family who thought they had won.
+
 Reserves: Canada's 14 years of fixed bread prices; the misspelt $1 billion bank heist; Hoover's free flights; the Nazi forged pounds; Haiti's payment to France.
 
 ## Later ideas
