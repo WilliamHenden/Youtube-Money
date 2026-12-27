@@ -36,7 +36,7 @@ shared_read: 2026-12-22
 - scheduled: Short: One Fire Made Singapore a Nation of Homeowners (20:00 UK; https://youtu.be/f-gNirHOfNg; on 2026-12-27)
 - draft review: Short: In Singapore, 20% of Your Pay Is Gone Before Payday (approved 26 Dec, waiting for a date; repeated clips swapped 23 Dec; since 2026-12-22; review: projects/singapore-homes/shorts.md)
 - draft review: Short: In Singapore, Your Home Has an Expiry Date (approved 26 Dec, waiting for a date; since 2026-12-22; review: projects/singapore-homes/shorts.md)
-- idea: Pepsi Told 800,000 People They'd Won a Fortune. Then the Riots Started. (suggested as the next video, waiting for the owner's pick)
+- scripting: The Pepsi Riots: A Deadly Jackpot (owner picked the topic and title 27 Dec; full fact sheet first, then a script to approve; since 2026-12-27)
 - idea: Japan's debt, the test of "owing yourself" (ranked 3rd)
 - idea: Zimbabwe's $100 trillion note (ranked 4th)
 
