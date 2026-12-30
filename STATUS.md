@@ -35,12 +35,12 @@ shared_read: 2026-12-22
 - scheduled: Short: One Fire Made Singapore a Nation of Homeowners (20:00 UK; https://youtu.be/f-gNirHOfNg; on 2026-12-27)
 - scheduled: Short: In Singapore, 20% of Your Pay Is Gone Before Payday (20:00 UK; https://youtu.be/DKKnCCImqjI; on 2026-12-29)
 - scheduled: Short: In Singapore, Your Home Has an Expiry Date (20:00 UK; https://youtu.be/tumVowqDxwI; on 2027-01-01)
-- scripting: The Pepsi Riots: A Deadly Jackpot (script draft 1 and fact sheet written 27 Dec, 1993 newspaper stories read, waiting for the owner to approve; no voice credits used; since 2026-12-27; review: projects/pepsi-riots/brief.md)
+- scripting: The Pepsi Riots: A Deadly Jackpot (script draft 1 and fact sheet written 27 Dec, 1993 newspaper stories read, waiting for the owner to approve on the one page made 30 Dec: https://claude.ai/artifact/84n6P3C6yrgjgD4F1SqjGv; no voice credits used; since 2026-12-27; review: projects/pepsi-riots/brief.md)
 - idea: Japan's debt, the test of "owing yourself" (ranked 3rd)
 - idea: Zimbabwe's $100 trillion note (ranked 4th)
 
 ## Next steps
-- Owner: read the Pepsi Riots script and approve it or ask for changes (projects/pepsi-riots/brief.md).
+- Owner: look at the Pepsi Riots page (https://claude.ai/artifact/84n6P3C6yrgjgD4F1SqjGv), approve the script or ask for changes, and pick a thumbnail (A, B or C).
 - First Short after Singapore: test one directed line against a natural one, owner picks by ear (docs/13, "Directed lines").
 - Owner: send YouTube Studio screenshots each week (impressions, click-through rate, average view duration, first-minute retention) for each video (docs/19).
 - Owner: add the Dubai video to the America video's end screen, or leave both on "Best for viewer".

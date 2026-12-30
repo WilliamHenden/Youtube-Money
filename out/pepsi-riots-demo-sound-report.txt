@@ -1,0 +1,18 @@
+SOUND REPORT: pepsi-riots (demo), 65.3 seconds
+
+Music: scored, 21 LU under the voice: 0s el-sg-hook (starts again 1x), 36s silence, 40s el-sg-clock
+Effects played: 1 (one every 65s on average). Requests dropped by the rules: 0.
+
+Played:
+    time  role       file                          level  scene
+    36.6  sting      channel-sting                -1.0dB  ident (scene change)
+
+How often each file played:
+  1x  channel-sting
+
+Checks:
+  PASS  No file repeated within 30 seconds (no file played twice)
+  PASS  At most one sound every 6 seconds (fewer than two sounds)
+  PASS  Reveal sounds only on major moments (1 reveal(s): ident at 36.6s)
+  PASS  Silence during every scripted beat (1 beat(s): 35.4-36.6s)
+  PASS  Counters silent (no tick sounds were asked for)

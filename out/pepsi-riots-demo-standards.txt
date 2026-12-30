@@ -1,0 +1,21 @@
+Built check: pepsi-riots / demo  (65.3 s, 8 scenes)
+  PASS  No still held over about 7 s (use 'shots', footage first)
+  PASS  No scene over 20 s without a change of picture
+  PASS  Footage over photos: 1 scenes with footage, 1 with stills only
+  PASS  No clip or photo comes back within 60 s of cutting away from it
+  PASS  No part cards
+  PASS  Captions show numbers as digits (0 to check)
+  PASS  No placeholder scenes left
+  WARN  Long enough for mid-video adverts (1.1 min, 8 at least)
+  WARN  Length: 155 words (aim 1330 to 1550, about 8 to 9 minutes)
+  PASS  Sentence length: average 17.2 words, 0 over 30
+  PASS  Banned phrases (docs/13 section 5): none
+  PASS  Dashes used as pauses: 0
+  PASS  One-word rhetorical questions: none
+  PASS  Questions in the story: 1 (2 at most)
+          > So how did a competition on a bottle of Pepsi turn deadly?
+  PASS  The opening question is never asked again
+  PASS  No chapter announcements
+  WARN  Subscribe moment uses the fixed line: "If you're enjoying this, you could always subscribe. It'll be the cheapest thing you do all day."
+  FAIL  Outro: "Thanks for watching.", a beat, then "Subscribe to keep up with the latest money stories."
+standards check: 14 passed, 3 to look at, 1 failed
