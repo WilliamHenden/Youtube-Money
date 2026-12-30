@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shorts ideas</title>
+<meta name="claude:search" content="A phone-friendly page for choosing YouTube Shorts: two finished demo Shorts to watch (a polished 3D one and a daft hand-drawn stickman one), the best ten ideas with pictures and full scripts, and a filterable list of 100 ideas with tick boxes. Pale mint with banknote green and hot coral. Also called a Shorts shortlist or idea picker.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eaf4ec;--card:#fbfefb;--ink:#14231b;--soft:#4b5f54;--line:#c5d8ca;--g:#0b6b43;--gbg:#d3ead9;--c:#b5341d;--cbg:#fbdcd3;--on:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101a15;--card:#18251e;--ink:#e9f4ec;--soft:#a5baad;--line:#33473b;--g:#6fd6a0;--gbg:#1d3d2c;--c:#ff9c85;--cbg:#4a2219;--on:#0d1712;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#101a15;--card:#18251e;--ink:#e9f4ec;--soft:#a5baad;--line:#33473b;--g:#6fd6a0;--gbg:#1d3d2c;--c:#ff9c85;--cbg:#4a2219;--on:#0d1712;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Figtree,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:1060px;margin:0 auto;padding:28px 16px 96px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.12;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,8vw,58px);font-weight:800;letter-spacing:-.02em;max-width:15ch}
+h2{font-size:clamp(26px,5.5vw,36px);font-weight:800;letter-spacing:-.01em;margin:64px 0 10px}
+h3{font-size:21px;font-weight:800}
+p{margin:10px 0;max-width:64ch}.soft{color:var(--soft)}
+video,img{display:block;width:100%;border-radius:14px;background:#000}
+.demos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px 24px;margin-top:22px;max-width:760px}
+.demos video{aspect-ratio:9/16;max-width:360px}
+.demos h3{margin:14px 0 2px}
+.tag{display:inline-block;font-weight:600;font-size:14px;line-height:1;padding:6px 10px;border-radius:99px;background:var(--gbg);color:var(--g)}
+.tag.stick{background:var(--cbg);color:var(--c)}
+.pick{display:grid;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin:18px 0}
+.pick .shot{max-width:250px}.pick .shot>*{aspect-ratio:9/16;object-fit:cover}
+.pick h3{font-size:25px;margin:10px 0 0}
+.script{font-size:18px;border-left:4px solid var(--g);padding-left:14px;margin:14px 0}.stick .script{border-color:var(--c)}
+dl{margin:12px 0;font-size:16px}dt{font-weight:600}dd{margin:0 0 10px;color:var(--soft);max-width:64ch}
+@media (min-width:720px){.pick{grid-template-columns:230px 1fr;gap:26px;padding:22px}}
+label.box{display:flex;gap:12px;align-items:center;min-height:48px;padding:8px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);cursor:pointer;font-weight:600}
+label.box:has(input:checked){border-color:var(--g);background:var(--gbg)}
+input[type=radio],input[type=checkbox]{width:22px;height:22px;flex:none;accent-color:var(--g);margin:0}
+:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+fieldset{border:0;padding:0;margin:22px 0 0;display:grid;gap:8px;max-width:620px}
+legend{font-weight:600;font-size:19px;padding:0;margin-bottom:8px}
+textarea{width:100%;max-width:620px;min-height:96px;font:inherit;color:inherit;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:12px}
+#saved{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:99px;font-weight:600;font-size:15px;max-width:calc(100vw - 32px);text-align:center}
+#saved:empty{display:none}
+.filter{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;max-width:none}
+.filter legend{margin-bottom:8px}
+ol{list-style:none;margin:0;padding:0;columns:2 380px;column-gap:36px}
+ol li{break-inside:avoid;border-bottom:1px solid var(--line)}
+ol label{display:flex;gap:12px;padding:12px 0;cursor:pointer;align-items:flex-start}
+ol b{display:block;font-weight:600;line-height:1.3}ol span span{color:var(--soft);font-size:16px;line-height:1.4;display:block}
+ol .m{font-size:14px;font-weight:600;color:var(--g)}ol .stick .m{color:var(--c)}
+.g h3{margin:34px 0 4px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body><main>
+<h1>100 Shorts ideas, and the ten I'd make</h1>
+<p>Two full demos to watch first, one in each style. Then ten ideas with their scripts, and all 100 at the bottom. Whatever you tick here saves by itself.</p>
+
+<h2>Watch the two demos</h2>
+<div class="demos">
+<div><video controls playsinline loop preload="metadata" poster="penny.jpg" src="penny.mp4"></video><h3>The polished one</h3><p class="soft">3D that I built and rendered myself, 36 seconds. The picture is a rough half-size version, so the real one would be sharper and smoother.</p></div>
+<div><video controls playsinline loop preload="metadata" poster="rome.jpg" src="rome.mp4"></video><h3>The daft one</h3><p class="soft">Big-headed stickmen who grunt, drawn in code, 45 seconds. A true story told by people who can't draw.</p></div>
+</div>
+<p>Leave each one playing past the end. The last line runs back into the first, so there's no sudden stop and no subscribe screen at the end. The subscribe sign appears in the middle instead.</p>
+
+<h2>Two quick answers</h2>
+<fieldset id="style"><legend>Which style should we make?</legend>
+<label class="box"><input type="radio" name="style" id="style-both" value="both">Both, mixed (what I'd do)</label>
+<label class="box"><input type="radio" name="style" id="style-3d" value="polished">Only the polished one</label>
+<label class="box"><input type="radio" name="style" id="style-stick" value="daft">Only the daft one</label></fieldset>
+<fieldset id="ending"><legend>Can the loop replace the spoken “Subscribe for more money stories” ending?</legend>
+<label class="box"><input type="radio" name="ending" id="end-loop" value="loop">Yes, loop them from now on</label>
+<label class="box"><input type="radio" name="ending" id="end-keep" value="keep">No, keep the spoken ending</label></fieldset>
+<fieldset><legend><label for="note">Anything you'd change?</label></legend><textarea id="note" placeholder="For example: the grunts are too loud"></textarea></fieldset>
+
+<h2>The best ten</h2>
+<p>Five polished, five daft. The first two are the demos. The other eight have a rough opening picture or a silent five-second opening. Tick the ones you want made.</p>
+<div id="ten"></div>
+
+<h2>What I found on YouTube</h2>
+<p>The biggest money Shorts show something you could hold or picture, such as a stack of a billion dollars (48 million views) or why coins have ridges (28 million). They look great, and you understand the question in one second.</p>
+<p>Nearly every story has already been tried by small AI channels, and most of those get under 2,000 views. So the idea alone won't do it. The pictures, the first second and the jokes have to be better than theirs.</p>
+<p>Our own Shorts have had between 3 and 424 views each so far. All were cut to match a long video.</p>
+
+<h2>Same channel, but on their own</h2>
+<p>I'd stop tying every Short to a long video, and keep them all on Money Stories Forever. A second channel would start from zero, and these are still money stories. When one does match a long video, we link the two.</p>
+<p>Shorts views don't count towards the watch hours YouTube asks for before it pays you, so their job is to bring people in and give them a reason to subscribe.</p>
+<p>The daft style needs some care. YouTube turns down channels where every video looks made from one template, so each one needs its own story, its own jokes and a proper ending. I'd make three, see how they do, and then decide.</p>
+
+<h2>What they cost</h2>
+<p>About 1,100 ElevenLabs credits each, for the voice and the music. The pictures cost nothing in either style, because I make them here. The two demos used 1,122 credits in total, and 27,537 are left until 17 January. The Pepsi video needs about 9,500 of those.</p>
+<p>AI video clips would cost about 15,000 credits for one Short, so I didn't use any.</p>
+
+<h2>All 100 ideas</h2>
+<p>“Checked” means I found it reported or did the sums. The rest are from memory, and some may turn out to be wrong. Every one gets a full fact check before a script is final.</p>
+<fieldset class="filter"><legend>Show</legend>
+<label class="box"><input type="radio" name="f" id="f-all" value="" checked>All</label>
+<label class="box"><input type="radio" name="f" id="f-3d" value="3D">Polished</label>
+<label class="box"><input type="radio" name="f" id="f-stick" value="stick">Daft</label>
+<label class="box"><input type="radio" name="f" id="f-mine" value="mine">Ticked</label></fieldset>
+<div id="all"></div>
+<p id="none" hidden>Nothing ticked yet. Tick any idea and it shows up here.</p>
+</main>
+<div id="saved" role="status"></div>
+<script>
+{
+const IDEAS = __IDEAS__, PICKS = __PICKS__;
+const el = (t, p = {}, ...k) => { const e = Object.assign(document.createElement(t), p); e.append(...k); return e; };
+const $ = (s) => document.querySelector(s), $$ = (s) => [...document.querySelectorAll(s)];
+const name = { '3D': 'Polished', stick: 'Daft' }, idea = (t) => IDEAS.find((i) => i.t === t).n;
+const loops = ['rats', 'wee', 'plate', 'house'];
+PICKS.forEach((p, i) => {
+  const shot = loops.includes(p.id) ? el('video', { src: p.id + '.mp4', poster: p.id + '.jpg', muted: true, loop: true, playsInline: true, controls: true, preload: 'none' }) : el('img', { src: p.id + '.jpg', alt: 'Opening picture for ' + p.t, loading: 'lazy' });
+  shot.setAttribute('aria-label', 'Opening of ' + p.t);
+  const box = el('input', { type: 'checkbox', id: 'ten-' + p.id, value: idea(p.t) }); box.dataset.n = idea(p.t);
+  $('#ten').append(el('article', { className: 'pick ' + (p.s === 'stick' ? 'stick' : '') }, el('div', { className: 'shot' }, shot),
+    el('div', {}, el('span', { className: 'tag ' + (p.s === 'stick' ? 'stick' : ''), textContent: name[p.s] + (p.demo ? ', full demo above' : '') }), el('h3', { textContent: `${i + 1}. ${p.t}` }),
+      el('p', { className: 'script', textContent: p.script }),
+      el('dl', {}, el('dt', { textContent: 'How it ends' }), el('dd', { textContent: p.end }), el('dt', { textContent: 'On YouTube now' }), el('dd', { textContent: p.proof }), el('dt', { textContent: 'Facts' }), el('dd', { textContent: p.facts })),
+      el('label', { className: 'box' }, box, 'Make this one'))));
+});
+for (const g of [...new Set(IDEAS.map((i) => i.g))]) {
+  $('#all').append(el('section', { className: 'g' }, el('h3', { textContent: g }), el('ol', {}, ...IDEAS.filter((i) => i.g === g).map((i) => {
+    const box = el('input', { type: 'checkbox', id: 'idea-' + i.n }); box.dataset.n = i.n;
+    const li = el('li', { className: i.s === 'stick' ? 'stick' : '' }, el('label', {}, box, el('span', {}, el('b', { textContent: `${i.n}. ${i.t}` }), el('span', { textContent: i.w }), el('span', { className: 'm', textContent: name[i.s] + (i.pick ? ', in my best ten' : '') + (i.ok ? ', checked' : '') }))));
+    li.dataset.s = i.s; li.dataset.n = i.n; return li;
+  }))));
+}
+let picks = new Set(), db = null, timer, dirty = false;
+const show = () => {
+  $$('input[data-n]').forEach((b) => { b.checked = picks.has(+b.dataset.n); });
+  const f = $('input[name=f]:checked').value;
+  $$('#all li').forEach((l) => { l.hidden = f && (f === 'mine' ? !picks.has(+l.dataset.n) : l.dataset.s !== f); });
+  $$('#all section').forEach((s) => { s.hidden = !s.querySelector('li:not([hidden])'); });
+  $('#none').hidden = !(f === 'mine' && !picks.size);
+};
+const say = (t, ms) => { $('#saved').textContent = t; clearTimeout(say.t); if (ms) say.t = setTimeout(() => { $('#saved').textContent = ''; }, ms); };
+const val = (n) => ($(`input[name=${n}]:checked`) || {}).value || '';
+const save = () => { dirty = true; clearTimeout(timer); timer = setTimeout(async () => {
+  if (!db) return say('Not saved: this page can\u2019t reach its storage. Tell me your picks in the thread instead.');
+  try { say('Saving'); await db.doc('answers/shorts').set({ style: val('style'), ending: val('ending'), note: $('#note').value.trim(), picks: [...picks].sort((a, b) => a - b), at: new Date().toISOString() }); dirty = false; say('Saved. Say \u201cI\u2019ve picked\u201d in the thread when you\u2019re done.', 5000); }
+  catch (e) { say('That didn\u2019t save. Check your signal, then change it again.'); }
+}, 600); };
+document.addEventListener('change', (e) => {
+  const t = e.target;
+  if (t.dataset.n) { t.checked ? picks.add(+t.dataset.n) : picks.delete(+t.dataset.n); show(); save(); }
+  else if (t.name === 'f') show(); else if (t.name) save();
+});
+$('#note').addEventListener('input', save);
+show();
+(async () => {
+  try {
+    db = window.claude && window.claude.use ? await Promise.race([window.claude.use('db'), new Promise((r) => setTimeout(() => r(null), 10000))]) : null;
+    if (!db) return;
+    db.collection('answers').onSnapshot((s) => {
+      const d = s.docs.find((x) => x.id === 'shorts'); if (!d || dirty) return; const a = d.data();
+      picks = new Set((a.picks || []).map(Number));
+      for (const n of ['style', 'ending']) $$(`input[name=${n}]`).forEach((r) => { r.checked = r.value === a[n]; });
+      if (document.activeElement !== $('#note')) $('#note').value = a.note || '';
+      show();
+    }, () => say('Couldn\u2019t load your earlier answers. Reload to try again.'));
+  } catch (e) { db = null; }
+})();
+}
+</script>
+</body></html>
