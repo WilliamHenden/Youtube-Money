@@ -15,7 +15,7 @@ shared_read: 2026-12-22
 - **Claude uploads to YouTube**: `tools/yt_upload.py`. Proven end to end with Singapore, including going public on time (27 Dec).
 - **Finished videos are approved on one page** (23 Dec): https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW (how it works: `docs/review-page/README.md`).
 - **Singapore is out** (public Sun 27 Dec 15:00 UK, on time). Its three Shorts are all uploaded and scheduled on the dates the owner approved: fire and payday are out (checked on YouTube, 30 Dec), 99-year goes out Fri 1 Jan 20:00. The video passed 2,000 views in two days, the channel's best start.
-- **Shorts are being rethought** (30 Dec): 100 ideas, a best ten and two demo Shorts in different styles, waiting for the owner's picks: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx (list: `docs/21-shorts-ideas.md`).
+- **Shorts are being rethought** (30 Dec): 100 ideas, a best ten and two demo Shorts in different styles, the owner loves both demos (30 Dec), picks still to come: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx (list: `docs/21-shorts-ideas.md`).
 - **Subscribe line picked** (23 Dec): one fixed line and recording for every video after Singapore (docs/05 §5).
 - **Voice credits:** 27,537 left (30 Dec; the Pepsi video needs about 9,500); next reset 17 January.
 - Around 20 December: check the America thumbnail test and the click-through rates.
