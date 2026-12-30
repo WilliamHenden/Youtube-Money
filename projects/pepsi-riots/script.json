@@ -1,0 +1,251 @@
+{
+ "id": "pepsi-riots",
+ "title": "The Pepsi Riots: A Deadly Jackpot",
+ "channel": "MONEY STORIES FOREVER",
+ "status": "Script draft 1 NOT approved. This file holds only a sample of the opening (cut 'demo': captions and music, no voice, no credits used). The full storyboard comes after approval.",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "bm_george"
+ },
+ "music": {
+  "underVoice": 21,
+  "parts": [
+   {
+    "at": "h-tv",
+    "track": "el-sg-hook"
+   },
+   {
+    "at": "ident",
+    "track": null
+   },
+   {
+    "at": "s-days",
+    "track": "el-sg-clock"
+   }
+  ]
+ },
+ "pauses": {
+  "line": 0.32,
+  "scene": 0.6,
+  "beat": 1.2
+ },
+ "leadIn": 0.5,
+ "tail": 1.6,
+ "photos": {
+  "old-tv": {
+   "pixabay": 1844964
+  },
+  "cap-pile": {
+   "pixabay": 3762866
+  },
+  "wire-dusk": {
+   "pixabay": 5007566
+  }
+ },
+ "clips": {
+  "riot-night": {
+   "pixabay": 423
+  }
+ },
+ "notes": [
+  "Kokoro is only used to time the captions in the demo; its voice is muted (projects/pepsi-riots/build_demo.sh).",
+  "The riot clip is not the Philippines: always captioned 'Illustrative footage'."
+ ],
+ "scenes": [
+  {
+   "id": "h-tv",
+   "template": "tvnumber",
+   "tone": "navy",
+   "sound": "none",
+   "props": {
+    "photo": "old-tv",
+    "photoSize": [
+     3000,
+     2002
+    ],
+    "screen": [
+     0.138,
+     0.145,
+     0.29,
+     0.315
+    ],
+    "number": "349",
+    "cue": "h349",
+    "kicker": "The Philippines · May 1992"
+   },
+   "lines": [
+    {
+     "say": "In May nineteen ninety-two, the evening news in the Philippines read out {h349}a three-digit number, | and people all over the country thought they'd just become millionaires.",
+     "show": "In May *1992,* the evening news in the Philippines read out a *three-digit number,* | and people all over the country thought they'd just become *millionaires.*"
+    }
+   ]
+  },
+  {
+   "id": "h-cap",
+   "template": "capspin",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "photo": "cap-pile",
+    "number": "349",
+    "cue": "hcap",
+    "big": "Up to 1 million pesos",
+    "bigCue": "hmil",
+    "sub": "About $40,000 in 1992"
+   },
+   "lines": [
+    {
+     "say": "Pepsi had promised up to {hmil}a million pesos to anyone with the winning number {hcap}inside their bottle cap.",
+     "show": "Pepsi had promised up to *1 million pesos* to anyone with the winning number *inside their bottle cap.*"
+    }
+   ]
+  },
+  {
+   "id": "h-flood",
+   "template": "capflood",
+   "tone": "navy",
+   "enter": "cut",
+   "props": {
+    "number": "349",
+    "cue": "hprint",
+    "fullCue": "hcaps",
+    "big": "600,000 to 800,000 caps",
+    "bigCue": "hcaps",
+    "sub": "all with the winning number"
+   },
+   "lines": [
+    {
+     "say": "But {hprint}that number had been printed on hundreds of thousands {hcaps}of caps, | and Pepsi wasn't going to pay.",
+     "show": "But that number had been printed on *hundreds of thousands* of caps, | and Pepsi *wasn't going to pay.*"
+    }
+   ]
+  },
+  {
+   "id": "h-riot",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "caption": "Illustrative footage",
+    "title": "At least 5 people killed",
+    "titleCue": "hfive",
+    "shots": [
+     {
+      "clip": "riot-night",
+      "start": 0
+     },
+     {
+      "clip": "riot-night",
+      "start": 6.6,
+      "cue": "htruck",
+      "rate": 0.7
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Over the next year there were riots, {htruck}burning trucks and grenades, | and {hfive}at least five people were killed.",
+     "show": "Over the next year there were *riots, burning trucks and grenades,* | and *at least 5 people* were killed."
+    }
+   ]
+  },
+  {
+   "id": "h-question",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "photo": "wire-dusk"
+   },
+   "lines": [
+    {
+     "say": "So how did a competition on a bottle of Pepsi {hq}turn deadly?",
+     "show": "So how did a competition on a bottle of Pepsi *turn deadly?*",
+     "beat": 1.2
+    }
+   ]
+  },
+  {
+   "id": "ident",
+   "template": "ident",
+   "tone": "navy",
+   "major": true,
+   "sound": "sting",
+   "hold": 3.0,
+   "enter": "cut",
+   "props": {
+    "name": "MONEY STORIES FOREVER",
+    "tagline": "How money really works"
+   }
+  },
+  {
+   "id": "s-days",
+   "template": "workdays",
+   "tone": "navy",
+   "tag": "From later in the video",
+   "enter": "fade",
+   "sound": "none",
+   "props": {
+    "years": 27,
+    "to": 5,
+    "climbCue": "dclimb",
+    "climbDur": 2.4,
+    "fallCue": "dfall",
+    "perDay": "About $4 a day, pedalling a cab",
+    "topLabel": "To earn the jackpot",
+    "bottomLabel": "What Pepsi offered instead",
+    "note": "One block is a year of work, every single day"
+   },
+   "lines": [
+    {
+     "say": "If Juanito had pedalled every single day, it would have taken him {dclimb}about twenty-seven years to earn that much.",
+     "show": "If Juanito had pedalled every single day, it would have taken him about *27 years* to earn that much."
+    },
+    {
+     "say": "For a family like the Angelos, twenty-seven years of work {dfall}had just turned into about five days.",
+     "show": "For a family like the Angelos, 27 years of work had just turned into about *5 days.*"
+    }
+   ]
+  },
+  {
+   "id": "s-sheet",
+   "template": "capsheet",
+   "tone": "navy",
+   "tag": "From later in the video",
+   "enter": "fade",
+   "sound": "none",
+   "props": {
+    "winCue": "swin",
+    "dudCue": "sdud",
+    "zoomCue": "szoom",
+    "flipCue": "sflip"
+   },
+   "lines": [
+    {
+     "say": "{swin}Sixty numbers were winners, and {sdud}five hundred and ten were duds.",
+     "show": "*60 numbers* were winners, and *510* were duds."
+    },
+    {
+     "say": "{szoom}Three four nine was one of the duds, | but somehow, it {sflip}ended up as a winner.",
+     "show": "*349* was one of the duds, | but somehow, it ended up as *a winner.*"
+    }
+   ]
+  }
+ ],
+ "cuts": {
+  "demo": {
+   "format": "wide",
+   "about": "Sample for the owner, 30 December 2026: the hook, the sting and two graphics from later. No voice.",
+   "scenes": [
+    "h-tv",
+    "h-cap",
+    "h-flood",
+    "h-riot",
+    "h-question",
+    "ident",
+    "s-days",
+    "s-sheet"
+   ]
+  }
+ }
+}
