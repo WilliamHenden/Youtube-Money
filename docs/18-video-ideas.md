@@ -1,5 +1,7 @@
 # Video ideas bank
 
+*Shorts have their own list since 30 December: `docs/21-shorts-ideas.md`.*
+
 *Started 7 December 2026, when the owner said the channel may make about 100 videos in the next year, so it needs a steady supply of ideas. Every figure below is from memory and must be checked and sourced before it goes in a script. Before a topic is picked, run `tools/yt_search.py` on it to see what's already out there (docs/07's lesson: the topic alone won't carry a video; it needs a fresh angle).*
 
 Three loose series, so the channel builds recognisable formats:
