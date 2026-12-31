@@ -1,17 +1,15 @@
 # Video 5 (draft 1): The Pepsi Riots: A Deadly Jackpot
 
-> **Everything for the owner is on one page (30 December):** https://claude.ai/artifact/84n6P3C6yrgjgD4F1SqjGv (slug 3936fdc7-c35d-4979-9add-41373f120293): a one-minute sample of the opening, three thumbnail ideas, the script and the Shorts. After changing this file, run `page/build.py` and republish `out/pepsi-riots-page/` to the same link. How the sample was made (no voice, no credits): `build_demo.sh`, `script.json` cut `demo`, graphics in `templates-h.tsx` (`tvnumber`, `capspin`, `capflood`, `capsheet`, `workdays`); thumbnails: `make_thumbnails.py`.
+> **Progress (31 December 2026):** script approved. Storyboard `make_script.py` (60 scenes, 10 min 12 s), narrated by James (about 9,500 credits), three more graphics in `templates-h.tsx` (`capparts`, `billscale`, `notproven`), music by Kevin MacLeod (CC BY, not AI-made), thumbnails redone (`make_thumbnails.py`, `packaging.md`), `description.txt`, `upload.json`. The draft render is half resolution: `render.mjs pepsi-riots --scale 0.5 --out ../../out/pepsi-riots-draft-raw.mp4`, then `pipeline/master.sh pepsi-riots-draft`. **Next:** the owner watches the draft on the review page (item `pepsi-main`) and picks a thumbnail; then the full-quality render. **The three Shorts (section 5) are on hold** while the owner settles the new Shorts style; no voice recorded for them.
 >
-> **The same script as a document the owner can comment on:** https://claude.ai/artifact/Mqqra8u36muZ5hV1q4Gfnz (a Claude Doc; check it for comments and edits before changing this file).
->
-> **Progress (27 December 2026):** fact sheet and script draft 1 written; the `fact-checker` agent's findings are applied, then the 1993 newspaper stories were read and the script improved from them. No voice, footage or renders made. **Next:** the owner approves or changes the script; then the rows marked ⚠ that can be opened; then narration.
+> Earlier pages, now replaced by the review page: https://claude.ai/artifact/84n6P3C6yrgjgD4F1SqjGv (sample opening and first thumbnails; `page/` and `build_demo.sh` belonged to it) and https://claude.ai/artifact/Mqqra8u36muZ5hV1q4Gfnz (the script as a document).
 
 **Status: SCRIPT APPROVED BY THE OWNER (31 December 2026). In production.** The owner didn't love the first thumbnail ideas: they must look like the earlier videos'.
 
 - **Title (owner, 27 December):** The Pepsi Riots: A Deadly Jackpot. The owner wants the deaths to be the hook.
 - **Demand (`tools/yt_search.py`, 27 December):** Bloomberg Originals 1.05M views (13 min, 6 years old); a 4-minute local video 180K; several tiny channels in the last two months. The owner's earlier check found one at 12.6M.
 - **Our angle:** one real family who thought they had won, a price in days of work (27 years against five days), and the part most tellings skip: nobody has shown who threw the grenades, and police once accused the company itself.
-- **Thumbnail ideas (30 December, owner to pick; A recommended):** `out/pepsi-riots-thumbnails/`: A "YOU WON!", B "DEADLY JACKPOT", C "800,000 WINNERS". The first idea was: a bottle cap reading "349" in the foreground, a burning delivery truck at dusk behind it, and "YOU WON!" in huge letters. No Pepsi logo.
+- **Thumbnails:** `packaging.md` (redone 31 December).
 - **The question:** How did a competition on a bottle of Pepsi turn deadly?
 - **The answer, in two sentences:** Pepsi announced a losing number, already printed on up to 800,000 caps, as the winner of a million pesos, then refused to pay and offered about $20 instead. Most of the protests were peaceful, but some people turned violent, and two grenade attacks killed at least five people.
 - **Narrator:** James.
