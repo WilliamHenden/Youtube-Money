@@ -18,7 +18,7 @@ shared_read: 2026-12-22
 - **Shorts have one house style now** (owner, 31 Dec): the penny 3D look, the same little man, a question first, then a loop (docs/05). New page with the fixed penny Short, matching opening pictures and eleven scripts: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx (list: `docs/21-shorts-ideas.md`).
 - **Singapore's viewer numbers are in** (31 Dec): 45.5% still watching at 0:56, then a long flat middle. Lessons: `docs/22-viewer-numbers.md`.
 - **Subscribe line picked** (23 Dec): one fixed line and recording for every video after Singapore (docs/05 §5).
-- **Voice credits:** 22,683 left (31 Dec, after the Pepsi narration and six Shorts voice tests); next reset 17 January.
+- **Voice credits:** 21,688 left (31 Dec, after the Cash Machine Short); next reset 17 January.
 - Around 20 December: check the America thumbnail test and the click-through rates.
 
 ## Video queue
@@ -37,6 +37,7 @@ shared_read: 2026-12-22
 - published: Short: One Fire Made Singapore a Nation of Homeowners (20:00 UK; https://youtu.be/f-gNirHOfNg; on 2026-12-27)
 - published: Short: In Singapore, 20% of Your Pay Is Gone Before Payday (20:00 UK; https://youtu.be/DKKnCCImqjI; on 2026-12-29)
 - scheduled: Short: In Singapore, Your Home Has an Expiry Date (20:00 UK; https://youtu.be/tumVowqDxwI; on 2027-01-01)
+- draft review: Short: The Cash Machine, wishes 1 to 3: a billion dollars (39 s, half-resolution draft; new series format; `projects/shorts-lab/wish/README.md`; since 2026-12-31)
 - draft review: The Pepsi Riots: A Deadly Jackpot (draft 2, 10 min 2 s, half resolution, on the review page with draft 1 beside it: quicker into the story and no spoken subscribe ask, from Singapore's viewer numbers; three thumbnails to pick from; script approved 31 Dec; its Shorts are on hold; since 2026-12-31; review: out/pepsi-riots-thumbnails/compare-with-earlier.jpg)
 - idea: Japan's debt, the test of "owing yourself" (ranked 3rd)
 - idea: Zimbabwe's $100 trillion note (ranked 4th)
@@ -44,7 +45,7 @@ shared_read: 2026-12-22
 ## Next steps
 - Owner: watch Pepsi draft 2 on the review page, approve it or ask for changes, and pick a thumbnail: https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW
 - Then: full-quality Pepsi render, and the upload once the owner agrees a date.
-- Owner: pick a voice for the Shorts and tick which of the eleven to make first: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx
+- Owner: watch the Cash Machine Short (draft 1) and say whether this is the Shorts series; the voice (Axell) can be swapped. Other voices to compare: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx
 - First Short after Singapore: test one directed line against a natural one, owner picks by ear (docs/13, "Directed lines").
 - Owner: send YouTube Studio screenshots each week (impressions, click-through rate, average view duration, first-minute retention) for each video (docs/19).
 - Owner: add the Dubai video to the America video's end screen, or leave both on "Best for viewer".

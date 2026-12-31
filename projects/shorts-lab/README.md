@@ -1,5 +1,7 @@
 # Shorts lab
 
+**Newest: the Cash Machine series (31 December), in `wish/`. Read `wish/README.md` first.**
+
 Where the Shorts house style lives (docs/05). Two demo Shorts were made on 30 December 2026; on 31 December the owner chose the penny (3D) look and dropped the Roman paper one. Nothing here is approved for upload.
 
 - `ideas.py`: the ideas and the first eleven with scripts (the one source; the page and `docs/21-shorts-ideas.md` are built from it: `python3 ideas.py --doc`).
