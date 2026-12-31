@@ -13,7 +13,7 @@ import { Doc, Drill, Grid, Growth, ScaleMap } from "./templates-d";
 import { DayCounter, DebtClock, DebtLine, Glitch, GroupGrid, Peg, Rates, Ratings } from "./templates-e";
 import { Deadline, Nameplate, Owners, Payslip, Receipt, Stamps } from "./templates-f";
 import { Cpf, LeaseClock } from "./templates-g";
-import { CapFlood, CapSheet, CapSpin, TvNumber, WorkDays } from "./templates-h";
+import { BillScale, CapFlood, CapParts, CapSheet, CapSpin, NotProven, TvNumber, WorkDays } from "./templates-h";
 import { F } from "../lib/theme";
 import { ease, lerp } from "../lib/anim";
 
@@ -26,7 +26,7 @@ export const TEMPLATES: Record<string, Template> = {
   debtclock: DebtClock, ratings: Ratings, glitch: Glitch, debtline: DebtLine, peg: Peg, daycounter: DayCounter, groupgrid: GroupGrid, rates: Rates,
   payslip: Payslip, receipt: Receipt, stamps: Stamps, owners: Owners, deadline: Deadline, nameplate: Nameplate,
   leaseclock: LeaseClock, cpf: Cpf,
-  tvnumber: TvNumber, capspin: CapSpin, capflood: CapFlood, capsheet: CapSheet, workdays: WorkDays,
+  tvnumber: TvNumber, capspin: CapSpin, capflood: CapFlood, capsheet: CapSheet, workdays: WorkDays, capparts: CapParts, billscale: BillScale, notproven: NotProven,
 };
 const FULL_BLEED = new Set(["photo", "clip", "map", "thumb", "placeholder", "scalemap", "drill", "document", "tvnumber", "capspin", "capflood", "capsheet"]);
 const NO_BUG = new Set(["ident", "thumb"]); // these fill the frame, so the slow camera drift is left to them

@@ -3,7 +3,8 @@ import { AbsoluteFill, Img, staticFile } from "remotion";
 import { lerp, pop, rnd, useT } from "../lib/anim";
 import { Body, C, F, Kicker, Rise, Source, Template, clamp01, ease, fmt, prog, useL, when } from "./kit";
 
-/* Templates made for the Pepsi Riots video (December 2026): tvnumber, capspin, capflood, capsheet, workdays.
+/* Templates made for the Pepsi Riots video (December 2026): tvnumber, capspin, capflood, capsheet, workdays,
+   capparts, billscale, notproven.
    No brand logos anywhere: the caps are plain gold. Wide (16:9) and tall (9:16) layouts. */
 
 /* ---------- A crown cap, drawn from the inside (the number) or the outside (plain gold) ---------- */
@@ -57,7 +58,7 @@ export const TvNumber: Template = ({ s }) => {
   const [sx, sy, sw, sh] = p.screen;
   const px = Math.min(0, Math.max(l.W - w, l.W / 2 - (sx + sw / 2) * w));
   const py = Math.min(0, Math.max(l.H - h, l.H * (l.tall ? 0.4 : 0.47) - (p.focusY ?? sy + sh / 2) * h));
-  const at = when(s, p.cue);
+  const at = p.on ? s.t0 - 1 : when(s, p.cue); // on: the number is already showing when the scene opens
   const on = prog(t, at, 0.18);
   const off = p.offCue ? prog(t, when(s, p.offCue), 0.25) : 0;
   const jitter = t < at + 0.35 ? (rnd(`j${frame}`) - 0.5) * 26 * (1 - prog(t, at, 0.35)) : 0;
@@ -183,7 +184,7 @@ export const CapFlood: Template = ({ s }) => {
           <div style={{ position: "absolute", left: l.x0, width: l.w, top: l.cy, transform: "translateY(-50%)", textAlign: "center" }}>
             <Rise at={bigAt} from="scale">
               <div style={{ fontFamily: F.head, fontWeight: 900, fontSize: l.tall ? 150 : 190, lineHeight: 0.98, letterSpacing: -5, color: C.white, textShadow: "0 10px 50px rgba(0,0,0,0.9)" }}>{p.big}</div>
-              {p.sub && <Body tone="navy" size={44} style={{ marginTop: 22, color: C.cream }}>{p.sub}</Body>}
+              {p.sub && <Rise at={p.subCue ? when(s, p.subCue) : bigAt}><Body tone="navy" size={p.subCue ? 58 : 44} style={{ marginTop: 22, color: p.subCue ? C.yellow : C.cream }}>{p.sub}</Body></Rise>}
             </Rise>
           </div>
         </>
@@ -196,7 +197,8 @@ export const CapFlood: Template = ({ s }) => {
 
 /* =====================================================================================
    CAPSHEET     props: winners (60), duds (510), pick (349), winCue, dudCue, zoomCue (camera goes to the pick, still a dud),
-                       flipCue (it turns gold), labels {win, dud, blank, before, after}
+                       flipCue (it turns gold), labels {win, dud, blank, before, after},
+                       lit (already coloured in), overview (never zooms)
    All the numbers from 000 to 999 as a sheet of caps. The pick is always a dud until flipCue.
    ===================================================================================== */
 export const CapSheet: Template = ({ s }) => {
@@ -215,7 +217,9 @@ export const CapSheet: Template = ({ s }) => {
   const cols = l.tall ? 25 : 40, rows = 1000 / cols;
   const cell = l.tall ? 23.5 : 28.5;
   const gx = l.tall ? l.cx - (cols * cell) / 2 : l.x0, gy = l.tall ? l.y0 : l.y0 - 12;
-  const wAt = when(s, p.winCue, 0, 4), dAt = when(s, p.dudCue, 1, 4), zAt = when(s, p.zoomCue, 2, 4), fAt = when(s, p.flipCue, 3, 4);
+  // lit: the winners and duds are already coloured in when the scene opens. overview: never zoom to the pick.
+  const wAt = p.lit ? s.t0 - 9 : when(s, p.winCue, 0, 4), dAt = p.lit ? s.t0 - 9 : when(s, p.dudCue, 1, 4);
+  const zAt = p.overview ? Infinity : when(s, p.zoomCue, 2, 4), fAt = p.overview ? Infinity : when(s, p.flipCue, 3, 4);
   const z = prog(t, zAt, 1.5, ease.inOut);
   const px = gx + ((pick % cols) + 0.5) * cell, py = gy + (Math.floor(pick / cols) + 0.5) * cell;
   const Z = lerp(1, l.tall ? 13 : 11, z);
@@ -337,6 +341,165 @@ export const WorkDays: Template = ({ s }) => {
       })}
       {p.note && <div style={{ position: "absolute", left: bx, width: bw, top: by + Math.ceil(years / cols) * (ch + gap) + 8, textAlign: l.tall ? "center" : "left" }}><Body tone="navy" size={28}>{p.note}</Body></div>}
       <Source s={s} />
+    </AbsoluteFill>
+  );
+};
+
+/* =====================================================================================
+   CAPPARTS     props: kicker, caps[{number, prize, code, verdict, sub, color, cue}] (one or two; code "" leaves the line blank),
+                       parts[{of: "number" | "prize" | "code", label, text, cue}] (one cap only: callouts beside it), note
+   What is printed inside a cap. One big cap with callouts, or two caps side by side: same number, one with a security code.
+   ===================================================================================== */
+const BigCap: React.FC<{ number: string; prize?: string; code?: string; codeGlow?: number; dim?: number }> = ({ number, prize, code, codeGlow = 0, dim = 0 }) => (
+  <g opacity={1 - dim}>
+    <circle cx={5} cy={10} r={100} fill="rgba(0,0,0,0.4)" />
+    <path d={RIM} fill="url(#capGold)" /><path d={RIM_IN} fill="url(#capGold2)" />
+    <circle r={76} fill="#8D6420" /><circle r={73} fill="url(#capLiner)" />
+    <text y={-2} textAnchor="middle" style={{ fontFamily: F.head, fontWeight: 900, fontSize: 60, letterSpacing: -1.5 }} fill="#B3231B">{number}</text>
+    {prize && <text y={21} textAnchor="middle" style={{ fontFamily: F.body, fontWeight: 800, fontSize: 14.5 }} fill="#1A2940">{prize}</text>}
+    {code !== undefined && (
+      <g transform="translate(0 41)">
+        <rect x={-31} y={-11.5} width={62} height={16.5} rx={3} fill={code ? `rgba(245,184,61,${0.25 + 0.6 * codeGlow})` : "none"} stroke={code ? "#8D6420" : "#B3231B"} strokeWidth={1.3} strokeDasharray={code ? undefined : "4 3"} />
+        <text y={1.5} textAnchor="middle" style={{ fontFamily: "monospace", fontWeight: 700, fontSize: 12, letterSpacing: 1.6 }} fill={code ? "#1A2940" : "#B3231B"}>{code || "no code"}</text>
+      </g>
+    )}
+  </g>
+);
+export const CapParts: Template = ({ s }) => {
+  const l = useL();
+  const { t, fps } = useT();
+  const p = s.props;
+  const caps: any[] = p.caps, two = caps.length > 1;
+  const parts: any[] = p.parts ?? [];
+  const R = two ? (l.tall ? 215 : 235) : l.tall ? 340 : 330;
+  const pos = (i: number) => two ? (l.tall ? { x: l.x0 + R + 20, y: l.y0 + 260 + i * 470 } : { x: l.cx + (i ? 1 : -1) * 420, y: l.cy - 70 }) : l.tall ? { x: l.cx, y: l.y0 + 330 } : { x: 560, y: l.cy + 10 };
+  const partY: Record<string, number> = { number: -22, prize: 16, code: 38 };
+  return (
+    <AbsoluteFill>
+      {p.kicker && <div style={{ position: "absolute", left: l.x0, width: l.w, top: l.y0 - 60, textAlign: "center" }}><Rise at={s.t0 + 0.2} from="down" dist={24}><Kicker>{p.kicker}</Kicker></Rise></div>}
+      <svg width={l.W} height={l.H} style={{ position: "absolute" }}>
+        <CapDefs />
+        {caps.map((c, i) => {
+          const g = pop(t, fps, s.t0 + 0.1 + i * 0.25, { damping: 13 });
+          const { x, y } = pos(i);
+          const glow = parts.find((q) => q.of === "code") ? prog(t, when(s, parts.find((q) => q.of === "code").cue), 0.4) : 1;
+          return <g key={i} transform={`translate(${x} ${y}) rotate(${lerp(i ? 14 : -14, two ? (i ? 3 : -3) : -3, clamp01(g)) + Math.sin(t * 0.8 + i * 2) * 0.8}) scale(${(R / 100) * Math.max(0, g)})`}><BigCap number={c.number ?? "349"} prize={c.prize} code={c.code} codeGlow={glow} /></g>;
+        })}
+        {!two && !l.tall && parts.map((q, i) => {
+          const k = prog(t, when(s, q.cue, i, parts.length), 0.45);
+          const { x, y } = pos(0);
+          const y1 = y + partY[q.of] * (R / 100), y2 = l.y0 + 110 + ((i + 0.5) * (l.h - 200)) / parts.length;
+          const x1 = x + (q.of === "number" ? 0.6 : 0.46) * R, x2 = 1010;
+          return <g key={i} opacity={k > 0 ? 1 : 0}><path d={`M${x1},${y1} L${lerp(x1, x1 + 190, k)},${lerp(y1, y1, k)} L${lerp(x1, x2, k)},${lerp(y1, y2, k)}`} fill="none" stroke={C.yellow} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round" /><circle cx={x1} cy={y1} r={9} fill={C.yellow} /></g>;
+        })}
+      </svg>
+      {two && caps.map((c, i) => {
+        const { x, y } = pos(i);
+        const at = when(s, c.cue, i, 2);
+        return (
+          <div key={i} style={l.tall ? { position: "absolute", left: x + R + 40, width: l.x1 - x - R - 40, top: y - 90 } : { position: "absolute", left: x - 380, width: 760, top: y + R + 26, textAlign: "center" }}>
+            <Rise at={at} from="scale">
+              <div style={{ fontFamily: F.head, fontWeight: 900, fontSize: l.tall ? 64 : 78, lineHeight: 1.02, letterSpacing: -2, color: c.color === "red" ? C.red : c.color === "cream" ? C.cream : C.yellow }}>{c.verdict}</div>
+              {c.sub && <Body tone="navy" size={l.tall ? 32 : 36} style={{ marginTop: 10, color: C.cream }}>{c.sub}</Body>}
+            </Rise>
+          </div>
+        );
+      })}
+      {!two && parts.map((q, i) => (
+        <div key={i} style={l.tall ? { position: "absolute", left: l.x0, width: l.w, top: l.y0 + 690 + i * 130, textAlign: "center" } : { position: "absolute", left: 1040, width: 760, top: l.y0 + 110 + ((i + 0.5) * (l.h - 200)) / parts.length, transform: "translateY(-50%)" }}>
+          <Rise at={when(s, q.cue, i, parts.length) + 0.2}>
+            <div style={{ fontFamily: F.head, fontWeight: 900, fontSize: l.tall ? 54 : 66, lineHeight: 1.05, letterSpacing: -1.5, color: C.white }}>{q.label}</div>
+            {q.text && <Body tone="navy" size={l.tall ? 32 : 38} style={{ marginTop: 8, color: C.cream }}>{q.text}</Body>}
+          </Rise>
+        </div>
+      ))}
+      {p.note && <div style={{ position: "absolute", right: l.W - l.x1, top: 56, opacity: prog(t, s.t0 + 0.8, 0.5) }}><Body tone="navy" size={24}>{p.note}</Body></div>}
+    </AbsoluteFill>
+  );
+};
+
+/* =====================================================================================
+   BILLSCALE    props: kicker, bill {value, big, text, cue}, whole {value, big, text, cue}, dot {value, big, text, cue}, source
+   Three amounts drawn to scale by area: the bill, the whole economy it is a part of, and a budget so small it is a speck.
+   ===================================================================================== */
+export const BillScale: Template = ({ s }) => {
+  const l = useL();
+  const { t, fps } = useT();
+  const p = s.props;
+  const bAt = when(s, p.bill.cue, 0, 3), wAt = when(s, p.whole.cue, 1, 3), dAt = when(s, p.dot.cue, 2, 3);
+  const RW = l.tall ? 330 : 335;
+  const RB = RW * Math.sqrt(p.bill.value / p.whole.value), RD = Math.max(1.6, RW * Math.sqrt(p.dot.value / p.whole.value));
+  const zoomOut = prog(t, wAt - 0.1, 1.0, ease.inOut);
+  const S = lerp(1.32, 1, zoomOut);
+  const cx = l.tall ? l.cx : 560, cy = l.tall ? l.y0 + 370 : l.cy + 5;
+  const g = pop(t, fps, bAt - 0.15, { damping: 15 });
+  const by = cy + (RW - RB) * zoomOut - 6 * zoomOut;
+  const dx = cx + RW * 0.8, dy = cy - RW * 0.93;
+  const lab = (o: any, at: number, color: string, i: number) => (
+    <Rise key={i} at={at} from="left" style={{ display: "flex", gap: 24, alignItems: "flex-start" }}>
+      <div style={{ width: 26, height: 26, borderRadius: 26, background: color, marginTop: l.tall ? 16 : 24, flex: "none" }} />
+      <div><div style={{ fontFamily: F.head, fontWeight: 900, fontSize: l.tall ? 62 : 82, lineHeight: 1.05, letterSpacing: -2, color: C.white }}>{o.big}</div><Body tone="navy" size={l.tall ? 29 : 34} style={{ color: C.cream }}>{o.text}</Body></div>
+    </Rise>
+  );
+  return (
+    <AbsoluteFill>
+      <svg width={l.W} height={l.H} style={{ position: "absolute" }}>
+        <defs>
+          <radialGradient id="bsBill" cx="0.38" cy="0.3" r="0.85"><stop offset="0" stopColor="#FFE9A8" /><stop offset="0.55" stopColor={C.yellow} /><stop offset="1" stopColor="#B87C1C" /></radialGradient>
+          <radialGradient id="bsWhole" cx="0.4" cy="0.3" r="0.9"><stop offset="0" stopColor="#3D5478" /><stop offset="1" stopColor="#1F2F4A" /></radialGradient>
+        </defs>
+        <g opacity={zoomOut}><circle cx={cx} cy={cy} r={RW * lerp(0.8, 1, zoomOut)} fill="url(#bsWhole)" stroke="#6C85AE" strokeWidth={3} /></g>
+        <circle cx={cx} cy={by} r={RB * S * Math.max(0, g)} fill="url(#bsBill)" />
+        {t > bAt && <text x={cx} y={by + 26} textAnchor="middle" opacity={prog(t, bAt + 0.1, 0.3)} style={{ fontFamily: F.head, fontWeight: 900, fontSize: 86 * S, letterSpacing: -3 }} fill={C.navy}>{p.bill.big.split(" ")[0]}</text>}
+        {t > dAt && (
+          <g>
+            <circle cx={dx} cy={dy} r={RD} fill={C.red} />
+            <circle cx={dx} cy={dy} r={lerp(120, 30, prog(t, dAt, 0.7, ease.out))} fill="none" stroke={C.red} strokeWidth={5} opacity={prog(t, dAt, 0.2)} />
+          </g>
+        )}
+      </svg>
+      {p.kicker && <div style={{ position: "absolute", left: l.x0, width: l.w, top: l.y0 - 60, textAlign: "center" }}><Rise at={s.t0 + 0.2} from="down" dist={24}><Kicker>{p.kicker}</Kicker></Rise></div>}
+      <div style={l.tall ? { position: "absolute", left: l.x0 + 60, width: l.w - 60, top: l.y0 + 730, display: "flex", flexDirection: "column", gap: 14 } : { position: "absolute", left: 1010, width: 790, top: l.y0 + 70, display: "flex", flexDirection: "column", gap: 40 }}>
+        {lab(p.bill, bAt, C.yellow, 0)}{lab(p.whole, wAt + 0.3, "#6C85AE", 1)}{lab(p.dot, dAt, C.red, 2)}
+      </div>
+      <Source s={s} />
+    </AbsoluteFill>
+  );
+};
+
+/* =====================================================================================
+   NOTPROVEN    props: kicker, cards[{who, text, cue}], stampCue (stamps land one after another), stamp ("NOT PROVEN"), foot, footCue
+   Who was accused: name cards pinned in a row, then the same stamp lands on every one of them.
+   ===================================================================================== */
+export const NotProven: Template = ({ s }) => {
+  const l = useL();
+  const { t, fps } = useT();
+  const p = s.props;
+  const cards: any[] = p.cards, n = cards.length;
+  const sAt = p.noStamp ? Infinity : when(s, p.stampCue, 2, 3);
+  const cw = l.tall ? l.w - 40 : (l.w - 60 * (n - 1)) / n, ch = l.tall ? 250 : 430;
+  return (
+    <AbsoluteFill>
+      {p.kicker && <div style={{ position: "absolute", left: l.x0, width: l.w, top: l.y0 - 50, textAlign: "center" }}><Rise at={s.t0 + 0.15} from="down" dist={24}><Kicker>{p.kicker}</Kicker></Rise></div>}
+      {cards.map((c, i) => {
+        const at = c.cue ? when(s, c.cue) : s.t0 + 0.2 + i * 0.35;
+        const g = pop(t, fps, at, { damping: 14 });
+        const k = sAt + i * 0.38;
+        const st = Math.min(1, pop(t, fps, k, { damping: 12, stiffness: 260 }));
+        const x = l.tall ? l.x0 + 20 : l.x0 + i * (cw + 60), y = l.tall ? l.y0 + 50 + i * (ch + 40) : l.y0 + 90;
+        const rot = [-2, 1.4, -1][i % 3];
+        return (
+          <div key={i} style={{ position: "absolute", left: x, top: y, width: cw, height: ch, transform: `rotate(${rot}deg) scale(${Math.max(0, g)})`, opacity: t < at ? 0 : 1 }}>
+            <div style={{ position: "absolute", inset: 0, background: "linear-gradient(160deg, #F6EFDF, #DCCFB2)", borderRadius: 10, boxShadow: "0 26px 60px rgba(0,0,0,0.5)", padding: l.tall ? "44px 40px" : "70px 40px 40px", boxSizing: "border-box", textAlign: "center" }}>
+              <div style={{ fontFamily: F.head, fontWeight: 900, fontSize: l.tall ? 52 : 56, lineHeight: 1.08, letterSpacing: -1.5, color: C.navy }}>{c.who}</div>
+              {c.text && <div style={{ fontFamily: F.body, fontWeight: 600, fontSize: l.tall ? 30 : 33, lineHeight: 1.3, color: "#46536A", marginTop: 16 }}>{c.text}</div>}
+            </div>
+            <div style={{ position: "absolute", left: "50%", top: -14, width: 34, height: 34, marginLeft: -17, borderRadius: 34, background: "radial-gradient(circle at 35% 30%, #FF9A8C, #B3231B)", boxShadow: "0 8px 12px rgba(0,0,0,0.4)" }} />
+            {t >= k && <div style={{ position: "absolute", left: 0, right: 0, bottom: l.tall ? 14 : 44, display: "flex", justifyContent: "center" }}><div style={{ transform: `rotate(-7deg) scale(${lerp(2, 1, st)})`, opacity: clamp01((t - k) * 9), border: "6px solid #B3231B", borderRadius: 10, padding: "8px 24px", fontFamily: F.head, fontWeight: 900, fontSize: l.tall ? 48 : 54, letterSpacing: 2, color: "#B3231B", background: "rgba(246,239,223,0.75)", whiteSpace: "nowrap" }}>{p.stamp ?? "NOT PROVEN"}</div></div>}
+          </div>
+        );
+      })}
+      {p.foot && <div style={{ position: "absolute", left: l.x0, width: l.w, top: l.tall ? l.y1 - 60 : l.y0 + 575, textAlign: "center" }}><Rise at={when(s, p.footCue)}><div style={{ fontFamily: F.head, fontWeight: 900, fontSize: l.tall ? 52 : 68, letterSpacing: -2, color: C.yellow }}>{p.foot}</div></Rise></div>}
     </AbsoluteFill>
   );
 };

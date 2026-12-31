@@ -74,5 +74,41 @@
  "el-sg-ending": {
   "credit": null,
   "note": "Made for the channel with ElevenLabs Music v2.5 (paid plan, commercial use allowed); no credit needed. Singapore video, reflective piano and strings ending. 18 December 2026."
+ },
+ "lightless-dawn": {
+  "title": "Lightless Dawn",
+  "author": "Kevin MacLeod (incompetech.com)",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lightless%20Dawn.mp3",
+  "credit": "\"Lightless Dawn\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+  "downloaded": "2026-12-31"
+ },
+ "impact-prelude": {
+  "title": "Impact Prelude",
+  "author": "Kevin MacLeod (incompetech.com)",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Prelude.mp3",
+  "credit": "\"Impact Prelude\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+  "downloaded": "2026-12-31"
+ },
+ "rising-tide": {
+  "title": "Rising Tide",
+  "author": "Kevin MacLeod (incompetech.com)",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Rising%20Tide.mp3",
+  "credit": "\"Rising Tide\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+  "downloaded": "2026-12-31"
+ },
+ "bittersweet": {
+  "title": "Bittersweet",
+  "author": "Kevin MacLeod (incompetech.com)",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bittersweet.mp3",
+  "credit": "\"Bittersweet\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+  "downloaded": "2026-12-31"
  }
 }
