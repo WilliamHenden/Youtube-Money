@@ -1,15 +1,15 @@
-Built check: pepsi-riots / full  (602.4 s, 59 scenes)
+Built check: pepsi-riots / full  (590.9 s, 57 scenes)
   PASS  No still held over about 7 s (use 'shots', footage first)
   PASS  No scene over 20 s without a change of picture
-  PASS  Footage over photos: 21 scenes with footage, 3 with stills only
+  PASS  Footage over photos: 22 scenes with footage, 3 with stills only
   PASS  No clip or photo comes back within 60 s of cutting away from it
   PASS  No part cards
   WARN  Captions show numbers as digits (1 to check)
           > and that his bosses had expected *a few thousand* people at most.
   PASS  No placeholder scenes left
-  PASS  Long enough for mid-video adverts (10.0 min, 8 at least)
-  WARN  Length: 1638 words (aim 1330 to 1550, about 8 to 9 minutes)
-  WARN  Sentence length: average 15.8 words, 3 over 30
+  PASS  Long enough for mid-video adverts (9.8 min, 8 at least)
+  WARN  Length: 1616 words (aim 1330 to 1550, about 8 to 9 minutes)
+  WARN  Sentence length: average 16.2 words, 3 over 30
           > In that shack in Manila, Victoria Angelo spread her collection of caps out on the table and screamed
           > "Even if I die here," she told a reporter, "my ghost will come to fight Pepsi." Then, on the thirtee
           > In twenty twenty, Pepsi's parent company in America said it deeply regretted "any pain and suffering
@@ -18,10 +18,10 @@ Built check: pepsi-riots / full  (602.4 s, 59 scenes)
   WARN  Jargon: check each is explained the first time it's said: security
   PASS  One-word rhetorical questions: none
   PASS  Questions in the story: 1 (2 at most)
-          > So how did a competition on a bottle of Pepsi turn deadly?
+          > So how did a competition on a bottle of Pepsi turn deadly, and who was really to blame?
   PASS  The opening question is never asked again
   PASS  No chapter announcements
   WARN  Subscribe moment uses the fixed line: "If you're enjoying this, you could always subscribe. It'll be the cheapest thing you do all day."
   PASS  Outro: "Thanks for watching.", a beat, then "Subscribe to keep up with the latest money stories."
-  PASS  description.txt is 3,329 characters (YouTube's limit is 5,000)
+  PASS  description.txt is 3,311 characters (YouTube's limit is 5,000)
 standards check: 15 passed, 5 to look at, 0 failed

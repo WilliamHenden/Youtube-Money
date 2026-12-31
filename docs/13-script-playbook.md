@@ -12,6 +12,22 @@ I looked for research on three things: what keeps viewers watching, how to write
 - **"AI tells"** is opinion, but consistent: listeners notice sentence patterns and structure more than single words.
 - **ElevenLabs guidance** is from ElevenLabs' own documentation and its connector's model guide.
 
+## 0. One question that builds to an answer (owner, 31 December 2026; permanent, every long video)
+
+The owner and their dad on Singapore: interesting and good to look at, but "a constant stream of info". It never felt "like an important question was being answered or something was building up". So every long video is built round **one question**, before a line is written.
+
+1. **The question matters and can be answered.** It has something at stake for people (who was to blame, who pays, will they lose it), not just "how did X happen". Write it at the top of the outline, with the answer in two sentences under it. If the honest answer is "nobody knows", choose the question so there is still a real answer to give (Pepsi: who was to blame for the mistake, and what is known about the killings).
+2. **The hook asks it and doesn't answer it.** Cut from the hook anything that gives the answer away.
+3. **It stays open until about the last minute and a half.** If the viewer knows the answer by halfway, the order is wrong.
+4. **Every section raises the stakes or turns the story.** In the outline each section gets three notes: *what we now know, what is still open, why it's worse (or stranger) than before.* A section that only adds facts is cut, shortened, or moved.
+5. **The biggest moment comes late,** at about 70 to 85% of the way through. Nothing calmer sits between it and the answer except the fallout. Events may be told out of date order to get this, as long as the dates are said plainly.
+6. **Quiet moments:** a held pause just before the big turn and just after the worst moment. Two to five in a video.
+7. **Music follows the shape:** the hook's music comes back when the question is about to be answered; silence for the worst moment and the verdict.
+8. **The ending answers the question,** as a statement. It isn't a recap of what the viewer just watched.
+9. **Someone to care about** from the first minute to the last line.
+
+**Check before showing the owner:** tell the story in five "but" or "so" sentences. If it only works with "and then", it's a list. Worked example: `projects/pepsi-riots/brief.md`, sections 2 and 3b.
+
 ## 1. Shape: what keeps people listening
 
 1. **The first sentence keeps the title's promise** and carries the most surprising true fact. No greeting, no "in this video". **The hook's question comes within the first 10 to 15 seconds (owner, 9 December 2026):** one specific question or surprising fact the viewer needs answered, not a general introduction. Put the scene-setting after the title. The ending pays the hook off, without asking the question again (the Dubai hook "If you've ever had a holiday there, the answer might be you" is paid off by "if you've ever stayed in a Dubai hotel, you've helped pay for it").
@@ -101,8 +117,8 @@ The channel's narrator is ElevenLabs "James - English Story Teller" (`GrVxA7Ub86
 ## 8. Method for each script
 
 1. Start from the owner's angle and the fact sheet. Add no fact without a source.
-2. Write the question the video answers, then the answer in two sentences. If the answer is dull, the angle is wrong.
-3. Outline the sections with a word budget (about 1,400 in total).
+2. Write the question the video answers, then the answer in two sentences (section 0). If the answer is dull, the angle is wrong.
+3. Outline the sections with a word budget (about 1,400 in total), and for each one: what we now know, what is still open, why it's worse than before (section 0).
 4. Write the hook three ways and pick one.
 5. Write the body section by section, ending each on an open loop.
 6. Run the checks: `pipeline/check.py <id>` (section 5's list, sentence lengths, questions, the outro, word count), numbers per sentence, and every claim against the fact sheet. Then run the `fact-checker` agent (`.claude/agents/fact-checker.md`) and fix what it finds before the owner sees the script.
