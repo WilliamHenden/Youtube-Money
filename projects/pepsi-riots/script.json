@@ -82,9 +82,6 @@
   "jeepney-2": {
    "pixabay": 4951856
   },
-  "jeepney-3": {
-   "pixabay": 388826
-  },
   "classroom": {
    "pixabay": 2093744
   },
@@ -99,9 +96,6 @@
   },
   "protest-smoke": {
    "pixabay": 6129239
-  },
-  "candle-roses": {
-   "pixabay": 4587034
   },
   "flag": {
    "pixabay": 1195394
@@ -125,6 +119,9 @@
   },
   "boats": {
    "pixabay": 278802
+  },
+  "pasig": {
+   "pixabay": 298216
   },
   "cebu": {
    "pixabay": 380571
@@ -186,9 +183,6 @@
   "crowd-above": {
    "pixabay": 6387
   },
-  "night-walk": {
-   "pixabay": 21492
-  },
   "candle-red": {
    "pixabay": 141825
   },
@@ -197,9 +191,6 @@
   },
   "typewriter": {
    "pixabay": 25834
-  },
-  "warehouse": {
-   "pixabay": 154950
   },
   "police-light": {
    "pixabay": 7315
@@ -361,6 +352,7 @@
     "title": "Victoria Angelo",
     "titleCue": "fvic",
     "overlayUntil": "fmum",
+    "kickerUntil": "fnews",
     "shots": [
      {
       "clip": "manila-dusk"
@@ -370,12 +362,21 @@
       "cue": "fmum"
      },
      {
-      "photo": "tricycles",
-      "cue": "fjuan"
+      "clip": "pasig",
+      "cue": "fpoor"
      },
      {
       "clip": "wheel",
+      "cue": "fjuan"
+     },
+     {
+      "photo": "tricycles",
       "cue": "ffour"
+     },
+     {
+      "clip": "newspaper",
+      "cue": "fnews",
+      "old": true
      }
     ]
    },
@@ -385,12 +386,16 @@
      "show": "One of those bottle caps belonged to a woman called *Victoria Angelo.*"
     },
     {
-     "say": "{fmum}She was a mother of five, she was out of work, | and she lived in a shack with a tin roof in one of the poorest parts of Manila.",
+     "say": "{fmum}She was a mother of five, she was out of work, | and she lived in a shack with a tin roof in {fpoor}one of the poorest parts of Manila.",
      "show": "She was *a mother of five,* she was out of work, | and she lived in *a shack with a tin roof* in one of the poorest parts of Manila."
     },
     {
      "say": "Her husband, {fjuan}Juanito, pedalled passengers around in a three-wheeled cab, | and he made {ffour}about four dollars a day.",
      "show": "Her husband, *Juanito,* pedalled passengers around in a three-wheeled cab, | and he made about *$4 a day.*"
+    },
+    {
+     "say": "{fnews}An American newspaper told their story in nineteen ninety-three.",
+     "show": "An American newspaper told their story in *1993.*"
     }
    ]
   },
@@ -405,10 +410,6 @@
     "cue": "fad"
    },
    "lines": [
-    {
-     "say": "An American newspaper told their story in nineteen ninety-three.",
-     "show": "An American newspaper told their story in *1993.*"
-    },
     {
      "say": "Pepsi's adverts said, {fad}\"Today, you could be a millionaire,\" | and the whole family was hooked.",
      "show": "Pepsi's adverts said, *\"Today, you could be a millionaire,\"* | and the whole family was *hooked.*"
@@ -617,11 +618,11 @@
    },
    "lines": [
     {
-     "say": "It worked brilliantly.",
+     "say": "It {n10}worked brilliantly.",
      "show": "It worked *brilliantly.*"
     },
     {
-     "say": "Pepsi's sales in the Philippines reportedly went from {n10}about ten million dollars a month {n14}to fourteen million.",
+     "say": "Pepsi's sales in the Philippines reportedly went from about ten million dollars a month {n14}to fourteen million.",
      "show": "Pepsi's sales in the Philippines reportedly went from about *$10 million* a month to *$14 million.*"
     }
    ]
@@ -696,6 +697,8 @@
    "tone": "navy",
    "props": {
     "overview": true,
+    "intro": "000 to 999",
+    "introText": "picked in advance by a firm in Mexico",
     "winCue": "nwin",
     "dudCue": "ndud",
     "labels": {
@@ -727,7 +730,7 @@
      {
       "number": "349",
       "prize": "1,000,000 pesos",
-      "code": "K72XF"
+      "code": "L-1234-AB"
      }
     ],
     "note": "Illustration: the code is an example",
@@ -814,16 +817,16 @@
       "photo": "caps-gold"
      },
      {
+      "photo": "caps-red",
+      "cue": "tcaps"
+     },
+     {
       "photo": "classroom",
       "cue": "tschool"
      },
      {
       "photo": "jeepney-2",
       "cue": "tjeep"
-     },
-     {
-      "photo": "jeepney-3",
-      "cue": "tinstead"
      },
      {
       "photo": "stilt-homes",
@@ -833,7 +836,7 @@
    },
    "lines": [
     {
-     "say": "In that shack in Manila, Victoria Angelo spread her collection of caps out on the table and screamed, | {tscream}\"We are a millionaire!\"",
+     "say": "In that shack in Manila, Victoria Angelo spread {tcaps}her collection of caps out on the table and screamed, | {tscream}\"We are a millionaire!\"",
      "show": "In that shack in Manila, Victoria Angelo spread her collection of caps out on the table and screamed, | *\"We are a millionaire!\"*"
     },
     {
@@ -841,7 +844,7 @@
      "show": "She told her children that they could *finish school* and go to *college.*"
     },
     {
-     "say": "{tjeep}She told her husband that he could buy a jeep | and {tinstead}carry passengers in that instead.",
+     "say": "{tjeep}She told her husband that he could buy a jeep | and carry passengers in that instead.",
      "show": "She told her husband that he could *buy a jeep* | and carry passengers in that instead."
     },
     {
@@ -905,7 +908,7 @@
      "text": "Pepsi's budget for the prizes",
      "cue": "tbudget"
     },
-    "source": "Drawn to scale. Economy: World Bank, 1992. Bill: Bangkok Post, 1993"
+    "source": "Drawn to scale. Economy: World Bank, 1992. Bill: Time, 1993"
    },
    "lines": [
     {
@@ -917,7 +920,7 @@
      "show": "That's *more than half* of everything the Philippine economy produced that year."
     },
     {
-     "say": "Pepsi's budget for the prizes {tbudget}was two million.",
+     "say": "{tbudget}Pepsi's budget for the prizes was two million.",
      "show": "Pepsi's budget for the prizes was *$2 million.*"
     }
    ]
@@ -1001,7 +1004,7 @@
      0.315
     ],
     "number": "349",
-    "cue": "gread",
+    "on": true,
     "label": "LAST NIGHT'S NUMBER"
    },
    "lines": [
@@ -1010,7 +1013,7 @@
      "show": "*Imagine* standing in that crowd."
     },
     {
-     "say": "You've got the number {gread}they read out on television, | and you've spent the night deciding what to do with the money.",
+     "say": "You've got the number they read out on television, | and you've spent the night deciding what to do with the money.",
      "show": "You've got *the number they read out* on television, | and you've spent the night deciding *what to do with the money.*"
     }
    ]
@@ -1026,7 +1029,7 @@
      {
       "number": "349",
       "prize": "1,000,000 pesos",
-      "code": "K72XF",
+      "code": "L-1234-AB",
       "verdict": "A winner",
       "sub": "with the security code",
       "cue": "gcode"
@@ -1036,7 +1039,7 @@
       "prize": "1,000,000 pesos",
       "code": "",
       "verdict": "The wrong cap",
-      "sub": "without it",
+      "sub": "no security code",
       "color": "red",
       "cue": "gwrong"
      }
@@ -1072,7 +1075,8 @@
      },
      {
       "clip": "boardroom",
-      "cue": "gmeet"
+      "cue": "gmeet",
+      "start": 5
      },
      {
       "photo": "manila-bay",
@@ -1163,7 +1167,7 @@
      {
       "label": "Paid out, 500 pesos at a time",
       "value": 8.9,
-      "display": "nearly $9m",
+      "display": "$8.9m",
       "color": "yellow",
       "highlight": true,
       "cue": "g9"
@@ -1173,11 +1177,11 @@
    },
    "lines": [
     {
-     "say": "More than four hundred and eighty-six thousand turned up.",
+     "say": "{gbud}More than four hundred and eighty-six thousand turned up.",
      "show": "More than *486,000* turned up."
     },
     {
-     "say": "It cost Pepsi {g9}nearly nine million dollars, | which was more than four times {gbud}its whole prize budget.",
+     "say": "It cost Pepsi {g9}nearly nine million dollars, | which was more than four times its whole prize budget.",
      "show": "It cost Pepsi *nearly $9 million,* | which was *more than 4 times* its whole prize budget."
     }
    ]
@@ -1318,11 +1322,7 @@
     "titleCue": "rpac",
     "shots": [
      {
-      "photo": "candle-roses"
-     },
-     {
-      "clip": "night-walk",
-      "cue": "rstill"
+      "clip": "window-rain"
      }
     ]
    },
@@ -1332,7 +1332,7 @@
      "show": "*Paciencia Salem* was 64, | and she said her husband had died of *heart failure* at one of the rallies."
     },
     {
-     "say": "{rstill}She was still going to them.",
+     "say": "She was still going to them.",
      "show": "She was *still going* to them."
     }
    ]
@@ -1371,7 +1371,7 @@
     "countries": [
      {
       "name": "Philippines",
-      "color": "yellow"
+      "color": "muted"
      }
     ],
     "points": [
@@ -1440,7 +1440,7 @@
     "countries": [
      {
       "name": "Philippines",
-      "color": "yellow"
+      "color": "muted"
      }
     ],
     "points": [
@@ -1539,6 +1539,7 @@
    "sound": "none",
    "props": {
     "kicker": "The investigators' report, December 1993",
+    "caption": "Illustrative footage",
     "title": "It accused Pepsi's own company",
     "titleCue": "wacc",
     "overlayUntil": "wthree",
@@ -1547,8 +1548,9 @@
       "clip": "typewriter"
      },
      {
-      "clip": "warehouse",
-      "cue": "whire"
+      "clip": "riot-night",
+      "cue": "whire",
+      "start": 3
      },
      {
       "clip": "police-light",
@@ -1613,7 +1615,7 @@
       "who": "The protesters"
      },
      {
-      "who": "Pepsi's company in the Philippines"
+      "who": "Pepsi's own company"
      },
      {
       "who": "A rival drinks company"
@@ -1652,17 +1654,27 @@
   },
   {
    "id": "c-22k",
-   "template": "number",
+   "template": "split",
    "tone": "navy",
    "props": {
-    "label": "People who took legal action against Pepsi",
-    "value": 22000,
-    "prefix": "about ",
-    "cue": "c22"
+    "left": {
+     "label": "To settle the money",
+     "value": 14,
+     "suffix": " years",
+     "cue": "c14",
+     "color": "cream"
+    },
+    "right": {
+     "label": "Took legal action",
+     "value": 22000,
+     "prefix": "~",
+     "cue": "c22",
+     "color": "yellow"
+    }
    },
    "lines": [
     {
-     "say": "The fight over the money was settled in the end, | but it took fourteen years.",
+     "say": "The fight over the money was settled in the end, | but {c14}it took fourteen years.",
      "show": "The fight over the money was settled in the end, | but it took *14 years.*"
     },
     {
@@ -1802,7 +1814,7 @@
    },
    "lines": [
     {
-     "say": "In twenty twenty, Pepsi's parent company in America said it deeply regretted | {cpain}\"any pain and suffering our mistake caused the people of the Philippines.\"",
+     "say": "In twenty twenty, Pepsi's parent company in America {cpain}said it deeply regretted | \"any pain and suffering our mistake caused the people of the Philippines.\"",
      "show": "In *2020,* Pepsi's parent company in America said it deeply regretted | *\"any pain and suffering our mistake caused the people of the Philippines.\"*"
     }
    ]
@@ -1856,7 +1868,7 @@
    },
    "lines": [
     {
-     "say": "People who thought they'd won as much as {a40}forty thousand dollars | were offered {a20}twenty.",
+     "say": "People who thought they'd {a40}won as much as forty thousand dollars | were offered {a20}twenty.",
      "show": "People who thought they'd won as much as *$40,000* | were offered *$20.*"
     },
     {
@@ -1873,6 +1885,7 @@
    "props": {
     "title": "Read the small print first",
     "titleCue": "afirst",
+    "overlayUntil": "ajack",
     "shots": [
      {
       "clip": "page"
@@ -1917,6 +1930,8 @@
    "enter": "cut",
    "props": {
     "clip": "newspaper",
+    "old": true,
+    "start": 7,
     "move": "in",
     "caption": "Illustrative footage"
    },

@@ -198,7 +198,7 @@ export const CapFlood: Template = ({ s }) => {
 /* =====================================================================================
    CAPSHEET     props: winners (60), duds (510), pick (349), winCue, dudCue, zoomCue (camera goes to the pick, still a dud),
                        flipCue (it turns gold), labels {win, dud, blank, before, after},
-                       lit (already coloured in), overview (never zooms)
+                       intro + introText (shown until the winners light up), lit (already coloured in), overview (never zooms)
    All the numbers from 000 to 999 as a sheet of caps. The pick is always a dud until flipCue.
    ===================================================================================== */
 export const CapSheet: Template = ({ s }) => {
@@ -246,7 +246,7 @@ export const CapSheet: Template = ({ s }) => {
             const isPick = i === pick;
             const r = cell * 0.42;
             if (isPick && z > 0.02) return null;
-            const fill = win > 0 ? C.yellow : dud > 0 ? "#5E6E86" : "#22324C";
+            const fill = win > 0 ? C.yellow : dud > 0 ? "#5E6E86" : t < dAt ? "#3A4E70" : "#22324C";
             return (
               <g key={i} opacity={inn * (k === "blank" && t > dAt ? 0.45 : 1) * (1 - 0.72 * z)}>
                 <circle cx={x} cy={y} r={r * (win > 0 ? lerp(1.35, 1.08, win) : 1)} fill={fill} />
@@ -267,6 +267,7 @@ export const CapSheet: Template = ({ s }) => {
         </g>
       </svg>
       <div style={{ opacity: 1 - prog(t, zAt, 0.4), position: "absolute", ...(l.tall ? { left: l.x0, width: l.w, top: l.y1 - 20, display: "flex", justifyContent: "space-around" } : { left: gx + cols * cell + 90, top: l.y0 + 90, display: "flex", flexDirection: "column", gap: 44 }) }}>
+        {p.intro && t < wAt - 0.1 && <div style={{ position: "absolute", top: 0, width: l.tall ? l.w : 420 }}><Rise at={s.t0 + 0.6}><div style={{ fontFamily: F.head, fontWeight: 900, fontSize: 74, lineHeight: 1.05, color: C.cream }}>{p.intro}</div><Body tone="navy" size={34} style={{ marginTop: 14 }}>{p.introText}</Body></Rise></div>}
         <Row n={winners} label={L.win} color={C.yellow} at={wAt} />
         <Row n={duds} label={L.dud} color="#5E6E86" at={dAt} />
         <Row n={1000 - winners - duds} label={L.blank} color="#22324C" at={dAt + 0.5} />
@@ -359,8 +360,8 @@ const BigCap: React.FC<{ number: string; prize?: string; code?: string; codeGlow
     {prize && <text y={21} textAnchor="middle" style={{ fontFamily: F.body, fontWeight: 800, fontSize: 14.5 }} fill="#1A2940">{prize}</text>}
     {code !== undefined && (
       <g transform="translate(0 41)">
-        <rect x={-31} y={-11.5} width={62} height={16.5} rx={3} fill={code ? `rgba(245,184,61,${0.25 + 0.6 * codeGlow})` : "none"} stroke={code ? "#8D6420" : "#B3231B"} strokeWidth={1.3} strokeDasharray={code ? undefined : "4 3"} />
-        <text y={1.5} textAnchor="middle" style={{ fontFamily: "monospace", fontWeight: 700, fontSize: 12, letterSpacing: 1.6 }} fill={code ? "#1A2940" : "#B3231B"}>{code || "no code"}</text>
+        <rect x={-41} y={-11.5} width={82} height={16.5} rx={3} fill={code ? `rgba(245,184,61,${0.25 + 0.6 * codeGlow})` : "none"} stroke={code ? "#8D6420" : "#B3231B"} strokeWidth={1.3} strokeDasharray={code ? undefined : "4 3"} />
+        <text y={1.5} textAnchor="middle" style={{ fontFamily: "monospace", fontWeight: 700, fontSize: 11.5, letterSpacing: 0.8 }} fill={code ? "#1A2940" : "#B3231B"}>{code || "no code"}</text>
       </g>
     )}
   </g>
@@ -476,8 +477,8 @@ export const NotProven: Template = ({ s }) => {
   const { t, fps } = useT();
   const p = s.props;
   const cards: any[] = p.cards, n = cards.length;
-  const sAt = p.noStamp ? Infinity : when(s, p.stampCue, 2, 3);
-  const cw = l.tall ? l.w - 40 : (l.w - 60 * (n - 1)) / n, ch = l.tall ? 250 : 430;
+  const sAt = p.noStamp ? 1e6 : when(s, p.stampCue, 2, 3);
+  const cw = l.tall ? l.w - 40 : (l.w - 60 * (n - 1)) / n, ch = l.tall ? 250 : p.noStamp ? 410 : 430;
   return (
     <AbsoluteFill>
       {p.kicker && <div style={{ position: "absolute", left: l.x0, width: l.w, top: l.y0 - 50, textAlign: "center" }}><Rise at={s.t0 + 0.15} from="down" dist={24}><Kicker>{p.kicker}</Kicker></Rise></div>}
@@ -491,8 +492,8 @@ export const NotProven: Template = ({ s }) => {
         return (
           <div key={i} style={{ position: "absolute", left: x, top: y, width: cw, height: ch, transform: `rotate(${rot}deg) scale(${Math.max(0, g)})`, opacity: t < at ? 0 : 1 }}>
             <div style={{ position: "absolute", inset: 0, background: "linear-gradient(160deg, #F6EFDF, #DCCFB2)", borderRadius: 10, boxShadow: "0 26px 60px rgba(0,0,0,0.5)", padding: l.tall ? "44px 40px" : "70px 40px 40px", boxSizing: "border-box", textAlign: "center" }}>
-              <div style={{ fontFamily: F.head, fontWeight: 900, fontSize: l.tall ? 52 : 56, lineHeight: 1.08, letterSpacing: -1.5, color: C.navy }}>{c.who}</div>
-              {c.text && <div style={{ fontFamily: F.body, fontWeight: 600, fontSize: l.tall ? 30 : 33, lineHeight: 1.3, color: "#46536A", marginTop: 16 }}>{c.text}</div>}
+              <div style={{ fontFamily: F.head, fontWeight: 900, fontSize: l.tall ? 52 : p.noStamp ? 68 : 56, lineHeight: 1.08, letterSpacing: -1.5, color: C.navy }}>{c.who}</div>
+              {c.text && <div style={{ fontFamily: F.body, fontWeight: 600, fontSize: l.tall ? 30 : p.noStamp ? 44 : 33, lineHeight: 1.3, color: "#46536A", marginTop: 16 }}>{c.text}</div>}
             </div>
             <div style={{ position: "absolute", left: "50%", top: -14, width: 34, height: 34, marginLeft: -17, borderRadius: 34, background: "radial-gradient(circle at 35% 30%, #FF9A8C, #B3231B)", boxShadow: "0 8px 12px rgba(0,0,0,0.4)" }} />
             {t >= k && <div style={{ position: "absolute", left: 0, right: 0, bottom: l.tall ? 14 : 44, display: "flex", justifyContent: "center" }}><div style={{ transform: `rotate(-7deg) scale(${lerp(2, 1, st)})`, opacity: clamp01((t - k) * 9), border: "6px solid #B3231B", borderRadius: 10, padding: "8px 24px", fontFamily: F.head, fontWeight: 900, fontSize: l.tall ? 48 : 54, letterSpacing: 2, color: "#B3231B", background: "rgba(246,239,223,0.75)", whiteSpace: "nowrap" }}>{p.stamp ?? "NOT PROVEN"}</div></div>}
