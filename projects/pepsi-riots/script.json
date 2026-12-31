@@ -2,7 +2,7 @@
  "id": "pepsi-riots",
  "title": "The Pepsi Riots: A Deadly Jackpot",
  "channel": "MONEY STORIES FOREVER",
- "status": "Script draft 1 approved by the owner (31 December 2026). Draft 2 of the video: opening tightened, spoken subscribe ask replaced by a silent sign.",
+ "status": "Script draft 1 approved by the owner (31 December 2026). Draft 3 of the video: built round one question (brief 3b).",
  "voice": {
   "engine": "elevenlabs",
   "voice": "GrVxA7Ub86nJH91Viyiv",
@@ -25,6 +25,14 @@
    },
    {
     "at": "t-bill",
+    "track": null
+   },
+   {
+    "at": "w-suspects",
+    "track": "lightless-dawn"
+   },
+   {
+    "at": "w-none",
     "track": null
    },
    {
@@ -314,8 +322,8 @@
    },
    "lines": [
     {
-     "say": "So how did a competition on a bottle of Pepsi {hq}turn deadly?",
-     "show": "So how did a competition on a bottle of Pepsi *turn deadly?*",
+     "say": "So how did a competition on a bottle of Pepsi {hq}turn deadly, | and who was really to blame?",
+     "show": "So how did a competition on a bottle of Pepsi *turn deadly,* | and *who was really to blame?*",
      "beat": 0.7
     }
    ]
@@ -616,37 +624,6 @@
    ]
   },
   {
-   "id": "n-real",
-   "template": "split",
-   "tone": "navy",
-   "props": {
-    "kicker": "By May 1992",
-    "left": {
-     "label": "Prizes claimed",
-     "value": 51000,
-     "prefix": "~",
-     "cue": "n51",
-     "color": "cream"
-    },
-    "right": {
-     "label": "Of those, jackpots",
-     "value": 17,
-     "cue": "n17",
-     "color": "yellow"
-    }
-   },
-   "lines": [
-    {
-     "say": "And the prizes were real.",
-     "show": "And the prizes were *real.*"
-    },
-    {
-     "say": "By May, {n51}around fifty-one thousand of them had been claimed, | and {n17}seventeen of those were jackpots.",
-     "show": "By May, around *51,000* of them had been claimed, | and *17* of those were jackpots."
-    }
-   ]
-  },
-  {
    "id": "n-more",
    "template": "photo",
    "tone": "navy",
@@ -837,7 +814,8 @@
     },
     {
      "say": "{thouse}And she told herself that they could finally buy a real house.",
-     "show": "And she told herself that they could finally buy *a real house.*"
+     "show": "And she told herself that they could finally buy *a real house.*",
+     "beat": 0.9
     }
    ]
   },
@@ -1107,7 +1085,8 @@
    "lines": [
     {
      "say": "For a family like the Angelos, | {gfam}twenty-seven years of work {gfall}had just turned into about five days.",
-     "show": "For a family like the Angelos, | *27 years* of work had just turned into about *5 days.*"
+     "show": "For a family like the Angelos, | *27 years* of work had just turned into about *5 days.*",
+     "beat": 0.8
     }
    ]
   },
@@ -1203,6 +1182,161 @@
    ]
   },
   {
+   "id": "c-22k",
+   "template": "split",
+   "tone": "navy",
+   "props": {
+    "left": {
+     "label": "To settle the money",
+     "value": 14,
+     "suffix": " years",
+     "cue": "c14",
+     "color": "cream"
+    },
+    "right": {
+     "label": "Took legal action",
+     "value": 22000,
+     "prefix": "~",
+     "cue": "c22",
+     "color": "yellow"
+    }
+   },
+   "lines": [
+    {
+     "say": "The fight over the money was settled in the end, | but {c14}it took fourteen years.",
+     "show": "The fight over the money was settled in the end, | but it took *14 years.*"
+    },
+    {
+     "say": "{c22}About twenty-two thousand people took legal action against Pepsi, | and at first, things seemed to be going their way.",
+     "show": "About *22,000 people* took legal action against Pepsi, | and at first, things seemed to be *going their way.*"
+    }
+   ]
+  },
+  {
+   "id": "c-senate",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "title": "“Gross negligence”",
+    "titleCue": "cgross",
+    "shots": [
+     {
+      "photo": "flag"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "A Senate committee accused Pepsi of {cgross}gross negligence.",
+     "show": "A Senate committee accused Pepsi of *gross negligence.*"
+    }
+   ]
+  },
+  {
+   "id": "c-2006",
+   "template": "timeline",
+   "tone": "navy",
+   "props": {
+    "kicker": "Fourteen years",
+    "events": [
+     {
+      "label": "1992",
+      "text": "The number is read out",
+      "cue": "cy0"
+     },
+     {
+      "label": "1993",
+      "text": "About 22,000 people are claiming",
+      "cue": "cy1"
+     },
+     {
+      "label": "2006",
+      "text": "The Supreme Court clears Pepsi",
+      "cue": "c06",
+      "highlight": true
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "{cy0}In June {cy1}two thousand and six, | {c06}the Supreme Court of the Philippines cleared Pepsi.",
+     "show": "In *June 2006,* | the Supreme Court of the Philippines *cleared Pepsi.*"
+    },
+    {
+     "say": "It found no proof of negligence, | and it said the company didn't owe anyone a million pesos for a cap without the right code.",
+     "show": "It found *no proof of negligence,* | and it said the company didn't owe anyone 1 million pesos for a cap *without the right code.*"
+    }
+   ]
+  },
+  {
+   "id": "c-both",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "shots": [
+     {
+      "clip": "manila-hall"
+     },
+     {
+      "clip": "fence-night",
+      "cue": "cfence"
+     },
+     {
+      "photo": "cap-pile",
+      "cue": "chand"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "You can see why, | because no company could hand over half a country's economy.",
+     "show": "You can see why, | because no company could hand over *half a country's economy.*"
+    },
+    {
+     "say": "{cfence}But you can see it from the other side of the fence as well.",
+     "show": "But you can see it from *the other side of the fence* as well."
+    },
+    {
+     "say": "The number on television {chand}was the number in your hand, | and the mistake wasn't yours.",
+     "show": "The number on television was *the number in your hand,* | and *the mistake wasn't yours.*"
+    }
+   ]
+  },
+  {
+   "id": "c-bridge",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "sound": "none",
+   "props": {
+    "caption": "Illustrative footage",
+    "title": "At least 5 people dead",
+    "titleCue": "cdead",
+    "shots": [
+     {
+      "clip": "contract"
+     },
+     {
+      "clip": "police-light",
+      "cue": "cthen"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "So in the eyes of the law, Pepsi wasn't to blame for the money.",
+     "show": "So in the eyes of the law, *Pepsi wasn't to blame* for the money."
+    },
+    {
+     "say": "{cthen}But by then, {cdead}at least five people were dead, | and that was somebody's fault too.",
+     "show": "But by then, *at least 5 people* were dead, | and that was *somebody's fault too.*",
+     "beat": 0.8
+    }
+   ]
+  },
+  {
    "id": "r-org",
    "template": "photo",
    "tone": "navy",
@@ -1230,8 +1364,8 @@
    },
    "lines": [
     {
-     "say": "The people who refused got organised.",
-     "show": "The people who refused *got organised.*"
+     "say": "Back in nineteen ninety-two, the people who refused Pepsi's offer had got organised.",
+     "show": "Back in *1992,* the people who refused Pepsi's offer *had got organised.*"
     },
     {
      "say": "They formed groups with names like {rcoal}Coalition Three Four Nine, | {rboy}they called for a boycott, and they marched outside Pepsi's offices.",
@@ -1497,7 +1631,8 @@
     },
     {
      "say": "But in December nineteen ninety-three, investigators said they'd been fooled by {wkey}a key witness, | who turned out to be a Pepsi security guard.",
-     "show": "But in *December 1993,* investigators said they'd been *fooled by a key witness,* | who turned out to be *a Pepsi security guard.*"
+     "show": "But in *December 1993,* investigators said they'd been *fooled by a key witness,* | who turned out to be *a Pepsi security guard.*",
+     "beat": 0.9
     }
    ]
   },
@@ -1598,176 +1733,8 @@
    "lines": [
     {
      "say": "As far as we can find, {wnone}none of those claims was ever proven, | and we couldn't find a record of {wconv}anyone being convicted of the killings.",
-     "show": "As far as we can find, *none of those claims* was ever proven, | and we couldn't find a record of *anyone being convicted* of the killings."
-    }
-   ]
-  },
-  {
-   "id": "w-ending",
-   "template": "photo",
-   "tone": "navy",
-   "enter": "fade",
-   "sound": "none",
-   "props": {
-    "shots": [
-     {
-      "clip": "manila-post"
-     }
-    ]
-   },
-   "lines": [
-    {
-     "say": "More than thirty years later, | the worst part of this story still doesn't have an ending.",
-     "show": "More than *30 years later,* | the worst part of this story *still doesn't have an ending.*"
-    }
-   ]
-  },
-  {
-   "id": "c-22k",
-   "template": "split",
-   "tone": "navy",
-   "props": {
-    "left": {
-     "label": "To settle the money",
-     "value": 14,
-     "suffix": " years",
-     "cue": "c14",
-     "color": "cream"
-    },
-    "right": {
-     "label": "Took legal action",
-     "value": 22000,
-     "prefix": "~",
-     "cue": "c22",
-     "color": "yellow"
-    }
-   },
-   "lines": [
-    {
-     "say": "The fight over the money was settled in the end, | but {c14}it took fourteen years.",
-     "show": "The fight over the money was settled in the end, | but it took *14 years.*"
-    },
-    {
-     "say": "{c22}About twenty-two thousand people took legal action against Pepsi, | and at first, things seemed to be going their way.",
-     "show": "About *22,000 people* took legal action against Pepsi, | and at first, things seemed to be *going their way.*"
-    }
-   ]
-  },
-  {
-   "id": "c-senate",
-   "template": "photo",
-   "tone": "navy",
-   "enter": "fade",
-   "props": {
-    "title": "“Gross negligence”",
-    "titleCue": "cgross",
-    "shots": [
-     {
-      "photo": "flag"
-     }
-    ]
-   },
-   "lines": [
-    {
-     "say": "A Senate committee accused Pepsi of {cgross}gross negligence.",
-     "show": "A Senate committee accused Pepsi of *gross negligence.*"
-    }
-   ]
-  },
-  {
-   "id": "c-fine",
-   "template": "grid",
-   "tone": "navy",
-   "props": {
-    "kicker": "The government's fine, against one jackpot",
-    "value": 15,
-    "color": "yellow",
-    "cue": "cfine",
-    "fillDur": 1.2,
-    "big": "150,000",
-    "bigCue": "cfine",
-    "text": "pesos, out of a 1,000,000-peso jackpot",
-    "source": "The most the law allowed"
-   },
-   "lines": [
-    {
-     "say": "The government also fined the company {cfine}a hundred and fifty thousand pesos, | which was the most that the law allowed.",
-     "show": "The government also fined the company *150,000 pesos,* | which was the most that the law allowed."
-    },
-    {
-     "say": "It was less than a sixth of one jackpot.",
-     "show": "It was *less than a sixth* of one jackpot."
-    }
-   ]
-  },
-  {
-   "id": "c-2006",
-   "template": "timeline",
-   "tone": "navy",
-   "props": {
-    "kicker": "Fourteen years",
-    "events": [
-     {
-      "label": "1992",
-      "text": "The number is read out",
-      "cue": "cy0"
-     },
-     {
-      "label": "1993",
-      "text": "The grenades",
-      "cue": "cy1"
-     },
-     {
-      "label": "2006",
-      "text": "The Supreme Court clears Pepsi",
-      "cue": "c06",
-      "highlight": true
-     }
-    ]
-   },
-   "lines": [
-    {
-     "say": "{cy0}In June {cy1}two thousand and six, | {c06}the Supreme Court of the Philippines cleared Pepsi.",
-     "show": "In *June 2006,* | the Supreme Court of the Philippines *cleared Pepsi.*"
-    },
-    {
-     "say": "It found no proof of negligence, | and it said the company didn't owe anyone a million pesos for a cap without the right code.",
-     "show": "It found *no proof of negligence,* | and it said the company didn't owe anyone 1 million pesos for a cap *without the right code.*"
-    }
-   ]
-  },
-  {
-   "id": "c-both",
-   "template": "photo",
-   "tone": "navy",
-   "enter": "fade",
-   "props": {
-    "shots": [
-     {
-      "clip": "manila-hall"
-     },
-     {
-      "clip": "fence-night",
-      "cue": "cfence"
-     },
-     {
-      "photo": "cap-pile",
-      "cue": "chand"
-     }
-    ]
-   },
-   "lines": [
-    {
-     "say": "You can see why, | because no company could hand over half a country's economy.",
-     "show": "You can see why, | because no company could hand over *half a country's economy.*"
-    },
-    {
-     "say": "{cfence}But you can see it from the other side of the fence as well.",
-     "show": "But you can see it from *the other side of the fence* as well."
-    },
-    {
-     "say": "The number on television {chand}was the number in your hand, | and the mistake wasn't yours.",
-     "show": "The number on television was *the number in your hand,* | and *the mistake wasn't yours.*"
+     "show": "As far as we can find, *none of those claims* was ever proven, | and we couldn't find a record of *anyone being convicted* of the killings.",
+     "beat": 1.0
     }
    ]
   },
@@ -1791,59 +1758,54 @@
   },
   {
    "id": "a-answer",
-   "template": "capflood",
-   "tone": "navy",
-   "enter": "fade",
-   "sound": "none",
-   "props": {
-    "number": "349",
-    "cue": "aprint",
-    "fullCue": "atimes",
-    "big": "A losing number, read out as the winner",
-    "bigCue": "aread"
-   },
-   "lines": [
-    {
-     "say": "So that's how a bottle cap turned deadly.",
-     "show": "So that's how a bottle cap *turned deadly.*"
-    },
-    {
-     "say": "{aprint}A losing number was printed {atimes}hundreds of thousands of times, | and then {aread}it was read out as the winner.",
-     "show": "*A losing number* was printed hundreds of thousands of times, | and then it was *read out as the winner.*"
-    }
-   ]
-  },
-  {
-   "id": "a-forty",
    "template": "split",
    "tone": "navy",
    "sound": "none",
    "props": {
+    "kicker": "Where the blame lies",
     "left": {
-     "label": "What they thought they'd won",
-     "value": 40000,
-     "prefix": "$",
-     "cue": "a40",
+     "label": "The mistake",
+     "text": "Pepsi's",
+     "cue": "amist",
      "color": "cream",
-     "caption": "at most"
+     "caption": "“our mistake,” in its own words"
     },
     "right": {
-     "label": "What they were offered",
-     "value": 20,
-     "prefix": "$",
-     "cue": "a20",
+     "label": "The killings",
+     "text": "Unproven",
+     "cue": "akill",
      "color": "yellow",
-     "caption": "as a gesture of goodwill"
+     "caption": "no conviction that we can find"
     }
    },
    "lines": [
     {
-     "say": "People who thought they'd {a40}won as much as forty thousand dollars | were offered {a20}twenty.",
-     "show": "People who thought they'd won as much as *$40,000* | were offered *$20.*"
+     "say": "So {amist}the mistake was Pepsi's, in its own words, | and the courts said that it didn't owe anyone a million pesos for it.",
+     "show": "So the mistake was *Pepsi's,* in its own words, | and the courts said that it didn't owe anyone *1 million pesos* for it."
     },
     {
-     "say": "And by the following summer, | at least five people had been killed.",
-     "show": "And by the following summer, | *at least 5 people* had been killed."
+     "say": "But as far as we can tell, {akill}nobody has been made to answer for the killings.",
+     "show": "But as far as we can tell, *nobody has been made to answer* for the killings."
+    }
+   ]
+  },
+  {
+   "id": "w-ending",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "sound": "none",
+   "props": {
+    "shots": [
+     {
+      "clip": "manila-post"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "More than thirty years later, | the worst part of this story still doesn't have an ending.",
+     "show": "More than *30 years later,* | the worst part of this story *still doesn't have an ending.*"
     }
    ]
   },

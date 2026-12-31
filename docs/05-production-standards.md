@@ -34,6 +34,8 @@
 
 The demo's weakness was the story, not the look. Viewers said "I already knew that", and the narration told them facts without making them want the answer first.
 
+**One question that builds to an answer (owner, 31 December 2026; permanent).** Every long video is built round one important question, asked in the hook, held open while each section raises the stakes, and answered near the end. The full rule and its checklist: docs/13 section 0.
+
 ### 2.1 Topic test (before any script is written)
 - **The "already knew that" test:** if a typical viewer could guess the answer from the title, the topic needs a sharper angle or gets dropped.
 - Every idea must state: the central question, the surprising answer, and why a viewer would care.
