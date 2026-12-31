@@ -100,7 +100,7 @@ if want("cheese"):
     for k in range(3): an = k * 1.047; rod(d, BRASS, (.5 * math.cos(an), 8.96, 1.6 + .5 * math.sin(an)), (-.5 * math.cos(an), 8.96, 1.6 - .5 * math.sin(an)), .035, 10)
     P = man(d); set_man(P, (0, .3, 0), 0, (1.15, 1.15), fwd=(-.9, -.9), headrot=(math.radians(-3), 0, 0), gaze=(0, -.2), mouth=(2.0, .5)); prim("cylinder", d, RIND, (0, -.22, .78), radius=.34, depth=.22, vertices=64, smooth=False, bevel=.05)
     for y in (0, 3.2, 6.4): ld = bpy.data.lights.new("l", "AREA"); ld.energy = 150; ld.size = 1.6; ld.color = (1, .85, .62); lo = bpy.data.objects.new("l", ld); d.objects.link(lo); lo.location = (0, y - .6, 4.6)
-    look((0, -5.4, 1.55), (0, 1, 1.12), 34, (0, .2, 1.2), 2.2); sunlight(-10, 60, 1.2, sky=.35); shoot("cheese")
+    look((0, -5.4, 1.55), (0, 1, 1.12), 34, (0, .2, 1.2), 2.2); sunlight(-10, 60, 1.2, sky=.35); shoot("cheese"); clear(d)
 
 street.hide_render = False
 # 5. The rats that kept coming back without their tails
