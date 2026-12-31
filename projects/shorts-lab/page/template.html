@@ -25,6 +25,7 @@ video,img{display:block;width:100%;border-radius:14px;background:#000}
 .demos h3{margin:14px 0 2px}
 .tag{display:inline-block;font-weight:600;font-size:14px;line-height:1;padding:6px 10px;border-radius:99px;background:var(--gbg);color:var(--g)}
 .tag.stick{background:var(--cbg);color:var(--c)}
+.hide{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#voices{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:22px 12px;max-width:760px}#voices video{aspect-ratio:9/16}#voices b{display:block;margin-top:8px}#voices span{display:block;color:var(--soft);font-size:15px;line-height:1.35;min-height:2.7em;margin-bottom:6px}
 #grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:18px;max-width:720px}#grid a{display:block}#grid img{border-radius:6px;aspect-ratio:9/16;object-fit:cover}
 ul{padding-left:20px;max-width:62ch}li{margin:8px 0}ol li{margin:0}
 .pick{scroll-margin-top:12px;display:grid;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin:18px 0}
@@ -55,7 +56,11 @@ ol .m{font-size:14px;font-weight:600;color:var(--g)}ol .stick .m{color:var(--c)}
 </head>
 <body><main>
 <h1>One look for every Short</h1>
-<p>The new penny Short is first, then how your Shorts page could look, then a script for each one. Tick the ones you want made. It saves by itself.</p>
+<p>First there are six voices to choose from. After that you'll find how your Shorts page could look and a script for each one. Whatever you tick saves by itself.</p>
+
+<h2>Pick a voice</h2>
+<p>It's the same Short six times, with a different voice each time. I made them all a little quicker than before, because pace adds a lot of the energy. Listen with the sound on, then choose one.</p>
+<fieldset id="voices"><legend class="hide">Which voice should the Shorts use?</legend></fieldset>
 
 <h2>The penny Short, without the flashing</h2>
 <div class="demos"><div><video controls playsinline loop preload="metadata" poster="penny.jpg" src="penny2.mp4"></video></div></div>
@@ -85,7 +90,7 @@ ol .m{font-size:14px;font-weight:600;color:var(--g)}ol .stick .m{color:var(--c)}
 <p>The Shorts already on the channel can stay. As the new ones go up, they push the old ones down the page.</p>
 
 <h2>What they cost</h2>
-<p>About 600 ElevenLabs credits each, for the voice and music. You have 27,537 left until 17 January, and the Pepsi video needs about 9,500, so there's room for as many of these as we can make. The pictures cost no credits. Better quality only means a longer render, probably a few hours for each Short.</p>
+<p>About 600 ElevenLabs credits each, for the voice and music, whichever voice you pick. You have 22,683 left until 17 January, and the Pepsi narration is already recorded, so there is room for plenty. The pictures cost no credits. Better quality only means a longer render, probably a few hours for each Short.</p>
 
 <h2>All 112 ideas</h2>
 <p>The last group is new. “Checked” means I found it reported or did the sums. The rest are from memory, and some may turn out to be wrong. Every one gets a full fact check before a script is final.</p>
@@ -102,6 +107,11 @@ ol .m{font-size:14px;font-weight:600;color:var(--g)}ol .stick .m{color:var(--c)}
 const IDEAS = __IDEAS__, PICKS = __PICKS__;
 const el = (t, p = {}, ...k) => { const e = Object.assign(document.createElement(t), p); e.append(...k); return e; };
 const $ = (s) => document.querySelector(s), $$ = (s) => [...document.querySelectorAll(s)];
+for (const [id, name, about] of [['axell', 'Axell', 'British, young and energetic'], ['ad', 'Ad', 'British, warm and upbeat'], ['verity', 'Verity', 'British, chatty and quick'], ['liam', 'Liam', 'American, made for Shorts'], ['drew', 'Drew', 'American, casual and curious'], ['james', 'James, quicker', 'The voice you have now, to compare']]) {
+  const v = el('video', { src: 'v-' + id + '.mp4', poster: 'penny.jpg', controls: true, playsInline: true, loop: true, preload: 'none' }); v.setAttribute('aria-label', 'The penny Short read by ' + name);
+  v.addEventListener('play', () => $$('video').forEach((o) => { if (o !== v) o.pause(); }));
+  $('#voices').append(el('div', {}, v, el('b', { textContent: name }), el('span', { textContent: about }), el('label', { className: 'box' }, el('input', { type: 'radio', name: 'voice', id: 'voice-' + id, value: id }), 'Use this')));
+}
 const idea = (t) => IDEAS.find((i) => i.t === t).n;
 PICKS.forEach((p, i) => {
   const pic = () => el('img', { src: 'c-' + p.id + '.jpg', alt: 'Opening picture for ' + p.t, loading: 'lazy' });
@@ -130,13 +140,13 @@ const show = () => {
 const say = (t, ms) => { $('#saved').textContent = t; clearTimeout(say.t); if (ms) say.t = setTimeout(() => { $('#saved').textContent = ''; }, ms); };
 const save = () => { dirty = true; clearTimeout(timer); timer = setTimeout(async () => {
   if (!db) return say('Not saved: this page can\u2019t reach its storage. Tell me your picks in the thread instead.');
-  try { say('Saving'); await db.doc('answers/shorts2').set({ note: $('#note').value.trim(), picks: [...picks].sort((a, b) => a - b), at: new Date().toISOString() }); dirty = false; say('Saved. Say \u201cI\u2019ve picked\u201d in the thread when you\u2019re done.', 5000); }
+  try { say('Saving'); await db.doc('answers/shorts2').set({ voice: ($('input[name=voice]:checked') || {}).value || '', note: $('#note').value.trim(), picks: [...picks].sort((a, b) => a - b), at: new Date().toISOString() }); dirty = false; say('Saved. Say \u201cI\u2019ve picked\u201d in the thread when you\u2019re done.', 5000); }
   catch (e) { say('That didn\u2019t save. Check your signal, then change it again.'); }
 }, 600); };
 document.addEventListener('change', (e) => {
   const t = e.target;
   if (t.dataset.n) { t.checked ? picks.add(+t.dataset.n) : picks.delete(+t.dataset.n); show(); save(); }
-  else if (t.name === 'f') show();
+  else if (t.name === 'f') show(); else if (t.name === 'voice') save();
 });
 $('#note').addEventListener('input', save);
 show();
@@ -146,7 +156,7 @@ show();
     if (!db) return;
     db.collection('answers').onSnapshot((s) => {
       const d = s.docs.find((x) => x.id === 'shorts2'); if (!d || dirty) return; const a = d.data();
-      picks = new Set((a.picks || []).map(Number));
+      picks = new Set((a.picks || []).map(Number)); $$('input[name=voice]').forEach((r) => { r.checked = r.value === a.voice; });
       if (document.activeElement !== $('#note')) $('#note').value = a.note || '';
       show();
     }, () => say('Couldn\u2019t load your earlier answers. Reload to try again.'));

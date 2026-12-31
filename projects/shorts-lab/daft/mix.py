@@ -1,8 +1,8 @@
-"""Mixes one lab Short: voice, music (ducked under the voice), effects. Usage: mix.py rome|penny OUT.wav   (free: all sounds are already made)"""
+"""Mixes one lab Short: voice, music (ducked under the voice), effects. Usage: mix.py rome|penny OUT.wav   (free: all sounds are already made). BUILD=penny-axell mixes another voice's take"""
 import sys, json, os, subprocess, numpy as np
 R = os.path.dirname(os.path.abspath(__file__)); P = os.path.join(R, ".."); SFX = os.path.join(P, "../../pipeline/audio/library/sfx"); SR = 48000
 def load(f): return np.frombuffer(subprocess.run(["ffmpeg", "-loglevel", "error", "-i", f, "-f", "f32le", "-ac", "2", "-ar", str(SR), "-"], capture_output=True).stdout, np.float32).reshape(-1, 2).copy()
-name, out = sys.argv[1:3]; B = os.path.join(P, "build", name); tm = json.load(open(B + "/timings.json")); C = tm["cues"]; N = int(tm["duration"] * SR)
+name, out = sys.argv[1:3]; B = os.path.join(P, "build", os.environ.get("BUILD", name)); tm = json.load(open(B + "/timings.json")); C = tm["cues"]; N = int(tm["duration"] * SR)
 db = lambda d: 10 ** (d / 20)
 mix = np.zeros((N, 2), np.float32); v = load(B + "/narration.wav")[:N]; mix[:len(v)] += v
 def put(x, t, d=0, rate=1.0, loop=True):
