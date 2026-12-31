@@ -26,22 +26,130 @@
   "page": "https://pixabay.com/photos/tv-television-retro-classic-old-1844964/",
   "needs_credit": false
  },
- "thumb-burning-car": {
-  "title": "Pixabay photo 6326798 by HubertdeThé",
-  "author": "HubertdeThé",
+ "caps-gold": {
+  "title": "Pixabay photo 4457035 by manfredrichter",
+  "author": "manfredrichter",
   "licence": "Pixabay Content License",
   "licence_url": "https://pixabay.com/service/license-summary/",
-  "credit": "HubertdeThé / Pixabay",
-  "page": "https://pixabay.com/photos/id-6326798/",
+  "credit": "manfredrichter / Pixabay",
+  "page": "https://pixabay.com/photos/bottle-caps-crown-caps-sheet-4457035/",
   "needs_credit": false
  },
- "thumb-hand-cap": {
-  "title": "Pixabay photo 3135909 by Renee_Olmsted_Photography",
-  "author": "Renee_Olmsted_Photography",
+ "caps-red": {
+  "title": "Pixabay photo 298232 by goranmx",
+  "author": "goranmx",
   "licence": "Pixabay Content License",
   "licence_url": "https://pixabay.com/service/license-summary/",
-  "credit": "Renee_Olmsted_Photography / Pixabay",
-  "page": "https://pixabay.com/photos/id-3135909/",
+  "credit": "goranmx / Pixabay",
+  "page": "https://pixabay.com/photos/crown-seals-crown-caps-stack-pile-298232/",
+  "needs_credit": false
+ },
+ "manila-shacks": {
+  "title": "Pixabay photo 321674 by Bindue",
+  "author": "Bindue",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "Bindue / Pixabay",
+  "page": "https://pixabay.com/photos/philippines-slums-manila-321674/",
+  "needs_credit": false
+ },
+ "tricycles": {
+  "title": "Pixabay photo 667795 by randywci0",
+  "author": "randywci0",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "randywci0 / Pixabay",
+  "page": "https://pixabay.com/photos/tricycle-philippine-driver-667795/",
+  "needs_credit": false
+ },
+ "tv-dark": {
+  "title": "Pixabay photo 538041 by tebielyc",
+  "author": "tebielyc",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "tebielyc / Pixabay",
+  "page": "https://pixabay.com/photos/memories-black-and-white-tv-old-538041/",
+  "needs_credit": false
+ },
+ "jeepneys": {
+  "title": "Pixabay photo 4951855 by gloverbh222",
+  "author": "gloverbh222",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "gloverbh222 / Pixabay",
+  "page": "https://pixabay.com/photos/philippines-manila-jeepney-commute-4951855/",
+  "needs_credit": false
+ },
+ "jeepney-2": {
+  "title": "Pixabay photo 4951856 by gloverbh222",
+  "author": "gloverbh222",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "gloverbh222 / Pixabay",
+  "page": "https://pixabay.com/photos/philippines-manila-jeepney-commute-4951856/",
+  "needs_credit": false
+ },
+ "classroom": {
+  "title": "Pixabay photo 2093744 by WOKANDAPIX",
+  "author": "WOKANDAPIX",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "WOKANDAPIX / Pixabay",
+  "page": "https://pixabay.com/photos/classroom-school-education-learning-2093744/",
+  "needs_credit": false
+ },
+ "stilt-homes": {
+  "title": "Pixabay photo 2582432 by Zombaba",
+  "author": "Zombaba",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "Zombaba / Pixabay",
+  "page": "https://pixabay.com/photos/boats-stilt-houses-river-bank-2582432/",
+  "needs_credit": false
+ },
+ "manila-night": {
+  "title": "Pixabay photo 79391 by 12019",
+  "author": "12019",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "12019 / Pixabay",
+  "page": "https://pixabay.com/photos/night-evening-street-road-highway-79391/",
+  "needs_credit": false
+ },
+ "manila-bay": {
+  "title": "Pixabay photo 2309658 by TheDigitalWay",
+  "author": "TheDigitalWay",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "TheDigitalWay / Pixabay",
+  "page": "https://pixabay.com/photos/manila-manila-bay-city-night-2309658/",
+  "needs_credit": false
+ },
+ "protest-smoke": {
+  "title": "Pixabay photo 6129239 by Antonio_Cansino",
+  "author": "Antonio_Cansino",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "Antonio_Cansino / Pixabay",
+  "page": "https://pixabay.com/photos/riot-protest-street-crowd-laws-6129239/",
+  "needs_credit": false
+ },
+ "flag": {
+  "title": "Pixabay photo 1195394 by titus_jr0",
+  "author": "titus_jr0",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "titus_jr0 / Pixabay",
+  "page": "https://pixabay.com/photos/philippines-flag-filipino-nation-1195394/",
+  "needs_credit": false
+ },
+ "manila-sunset": {
+  "title": "Pixabay photo 1709394 by TheDigitalWay",
+  "author": "TheDigitalWay",
+  "licence": "Pixabay Content License",
+  "licence_url": "https://pixabay.com/service/license-summary/",
+  "credit": "TheDigitalWay / Pixabay",
+  "page": "https://pixabay.com/photos/manila-city-manila-bay-night-sea-1709394/",
   "needs_credit": false
  }
 }

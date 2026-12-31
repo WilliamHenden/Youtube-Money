@@ -128,8 +128,11 @@ Each has a 16:9 and a 9:16 layout. Code: `video/src/storyboard/`.
 | `tvnumber` | An old television in a dark room: static, then a number (Pepsi) | `photo`, `photoSize`, `screen` (fractions of the photo), `number`, `cue`, `offCue`, `label`, `kicker` |
 | `capspin` | One bottle cap spins and lands number side up | `photo`, `number`, `cue`, `big`, `bigCue`, `sub` |
 | `capflood` | One cap becomes hundreds until they fill the screen | `number`, `cue`, `fullCue`, `big`, `bigCue`, `sub` |
-| `capsheet` | 1,000 numbers: winners, duds, blanks; zooms to one that flips to a winner | `winners`, `duds`, `pick`, `winCue`, `dudCue`, `zoomCue`, `flipCue` |
+| `capsheet` | 1,000 numbers: winners, duds, blanks; zooms to one that flips to a winner | `winners`, `duds`, `pick`, `winCue`, `dudCue`, `zoomCue`, `flipCue`, `lit`, `overview` |
 | `workdays` | A pedicab wheel and a block per year of work; falls to a few days | `years`, `to`, `climbCue`, `climbDur`, `fallCue`, `perDay`, `topLabel`, `bottomLabel`, `note` |
+| `capparts` | What's printed inside a cap: one big cap with callouts, or two caps compared (with and without a security code) | `kicker`, `caps[{number, prize, code, verdict, sub, color, cue}]`, `parts[{of, label, text, cue}]`, `note` |
+| `billscale` | Three amounts drawn to scale by area: a bill, the economy around it, and a speck | `kicker`, `bill`, `whole`, `dot` (each `value`, `big`, `text`, `cue`), `source` |
+| `notproven` | Name cards pinned in a row, each stamped NOT PROVEN | `kicker`, `cards[{who, text, cue}]`, `stampCue`, `stamp`, `foot`, `footCue` |
 | `placeholder` | Draft cuts only: a dark card standing in for footage, a photo or a graphic not made yet, with an icon and a label saying what goes there | `kind` (`footage`, `photo`, `graphic`, `custom`), `label`, `note`, `kicker`, `title`, `titleCue` |
 
 Drawn icons, in the channel's own style, are named `draw:rig`, `draw:contract`, `draw:fine`, `draw:barrel`, `draw:bank`, `draw:house`, `draw:people`, `draw:lock` and `draw:clock` (add more in `storyboard/icons-drawn.tsx`). Other icons are Fluent Emoji. To use a new one, add its name to `video/src/icons/list.json` and run `node scripts/extract-icons.mjs` in `pipeline/video`. Flags available: `norway`, `uk`, `usa` (drawn in `storyboard/kit.tsx`).

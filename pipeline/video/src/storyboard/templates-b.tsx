@@ -181,7 +181,7 @@ export const Photo: Template = ({ s }) => {
       <AbsoluteFill style={{ background: `radial-gradient(900px 700px at ${20 + k * 18}% ${l.tall ? 30 : 24}%, rgba(245,184,61,0.14), transparent 70%)`, mixBlendMode: "screen" }} />
       <AbsoluteFill style={{ boxShadow: "inset 0 0 260px rgba(0,0,0,0.55)" }} />
       <div style={{ position: "absolute", left: l.x0, width: l.w, bottom: l.tall ? l.H - l.y1 + 20 : 230, transform: `translateX(${lerp(-14, 14, k)}px)`, textAlign: l.tall ? "center" : "left" }}>
-        {p.kicker && <Rise at={s.t0 + 0.4} from="down" dist={20}><Kicker size={l.tall ? 38 : 34}>{p.kicker}</Kicker></Rise>}
+        {p.kicker && !(p.kickerUntil && t > when(s, p.kickerUntil)) && <Rise at={s.t0 + 0.4} from="down" dist={20}><Kicker size={l.tall ? 38 : 34}>{p.kicker}</Kicker></Rise>}
         {p.title && overlayOp > 0 && (
           <Rise at={titleAt} style={{ marginTop: 14 }}>
             <div style={{ opacity: overlayOp, fontFamily: F.head, fontWeight: 900, fontSize: p.title.length > 14 ? (l.tall ? 78 : 92) : (l.tall ? 150 : 170), lineHeight: 1.04, letterSpacing: -2, color: C.white, textShadow: "0 6px 30px rgba(0,0,0,0.6)" }}>{p.title}</div>

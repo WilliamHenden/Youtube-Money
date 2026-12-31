@@ -1,0 +1,27 @@
+Built check: pepsi-riots / full  (611.5 s, 60 scenes)
+  PASS  No still held over about 7 s (use 'shots', footage first)
+  PASS  No scene over 20 s without a change of picture
+  PASS  Footage over photos: 21 scenes with footage, 3 with stills only
+  PASS  No clip or photo comes back within 60 s of cutting away from it
+  PASS  No part cards
+  WARN  Captions show numbers as digits (1 to check)
+          > and that his bosses had expected *a few thousand* people at most.
+  PASS  No placeholder scenes left
+  PASS  Long enough for mid-video adverts (10.2 min, 8 at least)
+  WARN  Length: 1659 words (aim 1330 to 1550, about 8 to 9 minutes)
+  WARN  Sentence length: average 15.5 words, 3 over 30
+          > In that shack in Manila, Victoria Angelo spread her collection of caps out on the table and screamed
+          > "Even if I die here," she told a reporter, "my ghost will come to fight Pepsi." Then, on the thirtee
+          > In twenty twenty, Pepsi's parent company in America said it deeply regretted "any pain and suffering
+  PASS  Banned phrases (docs/13 section 5): none
+  PASS  Dashes used as pauses: 0
+  WARN  Jargon: check each is explained the first time it's said: security
+  PASS  One-word rhetorical questions: none
+  PASS  Questions in the story: 1 (2 at most)
+          > So how did a competition on a bottle of Pepsi turn deadly?
+  PASS  The opening question is never asked again
+  PASS  No chapter announcements
+  PASS  Subscribe moment uses the fixed line: "If you're enjoying this, you could always subscribe. It'll be the cheapest thing you do all day."
+  PASS  Outro: "Thanks for watching.", a beat, then "Subscribe to keep up with the latest money stories."
+  PASS  description.txt is 782 characters (YouTube's limit is 5,000)
+standards check: 16 passed, 4 to look at, 0 failed

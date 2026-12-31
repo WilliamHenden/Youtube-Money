@@ -6,7 +6,12 @@
 
 | Date | The owner's note | Rule now | Checked |
 |---|---|---|---|
+<<<<<<< HEAD
 | 31 Dec | Perhaps a more energetic voice for the Shorts; still not 100% sold on James, but he fits the long videos better | Six voices to compare on the Shorts page (Axell, Ad, Verity, Liam, Drew, James a little quicker). Until the owner picks, no Short is narrated | ear (owner) |
+=======
+| 31 Dec | Pepsi script approved ("i trust in you with the video"), but "i dont love the thumnbnails, make sure they are consistent with old videos" | Every thumbnail follows the America, Dubai and Singapore look: a cinematic dusk scene, one subject, two to four huge white and yellow words. Compare side by side before showing (`make_thumbnails.py` writes `compare-with-earlier.jpg`) | eye |
+| 31 Dec | Keep "clear of labeling my content as AI" | Nothing in a video may pass for real footage if it was made with AI. From Pepsi on, the draft uses music by a person (CC BY), not AI-made | Pixabay `isAiGenerated`, manual |
+>>>>>>> 340c0e41d73cae27648ca4af233abdfbae997a35
 | 31 Dec | Shorts need one consistent style, so people recognise us in the feed and the channel page looks of a piece. Leaning towards the penny (3D) look, perhaps slightly better quality and more ambitious | The Shorts house style (docs/05) | eye (compare opening pictures side by side) |
 | 31 Dec | Penny Short: the dimming and brightening to show time passing was annoying | Steady light; show time with something that changes (docs/05) | eye (watch it through) |
 | 31 Dec | The Roman auction Short: the topic was "terrible and didn't make that much sense", and the 2D visuals were harder to follow | Dropped, with the paper style. A story must make sense with no background knowledge (docs/05) | eye + ear |

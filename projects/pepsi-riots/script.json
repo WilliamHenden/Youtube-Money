@@ -2,35 +2,55 @@
  "id": "pepsi-riots",
  "title": "The Pepsi Riots: A Deadly Jackpot",
  "channel": "MONEY STORIES FOREVER",
- "status": "Script draft 1 NOT approved. This file holds only a sample of the opening (cut 'demo': captions and music, no voice, no credits used). The full storyboard comes after approval.",
+ "status": "Script draft 1 approved by the owner (31 December 2026). In production: draft render.",
  "voice": {
-  "engine": "kokoro",
-  "voice": "bm_george"
+  "engine": "elevenlabs",
+  "voice": "GrVxA7Ub86nJH91Viyiv",
+  "model": "eleven_v4"
  },
  "music": {
   "underVoice": 21,
   "parts": [
    {
     "at": "h-tv",
-    "track": "el-sg-hook"
+    "track": "lightless-dawn"
    },
    {
     "at": "ident",
     "track": null
    },
    {
-    "at": "s-days",
-    "track": "el-sg-clock"
+    "at": "t-tv",
+    "track": "rising-tide"
+   },
+   {
+    "at": "t-bill",
+    "track": null
+   },
+   {
+    "at": "subscribe",
+    "track": "impact-prelude",
+    "start": 5,
+    "level": -2
+   },
+   {
+    "at": "r-org",
+    "track": null
+   },
+   {
+    "at": "a-lesson",
+    "track": "bittersweet"
    }
-  ]
+  ],
+  "rests": []
  },
  "pauses": {
   "line": 0.32,
-  "scene": 0.6,
+  "scene": 0.7,
   "beat": 1.2
  },
  "leadIn": 0.5,
- "tail": 1.6,
+ "tail": 2.4,
  "photos": {
   "old-tv": {
    "pixabay": 1844964
@@ -38,18 +58,164 @@
   "cap-pile": {
    "pixabay": 3762866
   },
+  "caps-gold": {
+   "pixabay": 4457035
+  },
+  "caps-red": {
+   "pixabay": 298232
+  },
   "wire-dusk": {
    "pixabay": 5007566
+  },
+  "manila-shacks": {
+   "pixabay": 321674
+  },
+  "tricycles": {
+   "pixabay": 667795
+  },
+  "tv-dark": {
+   "pixabay": 538041
+  },
+  "jeepneys": {
+   "pixabay": 4951855
+  },
+  "jeepney-2": {
+   "pixabay": 4951856
+  },
+  "classroom": {
+   "pixabay": 2093744
+  },
+  "stilt-homes": {
+   "pixabay": 2582432
+  },
+  "manila-night": {
+   "pixabay": 79391
+  },
+  "manila-bay": {
+   "pixabay": 2309658
+  },
+  "protest-smoke": {
+   "pixabay": 6129239
+  },
+  "flag": {
+   "pixabay": 1195394
+  },
+  "manila-sunset": {
+   "pixabay": 1709394
   }
  },
  "clips": {
   "riot-night": {
    "pixabay": 423
+  },
+  "manila-dusk": {
+   "pixabay": 116681
+  },
+  "manila-hall": {
+   "pixabay": 298215
+  },
+  "manila-post": {
+   "pixabay": 298212
+  },
+  "boats": {
+   "pixabay": 278802
+  },
+  "pasig": {
+   "pixabay": 298216
+  },
+  "cebu": {
+   "pixabay": 380571
+  },
+  "trikes": {
+   "pixabay": 218362
+  },
+  "wheel": {
+   "pixabay": 9058
+  },
+  "cola-pour": {
+   "pixabay": 79908
+  },
+  "cola-ice": {
+   "pixabay": 80136
+  },
+  "praying": {
+   "pixabay": 134931
+  },
+  "tv-static": {
+   "pixabay": 88738
+  },
+  "tv-glitch": {
+   "pixabay": 29552
+  },
+  "bottling": {
+   "pixabay": 81241
+  },
+  "bottling-2": {
+   "pixabay": 31325
+  },
+  "telephone": {
+   "pixabay": 257351
+  },
+  "window-rain": {
+   "pixabay": 11722
+  },
+  "feet": {
+   "pixabay": 3627
+  },
+  "street-feet": {
+   "pixabay": 21782
+  },
+  "gate": {
+   "pixabay": 62382
+  },
+  "razor": {
+   "pixabay": 238392
+  },
+  "clock": {
+   "pixabay": 224421
+  },
+  "boardroom": {
+   "pixabay": 1191
+  },
+  "shadows": {
+   "pixabay": 42696
+  },
+  "crowd-above": {
+   "pixabay": 6387
+  },
+  "candle-red": {
+   "pixabay": 141825
+  },
+  "candle-out": {
+   "pixabay": 12659
+  },
+  "typewriter": {
+   "pixabay": 25834
+  },
+  "police-light": {
+   "pixabay": 7315
+  },
+  "fence-night": {
+   "pixabay": 28860
+  },
+  "page": {
+   "pixabay": 84007
+  },
+  "typing": {
+   "pixabay": 24527
+  },
+  "contract": {
+   "pixabay": 198890
+  },
+  "newspaper": {
+   "pixabay": 2241
   }
  },
  "notes": [
-  "Kokoro is only used to time the captions in the demo; its voice is muted (projects/pepsi-riots/build_demo.sh).",
-  "The riot clip is not the Philippines: always captioned 'Illustrative footage'."
+  "Storyboard for script draft 1 (brief.md section 3). Words match the brief; only caption splits, cues and highlights are added.",
+  "Templates made for this video (templates-h.tsx): tvnumber, capspin, capflood, capsheet, workdays, capparts, billscale, notproven.",
+  "No free footage of the 1992-93 events exists; crowd, riot and gate shots are captioned 'Illustrative footage'. No Pepsi logos.",
+  "Music is by Kevin MacLeod (CC BY 4.0): the credits file must go in the description."
  ],
  "scenes": [
   {
@@ -131,13 +297,12 @@
     "titleCue": "hfive",
     "shots": [
      {
-      "clip": "riot-night",
-      "start": 0
+      "clip": "riot-night"
      },
      {
       "clip": "riot-night",
-      "start": 6.6,
       "cue": "htruck",
+      "start": 6.6,
       "rate": 0.7
      }
     ]
@@ -179,73 +344,1683 @@
    }
   },
   {
-   "id": "s-days",
+   "id": "f-who",
+   "template": "photo",
+   "tone": "navy",
+   "props": {
+    "kicker": "Manila, the Philippines",
+    "title": "Victoria Angelo",
+    "titleCue": "fvic",
+    "overlayUntil": "fmum",
+    "kickerUntil": "fnews",
+    "shots": [
+     {
+      "clip": "manila-dusk"
+     },
+     {
+      "photo": "manila-shacks",
+      "cue": "fmum"
+     },
+     {
+      "clip": "pasig",
+      "cue": "fpoor"
+     },
+     {
+      "clip": "wheel",
+      "cue": "fjuan"
+     },
+     {
+      "photo": "tricycles",
+      "cue": "ffour"
+     },
+     {
+      "clip": "newspaper",
+      "cue": "fnews",
+      "old": true
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "One of those bottle caps belonged to a woman called {fvic}Victoria Angelo.",
+     "show": "One of those bottle caps belonged to a woman called *Victoria Angelo.*"
+    },
+    {
+     "say": "{fmum}She was a mother of five, she was out of work, | and she lived in a shack with a tin roof in {fpoor}one of the poorest parts of Manila.",
+     "show": "She was *a mother of five,* she was out of work, | and she lived in *a shack with a tin roof* in one of the poorest parts of Manila."
+    },
+    {
+     "say": "Her husband, {fjuan}Juanito, pedalled passengers around in a three-wheeled cab, | and he made {ffour}about four dollars a day.",
+     "show": "Her husband, *Juanito,* pedalled passengers around in a three-wheeled cab, | and he made about *$4 a day.*"
+    },
+    {
+     "say": "{fnews}An American newspaper told their story in nineteen ninety-three.",
+     "show": "An American newspaper told their story in *1993.*"
+    }
+   ]
+  },
+  {
+   "id": "f-advert",
+   "template": "quote",
+   "tone": "navy",
+   "props": {
+    "kicker": "Pepsi's adverts, 1992",
+    "text": "Today, you could be a millionaire.",
+    "accent": "millionaire",
+    "cue": "fad"
+   },
+   "lines": [
+    {
+     "say": "Pepsi's adverts said, {fad}\"Today, you could be a millionaire,\" | and the whole family was hooked.",
+     "show": "Pepsi's adverts said, *\"Today, you could be a millionaire,\"* | and the whole family was *hooked.*"
+    }
+   ]
+  },
+  {
+   "id": "f-habit",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "shots": [
+     {
+      "clip": "cola-pour",
+      "start": 4
+     },
+     {
+      "clip": "praying",
+      "cue": "fpray"
+     },
+     {
+      "clip": "tv-static",
+      "cue": "fnight"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "They drank Pepsi with every meal, | and every morning {fpray}they prayed for the right bottle cap.",
+     "show": "They drank Pepsi with *every meal,* | and every morning they *prayed* for the right bottle cap."
+    },
+    {
+     "say": "Every night, {fnight}they crowded around a small television with their neighbours | to see if they'd won.",
+     "show": "Every night, they crowded around *a small television* with their neighbours | to see if they'd won."
+    }
+   ]
+  },
+  {
+   "id": "f-prize",
+   "template": "number",
+   "tone": "navy",
+   "props": {
+    "label": "The top prize",
+    "value": 1000000,
+    "suffix": " pesos",
+    "cue": "fmil",
+    "caption": "About $40,000 in 1992"
+   },
+   "lines": [
+    {
+     "say": "The top prize was {fmil}a million pesos, | which was worth about forty thousand dollars at the time.",
+     "show": "The top prize was *1 million pesos,* | which was worth about *$40,000* at the time."
+    }
+   ]
+  },
+  {
+   "id": "f-days",
    "template": "workdays",
    "tone": "navy",
-   "tag": "From later in the video",
    "enter": "fade",
-   "sound": "none",
    "props": {
     "years": 27,
     "to": 5,
     "climbCue": "dclimb",
     "climbDur": 2.4,
-    "fallCue": "dfall",
     "perDay": "About $4 a day, pedalling a cab",
     "topLabel": "To earn the jackpot",
+    "bottomLabel": "",
+    "note": "One block is a year of work, every single day"
+   },
+   "lines": [
+    {
+     "say": "If Juanito had pedalled every single day, | it would have taken him {dclimb}about twenty-seven years to earn that much.",
+     "show": "If Juanito had pedalled *every single day,* | it would have taken him about *27 years* to earn that much."
+    }
+   ]
+  },
+  {
+   "id": "f-drink",
+   "template": "clip",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "clip": "cola-ice",
+    "start": 6,
+    "move": "in"
+   },
+   "lines": [
+    {
+     "say": "Pepsi was offering it for the price of a drink.",
+     "show": "Pepsi was offering it for *the price of a drink.*"
+    }
+   ]
+  },
+  {
+   "id": "n-name",
+   "template": "photo",
+   "tone": "navy",
+   "props": {
+    "kicker": "February 1992",
+    "title": "Number Fever",
+    "titleCue": "nfev",
+    "caption": "Illustrative footage",
+    "shots": [
+     {
+      "clip": "bottling"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "The competition was called {nfev}Number Fever, | and it started in February nineteen ninety-two.",
+     "show": "The competition was called *Number Fever,* | and it started in *February 1992.*"
+    }
+   ]
+  },
+  {
+   "id": "n-how",
+   "template": "capparts",
+   "tone": "navy",
+   "props": {
+    "kicker": "How it worked",
+    "caps": [
+     {
+      "number": "349",
+      "prize": "1,000,000 pesos"
+     }
+    ],
+    "note": "Illustration",
+    "parts": [
+     {
+      "of": "number",
+      "label": "A three-digit number",
+      "cue": "ndig"
+     },
+     {
+      "of": "prize",
+      "label": "A prize",
+      "text": "100 pesos to 1 million pesos",
+      "cue": "nprz"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Inside the caps of Pepsi and some of its other drinks, | there was {ndig}a three-digit number.",
+     "show": "Inside the caps of Pepsi and some of its other drinks, | there was a *three-digit number.*"
+    },
+    {
+     "say": "The cap also showed {nprz}a prize, | which could be anything from a hundred pesos to a million.",
+     "show": "The cap also showed *a prize,* | which could be anything from *100 pesos* to *1 million.*"
+    }
+   ]
+  },
+  {
+   "id": "n-nightly",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "title": "Match it, and you win",
+    "titleCue": "nmatch",
+    "shots": [
+     {
+      "photo": "tv-dark"
+     },
+     {
+      "clip": "tv-glitch",
+      "cue": "nmatch",
+      "rate": 0.8
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Every night, a winning number was announced on television, | and {nmatch}if it matched your cap, the prize was yours.",
+     "show": "Every night, a winning number was announced on television, | and if it *matched your cap,* the prize was yours."
+    }
+   ]
+  },
+  {
+   "id": "n-sales",
+   "template": "bars",
+   "tone": "navy",
+   "props": {
+    "kicker": "Pepsi's sales in the Philippines, a month",
+    "bars": [
+     {
+      "label": "Before",
+      "value": 10,
+      "display": "$10m",
+      "color": "muted",
+      "cue": "n10"
+     },
+     {
+      "label": "During Number Fever",
+      "value": 14,
+      "display": "$14m",
+      "color": "yellow",
+      "highlight": true,
+      "cue": "n14"
+     }
+    ],
+    "note": "As reported at the time"
+   },
+   "lines": [
+    {
+     "say": "It {n10}worked brilliantly.",
+     "show": "It worked *brilliantly.*"
+    },
+    {
+     "say": "Pepsi's sales in the Philippines reportedly went from about ten million dollars a month {n14}to fourteen million.",
+     "show": "Pepsi's sales in the Philippines reportedly went from about *$10 million* a month to *$14 million.*"
+    }
+   ]
+  },
+  {
+   "id": "n-real",
+   "template": "split",
+   "tone": "navy",
+   "props": {
+    "kicker": "By May 1992",
+    "left": {
+     "label": "Prizes claimed",
+     "value": 51000,
+     "prefix": "~",
+     "cue": "n51",
+     "color": "cream"
+    },
+    "right": {
+     "label": "Of those, jackpots",
+     "value": 17,
+     "cue": "n17",
+     "color": "yellow"
+    }
+   },
+   "lines": [
+    {
+     "say": "And the prizes were real.",
+     "show": "And the prizes were *real.*"
+    },
+    {
+     "say": "By May, {n51}around fifty-one thousand of them had been claimed, | and {n17}seventeen of those were jackpots.",
+     "show": "By May, around *51,000* of them had been claimed, | and *17* of those were jackpots."
+    }
+   ]
+  },
+  {
+   "id": "n-more",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "title": "5 more weeks",
+    "titleCue": "nfive",
+    "shots": [
+     {
+      "photo": "jeepneys"
+     },
+     {
+      "clip": "cebu",
+      "cue": "nfive"
+     },
+     {
+      "clip": "trikes",
+      "cue": "nwrong"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "So when the competition was due to finish, | Pepsi did what most companies would do with a hit, | and {nfive}kept it going for another five weeks.",
+     "show": "So when the competition was due to finish, | Pepsi did what most companies would do with a hit, | and kept it going for *another 5 weeks.*"
+    },
+    {
+     "say": "{nwrong}That's where it started to go wrong.",
+     "show": "That's where it started to *go wrong.*"
+    }
+   ]
+  },
+  {
+   "id": "n-firm",
+   "template": "capsheet",
+   "tone": "navy",
+   "props": {
+    "overview": true,
+    "intro": "000 to 999",
+    "introText": "picked in advance by a firm in Mexico",
+    "winCue": "nwin",
+    "dudCue": "ndud",
+    "labels": {
+     "win": "winning numbers"
+    }
+   },
+   "lines": [
+    {
+     "say": "A firm in Mexico had picked the numbers in advance.",
+     "show": "A firm in *Mexico* had picked the numbers in advance."
+    },
+    {
+     "say": "For the first run, {nwin}sixty numbers were winners, | and {ndud}five hundred and ten were duds.",
+     "show": "For the first run, *60 numbers* were winners, | and *510* were duds."
+    },
+    {
+     "say": "A dud could be printed as many times as Pepsi liked, | because it was never going to win.",
+     "show": "A dud could be printed *as many times as Pepsi liked,* | because it was *never going to win.*"
+    }
+   ]
+  },
+  {
+   "id": "n-code",
+   "template": "capparts",
+   "tone": "navy",
+   "props": {
+    "kicker": "A winning cap",
+    "caps": [
+     {
+      "number": "349",
+      "prize": "1,000,000 pesos",
+      "code": "L-1234-AB"
+     }
+    ],
+    "note": "Illustration: the code is an example",
+    "parts": [
+     {
+      "of": "code",
+      "label": "A security code",
+      "text": "Proof that the cap was a real winner",
+      "cue": "ncode"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "But each winning cap also carried {ncode}a security code, | a short string of letters and numbers that proved it was real.",
+     "show": "But each winning cap also carried a *security code,* | a short string of letters and numbers that *proved it was real.*"
+    }
+   ]
+  },
+  {
+   "id": "n-349",
+   "template": "capsheet",
+   "tone": "navy",
+   "props": {
+    "lit": true,
+    "zoomCue": "n349",
+    "flipCue": "nflip"
+   },
+   "lines": [
+    {
+     "say": "{n349}Three four nine was one of the duds, | and it was already on hundreds of thousands of caps.",
+     "show": "*349* was one of the duds, | and it was already on *hundreds of thousands* of caps."
+    },
+    {
+     "say": "But the extra five weeks needed twenty-five new winning numbers.",
+     "show": "But the extra 5 weeks needed *25 new winning numbers.*"
+    },
+    {
+     "say": "Somehow, three four nine {nflip}ended up as one of them.",
+     "show": "Somehow, *349* ended up as *one of them.*"
+    }
+   ]
+  },
+  {
+   "id": "t-tv",
+   "template": "tvnumber",
+   "tone": "navy",
+   "major": true,
+   "sound": "none",
+   "props": {
+    "photo": "old-tv",
+    "photoSize": [
+     3000,
+     2002
+    ],
+    "screen": [
+     0.138,
+     0.145,
+     0.29,
+     0.315
+    ],
+    "number": "349",
+    "cue": "t349",
+    "kicker": "25 May 1992"
+   },
+   "lines": [
+    {
+     "say": "On the twenty-fifth of May, the evening news announced the next winning number, | and it was {t349}three four nine.",
+     "show": "On *25 May,* the evening news announced the next winning number, | and it was *349.*"
+    }
+   ]
+  },
+  {
+   "id": "t-dreams",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "title": "“We are a millionaire!”",
+    "titleCue": "tscream",
+    "overlayUntil": "tschool",
+    "shots": [
+     {
+      "photo": "caps-gold"
+     },
+     {
+      "photo": "caps-red",
+      "cue": "tcaps"
+     },
+     {
+      "photo": "classroom",
+      "cue": "tschool"
+     },
+     {
+      "photo": "jeepney-2",
+      "cue": "tjeep"
+     },
+     {
+      "photo": "stilt-homes",
+      "cue": "thouse"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "In that shack in Manila, Victoria Angelo spread {tcaps}her collection of caps out on the table and screamed, | {tscream}\"We are a millionaire!\"",
+     "show": "In that shack in Manila, Victoria Angelo spread her collection of caps out on the table and screamed, | *\"We are a millionaire!\"*"
+    },
+    {
+     "say": "{tschool}She told her children that they could finish school and go to college.",
+     "show": "She told her children that they could *finish school* and go to *college.*"
+    },
+    {
+     "say": "{tjeep}She told her husband that he could buy a jeep | and carry passengers in that instead.",
+     "show": "She told her husband that he could *buy a jeep* | and carry passengers in that instead."
+    },
+    {
+     "say": "{thouse}And she told herself that they could finally buy a real house.",
+     "show": "And she told herself that they could finally buy *a real house.*"
+    }
+   ]
+  },
+  {
+   "id": "t-flood",
+   "template": "capflood",
+   "tone": "navy",
+   "enter": "cut",
+   "props": {
+    "number": "349",
+    "cue": "tsame",
+    "fullCue": "thomes",
+    "big": "Meant to win: 2",
+    "bigCue": "ttwo",
+    "sub": "Really printed: 600,000 to 800,000",
+    "subCue": "test"
+   },
+   "lines": [
+    {
+     "say": "But {tsame}the same thing was happening in homes {thomes}all over the country.",
+     "show": "But the same thing was happening in homes *all over the country.*"
+    },
+    {
+     "say": "{ttwo}Only two caps with that number were reportedly meant to win.",
+     "show": "Only *2 caps* with that number were reportedly meant to win."
+    },
+    {
+     "say": "Nobody knows exactly how many were really out there, | but estimates run from {test}six hundred thousand to eight hundred thousand.",
+     "show": "Nobody knows exactly how many were really out there, | but estimates run from *600,000* to *800,000.*"
+    }
+   ]
+  },
+  {
+   "id": "t-bill",
+   "template": "billscale",
+   "tone": "navy",
+   "major": true,
+   "sound": "none",
+   "props": {
+    "kicker": "If Pepsi had paid every cap",
+    "bill": {
+     "value": 32,
+     "big": "$32bn to pay",
+     "text": "1 million pesos on every cap",
+     "cue": "tbill"
+    },
+    "whole": {
+     "value": 60.4,
+     "big": "$60bn",
+     "text": "everything the Philippine economy produced in 1992",
+     "cue": "thalf"
+    },
+    "dot": {
+     "value": 0.002,
+     "big": "$2m",
+     "text": "Pepsi's budget for the prizes",
+     "cue": "tbudget"
+    },
+    "source": "Drawn to scale. Economy: World Bank, 1992. Bill: Time, 1993"
+   },
+   "lines": [
+    {
+     "say": "If Pepsi had paid a million pesos on every one of them, | the bill could have reached {tbill}thirty-two billion dollars.",
+     "show": "If Pepsi had paid 1 million pesos on every one of them, | the bill could have reached *$32 billion.*"
+    },
+    {
+     "say": "That's {thalf}more than half of everything the Philippine economy produced that year.",
+     "show": "That's *more than half* of everything the Philippine economy produced that year."
+    },
+    {
+     "say": "{tbudget}Pepsi's budget for the prizes was two million.",
+     "show": "Pepsi's budget for the prizes was *$2 million.*"
+    }
+   ]
+  },
+  {
+   "id": "g-gates",
+   "template": "photo",
+   "tone": "navy",
+   "props": {
+    "caption": "Illustrative footage",
+    "title": "Thousands at the gates",
+    "titleCue": "gthou",
+    "overlayUntil": "glock",
+    "shots": [
+     {
+      "clip": "telephone"
+     },
+     {
+      "clip": "window-rain",
+      "cue": "glate"
+     },
+     {
+      "clip": "feet",
+      "cue": "gmorn"
+     },
+     {
+      "clip": "street-feet",
+      "cue": "gplants"
+     },
+     {
+      "clip": "gate",
+      "cue": "glock"
+     },
+     {
+      "clip": "razor",
+      "cue": "gwire",
+      "start": 6
+     },
+     {
+      "clip": "riot-night",
+      "cue": "griot",
+      "start": 10
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "That same night, a manager at Pepsi told a government official that there'd been a mistake.",
+     "show": "That same night, a manager at Pepsi told a government official that there'd been *a mistake.*"
+    },
+    {
+     "say": "{glate}But it was far too late for that.",
+     "show": "But it was *far too late* for that."
+    },
+    {
+     "say": "{gmorn}By the next morning, {gthou}thousands of people were turning up | {gplants}at Pepsi's bottling plants to collect their money.",
+     "show": "By the next morning, *thousands of people* were turning up | at Pepsi's bottling plants *to collect their money.*"
+    },
+    {
+     "say": "{glock}The company locked its gates and put up {gwire}barbed wire, | and {griot}some of the crowds rioted.",
+     "show": "The company *locked its gates* and put up *barbed wire,* | and some of the crowds *rioted.*"
+    }
+   ]
+  },
+  {
+   "id": "g-imagine",
+   "template": "tvnumber",
+   "tone": "navy",
+   "enter": "fade",
+   "sound": "none",
+   "props": {
+    "photo": "old-tv",
+    "photoSize": [
+     3000,
+     2002
+    ],
+    "screen": [
+     0.138,
+     0.145,
+     0.29,
+     0.315
+    ],
+    "number": "349",
+    "on": true,
+    "label": "LAST NIGHT'S NUMBER"
+   },
+   "lines": [
+    {
+     "say": "Imagine standing in that crowd.",
+     "show": "*Imagine* standing in that crowd."
+    },
+    {
+     "say": "You've got the number they read out on television, | and you've spent the night deciding what to do with the money.",
+     "show": "You've got *the number they read out* on television, | and you've spent the night deciding *what to do with the money.*"
+    }
+   ]
+  },
+  {
+   "id": "g-caps",
+   "template": "capparts",
+   "tone": "navy",
+   "props": {
+    "kicker": "Same number. Same night.",
+    "note": "Illustration: the code is an example",
+    "caps": [
+     {
+      "number": "349",
+      "prize": "1,000,000 pesos",
+      "code": "L-1234-AB",
+      "verdict": "A winner",
+      "sub": "with the security code",
+      "cue": "gcode"
+     },
+     {
+      "number": "349",
+      "prize": "1,000,000 pesos",
+      "code": "",
+      "verdict": "The wrong cap",
+      "sub": "no security code",
+      "color": "red",
+      "cue": "gwrong"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Then you're told that you've got the right number {gwrong}on the wrong cap.",
+     "show": "Then you're told that you've got *the right number* on *the wrong cap.*"
+    },
+    {
+     "say": "That was Pepsi's position.",
+     "show": "That was *Pepsi's position.*"
+    },
+    {
+     "say": "It blamed a computer error, | and it said that a cap {gcode}without the right security code had never been a winner.",
+     "show": "It blamed *a computer error,* | and it said that a cap without the right security code had *never been a winner.*"
+    }
+   ]
+  },
+  {
+   "id": "g-3am",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "kicker": "3 a.m., 27 May 1992",
+    "title": "500 pesos, about $20",
+    "titleCue": "g500",
+    "shots": [
+     {
+      "clip": "clock"
+     },
+     {
+      "clip": "boardroom",
+      "cue": "gmeet",
+      "start": 5
+     },
+     {
+      "photo": "manila-bay",
+      "cue": "g500"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "At three o'clock in the morning on the twenty-seventh of May, | {gmeet}Pepsi's executives held an emergency meeting, and they came up with an offer.",
+     "show": "At *3 a.m.* on 27 May, | Pepsi's executives held *an emergency meeting,* and they came up with an offer."
+    },
+    {
+     "say": "Anyone with a three four nine cap could have {g500}five hundred pesos, | as a gesture of goodwill.",
+     "show": "Anyone with a *349* cap could have *500 pesos,* | as a *gesture of goodwill.*"
+    },
+    {
+     "say": "That was about twenty dollars.",
+     "show": "That was about *$20.*"
+    }
+   ]
+  },
+  {
+   "id": "g-days",
+   "template": "workdays",
+   "tone": "navy",
+   "major": true,
+   "sound": "none",
+   "props": {
+    "years": 27,
+    "to": 5,
+    "from": "full",
+    "climbCue": "gfam",
+    "fallCue": "gfall",
+    "perDay": "About $4 a day, pedalling a cab",
+    "topLabel": "The jackpot",
     "bottomLabel": "What Pepsi offered instead",
     "note": "One block is a year of work, every single day"
    },
    "lines": [
     {
-     "say": "If Juanito had pedalled every single day, it would have taken him {dclimb}about twenty-seven years to earn that much.",
-     "show": "If Juanito had pedalled every single day, it would have taken him about *27 years* to earn that much."
-    },
-    {
-     "say": "For a family like the Angelos, twenty-seven years of work {dfall}had just turned into about five days.",
-     "show": "For a family like the Angelos, 27 years of work had just turned into about *5 days.*"
+     "say": "For a family like the Angelos, | {gfam}twenty-seven years of work {gfall}had just turned into about five days.",
+     "show": "For a family like the Angelos, | *27 years* of work had just turned into about *5 days.*"
     }
    ]
   },
   {
-   "id": "s-sheet",
-   "template": "capsheet",
+   "id": "g-official",
+   "template": "photo",
    "tone": "navy",
-   "tag": "From later in the video",
    "enter": "fade",
-   "sound": "none",
    "props": {
-    "winCue": "swin",
-    "dudCue": "sdud",
-    "zoomCue": "szoom",
-    "flipCue": "sflip"
+    "kicker": "A Pepsi official, looking back",
+    "title": "They expected a few thousand",
+    "titleCue": "gfew",
+    "shots": [
+     {
+      "photo": "manila-night"
+     },
+     {
+      "clip": "cebu",
+      "cue": "gfew",
+      "start": 3
+     }
+    ]
    },
    "lines": [
     {
-     "say": "{swin}Sixty numbers were winners, and {sdud}five hundred and ten were duds.",
-     "show": "*60 numbers* were winners, and *510* were duds."
+     "say": "One Pepsi official later said that you should {gnever}never make a decision at three in the morning, | and that his bosses had expected {gfew}a few thousand people at most.",
+     "show": "One Pepsi official later said that you should *never make a decision at 3 in the morning,* | and that his bosses had expected *a few thousand* people at most."
+    }
+   ]
+  },
+  {
+   "id": "g-486",
+   "template": "bars",
+   "tone": "navy",
+   "props": {
+    "kicker": "What the goodwill offer cost",
+    "bars": [
+     {
+      "label": "The whole prize budget",
+      "value": 2,
+      "display": "$2m",
+      "color": "muted",
+      "cue": "gbud"
+     },
+     {
+      "label": "Paid out, 500 pesos at a time",
+      "value": 8.9,
+      "display": "$8.9m",
+      "color": "yellow",
+      "highlight": true,
+      "cue": "g9"
+     }
+    ],
+    "note": "More than 486,000 people took the offer"
+   },
+   "lines": [
+    {
+     "say": "{gbud}More than four hundred and eighty-six thousand turned up.",
+     "show": "More than *486,000* turned up."
     },
     {
-     "say": "{szoom}Three four nine was one of the duds, | but somehow, it {sflip}ended up as a winner.",
-     "show": "*349* was one of the duds, | but somehow, it ended up as *a winner.*"
+     "say": "It cost Pepsi {g9}nearly nine million dollars, | which was more than four times its whole prize budget.",
+     "show": "It cost Pepsi *nearly $9 million,* | which was *more than 4 times* its whole prize budget."
+    }
+   ]
+  },
+  {
+   "id": "g-refuse",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "caption": "Illustrative footage",
+    "shots": [
+     {
+      "clip": "shadows"
+     },
+     {
+      "photo": "caps-red",
+      "cue": "gowed"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "But thousands of others refused, | because as far as they were concerned, {gowed}Pepsi owed them the prize on the cap.",
+     "show": "But *thousands of others refused,* | because as far as they were concerned, *Pepsi owed them* the prize on the cap."
+    }
+   ]
+  },
+  {
+   "id": "subscribe",
+   "template": "subscribe",
+   "tone": "navy",
+   "sound": "pop",
+   "props": {
+    "line": "Enjoying the story?",
+    "sub": "It'll be the cheapest thing you do all day.",
+    "cue": "sub"
+   },
+   "lines": [
+    {
+     "say": "If you're enjoying this, | you could always {sub}subscribe. | It'll be the cheapest thing you do all day.",
+     "show": "If you're enjoying this, | you could always *subscribe.* | It'll be *the cheapest thing* you do all day."
+    },
+    {
+     "say": "Now, back to Manila.",
+     "show": "Now, back to *Manila.*"
+    }
+   ]
+  },
+  {
+   "id": "r-org",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "sound": "none",
+   "props": {
+    "caption": "Illustrative footage",
+    "title": "Coalition 349",
+    "titleCue": "rcoal",
+    "overlayUntil": "rmost",
+    "shots": [
+     {
+      "clip": "feet",
+      "start": 6
+     },
+     {
+      "clip": "crowd-above",
+      "cue": "rboy"
+     },
+     {
+      "photo": "protest-smoke",
+      "cue": "rmost"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "The people who refused got organised.",
+     "show": "The people who refused *got organised.*"
+    },
+    {
+     "say": "They formed groups with names like {rcoal}Coalition Three Four Nine, | {rboy}they called for a boycott, and they marched outside Pepsi's offices.",
+     "show": "They formed groups with names like *Coalition 349,* | they called for *a boycott,* and they *marched* outside Pepsi's offices."
+    },
+    {
+     "say": "{rmost}Most of those protests were peaceful, | but not all of them.",
+     "show": "Most of those protests were *peaceful,* | but *not all of them.*"
+    }
+   ]
+  },
+  {
+   "id": "r-attacks",
+   "template": "icons",
+   "tone": "navy",
+   "sound": "none",
+   "props": {
+    "kicker": "The attacks on Pepsi",
+    "items": [
+     {
+      "icon": "delivery-truck",
+      "label": "30+ trucks",
+      "text": "stoned, tipped over or set on fire",
+      "cue": "r30"
+     },
+     {
+      "icon": "fire",
+      "label": "Homemade bombs",
+      "text": "thrown at plants and offices",
+      "cue": "rbomb"
+     },
+     {
+      "icon": "warning",
+      "label": "Death threats",
+      "text": "bodyguards around the clock",
+      "cue": "rthr"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "{r30}More than thirty of Pepsi's delivery trucks were stoned, tipped over or set on fire.",
+     "show": "More than *30* of Pepsi's delivery trucks were *stoned, tipped over or set on fire.*"
+    },
+    {
+     "say": "{rbomb}Homemade bombs were thrown at its plants and offices, | and its executives had {rthr}so many death threats that they needed bodyguards around the clock.",
+     "show": "*Homemade bombs* were thrown at its plants and offices, | and its executives had so many *death threats* that they needed bodyguards around the clock."
+    }
+   ]
+  },
+  {
+   "id": "r-salem",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "sound": "none",
+   "props": {
+    "title": "Paciencia Salem, 64",
+    "titleCue": "rpac",
+    "shots": [
+     {
+      "clip": "window-rain"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "{rpac}Paciencia Salem was sixty-four, | and she said her husband had died of heart failure at one of the rallies.",
+     "show": "*Paciencia Salem* was 64, | and she said her husband had died of *heart failure* at one of the rallies."
+    },
+    {
+     "say": "She was still going to them.",
+     "show": "She was *still going* to them."
+    }
+   ]
+  },
+  {
+   "id": "r-ghost",
+   "template": "quote",
+   "tone": "navy",
+   "sound": "none",
+   "props": {
+    "text": "Even if I die here, my ghost will come to fight Pepsi.",
+    "accent": "my ghost will come",
+    "by": "Paciencia Salem, 1993",
+    "cue": "reven"
+   },
+   "lines": [
+    {
+     "say": "{reven}\"Even if I die here,\" she told a reporter, | \"my ghost will come to fight Pepsi.\"",
+     "show": "*\"Even if I die here,\"* she told a reporter, | *\"my ghost will come to fight Pepsi.\"*"
+    }
+   ]
+  },
+  {
+   "id": "r-manila",
+   "template": "map",
+   "tone": "navy",
+   "enter": "fade",
+   "sound": "none",
+   "props": {
+    "kicker": "13 February 1993",
+    "center": [
+     122.5,
+     12.5
+    ],
+    "span": 24,
+    "countries": [
+     {
+      "name": "Philippines",
+      "color": "muted"
+     }
+    ],
+    "points": [
+     {
+      "lon": 121.0,
+      "lat": 14.6,
+      "label": "Manila",
+      "cue": "rfeb",
+      "big": true
+     }
+    ],
+    "zoomTo": {
+     "center": [
+      121.6,
+      14.2
+     ],
+     "span": 9,
+     "cue": "rfeb",
+     "dur": 3
+    }
+   },
+   "lines": [
+    {
+     "say": "Then, on {rfeb}the thirteenth of February nineteen ninety-three, | somebody threw a grenade at a Pepsi truck that was parked in a suburb of Manila.",
+     "show": "Then, on *13 February 1993,* | somebody threw *a grenade* at a Pepsi truck that was parked in a suburb of Manila."
+    },
+    {
+     "say": "It bounced off the truck.",
+     "show": "It *bounced off* the truck."
+    }
+   ]
+  },
+  {
+   "id": "r-two",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "sound": "none",
+   "props": {
+    "shots": [
+     {
+      "clip": "candle-red"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "The explosion killed a schoolteacher and a five-year-old girl, | and it wounded six other people.",
+     "show": "The explosion killed *a schoolteacher* and *a 5-year-old girl,* | and it wounded 6 other people."
+    }
+   ]
+  },
+  {
+   "id": "r-davao",
+   "template": "map",
+   "tone": "navy",
+   "enter": "fade",
+   "sound": "none",
+   "props": {
+    "center": [
+     123.4,
+     11
+    ],
+    "span": 21,
+    "countries": [
+     {
+      "name": "Philippines",
+      "color": "muted"
+     }
+    ],
+    "points": [
+     {
+      "lon": 121.0,
+      "lat": 14.6,
+      "label": "Manila"
+     },
+     {
+      "lon": 125.6,
+      "lat": 7.1,
+      "label": "Davao",
+      "cue": "rdav",
+      "big": true
+     }
+    ],
+    "zoomTo": {
+     "center": [
+      125.2,
+      8.4
+     ],
+     "span": 11,
+     "cue": "rdav",
+     "dur": 3
+    }
+   },
+   "lines": [
+    {
+     "say": "Three months later, in {rdav}the southern city of Davao, | somebody threw another grenade into a Pepsi warehouse.",
+     "show": "Three months later, in the southern city of *Davao,* | somebody threw *another grenade* into a Pepsi warehouse."
+    },
+    {
+     "say": "That one killed three people who worked there.",
+     "show": "That one killed *3 people* who worked there."
+    }
+   ]
+  },
+  {
+   "id": "r-five",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "sound": "none",
+   "props": {
+    "shots": [
+     {
+      "clip": "candle-out"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "That's at least five people dead, | and it had all started with a competition to sell more fizzy drinks.",
+     "show": "That's *at least 5 people* dead, | and it had all started with a competition *to sell more fizzy drinks.*",
+     "beat": 1.2
+    }
+   ]
+  },
+  {
+   "id": "w-suspects",
+   "template": "notproven",
+   "tone": "navy",
+   "sound": "none",
+   "props": {
+    "kicker": "The obvious suspects",
+    "cards": [
+     {
+      "who": "The angry cap holders",
+      "text": "Police arrested several leaders of one protest group",
+      "cue": "wobv"
+     },
+     {
+      "who": "The key witness",
+      "text": "He turned out to be a Pepsi security guard",
+      "cue": "wkey"
+     }
+    ],
+    "noStamp": true
+   },
+   "lines": [
+    {
+     "say": "The obvious suspects were {wobv}the angry cap holders, | and police arrested several leaders of one protest group.",
+     "show": "The obvious suspects were *the angry cap holders,* | and police *arrested* several leaders of one protest group."
+    },
+    {
+     "say": "But in December nineteen ninety-three, investigators said they'd been fooled by {wkey}a key witness, | who turned out to be a Pepsi security guard.",
+     "show": "But in *December 1993,* investigators said they'd been *fooled by a key witness,* | who turned out to be *a Pepsi security guard.*"
+    }
+   ]
+  },
+  {
+   "id": "w-report",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "sound": "none",
+   "props": {
+    "kicker": "The investigators' report, December 1993",
+    "caption": "Illustrative footage",
+    "title": "It accused Pepsi's own company",
+    "titleCue": "wacc",
+    "overlayUntil": "wthree",
+    "shots": [
+     {
+      "clip": "typewriter"
+     },
+     {
+      "clip": "riot-night",
+      "cue": "whire",
+      "start": 3
+     },
+     {
+      "clip": "police-light",
+      "cue": "wthree"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Their new report {wacc}accused Pepsi's company in the Philippines | {whire}of hiring men to attack its own property, so that the protesters would get the blame.",
+     "show": "Their new report accused *Pepsi's company in the Philippines* | of hiring men to *attack its own property,* so that the protesters would *get the blame.*"
+    },
+    {
+     "say": "{wthree}According to the investigators, three men had confessed.",
+     "show": "According to the investigators, *3 men had confessed.*"
+    }
+   ]
+  },
+  {
+   "id": "w-theories",
+   "template": "icons",
+   "tone": "navy",
+   "sound": "none",
+   "props": {
+    "kicker": "Two answers to the report",
+    "items": [
+     {
+      "icon": "draw:contract",
+      "label": "Pepsi's lawyer",
+      "text": "Dismissed it: protest leaders already faced a case",
+      "cue": "wlaw"
+     },
+     {
+      "icon": "magnifying-glass-tilted-left",
+      "label": "One senator",
+      "text": "Rival drinks companies could be behind it",
+      "cue": "wsen"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "{wlaw}Pepsi's lawyer dismissed the report, | and said there was already a case against the protest leaders.",
+     "show": "*Pepsi's lawyer* dismissed the report, | and said there was already a case against *the protest leaders.*"
+    },
+    {
+     "say": "{wsen}One senator had another theory, | which was that rival drinks companies could be behind the attacks.",
+     "show": "*One senator* had another theory, | which was that *rival drinks companies* could be behind the attacks."
+    }
+   ]
+  },
+  {
+   "id": "w-none",
+   "template": "notproven",
+   "tone": "navy",
+   "major": true,
+   "sound": "none",
+   "props": {
+    "kicker": "So who threw the grenades?",
+    "cards": [
+     {
+      "who": "The protesters"
+     },
+     {
+      "who": "Pepsi's own company"
+     },
+     {
+      "who": "A rival drinks company"
+     }
+    ],
+    "stampCue": "wnone",
+    "foot": "No conviction that we can find",
+    "footCue": "wconv"
+   },
+   "lines": [
+    {
+     "say": "As far as we can find, {wnone}none of those claims was ever proven, | and we couldn't find a record of {wconv}anyone being convicted of the killings.",
+     "show": "As far as we can find, *none of those claims* was ever proven, | and we couldn't find a record of *anyone being convicted* of the killings."
+    }
+   ]
+  },
+  {
+   "id": "w-ending",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "sound": "none",
+   "props": {
+    "shots": [
+     {
+      "clip": "manila-post"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "More than thirty years later, | the worst part of this story still doesn't have an ending.",
+     "show": "More than *30 years later,* | the worst part of this story *still doesn't have an ending.*"
+    }
+   ]
+  },
+  {
+   "id": "c-22k",
+   "template": "split",
+   "tone": "navy",
+   "props": {
+    "left": {
+     "label": "To settle the money",
+     "value": 14,
+     "suffix": " years",
+     "cue": "c14",
+     "color": "cream"
+    },
+    "right": {
+     "label": "Took legal action",
+     "value": 22000,
+     "prefix": "~",
+     "cue": "c22",
+     "color": "yellow"
+    }
+   },
+   "lines": [
+    {
+     "say": "The fight over the money was settled in the end, | but {c14}it took fourteen years.",
+     "show": "The fight over the money was settled in the end, | but it took *14 years.*"
+    },
+    {
+     "say": "{c22}About twenty-two thousand people took legal action against Pepsi, | and at first, things seemed to be going their way.",
+     "show": "About *22,000 people* took legal action against Pepsi, | and at first, things seemed to be *going their way.*"
+    }
+   ]
+  },
+  {
+   "id": "c-senate",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "title": "“Gross negligence”",
+    "titleCue": "cgross",
+    "shots": [
+     {
+      "photo": "flag"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "A Senate committee accused Pepsi of {cgross}gross negligence.",
+     "show": "A Senate committee accused Pepsi of *gross negligence.*"
+    }
+   ]
+  },
+  {
+   "id": "c-fine",
+   "template": "grid",
+   "tone": "navy",
+   "props": {
+    "kicker": "The government's fine, against one jackpot",
+    "value": 15,
+    "color": "yellow",
+    "cue": "cfine",
+    "fillDur": 1.2,
+    "big": "150,000",
+    "bigCue": "cfine",
+    "text": "pesos, out of a 1,000,000-peso jackpot",
+    "source": "The most the law allowed"
+   },
+   "lines": [
+    {
+     "say": "The government also fined the company {cfine}a hundred and fifty thousand pesos, | which was the most that the law allowed.",
+     "show": "The government also fined the company *150,000 pesos,* | which was the most that the law allowed."
+    },
+    {
+     "say": "It was less than a sixth of one jackpot.",
+     "show": "It was *less than a sixth* of one jackpot."
+    }
+   ]
+  },
+  {
+   "id": "c-2006",
+   "template": "timeline",
+   "tone": "navy",
+   "props": {
+    "kicker": "Fourteen years",
+    "events": [
+     {
+      "label": "1992",
+      "text": "The number is read out",
+      "cue": "cy0"
+     },
+     {
+      "label": "1993",
+      "text": "The grenades",
+      "cue": "cy1"
+     },
+     {
+      "label": "2006",
+      "text": "The Supreme Court clears Pepsi",
+      "cue": "c06",
+      "highlight": true
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "{cy0}In June {cy1}two thousand and six, | {c06}the Supreme Court of the Philippines cleared Pepsi.",
+     "show": "In *June 2006,* | the Supreme Court of the Philippines *cleared Pepsi.*"
+    },
+    {
+     "say": "It found no proof of negligence, | and it said the company didn't owe anyone a million pesos for a cap without the right code.",
+     "show": "It found *no proof of negligence,* | and it said the company didn't owe anyone 1 million pesos for a cap *without the right code.*"
+    }
+   ]
+  },
+  {
+   "id": "c-both",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "shots": [
+     {
+      "clip": "manila-hall"
+     },
+     {
+      "clip": "fence-night",
+      "cue": "cfence"
+     },
+     {
+      "photo": "cap-pile",
+      "cue": "chand"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "You can see why, | because no company could hand over half a country's economy.",
+     "show": "You can see why, | because no company could hand over *half a country's economy.*"
+    },
+    {
+     "say": "{cfence}But you can see it from the other side of the fence as well.",
+     "show": "But you can see it from *the other side of the fence* as well."
+    },
+    {
+     "say": "The number on television {chand}was the number in your hand, | and the mistake wasn't yours.",
+     "show": "The number on television was *the number in your hand,* | and *the mistake wasn't yours.*"
+    }
+   ]
+  },
+  {
+   "id": "c-2020",
+   "template": "quote",
+   "tone": "navy",
+   "props": {
+    "kicker": "PepsiCo, 2020",
+    "text": "…any pain and suffering our mistake caused the people of the Philippines.",
+    "accent": "our mistake",
+    "by": "What Pepsi's parent company said it deeply regretted",
+    "cue": "cpain"
+   },
+   "lines": [
+    {
+     "say": "In twenty twenty, Pepsi's parent company in America {cpain}said it deeply regretted | \"any pain and suffering our mistake caused the people of the Philippines.\"",
+     "show": "In *2020,* Pepsi's parent company in America said it deeply regretted | *\"any pain and suffering our mistake caused the people of the Philippines.\"*"
+    }
+   ]
+  },
+  {
+   "id": "a-answer",
+   "template": "capflood",
+   "tone": "navy",
+   "enter": "fade",
+   "sound": "none",
+   "props": {
+    "number": "349",
+    "cue": "aprint",
+    "fullCue": "atimes",
+    "big": "A losing number, read out as the winner",
+    "bigCue": "aread"
+   },
+   "lines": [
+    {
+     "say": "So that's how a bottle cap turned deadly.",
+     "show": "So that's how a bottle cap *turned deadly.*"
+    },
+    {
+     "say": "{aprint}A losing number was printed {atimes}hundreds of thousands of times, | and then {aread}it was read out as the winner.",
+     "show": "*A losing number* was printed hundreds of thousands of times, | and then it was *read out as the winner.*"
+    }
+   ]
+  },
+  {
+   "id": "a-forty",
+   "template": "split",
+   "tone": "navy",
+   "sound": "none",
+   "props": {
+    "left": {
+     "label": "What they thought they'd won",
+     "value": 40000,
+     "prefix": "$",
+     "cue": "a40",
+     "color": "cream",
+     "caption": "at most"
+    },
+    "right": {
+     "label": "What they were offered",
+     "value": 20,
+     "prefix": "$",
+     "cue": "a20",
+     "color": "yellow",
+     "caption": "as a gesture of goodwill"
+    }
+   },
+   "lines": [
+    {
+     "say": "People who thought they'd {a40}won as much as forty thousand dollars | were offered {a20}twenty.",
+     "show": "People who thought they'd won as much as *$40,000* | were offered *$20.*"
+    },
+    {
+     "say": "And by the following summer, | at least five people had been killed.",
+     "show": "And by the following summer, | *at least 5 people* had been killed."
+    }
+   ]
+  },
+  {
+   "id": "a-lesson",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "title": "Read the small print first",
+    "titleCue": "afirst",
+    "overlayUntil": "ajack",
+    "shots": [
+     {
+      "clip": "page"
+     },
+     {
+      "clip": "typing",
+      "cue": "aoffer"
+     },
+     {
+      "clip": "contract",
+      "cue": "apart"
+     },
+     {
+      "clip": "bottling-2",
+      "cue": "ajack"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "There's a lesson in it for the rest of us, | and it's in that security code.",
+     "show": "There's *a lesson* in it for the rest of us, | and it's in that *security code.*"
+    },
+    {
+     "say": "{aoffer}When somebody offers you a prize, a bonus or a guaranteed return, | the big number is always in the advert.",
+     "show": "When somebody offers you *a prize, a bonus or a guaranteed return,* | the big number is always *in the advert.*"
+    },
+    {
+     "say": "{apart}The part that decides whether you'll ever see the money is in the small print, | {afirst}so read that part first.",
+     "show": "The part that decides whether you'll ever see the money is in *the small print,* | so *read that part first.*"
+    },
+    {
+     "say": "{ajack}And remember that a jackpot can only be that big | because almost everybody loses.",
+     "show": "And remember that a jackpot can only be *that big* | because *almost everybody loses.*"
+    }
+   ]
+  },
+  {
+   "id": "a-trace",
+   "template": "clip",
+   "tone": "navy",
+   "enter": "cut",
+   "props": {
+    "clip": "newspaper",
+    "old": true,
+    "start": 7,
+    "move": "in",
+    "caption": "Illustrative footage"
+   },
+   "lines": [
+    {
+     "say": "As for Victoria Angelo, | the last trace of her we can find is that newspaper story from nineteen ninety-three.",
+     "show": "As for *Victoria Angelo,* | the last trace of her we can find is that newspaper story from *1993.*"
+    }
+   ]
+  },
+  {
+   "id": "a-dontknow",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "shots": [
+     {
+      "photo": "manila-sunset"
+     },
+     {
+      "clip": "boats",
+      "cue": "aif2"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "We don't know if she ever took the five hundred pesos, | {aif2}or if she ever got her real house.",
+     "show": "*We don't know* if she ever took the 500 pesos, | or if she ever got *her real house.*"
+    }
+   ]
+  },
+  {
+   "id": "a-last",
+   "template": "tvnumber",
+   "tone": "navy",
+   "enter": "fade",
+   "sound": "none",
+   "props": {
+    "photo": "old-tv",
+    "photoSize": [
+     3000,
+     2002
+    ],
+    "screen": [
+     0.138,
+     0.145,
+     0.29,
+     0.315
+    ],
+    "number": "349",
+    "on": true,
+    "cue": "abut",
+    "offCue": "aelse"
+   },
+   "lines": [
+    {
+     "say": "{abut}But for one night in May, she was a millionaire.",
+     "show": "But for *one night in May,* she was *a millionaire.*"
+    },
+    {
+     "say": "The trouble was, so was {aelse}everybody else.",
+     "show": "The trouble was, so was *everybody else.*",
+     "pause": 0.9
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "template": "end",
+   "tone": "navy",
+   "props": {
+    "kicker": "Money Stories Forever",
+    "title": "Subscribe to keep up with the latest money stories",
+    "thanks": "Thanks for watching",
+    "titleCue": "esub"
+   },
+   "lines": [
+    {
+     "say": "Thanks for watching.",
+     "show": "Thanks for watching.",
+     "beat": 0.9
+    },
+    {
+     "say": "{esub}Subscribe to keep up with the latest money stories.",
+     "show": "Subscribe to keep up with the latest money stories."
     }
    ]
   }
  ],
- "cuts": {
-  "demo": {
-   "format": "wide",
-   "about": "Sample for the owner, 30 December 2026: the hook, the sting and two graphics from later. No voice.",
-   "scenes": [
-    "h-tv",
-    "h-cap",
-    "h-flood",
-    "h-riot",
-    "h-question",
-    "ident",
-    "s-days",
-    "s-sheet"
-   ]
-  }
- }
+ "cuts": {}
 }
