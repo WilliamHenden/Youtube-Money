@@ -33,7 +33,12 @@ Add a line whenever a file is added. Nothing goes into `library/` without one.
 | deliberate-thought.mp3 | Deliberate Thought | Kevin MacLeod | CC BY 4.0 | [incompetech.com](https://incompetech.com/music/royalty-free/music.html), downloaded 13 November 2026 |
 | thinking-music.mp3 | Thinking Music | Kevin MacLeod | CC BY 4.0 | [incompetech.com](https://incompetech.com/music/royalty-free/music.html), downloaded 13 November 2026 |
 | dreamer.mp3 | Dreamer | Kevin MacLeod | CC BY 4.0 | [incompetech.com](https://incompetech.com/music/royalty-free/music.html), downloaded 2 December 2026 (owner's pick for the Norway video's second half) |
+| lightless-dawn.mp3 | Lightless Dawn | Kevin MacLeod | CC BY 4.0 | [incompetech.com](https://incompetech.com/music/royalty-free/music.html), downloaded 31 December 2026 (Pepsi video: cold open) |
+| impact-prelude.mp3 | Impact Prelude | Kevin MacLeod | CC BY 4.0 | [incompetech.com](https://incompetech.com/music/royalty-free/music.html), downloaded 31 December 2026 (Pepsi video: subscribe moment) |
+| rising-tide.mp3 | Rising Tide | Kevin MacLeod | CC BY 4.0 | [incompetech.com](https://incompetech.com/music/royalty-free/music.html), downloaded 31 December 2026 (Pepsi video: the night of the number) |
+| bittersweet.mp3 | Bittersweet | Kevin MacLeod | CC BY 4.0 | [incompetech.com](https://incompetech.com/music/royalty-free/music.html), downloaded 31 December 2026 (Pepsi video: ending) |
 
+- The four tracks added on 31 December are cut to their first 1 to 2.5 minutes with a fade.
 - **CC BY means credit is required.** The exact credit lines are in `library/music/tracks.json`, and every build writes them into `out/<video>-credits.txt` for the YouTube description. A video using these tracks must carry that credit.
 - CC BY 4.0 allows commercial use and monetised videos. The licence is stated on the composer's site: https://incompetech.com/music/royalty-free/licenses/ (he also sells a no-credit licence, which isn't needed while the credit is given).
 - The YouTube Audio Library is still the safest free source, but its tracks can only be downloaded by signing in to YouTube Studio. To use one: download the MP3, put it in `library/music/`, add it to `tracks.json` and to the table above, and name it in the script's `"music": { "track": "..." }`.

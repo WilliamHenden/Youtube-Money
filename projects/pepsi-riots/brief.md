@@ -1,17 +1,15 @@
 # Video 5 (draft 1): The Pepsi Riots: A Deadly Jackpot
 
-> **Everything for the owner is on one page (30 December):** https://claude.ai/artifact/84n6P3C6yrgjgD4F1SqjGv (slug 3936fdc7-c35d-4979-9add-41373f120293): a one-minute sample of the opening, three thumbnail ideas, the script and the Shorts. After changing this file, run `page/build.py` and republish `out/pepsi-riots-page/` to the same link. How the sample was made (no voice, no credits): `build_demo.sh`, `script.json` cut `demo`, graphics in `templates-h.tsx` (`tvnumber`, `capspin`, `capflood`, `capsheet`, `workdays`); thumbnails: `make_thumbnails.py`.
+> **Progress (31 December 2026):** script approved. Storyboard `make_script.py` (60 scenes, 10 min 12 s), narrated by James (about 3,700 credits, well under the 9,500 expected), three more graphics in `templates-h.tsx` (`capparts`, `billscale`, `notproven`), music by Kevin MacLeod (CC BY, not AI-made), thumbnails redone (`make_thumbnails.py`, `packaging.md`), `description.txt`, `upload.json`. The draft render is half resolution: `render.mjs pepsi-riots --scale 0.5 --out ../../out/pepsi-riots-draft-raw.mp4`, then `pipeline/master.sh pepsi-riots-draft`. **Next:** the owner watches the draft on the review page (item `pepsi-main`) and picks a thumbnail; then the full-quality render (it also drops the "Three months later" label that sat over the Davao map). **The three Shorts (section 5) are on hold** while the owner settles the new Shorts style; no voice recorded for them.
 >
-> **The same script as a document the owner can comment on:** https://claude.ai/artifact/Mqqra8u36muZ5hV1q4Gfnz (a Claude Doc; check it for comments and edits before changing this file).
->
-> **Progress (27 December 2026):** fact sheet and script draft 1 written; the `fact-checker` agent's findings are applied, then the 1993 newspaper stories were read and the script improved from them. No voice, footage or renders made. **Next:** the owner approves or changes the script; then the rows marked ⚠ that can be opened; then narration.
+> Earlier pages, now replaced by the review page: https://claude.ai/artifact/84n6P3C6yrgjgD4F1SqjGv (sample opening and first thumbnails; `page/` and `build_demo.sh` belonged to it) and https://claude.ai/artifact/Mqqra8u36muZ5hV1q4Gfnz (the script as a document).
 
-**Status: SCRIPT DRAFT 1, WAITING FOR THE OWNER.**
+**Status: SCRIPT APPROVED BY THE OWNER (31 December 2026). In production.** The owner didn't love the first thumbnail ideas: they must look like the earlier videos'.
 
 - **Title (owner, 27 December):** The Pepsi Riots: A Deadly Jackpot. The owner wants the deaths to be the hook.
 - **Demand (`tools/yt_search.py`, 27 December):** Bloomberg Originals 1.05M views (13 min, 6 years old); a 4-minute local video 180K; several tiny channels in the last two months. The owner's earlier check found one at 12.6M.
 - **Our angle:** one real family who thought they had won, a price in days of work (27 years against five days), and the part most tellings skip: nobody has shown who threw the grenades, and police once accused the company itself.
-- **Thumbnail ideas (30 December, owner to pick; A recommended):** `out/pepsi-riots-thumbnails/`: A "YOU WON!", B "DEADLY JACKPOT", C "800,000 WINNERS". The first idea was: a bottle cap reading "349" in the foreground, a burning delivery truck at dusk behind it, and "YOU WON!" in huge letters. No Pepsi logo.
+- **Thumbnails:** `packaging.md` (redone 31 December).
 - **The question:** How did a competition on a bottle of Pepsi turn deadly?
 - **The answer, in two sentences:** Pepsi announced a losing number, already printed on up to 800,000 caps, as the winner of a million pesos, then refused to pay and offered about $20 instead. Most of the protests were peaceful, but some people turned violent, and two grenade attacks killed at least five people.
 - **Narrator:** James.
@@ -74,7 +72,7 @@ The top prize was a million pesos, which was worth about forty thousand dollars 
 
 The competition was called Number Fever, and it started in February nineteen ninety-two. Inside the caps of Pepsi and some of its other drinks, there was a three-digit number. The cap also showed a prize, which could be anything from a hundred pesos to a million. Every night, a winning number was announced on television, and if it matched your cap, the prize was yours.
 
-It worked brilliantly. Pepsi's sales in the Philippines went from about ten million dollars a month to fourteen million. And the prizes were real. By May, around fifty-one thousand of them had been claimed, and seventeen of those were jackpots. So when the competition was due to finish, Pepsi did what most companies would do with a hit, and kept it going for another five weeks.
+It worked brilliantly. Pepsi's sales in the Philippines reportedly went from about ten million dollars a month to fourteen million. And the prizes were real. By May, around fifty-one thousand of them had been claimed, and seventeen of those were jackpots. So when the competition was due to finish, Pepsi did what most companies would do with a hit, and kept it going for another five weeks.
 
 That's where it started to go wrong.
 
@@ -191,7 +189,7 @@ Researched 27 December 2026; the 1993 newspaper stories were opened later the sa
 | 5 | Victoria Angelo: unemployed mother of five, tin-roofed shack in a Manila slum; Juanito pedals a three-wheeled cab, about $4 a day; the advert "Today, you could be a millionaire!"; Pepsi with every meal; prayers each morning; the small TV with neighbours each night; caps on a table; "We are a millionaire!"; school and college, a passenger jeep, "a real house" | Read | Bob Drogin, Los Angeles Times, July 1993, in the [Seattle Times](https://archive.seattletimes.com/archive/19930726/1712840/pepsi-cola-uncaps-a-lottery-nightmare----bombings-threats-follow-contest-with-too-many-winners), [Baltimore Sun, 26 Jul](https://www.baltimoresun.com/1993/07/26/in-philippines-they-got-wrong-one-baby/) and [27 Jul](https://www.baltimoresun.com/1993/07/27/blunder-turns-to-anti-pepsi-fever-as-filipinos-demand-their-contest-prizes/) |
 | 6 | About 27 years (about 25 at the lower $37,000 figure); "five days" | Arithmetic: $40,000 ÷ $4 = 10,000 days = 27.4 years; about $20 ÷ $4 = 5 days | rows 2, 5, 15 |
 | 7 | Began February 1992 (17 Feb to 8 May), extended five weeks (10 May to 12 June); caps of Pepsi, 7 Up, Mountain Dew and Mirinda; numbers announced nightly on TV | Read | Philstar 2005; Wikipedia |
-| 8 | Monthly sales from $10 million to $14 million | Read on Wikipedia, which cites Bloomberg ⚠ | Wikipedia |
+| 8 | Monthly sales from $10 million to $14 million | Checked again 31 December: repeated by several sites, all from one origin (Bloomberg), so the script now says "reportedly" (the only word changed after approval) | Wikipedia |
 | 9 | 51,000 prizes redeemed by May, including 17 grand prizes | Read on Wikipedia, which cites Mental Floss; Seattle Times: "More than 51,000 people won cash prizes" (search) | as named |
 | 10 | A Mexican firm (D.G. Consultores) pre-picked the numbers: 60 winning, 510 non-winning, 430 unused; the list and codes went into a bank safety deposit box, as the trade department required; 25 more winning numbers for the extension | Read | Philstar 2005 (reporting the Supreme Court ruling) |
 | 11 | Real winners carried a security code | Read | Philstar 2005, 2006; Time. Codes look like "L-2560-FQ" (Supreme Court, G.R. 150394, search) |
@@ -201,7 +199,7 @@ Researched 27 December 2026; the 1993 newspaper stories were opened later the sa
 | 13c | "A dud could be printed as many times as Pepsi liked" | Our plain-words explanation of a non-winning number (rows 10, 12) | n/a |
 | 14 | Not in the script: Gina Cruz, Manila grandmother, several bottles a day for months, two 349 caps, "promptly fainted" | Read | Time |
 | 15 | $32 billion if all were paid; prize budget $2 million | Read | Time ($32 billion); AV Club, Wikipedia ($2 million) |
-| 16 | More than half of the Philippine economy: GDP about $53 billion in 1992, so $32 billion is about 60% (about 53% on newer, higher GDP figures). Only true near 800,000 caps, so the script says "could have reached". Don't show the $53 billion on screen until the World Bank figure is checked | Search ⚠ | [APEC energy statistics, Philippines](https://www.egeda.ewg.apec.org/egeda/general/info/pdf/Phi.pdf) (52.98) |
+| 16 | More than half of the Philippine economy: GDP about $60.4 billion in 1992, so $32 billion is about 53%. Only true near 800,000 caps, so the script says "could have reached" | Read (search summary of the World Bank series, 31 December) | World Bank through [FRED](https://fred.stlouisfed.org/data/MKTGDPPHA646NWDB) and [IndexMundi](https://www.indexmundi.com/facts/philippines/gdp) ($60,422,310,000) |
 | 17 | That night Pepsi's marketing services manager told a trade department director there'd been a mistake | Read | Philstar 2005 |
 | 18 | Not in the script: next morning's papers gave 134 | Read | Wikipedia (citing Bloomberg); a case digest also says 134 replaced 349 (search) |
 | 19 | By next morning thousands besieged the plants; gates locked, barbed wire | Read | [Seattle Times, 26 Jul 1993](https://archive.seattletimes.com/archive/19930726/1712840/pepsi-cola-uncaps-a-lottery-nightmare----bombings-threats-follow-contest-with-too-many-winners) |
