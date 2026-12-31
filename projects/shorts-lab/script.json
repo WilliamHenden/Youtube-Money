@@ -229,8 +229,8 @@
      "id": "w5",
      "lines": [
       {
-       "say": "The smallest American coin is the {w_dime}dime, | so it gives him ten {w_bdimes}billion of them.",
-       "show": "The smallest American coin is the *dime,* | so it gives him *10 billion* of them."
+       "say": "The smallest American coin is the {w_dime}dime, | so it gives him | ten {w_bdimes}billion of them.",
+       "show": "The smallest American coin is the *dime,* | so it gives him | *10 billion* of them."
       }
      ]
     },
@@ -266,8 +266,8 @@
      "id": "w9",
      "lines": [
       {
-       "say": "There is just one {w_prob}problem. [beat 0.5] It's {w_illegal}illegal to own them.",
-       "show": "There is just one problem. It's *illegal to own them.*",
+       "say": "There is just one {w_prob}problem. [beat 0.5] | It's {w_illegal}illegal to own them.",
+       "show": "There is just one *problem.* | It's *illegal to own them.*",
        "beat": 1.75
       }
      ]

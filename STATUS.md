@@ -45,7 +45,7 @@ shared_read: 2026-12-22
 ## Next steps
 - Owner: watch Pepsi draft 2 on the review page, approve it or ask for changes, and pick a thumbnail: https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW
 - Then: full-quality Pepsi render, and the upload once the owner agrees a date.
-- Owner: watch the Cash Machine Short (draft 1) and say whether this is the Shorts series; the voice (Axell) can be swapped. Other voices to compare: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx
+- Owner: watch the Cash Machine Short (draft 1, on the review page https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW) and say whether this is the Shorts series; the voice (Axell) can be swapped. Other voices to compare: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx
 - First Short after Singapore: test one directed line against a natural one, owner picks by ear (docs/13, "Directed lines").
 - Owner: send YouTube Studio screenshots each week (impressions, click-through rate, average view duration, first-minute retention) for each video (docs/19).
 - Owner: add the Dubai video to the America video's end screen, or leave both on "Best for viewer".

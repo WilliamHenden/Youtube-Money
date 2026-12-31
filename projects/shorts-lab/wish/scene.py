@@ -272,7 +272,7 @@ def frame(t):
             h = abs(math.sin(kv * 7)) * .32; pose(HM, (-.95, -.6, h), .35 + .25 * math.sin(kv * 5), (2.6, 2.6), (0, 0), (math.radians(-8), 0, .1 * math.sin(kv * 9)), (0, .4), (2.3, 1.9)); look((lerp(-.1, .1, k / 1.8), lerp(-6.6, -7.3, ease(k / 1.8)), 1.7), (0, 0, 1.55), 38, (-.4, -.5, 1.5), 3.2)
     elif i == 2 and t < T_CR + .92:                         # the bedroom
         only(town, house, money, hman); play(BN, SIM1, (t - T_D0) * FPS); a = flo(t); op = ease(u / .45)
-        for sx, r_, f_ in zip((-1, 1), ROOF, FL): r_.rotation_euler = (0, sx * lerp(-.42, 1.95, op) if False else sx * lerp(.42, -1.9, op) * -1, 0); f_.rotation_euler = (0, -sx * a, 0)
+        for sx, r_, f_ in zip((-1, 1), ROOF, FL): r_.rotation_euler = (0, sx * lerp(.42, 1.9, op), 0); f_.rotation_euler = (0, -sx * a, 0)
         z = man_drop(t); fall = max(0, t - T_CR); sag = 2 * math.sin(.07 * ease((t - C["w_ten"]) / (T_CR - C["w_ten"]))) * .4; BED.location = (.72, .62, FZ + .07 - sag * .8 - min(FZ - .55, 5 * fall * fall)); BED.rotation_euler = (0, .55 * min(1, fall * 2), 0)
         hit = max(0, t - T_CR - .55); SOFA.scale = (1 + .15 * (hit > 0), 1, .45 if hit > 0 else 1); LAMP.rotation_euler = (0, -1.3 * min(1, hit * 6), 0)
         if fall <= 0:
