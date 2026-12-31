@@ -10,14 +10,14 @@ shared_read: 2026-12-22
 
 *Read by the owner's YouTube HQ dashboard. Keep it short. Every session in this repo updates it when a video changes stage, the next step changes, or an idea is added. Queue lines use the form `- stage: Title (note)`, with stage one of: idea, scripting, script approved, in production, draft review, scheduled, published. In the note, separated by `;`: `since YYYY-MM-DD` when the stage changed, `due YYYY-MM-DD`, `on YYYY-MM-DD` for scheduled or published dates, `review: path, path` for files the owner should check. Each Short gets its own line, title starting `Short:`. Owner tasks under Next steps start `- Owner:` (HQ, 10 December).*
 
-## Now (30 December)
+## Now (31 December)
 - **Norway, America and Dubai are all out, with their Shorts** (checked on YouTube, 22 Dec). Dubai's thumbnails are on Test & Compare.
 - **Claude uploads to YouTube**: `tools/yt_upload.py`. Proven end to end with Singapore, including going public on time (27 Dec).
 - **Finished videos are approved on one page** (23 Dec): https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW (how it works: `docs/review-page/README.md`).
 - **Singapore is out** (public Sun 27 Dec 15:00 UK, on time). Its three Shorts are all uploaded and scheduled on the dates the owner approved: fire and payday are out (checked on YouTube, 30 Dec), 99-year goes out Fri 1 Jan 20:00. The video passed 2,000 views in two days, the channel's best start.
 - **Shorts are being rethought** (30 Dec): 100 ideas, a best ten and two demo Shorts in different styles, the owner loves both demos (30 Dec), picks still to come: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx (list: `docs/21-shorts-ideas.md`).
 - **Subscribe line picked** (23 Dec): one fixed line and recording for every video after Singapore (docs/05 §5).
-- **Voice credits:** 27,537 left (30 Dec; the Pepsi video needs about 9,500); next reset 17 January.
+- **Voice credits:** 23,603 left (31 Dec, after the Pepsi narration); next reset 17 January.
 - Around 20 December: check the America thumbnail test and the click-through rates.
 
 ## Video queue
@@ -36,11 +36,13 @@ shared_read: 2026-12-22
 - published: Short: One Fire Made Singapore a Nation of Homeowners (20:00 UK; https://youtu.be/f-gNirHOfNg; on 2026-12-27)
 - published: Short: In Singapore, 20% of Your Pay Is Gone Before Payday (20:00 UK; https://youtu.be/DKKnCCImqjI; on 2026-12-29)
 - scheduled: Short: In Singapore, Your Home Has an Expiry Date (20:00 UK; https://youtu.be/tumVowqDxwI; on 2027-01-01)
-- in production: The Pepsi Riots: A Deadly Jackpot (script approved by the owner 31 Dec; voice, footage and draft being made; thumbnails to be redone in the earlier videos' style; since 2026-12-31)
+- draft review: The Pepsi Riots: A Deadly Jackpot (10 min 12 s half-resolution draft and three redone thumbnails are on the review page; script approved 31 Dec; its Shorts are on hold until the new Shorts style is settled; since 2026-12-31; review: out/pepsi-riots-thumbnails/compare-with-earlier.jpg)
 - idea: Japan's debt, the test of "owing yourself" (ranked 3rd)
 - idea: Zimbabwe's $100 trillion note (ranked 4th)
 
 ## Next steps
+- Owner: watch the Pepsi draft on the review page, approve it or ask for changes, and pick a thumbnail: https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW
+- Then: full-quality Pepsi render, and the upload once the owner agrees a date.
 - Owner: watch the two demo Shorts, then tick the ideas to make: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx
 - First Short after Singapore: test one directed line against a natural one, owner picks by ear (docs/13, "Directed lines").
 - Owner: send YouTube Studio screenshots each week (impressions, click-through rate, average view duration, first-minute retention) for each video (docs/19).

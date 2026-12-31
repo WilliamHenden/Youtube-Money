@@ -190,7 +190,7 @@ sc("r-manila", "map", enter="fade", sound="none", props={"kicker": "13 February 
     L("It bounced off the truck.", "It *bounced off* the truck.")])
 sc("r-two", "photo", enter="fade", sound="none", props={"shots": [C("candle-red")]}, lines=[
     L("The explosion killed a schoolteacher and a five-year-old girl, | and it wounded six other people.", "The explosion killed *a schoolteacher* and *a 5-year-old girl,* | and it wounded 6 other people.")])
-sc("r-davao", "map", enter="fade", sound="none", props={"kicker": "Three months later", "center": [123.4, 11], "span": 21, "countries": [{"name": "Philippines", "color": "muted"}],
+sc("r-davao", "map", enter="fade", sound="none", props={"center": [123.4, 11], "span": 21, "countries": [{"name": "Philippines", "color": "muted"}],
         "points": [{"lon": 121.0, "lat": 14.6, "label": "Manila"}, {"lon": 125.6, "lat": 7.1, "label": "Davao", "cue": "rdav", "big": True}],
         "zoomTo": {"center": [125.2, 8.4], "span": 11, "cue": "rdav", "dur": 3}}, lines=[
     L("Three months later, in {rdav}the southern city of Davao, | somebody threw another grenade into a Pepsi warehouse.", "Three months later, in the southern city of *Davao,* | somebody threw *another grenade* into a Pepsi warehouse."),

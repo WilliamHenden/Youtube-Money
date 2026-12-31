@@ -1431,7 +1431,6 @@
    "enter": "fade",
    "sound": "none",
    "props": {
-    "kicker": "Three months later",
     "center": [
      123.4,
      11
