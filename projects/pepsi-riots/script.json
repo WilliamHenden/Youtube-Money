@@ -2,7 +2,7 @@
  "id": "pepsi-riots",
  "title": "The Pepsi Riots: A Deadly Jackpot",
  "channel": "MONEY STORIES FOREVER",
- "status": "Script draft 1 approved by the owner (31 December 2026). In production: draft render.",
+ "status": "Script draft 1 approved by the owner (31 December 2026). Draft 2 of the video: opening tightened, spoken subscribe ask replaced by a silent sign.",
  "voice": {
   "engine": "elevenlabs",
   "voice": "GrVxA7Ub86nJH91Viyiv",
@@ -25,16 +25,6 @@
    },
    {
     "at": "t-bill",
-    "track": null
-   },
-   {
-    "at": "subscribe",
-    "track": "impact-prelude",
-    "start": 5,
-    "level": -2
-   },
-   {
-    "at": "r-org",
     "track": null
    },
    {
@@ -326,7 +316,7 @@
     {
      "say": "So how did a competition on a bottle of Pepsi {hq}turn deadly?",
      "show": "So how did a competition on a bottle of Pepsi *turn deadly?*",
-     "beat": 1.2
+     "beat": 0.7
     }
    ]
   },
@@ -336,7 +326,7 @@
    "tone": "navy",
    "major": true,
    "sound": "sting",
-   "hold": 3.0,
+   "hold": 2.2,
    "enter": "cut",
    "props": {
     "name": "MONEY STORIES FOREVER",
@@ -352,7 +342,6 @@
     "title": "Victoria Angelo",
     "titleCue": "fvic",
     "overlayUntil": "fmum",
-    "kickerUntil": "fnews",
     "shots": [
      {
       "clip": "manila-dusk"
@@ -372,11 +361,6 @@
      {
       "photo": "tricycles",
       "cue": "ffour"
-     },
-     {
-      "clip": "newspaper",
-      "cue": "fnews",
-      "old": true
      }
     ]
    },
@@ -392,10 +376,6 @@
     {
      "say": "Her husband, {fjuan}Juanito, pedalled passengers around in a three-wheeled cab, | and he made {ffour}about four dollars a day.",
      "show": "Her husband, *Juanito,* pedalled passengers around in a three-wheeled cab, | and he made about *$4 a day.*"
-    },
-    {
-     "say": "{fnews}An American newspaper told their story in nineteen ninety-three.",
-     "show": "An American newspaper told their story in *1993.*"
     }
    ]
   },
@@ -434,6 +414,11 @@
      {
       "clip": "tv-static",
       "cue": "fnight"
+     },
+     {
+      "clip": "newspaper",
+      "cue": "fnews",
+      "old": true
      }
     ]
    },
@@ -445,6 +430,10 @@
     {
      "say": "Every night, {fnight}they crowded around a small television with their neighbours | to see if they'd won.",
      "show": "Every night, they crowded around *a small television* with their neighbours | to see if they'd won."
+    },
+    {
+     "say": "{fnews}An American newspaper told their story in nineteen ninety-three.",
+     "show": "An American newspaper told their story in *1993.*"
     }
    ]
   },
@@ -456,8 +445,7 @@
     "label": "The top prize",
     "value": 1000000,
     "suffix": " pesos",
-    "cue": "fmil",
-    "caption": "About $40,000 in 1992"
+    "cue": "fmil"
    },
    "lines": [
     {
@@ -1128,6 +1116,10 @@
    "template": "photo",
    "tone": "navy",
    "enter": "fade",
+   "subscribeSign": {
+    "cue": "gfew",
+    "after": 0.6
+   },
    "props": {
     "kicker": "A Pepsi official, looking back",
     "title": "They expected a few thousand",
@@ -1207,27 +1199,6 @@
     {
      "say": "But thousands of others refused, | because as far as they were concerned, {gowed}Pepsi owed them the prize on the cap.",
      "show": "But *thousands of others refused,* | because as far as they were concerned, *Pepsi owed them* the prize on the cap."
-    }
-   ]
-  },
-  {
-   "id": "subscribe",
-   "template": "subscribe",
-   "tone": "navy",
-   "sound": "pop",
-   "props": {
-    "line": "Enjoying the story?",
-    "sub": "It'll be the cheapest thing you do all day.",
-    "cue": "sub"
-   },
-   "lines": [
-    {
-     "say": "If you're enjoying this, | you could always {sub}subscribe. | It'll be the cheapest thing you do all day.",
-     "show": "If you're enjoying this, | you could always *subscribe.* | It'll be *the cheapest thing* you do all day."
-    },
-    {
-     "say": "Now, back to Manila.",
-     "show": "Now, back to *Manila.*"
     }
    ]
   },

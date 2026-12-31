@@ -419,7 +419,7 @@ def main():
             elif not (last_line and last_scene):
                 silence(line.get("pause", line.get("gapAfter", scene_gap if last_line else line_gap)))
         entry = {"id": scene["id"], "firstWord": round(s_first, 3), "lastWord": round(s_last, 3), "lateCut": late_cut}
-        for k in ("template", "tone", "props", "major", "enter", "sound", "sounds", "tag", "bugIn"):
+        for k in ("template", "tone", "props", "major", "enter", "sound", "sounds", "tag", "bugIn", "subscribeSign"):
             if k in scene:
                 entry[k] = scene[k]
         scenes.append(entry)

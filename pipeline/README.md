@@ -86,6 +86,7 @@ Music level is `"music": { "underVoice": 22 }` (bigger is quieter). A long video
 - `"sound"`: the sound at the scene change. Default `transition`; `none` for silence; `impact` or `reveal` for emphasis.
 - `"sounds": [{ "cue": "name", "role": "pop" }]`: a sound inside the scene.
 - `"bugIn": true`: the channel mark starts large in the middle and travels to its corner as the scene opens (one of the intro options).
+- `"subscribeSign": {"cue": "name", "after": 0.6, "dur": 4}`: a small silent Subscribe sign, top right, while the story carries on (no spoken ask).
 - `"tag": "…"`: a label in the corner, for demo reels only.
 - `"tall": { … }` inside `props`: settings that replace the wide ones in vertical videos (a map's centre, for example).
 

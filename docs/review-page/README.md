@@ -12,6 +12,7 @@ The page (`index.html`) reads everything from its own database, so adding a vide
    - `state`: `ready` (the owner can answer), `redoing` (nothing to play or approve; `note` says why), `uploaded` (on YouTube)
    - `seconds`, `parts`: `[{id, seconds}]` in order, `poster`: id, `thumbs`: `[{id, label}]`
    - `version`: 1, then **add 1 for each new version**, which asks the owner again and shows their last note
+   - To keep an earlier draft for comparing, copy it to its own item with `state: uploaded` and a `note` saying so: it plays, but asks for no answer.
 4. Tell the owner in one line that it's on the page.
 
 ## Read the answers

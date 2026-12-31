@@ -1,20 +1,18 @@
-SOUND REPORT: pepsi-riots (full), 611.5 seconds
+SOUND REPORT: pepsi-riots (full), 602.4 seconds
 
-Music: scored, 21 LU under the voice: 0s lightless-dawn, 36s silence, 186s rising-tide, 230s silence, 336s impact-prelude, 344s silence, 559s bittersweet
-Effects played: 2 (one every 306s on average). Requests dropped by the rules: 0.
+Music: scored, 21 LU under the voice: 0s lightless-dawn, 35s silence, 185s rising-tide, 229s silence, 550s bittersweet
+Effects played: 1 (one every 602s on average). Requests dropped by the rules: 0.
 
 Played:
     time  role       file                          level  scene
-    35.8  sting      channel-sting                -1.0dB  ident (scene change)
-   335.7  pop        pop-medium-in                -3.0dB  subscribe (scene change)
+    35.3  sting      channel-sting                -7.0dB  ident (scene change), under speech
 
 How often each file played:
   1x  channel-sting
-  1x  pop-medium-in
 
 Checks:
   PASS  No file repeated within 30 seconds (no file played twice)
-  PASS  At most one sound every 6 seconds (closest two sounds 299.9s apart)
-  PASS  Reveal sounds only on major moments (1 reveal(s): ident at 35.8s)
-  PASS  Silence during every scripted beat (3 beat(s): 34.5-35.7s, 421.6-422.8s, 605.3-606.2s)
+  PASS  At most one sound every 6 seconds (fewer than two sounds)
+  PASS  Reveal sounds only on major moments (1 reveal(s): ident at 35.3s)
+  PASS  Silence during every scripted beat (3 beat(s): 34.5-35.2s, 412.5-413.7s, 596.2-597.1s)
   PASS  Counters silent (no tick sounds were asked for)

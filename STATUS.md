@@ -16,6 +16,7 @@ shared_read: 2026-12-22
 - **Finished videos are approved on one page** (23 Dec): https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW (how it works: `docs/review-page/README.md`).
 - **Singapore is out** (public Sun 27 Dec 15:00 UK, on time). Its three Shorts are all uploaded and scheduled on the dates the owner approved: fire and payday are out (checked on YouTube, 30 Dec), 99-year goes out Fri 1 Jan 20:00. The video passed 2,000 views in two days, the channel's best start.
 - **Shorts have one house style now** (owner, 31 Dec): the penny 3D look, the same little man, a question first, then a loop (docs/05). New page with the fixed penny Short, matching opening pictures and eleven scripts: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx (list: `docs/21-shorts-ideas.md`).
+- **Singapore's viewer numbers are in** (31 Dec): 45.5% still watching at 0:56, then a long flat middle. Lessons: `docs/22-viewer-numbers.md`.
 - **Subscribe line picked** (23 Dec): one fixed line and recording for every video after Singapore (docs/05 §5).
 - **Voice credits:** 22,683 left (31 Dec, after the Pepsi narration and six Shorts voice tests); next reset 17 January.
 - Around 20 December: check the America thumbnail test and the click-through rates.
@@ -36,12 +37,12 @@ shared_read: 2026-12-22
 - published: Short: One Fire Made Singapore a Nation of Homeowners (20:00 UK; https://youtu.be/f-gNirHOfNg; on 2026-12-27)
 - published: Short: In Singapore, 20% of Your Pay Is Gone Before Payday (20:00 UK; https://youtu.be/DKKnCCImqjI; on 2026-12-29)
 - scheduled: Short: In Singapore, Your Home Has an Expiry Date (20:00 UK; https://youtu.be/tumVowqDxwI; on 2027-01-01)
-- draft review: The Pepsi Riots: A Deadly Jackpot (10 min 12 s half-resolution draft and three redone thumbnails are on the review page; script approved 31 Dec; its Shorts are on hold until the new Shorts style is settled; since 2026-12-31; review: out/pepsi-riots-thumbnails/compare-with-earlier.jpg)
+- draft review: The Pepsi Riots: A Deadly Jackpot (draft 2, 10 min 2 s, half resolution, on the review page with draft 1 beside it: quicker into the story and no spoken subscribe ask, from Singapore's viewer numbers; three thumbnails to pick from; script approved 31 Dec; its Shorts are on hold; since 2026-12-31; review: out/pepsi-riots-thumbnails/compare-with-earlier.jpg)
 - idea: Japan's debt, the test of "owing yourself" (ranked 3rd)
 - idea: Zimbabwe's $100 trillion note (ranked 4th)
 
 ## Next steps
-- Owner: watch the Pepsi draft on the review page, approve it or ask for changes, and pick a thumbnail: https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW
+- Owner: watch Pepsi draft 2 on the review page, approve it or ask for changes, and pick a thumbnail: https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW
 - Then: full-quality Pepsi render, and the upload once the owner agrees a date.
 - Owner: pick a voice for the Shorts and tick which of the eleven to make first: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx
 - First Short after Singapore: test one directed line against a natural one, owner picks by ear (docs/13, "Directed lines").
