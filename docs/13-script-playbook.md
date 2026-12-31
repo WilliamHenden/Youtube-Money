@@ -125,6 +125,8 @@ The channel's narrator is ElevenLabs "James - English Story Teller" (`GrVxA7Ub86
 
 ## 10. Shorts scripts (owner, 9 December 2026)
 
+**Changed 31 December 2026: follow "The Shorts house style" in docs/05 first.** Open on a question, and make the last line run into it. This replaces the spoken subscribe outro (rule 6). Model scripts: `projects/shorts-lab/ideas.py`.
+
 Every Short gets its own script; it is never a cut-down of the long one. 30 to 50 seconds, about 85 to 140 words.
 
 1. **Line one is the hook** and states the topic on its own ("The world's tallest building had a different name until the day it opened."). The hook words on screen say the same thing in 2 to 5 words.

@@ -247,7 +247,24 @@ def only(*c):
     for x in ALL:
         if x.hide_render != (x not in c): x.hide_render = x not in c      # only touch what changes: much faster
 
+BEARDM = mat("beard", (.25, .11, .04), .9, bump=.6, bscale=12)
+LOBES = [(0, 0, .8, .8), (-.62, .10, .52, .62), (.62, .10, .52, .62), (-.34, -.60, .46, .60), (.34, -.60, .46, .60), (0, -1.0, .40, .62), (-.42, 0, .44, 0), (.42, 0, .44, 0)]      # x, z, width, height: a big tuft, side tufts, a pointed end, a moustache
+BRD = []
+for _ in LOBES: o = prim("uv_sphere", hman, BEARDM, (0, 0, 0), (.3, .2, .3)); o.parent = HM["head"]; BRD.append(o)
+BROW = [prim("uv_sphere", hman, BEARDM, (0, 0, 0), (.13, .06, .04)) for _ in range(2)]
+for sx, o in zip((-1, 1), BROW): o.parent = HM["head"]; o.location = (.16 * sx, -.36, .60)
+def grow_beard(g):
+    """g = 0 is clean-shaven, 1 is 263 years without a shave. It turns from brown to white on the way."""
+    for o in BRD + BROW: o.hide_render = g <= .02
+    W, D, H, z = lerp(.20, .34, g), lerp(.10, .20, g), lerp(.10, .52, g), lerp(.10, -.30, g)
+    for n, (o, (lx, lz, lw, lh)) in enumerate(zip(BRD, LOBES)):
+        o.scale = (W * lw, D * (.8 if n else 1), H * lh if n < 6 else lerp(.03, .055, g))
+        o.location = (lx * W, lerp(-.26, -.33, g) - (.04 if n else 0) - (.06 if n > 5 else 0), z + lz * H if n < 6 else .155); o.rotation_euler = (0, 0 if n < 6 else lx * .7, 0)
+    for o in BROW: o.scale = (lerp(.09, .15, g), lerp(.03, .08, g), lerp(.02, .05, g))
+    k = ease((g - .25) / .55); BEARDM.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (lerp(.25, .9, k), lerp(.11, .9, k), lerp(.04, .92, k), 1)
+
 def frame(t):
+    grow_beard(0)
     i = max(k for k, s in enumerate(starts) if t >= s); u = t - starts[i]; L = (starts + [DUR])[i + 1] - starts[i]
     if i == 0:
         only(street, hero, hman); hero_coin(min(1, u / C["p_penny"]) if u < C["p_penny"] else 1)
@@ -274,19 +291,15 @@ def frame(t):
         BEAM.rotation_euler = (0, a, 0)
         for sx, p in zip((-1, 1), PAN): p.location = (sx * 3.5 * math.cos(a), 0, 9 - sx * 3.5 * math.sin(a))
         look((lerp(-3.2, 3.2, ease(u / L)), -19.5, lerp(5.2, 7.2, ease(u / L))), (0, 0, 3.6), 33); sunlight(-30, 36)
-    elif i in (5, 6):                              # somebody has to count it: days race past
-        night = 0
-        if i == 6:
-            day = max(0, u - .25) * 1.15; ph = (day % 1); el = 12 + 46 * math.sin(math.pi * min(1, ph / .62)) if ph < .62 else 8; night = ease((ph - .55) / .1) * (1 - ease((ph - .93) / .07))
+    elif i in (5, 6):                              # somebody has to count it: the light never changes (owner, 31 Dec: no flashing days), his beard shows the years
         only(street, close, hman, stacks, handc)
         n = 1 + int(u * 2) if i == 5 else 6 + int(u / L * 16 * 26)
         for (s, k, o) in ST: o.hide_render = s * 26 + k >= n
-        bob = math.sin(u * (5 if i == 5 else 26))
+        bob = math.sin(u * (5 if i == 5 else 9))
         set_man(HM, (0, -1.2, -.42), .28, (.25, .25), fwd=(-1.15 + .2 * bob, -1.0), headrot=(math.radians(16), 0, .05 * bob), gaze=(-.4, -.8), mouth=(1.3, .35))
         HDC.location = (-.36, -1.72, .62 + .05 * bob); HDC.rotation_euler = (math.radians(70), 0, .3)
         look((lerp(1.5, .5, ease(u / L)) if i == 5 else lerp(.5, -.8, ease(u / L)), lerp(-5.6, -5.0, u / L) if i == 5 else lerp(-5.0, -5.9, u / L), 1.75), (-.25, 0, .3), 33, (0, -1.5, .8), 3.2)
-        if i == 5: sunlight(-35, 38)
-        else: sunlight(-90 + 150 * min(1, ph / .62), el, lerp(4.6, 1.1, night), (lerp(1, .5, night), lerp(.93 if el > 25 else .7, .65, night), lerp(.82 if el > 25 else .45, 1, night)), lerp(1.25, .28, night))
+        sunlight(-35, 38); g = max(0, min(1, (u - .3) / (L - 1.2))) if i == 6 else 0; grow_beard(g)
     else:                                          # "One.": back to the very first picture
         only(street, hero, hman); hero_coin(0)
         k = max(0, 1 - (u) / (C["p_one"] - starts[7])); HC.location.z += 3.2 * ease(k); HC.rotation_euler[0] -= k * 4
@@ -302,5 +315,4 @@ if os.environ.get('REV'): frames = reversed(frames)      # a second copy can wor
 for f in frames:
     p = os.path.join(OUT, "f%05d.jpg" % f)
     if os.path.exists(p) and len(sys.argv) <= 4: continue      # carry on where a stopped render left off
-    if len(sys.argv) <= 4 and f % 2 and starts[5] <= f / FPS < starts[7]: continue      # the counting scenes run at 12 frames a second (half the work)
     t0 = time.time(); frame(f / FPS); sc.render.filepath = p; bpy.ops.render.render(write_still=True); print("FRAME", f, round(time.time() - t0, 1), flush=True)
