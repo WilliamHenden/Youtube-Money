@@ -1,6 +1,6 @@
 # Video 5 (draft 1): The Pepsi Riots: A Deadly Jackpot
 
-> **Progress (31 December 2026):** script approved. Storyboard `make_script.py` (59 scenes, 10 min 2 s in draft 2), narrated by James (about 3,700 credits, well under the 9,500 expected), three more graphics in `templates-h.tsx` (`capparts`, `billscale`, `notproven`), music by Kevin MacLeod (CC BY, not AI-made), thumbnails redone (`make_thumbnails.py`, `packaging.md`), `description.txt`, `upload.json`. The draft render is half resolution: `render.mjs pepsi-riots --scale 0.5 --out ../../out/pepsi-riots-draft-raw.mp4`, then `pipeline/master.sh pepsi-riots-draft`. **Draft 2 (31 December, afternoon):** the changes in section 3b, made by rendering only the changed parts and joining them to draft 1. **Next:** the owner watches the drafts on the review page (item `pepsi-main`) and picks a thumbnail; then the full-quality render (it also drops the small "About $40,000 in 1992" label under the top prize, which crowded the caption). **The three Shorts (section 5) are on hold** while the owner settles the new Shorts style; no voice recorded for them.
+> **Progress (31 December 2026):** script approved. Storyboard `make_script.py` (57 scenes, 9 min 51 s in draft 3), narrated by James (about 3,700 credits, well under the 9,500 expected), three more graphics in `templates-h.tsx` (`capparts`, `billscale`, `notproven`), music by Kevin MacLeod (CC BY, not AI-made), thumbnails redone (`make_thumbnails.py`, `packaging.md`), `description.txt`, `upload.json`. The draft render is half resolution: `render.mjs pepsi-riots --scale 0.5 --out ../../out/pepsi-riots-draft-raw.mp4`, then `pipeline/master.sh pepsi-riots-draft`. **Drafts 2 and 3 (31 December):** see section 3b; made by rendering only the changed parts and joining them to the draft before. **Next:** the owner watches the drafts on the review page (item `pepsi-main`) and picks a thumbnail; then the full-quality render (it also drops the small "About $40,000 in 1992" label under the top prize, which crowded the caption). **The three Shorts (section 5) are on hold** while the owner settles the new Shorts style; no voice recorded for them.
 >
 > Earlier pages, now replaced by the review page: https://claude.ai/artifact/84n6P3C6yrgjgD4F1SqjGv (sample opening and first thumbnails; `page/` and `build_demo.sh` belonged to it) and https://claude.ai/artifact/Mqqra8u36muZ5hV1q4Gfnz (the script as a document).
 
@@ -25,23 +25,23 @@
 | Victoria Angelo | We say plainly that we don't know what happened to her | The trail ends with the 1993 newspaper story |
 | The victims | Described by what the reports say, not named | Only one weak source gives a name |
 
-## 2. Outline
+## 2. Outline (draft 3: one question that builds, docs/13 section 0)
 
-| Time | Section | Forward promise |
-|---|---|---|
-| 0:00 | Hook: the number, the caps, at least five dead, the question | how it turned deadly |
-| 0:30 | Sting | |
-| 0:35 | The Angelos: a million pesos against $4 a day | will they win |
-| 1:30 | Number Fever works, so Pepsi extends it; how a dud became a winner | "where it started to go wrong" |
-| 3:00 | 25 May: "We are a millionaire!"; the $32 billion bill | who gets paid |
-| 4:05 | The gates, the barbed wire, the 500 pesos | those who refused |
-| 5:30 | Protests, trucks, the two grenades | who threw them |
-| 6:40 | The theories, including the police report against the company | the courts |
-| 7:30 | Fourteen years in court | |
-| 8:40 | Answer, lesson, Victoria Angelo | |
-| 9:30 | Outro (fixed) | |
+**The question:** how did a Pepsi competition turn deadly, and who was really to blame? **The answer:** the mistake was Pepsi's, in its own words, though the courts said it didn't owe the jackpots. For the killings, investigators accused Pepsi's own company, that was never proven, and nobody we can find has been convicted.
 
-## 3. Script draft 1 (27 December 2026)
+| Time | Section | What we now know | Still open | Why it's worse than before |
+|---|---|---|---|---|
+| 0:00 | Hook: the number, the caps, at least five dead | Something went very wrong | Who was to blame? | |
+| 0:39 | The Angelos | What a million pesos means: 27 years' work | Will they win? | Real people need this |
+| 1:36 | Number Fever; the dud that became a winner | How 349 got on so many caps | What happens on the night? | The viewer knows before the family does |
+| 2:57 | "We are a millionaire!"; the $32 billion bill | Everyone won | Who gets paid? | It can't be paid |
+| 3:57 | The gates; 500 pesos | 27 years became 5 days | What will the people who refuse do? | Hope turns to anger |
+| 5:27 | Fourteen years in court | The law clears Pepsi over the money | Five people are dead: whose fault was that? | The money was the small part |
+| 6:21 | Trucks, bombs, two grenades | Who died | Who threw them? | It's killing people |
+| 7:42 | The suspects, then the report on Pepsi's own company | Three theories, none proven | Is anyone to blame? | The accused might be the victim, or the other way round |
+| 8:31 | The answer, the lesson, Victoria | The mistake was Pepsi's; the killings are unproven | | |
+
+## 3. Script draft 3 (31 December 2026; draft 1 approved the same day, changes in 3b)
 
 *`[beat]` marks a pause of about a second. Numbers are written as they will be spoken. Every fact is in the fact sheet (section 6).*
 
@@ -53,7 +53,7 @@ Pepsi had promised up to a million pesos to anyone with the winning number insid
 
 Over the next year there were riots, burning trucks and grenades, and at least five people were killed.
 
-So how did a competition on a bottle of Pepsi turn deadly? `[beat]`
+So how did a competition on a bottle of Pepsi turn deadly, and who was really to blame? `[beat]`
 
 ### Intro sting
 
@@ -71,7 +71,7 @@ The top prize was a million pesos, which was worth about forty thousand dollars 
 
 The competition was called Number Fever, and it started in February nineteen ninety-two. Inside the caps of Pepsi and some of its other drinks, there was a three-digit number. The cap also showed a prize, which could be anything from a hundred pesos to a million. Every night, a winning number was announced on television, and if it matched your cap, the prize was yours.
 
-It worked brilliantly. Pepsi's sales in the Philippines reportedly went from about ten million dollars a month to fourteen million. And the prizes were real. By May, around fifty-one thousand of them had been claimed, and seventeen of those were jackpots. So when the competition was due to finish, Pepsi did what most companies would do with a hit, and kept it going for another five weeks.
+It worked brilliantly. Pepsi's sales in the Philippines reportedly went from about ten million dollars a month to fourteen million. So when the competition was due to finish, Pepsi did what most companies would do with a hit, and kept it going for another five weeks.
 
 That's where it started to go wrong.
 
@@ -99,9 +99,19 @@ At three o'clock in the morning on the twenty-seventh of May, Pepsi's executives
 
 One Pepsi official later said that you should never make a decision at three in the morning, and that his bosses had expected a few thousand people at most. More than four hundred and eighty-six thousand turned up. It cost Pepsi nearly nine million dollars, which was more than four times its whole prize budget. But thousands of others refused, because as far as they were concerned, Pepsi owed them the prize on the cap.
 
+### Fourteen years in court
+
+The fight over the money was settled in the end, but it took fourteen years. About twenty-two thousand people took legal action against Pepsi, and at first, things seemed to be going their way. A Senate committee accused Pepsi of gross negligence.
+
+In June two thousand and six, the Supreme Court of the Philippines cleared Pepsi. It found no proof of negligence, and it said the company didn't owe anyone a million pesos for a cap without the right code.
+
+You can see why, because no company could hand over half a country's economy. But you can see it from the other side of the fence as well. The number on television was the number in your hand, and the mistake wasn't yours.
+
+So in the eyes of the law, Pepsi wasn't to blame for the money. But by then, at least five people were dead, and that was somebody's fault too. `[beat]`
+
 ### The grenades
 
-The people who refused got organised. They formed groups with names like Coalition Three Four Nine, they called for a boycott, and they marched outside Pepsi's offices. Most of those protests were peaceful, but not all of them. More than thirty of Pepsi's delivery trucks were stoned, tipped over or set on fire. Homemade bombs were thrown at its plants and offices, and its executives had so many death threats that they needed bodyguards around the clock.
+Back in nineteen ninety-two, the people who refused Pepsi's offer had got organised. They formed groups with names like Coalition Three Four Nine, they called for a boycott, and they marched outside Pepsi's offices. Most of those protests were peaceful, but not all of them. More than thirty of Pepsi's delivery trucks were stoned, tipped over or set on fire. Homemade bombs were thrown at its plants and offices, and its executives had so many death threats that they needed bodyguards around the clock.
 
 Paciencia Salem was sixty-four, and she said her husband had died of heart failure at one of the rallies. She was still going to them. "Even if I die here," she told a reporter, "my ghost will come to fight Pepsi."
 
@@ -117,21 +127,13 @@ The obvious suspects were the angry cap holders, and police arrested several lea
 
 Pepsi's lawyer dismissed the report, and said there was already a case against the protest leaders. One senator had another theory, which was that rival drinks companies could be behind the attacks.
 
-As far as we can find, none of those claims was ever proven, and we couldn't find a record of anyone being convicted of the killings. More than thirty years later, the worst part of this story still doesn't have an ending.
-
-### Fourteen years in court
-
-The fight over the money was settled in the end, but it took fourteen years. About twenty-two thousand people took legal action against Pepsi, and at first, things seemed to be going their way. A Senate committee accused Pepsi of gross negligence. The government also fined the company a hundred and fifty thousand pesos, which was the most that the law allowed. It was less than a sixth of one jackpot.
-
-In June two thousand and six, the Supreme Court of the Philippines cleared Pepsi. It found no proof of negligence, and it said the company didn't owe anyone a million pesos for a cap without the right code.
-
-You can see why, because no company could hand over half a country's economy. But you can see it from the other side of the fence as well. The number on television was the number in your hand, and the mistake wasn't yours.
-
-In twenty twenty, Pepsi's parent company in America said it deeply regretted "any pain and suffering our mistake caused the people of the Philippines."
+As far as we can find, none of those claims was ever proven, and we couldn't find a record of anyone being convicted of the killings. `[beat]`
 
 ### The answer, and the takeaway
 
-So that's how a bottle cap turned deadly. A losing number was printed hundreds of thousands of times, and then it was read out as the winner. People who thought they'd won as much as forty thousand dollars were offered twenty. And by the following summer, at least five people had been killed.
+In twenty twenty, Pepsi's parent company in America said it deeply regretted "any pain and suffering our mistake caused the people of the Philippines."
+
+So the mistake was Pepsi's, in its own words, and the courts said that it didn't owe anyone a million pesos for it. But as far as we can tell, nobody has been made to answer for the killings. More than thirty years later, the worst part of this story still doesn't have an ending.
 
 There's a lesson in it for the rest of us, and it's in that security code. When somebody offers you a prize, a bonus or a guaranteed return, the big number is always in the advert. The part that decides whether you'll ever see the money is in the small print, so read that part first. And remember that a jackpot can only be that big because almost everybody loses.
 
@@ -143,13 +145,24 @@ Thanks for watching. `[beat]`
 
 Subscribe to keep up with the latest money stories.
 
-## 3b. What changed after approval (31 December 2026, from Singapore's viewer numbers, docs/22)
+## 3b. What changed after approval (31 December 2026)
 
-No new recording; every line is the one already voiced. The approved version is in `archive/script-draft-1.md`.
+Earlier versions: `archive/script-draft-1.md` (approved) and `archive/script-draft-2.md`.
 
-- **Moved:** "An American newspaper told their story in nineteen ninety-three." from the first minute to the end of the family's story (it has to stay, because the ending refers back to "that newspaper story").
-- **Gone:** the spoken ask ("If you're enjoying this, you could always subscribe. It'll be the cheapest thing you do all day. Now, back to Manila.") and its music. A small silent Subscribe sign shows for four seconds while the story carries on. The spoken "Subscribe to keep up with the latest money stories" at the very end stays.
-- **Shorter:** the pause before the channel sting (1.2 s to 0.7 s) and the sting's hold (3 s to 2.2 s; same sound, only its silent tail is lost).
+**Draft 3, after the owner and their dad found Singapore "a constant stream of info":**
+
+- **New or changed lines (six recordings; the account dropped by 845 credits, some of which may be other work):**
+  - The question now ends "…turn deadly, and who was really to blame?"
+  - After the court: "So in the eyes of the law, Pepsi wasn't to blame for the money. But by then, at least five people were dead, and that was somebody's fault too."
+  - "The people who refused got organised" is now "Back in nineteen ninety-two, the people who refused Pepsi's offer had got organised."
+  - The answer: "So the mistake was Pepsi's, in its own words, and the courts said that it didn't owe anyone a million pesos for it. But as far as we can tell, nobody has been made to answer for the killings."
+- **Moved:** the court fight comes before the grenades, so the deaths and who was behind them are the climax. PepsiCo's 2020 regret and "still doesn't have an ending" move to the answer.
+- **Gone:** the 51,000 prizes and 17 jackpots; the 150,000-peso fine; the old answer, which repeated the story ("So that's how a bottle cap turned deadly…" to "…at least five people had been killed").
+- **Quiet moments:** held pauses after "a real house", "about five days", "somebody's fault too", the security guard, and the verdict.
+- **Music:** the opening's music returns for "who was behind it" and stops for the verdict.
+- Every new line rests on fact-sheet rows already there (the 2020 statement, the 2006 ruling, the investigators' report, no conviction found).
+
+**Draft 2, from Singapore's viewer numbers (docs/22):** "An American newspaper told their story in nineteen ninety-three" moved out of the first minute; the spoken mid-video subscribe ask was replaced by a small silent sign; the pause and sting before the story are 1.3 seconds shorter.
 
 ## 4. Visual plan (short; to expand once the script is approved)
 

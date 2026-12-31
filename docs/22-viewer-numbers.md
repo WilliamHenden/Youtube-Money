@@ -36,3 +36,5 @@ Real numbers from YouTube Studio, newest first. **Read this before writing a scr
 6. The long flat middle shows that explanation is fine once people are in.
 
 **What we did with it:** Pepsi draft 2 (`projects/pepsi-riots/brief.md`, section 3b). Compare Pepsi's numbers at 0:56 and around 5:15 with the ones above.
+
+**A viewer's own words (31 December):** the owner and their dad found it interesting but a steady stream of facts, with no big question building up. That fits the slow loss in the first five minutes, and led to docs/13 section 0.

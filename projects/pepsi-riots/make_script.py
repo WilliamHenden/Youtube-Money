@@ -43,7 +43,7 @@ sc("h-riot", "photo", enter="fade", props={"caption": ILLUS, "title": "At least 
     L("Over the next year there were riots, {htruck}burning trucks and grenades, | and {hfive}at least five people were killed.",
       "Over the next year there were *riots, burning trucks and grenades,* | and *at least 5 people* were killed.")])
 sc("h-question", "photo", enter="fade", props={"photo": "wire-dusk"}, lines=[
-    L("So how did a competition on a bottle of Pepsi {hq}turn deadly?", "So how did a competition on a bottle of Pepsi *turn deadly?*", beat=0.7)])
+    L("So how did a competition on a bottle of Pepsi {hq}turn deadly, | and who was really to blame?", "So how did a competition on a bottle of Pepsi *turn deadly,* | and *who was really to blame?*", beat=0.7)])
 sc("ident", "ident", major=True, sound="sting", hold=2.2, enter="cut", props={"name": "MONEY STORIES FOREVER", "tagline": "How money really works"})
 
 # ---------------- The family ----------------
@@ -83,11 +83,6 @@ sc("n-sales", "bars", props={"kicker": "Pepsi's sales in the Philippines, a mont
         {"label": "During Number Fever", "value": 14, "display": "$14m", "color": "yellow", "highlight": True, "cue": "n14"}], "note": "As reported at the time"}, lines=[
     L("It {n10}worked brilliantly.", "It worked *brilliantly.*"),
     L("Pepsi's sales in the Philippines reportedly went from about ten million dollars a month {n14}to fourteen million.", "Pepsi's sales in the Philippines reportedly went from about *$10 million* a month to *$14 million.*")])
-sc("n-real", "split", props={"kicker": "By May 1992",
-        "left": {"label": "Prizes claimed", "value": 51000, "prefix": "~", "cue": "n51", "color": "cream"},
-        "right": {"label": "Of those, jackpots", "value": 17, "cue": "n17", "color": "yellow"}}, lines=[
-    L("And the prizes were real.", "And the prizes were *real.*"),
-    L("By May, {n51}around fifty-one thousand of them had been claimed, | and {n17}seventeen of those were jackpots.", "By May, around *51,000* of them had been claimed, | and *17* of those were jackpots.")])
 sc("n-more", "photo", enter="fade", props={"title": "5 more weeks", "titleCue": "nfive", "shots": [P("jeepneys"), C("cebu", "nfive"), C("trikes", "nwrong")]}, lines=[
     L("So when the competition was due to finish, | Pepsi did what most companies would do with a hit, | and {nfive}kept it going for another five weeks.",
       "So when the competition was due to finish, | Pepsi did what most companies would do with a hit, | and kept it going for *another 5 weeks.*"),
@@ -113,7 +108,7 @@ sc("t-dreams", "photo", enter="fade", props={"title": "“We are a millionaire!�
       "In that shack in Manila, Victoria Angelo spread her collection of caps out on the table and screamed, | *\"We are a millionaire!\"*"),
     L("{tschool}She told her children that they could finish school and go to college.", "She told her children that they could *finish school* and go to *college.*"),
     L("{tjeep}She told her husband that he could buy a jeep | and carry passengers in that instead.", "She told her husband that he could *buy a jeep* | and carry passengers in that instead."),
-    L("{thouse}And she told herself that they could finally buy a real house.", "And she told herself that they could finally buy *a real house.*")])
+    L("{thouse}And she told herself that they could finally buy a real house.", "And she told herself that they could finally buy *a real house.*", beat=0.9)])
 sc("t-flood", "capflood", enter="cut", props={"number": "349", "cue": "tsame", "fullCue": "thomes", "big": "Meant to win: 2", "bigCue": "ttwo", "sub": "Really printed: 600,000 to 800,000", "subCue": "test"}, lines=[
     L("But {tsame}the same thing was happening in homes {thomes}all over the country.", "But the same thing was happening in homes *all over the country.*"),
     L("{ttwo}Only two caps with that number were reportedly meant to win.", "Only *2 caps* with that number were reportedly meant to win."),
@@ -149,7 +144,7 @@ sc("g-3am", "photo", enter="fade", props={"kicker": "3 a.m., 27 May 1992", "titl
     L("That was about twenty dollars.", "That was about *$20.*")])
 sc("g-days", "workdays", major=True, sound="none", props={"years": 27, "to": 5, "from": "full", "climbCue": "gfam", "fallCue": "gfall", "perDay": "About $4 a day, pedalling a cab", "topLabel": "The jackpot",
         "bottomLabel": "What Pepsi offered instead", "note": "One block is a year of work, every single day"}, lines=[
-    L("For a family like the Angelos, | {gfam}twenty-seven years of work {gfall}had just turned into about five days.", "For a family like the Angelos, | *27 years* of work had just turned into about *5 days.*")])
+    L("For a family like the Angelos, | {gfam}twenty-seven years of work {gfall}had just turned into about five days.", "For a family like the Angelos, | *27 years* of work had just turned into about *5 days.*", beat=0.8)])
 # The subscribe ask is a small silent sign here, so the story never stops (31 December: Singapore lost viewers around its spoken ask).
 sc("g-official", "photo", enter="fade", subscribeSign={"cue": "gfew", "after": 0.6}, props={"kicker": "A Pepsi official, looking back", "title": "They expected a few thousand", "titleCue": "gfew", "shots": [P("manila-night"), C("cebu", "gfew", start=3)]}, lines=[
     L("One Pepsi official later said that you should {gnever}never make a decision at three in the morning, | and that his bosses had expected {gfew}a few thousand people at most.",
@@ -162,9 +157,28 @@ sc("g-486", "bars", props={"kicker": "What the goodwill offer cost", "bars": [
 sc("g-refuse", "photo", enter="fade", props={"caption": ILLUS, "shots": [C("shadows"), P("caps-red", "gowed")]}, lines=[
     L("But thousands of others refused, | because as far as they were concerned, {gowed}Pepsi owed them the prize on the cap.", "But *thousands of others refused,* | because as far as they were concerned, *Pepsi owed them* the prize on the cap.")])
 
+# ---------------- Fourteen years in court (moved before the grenades in draft 3, so the story climbs to the deaths and who was behind them) ----------------
+sc("c-22k", "split", props={"left": {"label": "To settle the money", "value": 14, "suffix": " years", "cue": "c14", "color": "cream"}, "right": {"label": "Took legal action", "value": 22000, "prefix": "~", "cue": "c22", "color": "yellow"}}, lines=[
+    L("The fight over the money was settled in the end, | but {c14}it took fourteen years.", "The fight over the money was settled in the end, | but it took *14 years.*"),
+    L("{c22}About twenty-two thousand people took legal action against Pepsi, | and at first, things seemed to be going their way.", "About *22,000 people* took legal action against Pepsi, | and at first, things seemed to be *going their way.*")])
+sc("c-senate", "photo", enter="fade", props={"title": "“Gross negligence”", "titleCue": "cgross", "shots": [P("flag")]}, lines=[
+    L("A Senate committee accused Pepsi of {cgross}gross negligence.", "A Senate committee accused Pepsi of *gross negligence.*")])
+sc("c-2006", "timeline", props={"kicker": "Fourteen years", "events": [
+        {"label": "1992", "text": "The number is read out", "cue": "cy0"}, {"label": "1993", "text": "About 22,000 people are claiming", "cue": "cy1"},
+        {"label": "2006", "text": "The Supreme Court clears Pepsi", "cue": "c06", "highlight": True}]}, lines=[
+    L("{cy0}In June {cy1}two thousand and six, | {c06}the Supreme Court of the Philippines cleared Pepsi.", "In *June 2006,* | the Supreme Court of the Philippines *cleared Pepsi.*"),
+    L("It found no proof of negligence, | and it said the company didn't owe anyone a million pesos for a cap without the right code.", "It found *no proof of negligence,* | and it said the company didn't owe anyone 1 million pesos for a cap *without the right code.*")])
+sc("c-both", "photo", enter="fade", props={"shots": [C("manila-hall"), C("fence-night", "cfence"), P("cap-pile", "chand")]}, lines=[
+    L("You can see why, | because no company could hand over half a country's economy.", "You can see why, | because no company could hand over *half a country's economy.*"),
+    L("{cfence}But you can see it from the other side of the fence as well.", "But you can see it from *the other side of the fence* as well."),
+    L("The number on television {chand}was the number in your hand, | and the mistake wasn't yours.", "The number on television was *the number in your hand,* | and *the mistake wasn't yours.*")])
+sc("c-bridge", "photo", enter="fade", sound="none", props={"caption": ILLUS, "title": "At least 5 people dead", "titleCue": "cdead", "shots": [C("contract"), C("police-light", "cthen")]}, lines=[
+    L("So in the eyes of the law, Pepsi wasn't to blame for the money.", "So in the eyes of the law, *Pepsi wasn't to blame* for the money."),
+    L("{cthen}But by then, {cdead}at least five people were dead, | and that was somebody's fault too.", "But by then, *at least 5 people* were dead, | and that was *somebody's fault too.*", beat=0.8)])
+
 # ---------------- The grenades (no music, few effects) ----------------
 sc("r-org", "photo", enter="fade", sound="none", props={"caption": ILLUS, "title": "Coalition 349", "titleCue": "rcoal", "overlayUntil": "rmost", "shots": [C("feet", start=6), C("crowd-above", "rboy"), P("protest-smoke", "rmost")]}, lines=[
-    L("The people who refused got organised.", "The people who refused *got organised.*"),
+    L("Back in nineteen ninety-two, the people who refused Pepsi's offer had got organised.", "Back in *1992,* the people who refused Pepsi's offer *had got organised.*"),
     L("They formed groups with names like {rcoal}Coalition Three Four Nine, | {rboy}they called for a boycott, and they marched outside Pepsi's offices.", "They formed groups with names like *Coalition 349,* | they called for *a boycott,* and they *marched* outside Pepsi's offices."),
     L("{rmost}Most of those protests were peaceful, | but not all of them.", "Most of those protests were *peaceful,* | but *not all of them.*")])
 sc("r-attacks", "icons", sound="none", props={"kicker": "The attacks on Pepsi", "items": [
@@ -198,7 +212,7 @@ sc("r-five", "photo", enter="fade", sound="none", props={"shots": [C("candle-out
 sc("w-suspects", "notproven", sound="none", props={"kicker": "The obvious suspects", "cards": [{"who": "The angry cap holders", "text": "Police arrested several leaders of one protest group", "cue": "wobv"},
         {"who": "The key witness", "text": "He turned out to be a Pepsi security guard", "cue": "wkey"}], "noStamp": True}, lines=[
     L("The obvious suspects were {wobv}the angry cap holders, | and police arrested several leaders of one protest group.", "The obvious suspects were *the angry cap holders,* | and police *arrested* several leaders of one protest group."),
-    L("But in December nineteen ninety-three, investigators said they'd been fooled by {wkey}a key witness, | who turned out to be a Pepsi security guard.", "But in *December 1993,* investigators said they'd been *fooled by a key witness,* | who turned out to be *a Pepsi security guard.*")])
+    L("But in December nineteen ninety-three, investigators said they'd been fooled by {wkey}a key witness, | who turned out to be a Pepsi security guard.", "But in *December 1993,* investigators said they'd been *fooled by a key witness,* | who turned out to be *a Pepsi security guard.*", beat=0.9)])
 sc("w-report", "photo", enter="fade", sound="none", props={"kicker": "The investigators' report, December 1993", "caption": ILLUS, "title": "It accused Pepsi's own company", "titleCue": "wacc", "overlayUntil": "wthree",
         "shots": [C("typewriter"), C("riot-night", "whire", start=3), C("police-light", "wthree")]}, lines=[
     L("Their new report {wacc}accused Pepsi's company in the Philippines | {whire}of hiring men to attack its own property, so that the protesters would get the blame.", "Their new report accused *Pepsi's company in the Philippines* | of hiring men to *attack its own property,* so that the protesters would *get the blame.*"),
@@ -210,41 +224,17 @@ sc("w-theories", "icons", sound="none", props={"kicker": "Two answers to the rep
     L("{wsen}One senator had another theory, | which was that rival drinks companies could be behind the attacks.", "*One senator* had another theory, | which was that *rival drinks companies* could be behind the attacks.")])
 sc("w-none", "notproven", major=True, sound="none", props={"kicker": "So who threw the grenades?", "cards": [{"who": "The protesters"}, {"who": "Pepsi's own company"}, {"who": "A rival drinks company"}],
         "stampCue": "wnone", "foot": "No conviction that we can find", "footCue": "wconv"}, lines=[
-    L("As far as we can find, {wnone}none of those claims was ever proven, | and we couldn't find a record of {wconv}anyone being convicted of the killings.", "As far as we can find, *none of those claims* was ever proven, | and we couldn't find a record of *anyone being convicted* of the killings.")])
-sc("w-ending", "photo", enter="fade", sound="none", props={"shots": [C("manila-post"), ]}, lines=[
-    L("More than thirty years later, | the worst part of this story still doesn't have an ending.", "More than *30 years later,* | the worst part of this story *still doesn't have an ending.*")])
-
-# ---------------- Fourteen years in court ----------------
-sc("c-22k", "split", props={"left": {"label": "To settle the money", "value": 14, "suffix": " years", "cue": "c14", "color": "cream"}, "right": {"label": "Took legal action", "value": 22000, "prefix": "~", "cue": "c22", "color": "yellow"}}, lines=[
-    L("The fight over the money was settled in the end, | but {c14}it took fourteen years.", "The fight over the money was settled in the end, | but it took *14 years.*"),
-    L("{c22}About twenty-two thousand people took legal action against Pepsi, | and at first, things seemed to be going their way.", "About *22,000 people* took legal action against Pepsi, | and at first, things seemed to be *going their way.*")])
-sc("c-senate", "photo", enter="fade", props={"title": "“Gross negligence”", "titleCue": "cgross", "shots": [P("flag")]}, lines=[
-    L("A Senate committee accused Pepsi of {cgross}gross negligence.", "A Senate committee accused Pepsi of *gross negligence.*")])
-sc("c-fine", "grid", props={"kicker": "The government's fine, against one jackpot", "value": 15, "color": "yellow", "cue": "cfine", "fillDur": 1.2, "big": "150,000", "bigCue": "cfine", "text": "pesos, out of a 1,000,000-peso jackpot",
-        "source": "The most the law allowed"}, lines=[
-    L("The government also fined the company {cfine}a hundred and fifty thousand pesos, | which was the most that the law allowed.", "The government also fined the company *150,000 pesos,* | which was the most that the law allowed."),
-    L("It was less than a sixth of one jackpot.", "It was *less than a sixth* of one jackpot.")])
-sc("c-2006", "timeline", props={"kicker": "Fourteen years", "events": [
-        {"label": "1992", "text": "The number is read out", "cue": "cy0"}, {"label": "1993", "text": "The grenades", "cue": "cy1"},
-        {"label": "2006", "text": "The Supreme Court clears Pepsi", "cue": "c06", "highlight": True}]}, lines=[
-    L("{cy0}In June {cy1}two thousand and six, | {c06}the Supreme Court of the Philippines cleared Pepsi.", "In *June 2006,* | the Supreme Court of the Philippines *cleared Pepsi.*"),
-    L("It found no proof of negligence, | and it said the company didn't owe anyone a million pesos for a cap without the right code.", "It found *no proof of negligence,* | and it said the company didn't owe anyone 1 million pesos for a cap *without the right code.*")])
-sc("c-both", "photo", enter="fade", props={"shots": [C("manila-hall"), C("fence-night", "cfence"), P("cap-pile", "chand")]}, lines=[
-    L("You can see why, | because no company could hand over half a country's economy.", "You can see why, | because no company could hand over *half a country's economy.*"),
-    L("{cfence}But you can see it from the other side of the fence as well.", "But you can see it from *the other side of the fence* as well."),
-    L("The number on television {chand}was the number in your hand, | and the mistake wasn't yours.", "The number on television was *the number in your hand,* | and *the mistake wasn't yours.*")])
+    L("As far as we can find, {wnone}none of those claims was ever proven, | and we couldn't find a record of {wconv}anyone being convicted of the killings.", "As far as we can find, *none of those claims* was ever proven, | and we couldn't find a record of *anyone being convicted* of the killings.", beat=1.0)])
+# ---------------- The answer, and the takeaway (music from a-lesson: Bittersweet) ----------------
 sc("c-2020", "quote", props={"kicker": "PepsiCo, 2020", "text": "…any pain and suffering our mistake caused the people of the Philippines.", "accent": "our mistake", "by": "What Pepsi's parent company said it deeply regretted", "cue": "cpain"}, lines=[
     L("In twenty twenty, Pepsi's parent company in America {cpain}said it deeply regretted | \"any pain and suffering our mistake caused the people of the Philippines.\"",
       "In *2020,* Pepsi's parent company in America said it deeply regretted | *\"any pain and suffering our mistake caused the people of the Philippines.\"*")])
-
-# ---------------- The answer, and the takeaway (music from a-lesson: Bittersweet) ----------------
-sc("a-answer", "capflood", enter="fade", sound="none", props={"number": "349", "cue": "aprint", "fullCue": "atimes", "big": "A losing number, read out as the winner", "bigCue": "aread"}, lines=[
-    L("So that's how a bottle cap turned deadly.", "So that's how a bottle cap *turned deadly.*"),
-    L("{aprint}A losing number was printed {atimes}hundreds of thousands of times, | and then {aread}it was read out as the winner.", "*A losing number* was printed hundreds of thousands of times, | and then it was *read out as the winner.*")])
-sc("a-forty", "split", sound="none", props={"left": {"label": "What they thought they'd won", "value": 40000, "prefix": "$", "cue": "a40", "color": "cream", "caption": "at most"},
-        "right": {"label": "What they were offered", "value": 20, "prefix": "$", "cue": "a20", "color": "yellow", "caption": "as a gesture of goodwill"}}, lines=[
-    L("People who thought they'd {a40}won as much as forty thousand dollars | were offered {a20}twenty.", "People who thought they'd won as much as *$40,000* | were offered *$20.*"),
-    L("And by the following summer, | at least five people had been killed.", "And by the following summer, | *at least 5 people* had been killed.")])
+sc("a-answer", "split", sound="none", props={"kicker": "Where the blame lies", "left": {"label": "The mistake", "text": "Pepsi's", "cue": "amist", "color": "cream", "caption": "“our mistake,” in its own words"},
+        "right": {"label": "The killings", "text": "Unproven", "cue": "akill", "color": "yellow", "caption": "no conviction that we can find"}}, lines=[
+    L("So {amist}the mistake was Pepsi's, in its own words, | and the courts said that it didn't owe anyone a million pesos for it.", "So the mistake was *Pepsi's,* in its own words, | and the courts said that it didn't owe anyone *1 million pesos* for it."),
+    L("But as far as we can tell, {akill}nobody has been made to answer for the killings.", "But as far as we can tell, *nobody has been made to answer* for the killings.")])
+sc("w-ending", "photo", enter="fade", sound="none", props={"shots": [C("manila-post"), ]}, lines=[
+    L("More than thirty years later, | the worst part of this story still doesn't have an ending.", "More than *30 years later,* | the worst part of this story *still doesn't have an ending.*")])
 sc("a-lesson", "photo", enter="fade", props={"title": "Read the small print first", "titleCue": "afirst", "overlayUntil": "ajack", "shots": [C("page"), C("typing", "aoffer"), C("contract", "apart"), C("bottling-2", "ajack")]}, lines=[
     L("There's a lesson in it for the rest of us, | and it's in that security code.", "There's *a lesson* in it for the rest of us, | and it's in that *security code.*"),
     L("{aoffer}When somebody offers you a prize, a bonus or a guaranteed return, | the big number is always in the advert.", "When somebody offers you *a prize, a bonus or a guaranteed return,* | the big number is always *in the advert.*"),
@@ -277,7 +267,7 @@ script = {
     "id": "pepsi-riots",
     "title": "The Pepsi Riots: A Deadly Jackpot",
     "channel": "MONEY STORIES FOREVER",
-    "status": "Script draft 1 approved by the owner (31 December 2026). Draft 2 of the video: opening tightened, spoken subscribe ask replaced by a silent sign.",
+    "status": "Script draft 1 approved by the owner (31 December 2026). Draft 3 of the video: built round one question (brief 3b).",
     "voice": {"engine": "elevenlabs", "voice": "GrVxA7Ub86nJH91Viyiv", "model": "eleven_v4"},
     # Music only in the cold open, one feature stretch and the ending (docs/05). None of it is AI-made
     # (31 December: the owner wants to keep clear of AI labels). No music under the grenades.
@@ -286,6 +276,8 @@ script = {
         {"at": "ident", "track": None},
         {"at": "t-tv", "track": "rising-tide"},
         {"at": "t-bill", "track": None},
+        {"at": "w-suspects", "track": "lightless-dawn"},  # the cold open's music comes back for "who was behind it"
+        {"at": "w-none", "track": None},
         {"at": "a-lesson", "track": "bittersweet"}],
       "rests": []},
     "pauses": {"line": 0.32, "scene": 0.7, "beat": 1.2},
