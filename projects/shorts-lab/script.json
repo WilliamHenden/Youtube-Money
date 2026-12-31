@@ -1,31 +1,287 @@
 {
  "id": "shorts-lab",
  "title": "Shorts lab: two rough demos (30 December 2026)",
- "voice": {"engine": "elevenlabs", "voice": "GrVxA7Ub86nJH91Viyiv", "model": "eleven_v4"},
+ "voice": {
+  "engine": "elevenlabs",
+  "voice": "GrVxA7Ub86nJH91Viyiv",
+  "model": "eleven_v4"
+ },
  "format": "tall",
  "scenes": [],
  "cuts": {
-  "rome": {"format": "tall", "leadIn": 0.08, "tail": 0.25, "pauses": {"line": 0.2, "scene": 0.24, "beat": 0.6},
+  "rome": {
+   "format": "tall",
+   "leadIn": 0.08,
+   "tail": 0.25,
+   "pauses": {
+    "line": 0.2,
+    "scene": 0.24,
+    "beat": 0.6
+   },
    "scenes": [
-    {"id": "r1", "lines": [{"say": "In the year one ninety-three, | the Roman {r_empire}Empire was sold at an {r_auction}auction.", "show": "In the year *193,* | the Roman Empire was *sold at an auction.*"}]},
-    {"id": "r2", "lines": [{"say": "The emperor's own bodyguards had just {r_killed}killed him, | and they wanted to know what his job was {r_worth}worth.", "show": "The emperor's own bodyguards had just *killed him,* | and they wanted to know what his job was *worth.*"}]},
-    {"id": "r3", "lines": [{"say": "So they stood on the wall of their camp | and {r_shout}shouted that the empire was for sale.", "show": "So they stood on the wall of their camp | and shouted that the empire was *for sale.*"}]},
-    {"id": "r4", "lines": [{"say": "One man offered every guard {r_twenty}twenty thousand coins.", "show": "One man offered every guard *20,000 coins.*"}]},
-    {"id": "r5", "lines": [{"say": "Then a rich senator called {r_did}Didius Julianus | shouted {r_twofive}twenty-five thousand, | and showed them on his {r_fingers}fingers.", "show": "Then a rich senator called *Didius Julianus* | shouted *25,000,* | and showed them on his fingers."}]},
-    {"id": "r6", "lines": [{"say": "That was {r_enough}enough, | so he got the {r_robe}purple robe, the {r_palace}palace, | and the {r_whole}whole Roman Empire.", "show": "That was enough, | so he got the purple robe, the palace, | and the *whole Roman Empire.*"}]},
-    {"id": "r7", "lines": [{"say": "What he didn't get was anyone who {r_liked}liked him, | and soon a general with a {r_army}real army was marching to Rome.", "show": "What he didn't get was anyone who *liked him,* | and soon a general with a *real army* was marching to Rome."}]},
-    {"id": "r8", "lines": [{"say": "Sixty-six days later, he was {r_dead}dead, | and the top job in Rome was up for grabs {r_again}again.", "show": "*66 days* later, he was *dead,* | and the top job in Rome was up for grabs *again.*"}]}
-   ]},
-  "penny": {"format": "tall", "leadIn": 0.08, "tail": 0.35, "pauses": {"line": 0.2, "scene": 0.24, "beat": 0.6},
+    {
+     "id": "r1",
+     "lines": [
+      {
+       "say": "In the year one ninety-three, | the Roman {r_empire}Empire was sold at an {r_auction}auction.",
+       "show": "In the year *193,* | the Roman Empire was *sold at an auction.*"
+      }
+     ]
+    },
+    {
+     "id": "r2",
+     "lines": [
+      {
+       "say": "The emperor's own bodyguards had just {r_killed}killed him, | and they wanted to know what his job was {r_worth}worth.",
+       "show": "The emperor's own bodyguards had just *killed him,* | and they wanted to know what his job was *worth.*"
+      }
+     ]
+    },
+    {
+     "id": "r3",
+     "lines": [
+      {
+       "say": "So they stood on the wall of their camp | and {r_shout}shouted that the empire was for sale.",
+       "show": "So they stood on the wall of their camp | and shouted that the empire was *for sale.*"
+      }
+     ]
+    },
+    {
+     "id": "r4",
+     "lines": [
+      {
+       "say": "One man offered every guard {r_twenty}twenty thousand coins.",
+       "show": "One man offered every guard *20,000 coins.*"
+      }
+     ]
+    },
+    {
+     "id": "r5",
+     "lines": [
+      {
+       "say": "Then a rich senator called {r_did}Didius Julianus | shouted {r_twofive}twenty-five thousand, | and showed them on his {r_fingers}fingers.",
+       "show": "Then a rich senator called *Didius Julianus* | shouted *25,000,* | and showed them on his fingers."
+      }
+     ]
+    },
+    {
+     "id": "r6",
+     "lines": [
+      {
+       "say": "That was {r_enough}enough, | so he got the {r_robe}purple robe, the {r_palace}palace, | and the {r_whole}whole Roman Empire.",
+       "show": "That was enough, | so he got the purple robe, the palace, | and the *whole Roman Empire.*"
+      }
+     ]
+    },
+    {
+     "id": "r7",
+     "lines": [
+      {
+       "say": "What he didn't get was anyone who {r_liked}liked him, | and soon a general with a {r_army}real army was marching to Rome.",
+       "show": "What he didn't get was anyone who *liked him,* | and soon a general with a *real army* was marching to Rome."
+      }
+     ]
+    },
+    {
+     "id": "r8",
+     "lines": [
+      {
+       "say": "Sixty-six days later, he was {r_dead}dead, | and the top job in Rome was up for grabs {r_again}again.",
+       "show": "*66 days* later, he was *dead,* | and the top job in Rome was up for grabs *again.*"
+      }
+     ]
+    }
+   ]
+  },
+  "penny": {
+   "format": "tall",
+   "leadIn": 0.08,
+   "tail": 0.35,
+   "pauses": {
+    "line": 0.2,
+    "scene": 0.24,
+    "beat": 0.6
+   },
    "scenes": [
-    {"id": "p1", "lines": [{"say": "What if everyone on Earth gave you one {p_penny}penny?", "show": "What if *everyone on Earth* gave you *one penny?*"}]},
-    {"id": "p2", "lines": [{"say": "You would have {p_rich}eighty-three million dollars.", "show": "You would have *$83 million.*"}]},
-    {"id": "p3", "lines": [{"say": "The trouble is that it would arrive | as eight point three {p_billion}billion coins.", "show": "The trouble is that it would arrive | as *8.3 billion coins.*"}]},
-    {"id": "p4", "lines": [{"say": "Tip them all out in one place, | and the {p_heap}heap would be as tall as a four-storey building.", "show": "Tip them all out in one place, | and the heap would be as tall as a *four-storey building.*"}]},
-    {"id": "p5", "lines": [{"say": "It would weigh as much as {p_eiffel}two Eiffel Towers, | so you can forget about carrying it to the {p_bank}bank.", "show": "It would weigh as much as *two Eiffel Towers,* | so you can forget about carrying it to the bank."}]},
-    {"id": "p6", "lines": [{"say": "And before you spend any of it, | somebody has to {p_count}count it.", "show": "And before you spend any of it, | somebody has to *count it.*"}]},
-    {"id": "p7", "lines": [{"say": "At one penny a second, without ever stopping to sleep, | that would take two hundred and sixty-three {p_years}years.", "show": "At one penny a second, without ever stopping to sleep, | that would take *263 years.*"}]},
-    {"id": "p8", "lines": [{"say": "So you had better start {p_start}now. [beat 0.35] {p_one}One.", "show": "So you had better start now. One."}]}
-   ]}
+    {
+     "id": "p1",
+     "lines": [
+      {
+       "say": "What if everyone on Earth gave you one {p_penny}penny?",
+       "show": "What if *everyone on Earth* gave you *one penny?*"
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "lines": [
+      {
+       "say": "You would have {p_rich}eighty-three million dollars.",
+       "show": "You would have *$83 million.*"
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "lines": [
+      {
+       "say": "The trouble is that it would arrive | as eight point three {p_billion}billion coins.",
+       "show": "The trouble is that it would arrive | as *8.3 billion coins.*"
+      }
+     ]
+    },
+    {
+     "id": "p4",
+     "lines": [
+      {
+       "say": "Tip them all out in one place, | and the {p_heap}heap would be as tall as a four-storey building.",
+       "show": "Tip them all out in one place, | and the heap would be as tall as a *four-storey building.*"
+      }
+     ]
+    },
+    {
+     "id": "p5",
+     "lines": [
+      {
+       "say": "It would weigh as much as {p_eiffel}two Eiffel Towers, | so you can forget about carrying it to the {p_bank}bank.",
+       "show": "It would weigh as much as *two Eiffel Towers,* | so you can forget about carrying it to the bank."
+      }
+     ]
+    },
+    {
+     "id": "p6",
+     "lines": [
+      {
+       "say": "And before you spend any of it, | somebody has to {p_count}count it.",
+       "show": "And before you spend any of it, | somebody has to *count it.*"
+      }
+     ]
+    },
+    {
+     "id": "p7",
+     "lines": [
+      {
+       "say": "At one penny a second, without ever stopping to sleep, | that would take two hundred and sixty-three {p_years}years.",
+       "show": "At one penny a second, without ever stopping to sleep, | that would take *263 years.*"
+      }
+     ]
+    },
+    {
+     "id": "p8",
+     "lines": [
+      {
+       "say": "So you had better start {p_start}now. [beat 0.35] {p_one}One.",
+       "show": "So you had better start now. One."
+      }
+     ]
+    }
+   ]
+  },
+  "wish1": {
+   "format": "tall",
+   "leadIn": 0.08,
+   "tail": 0.3,
+   "pauses": {
+    "line": 0.16,
+    "scene": 0.2,
+    "beat": 0.6
+   },
+   "voice_note": "Axell 2mltbVQP21Fq8XgIfRQJ",
+   "scenes": [
+    {
+     "id": "w1",
+     "lines": [
+      {
+       "say": "What if a cash machine gave you {w_exact}exactly what you asked for?",
+       "show": "What if a cash machine gave you *exactly* what you asked for?"
+      }
+     ]
+    },
+    {
+     "id": "w2",
+     "lines": [
+      {
+       "say": "He asks for one {w_bn}billion dollars, | and gets ten million hundred-dollar {w_notes}notes.",
+       "show": "He asks for *$1 billion,* | and gets *10 million* $100 notes."
+      }
+     ]
+    },
+    {
+     "id": "w3",
+     "lines": [
+      {
+       "say": "They would just about fit in his {w_bed}bedroom, | but they weigh ten {w_ten}tonnes, | and the floor was built for {w_two}two.",
+       "show": "They would just about *fit in his bedroom,* | but they weigh *10 tonnes,* | and the floor was built for *two.*",
+       "beat": 1.8
+      }
+     ]
+    },
+    {
+     "id": "w4",
+     "lines": [
+      {
+       "say": "So he asks for something {w_small}smaller.",
+       "show": "So he asks for something *smaller.*"
+      }
+     ]
+    },
+    {
+     "id": "w5",
+     "lines": [
+      {
+       "say": "The smallest American coin is the {w_dime}dime, | so it gives him | ten {w_bdimes}billion of them.",
+       "show": "The smallest American coin is the *dime,* | so it gives him | *10 billion* of them."
+      }
+     ]
+    },
+    {
+     "id": "w6",
+     "lines": [
+      {
+       "say": "Those weigh more than two {w_eiffel}Eiffel Towers.",
+       "show": "Those weigh more than *two Eiffel Towers.*",
+       "beat": 1.75
+      }
+     ]
+    },
+    {
+     "id": "w7",
+     "lines": [
+      {
+       "say": "Then he remembers that America once made | a {w_hk}hundred-thousand-dollar note.",
+       "show": "Then he remembers that America once made | a *$100,000 note.*"
+      }
+     ]
+    },
+    {
+     "id": "w8",
+     "lines": [
+      {
+       "say": "Now his whole billion fits in a {w_pack}backpack.",
+       "show": "Now his whole billion *fits in a backpack.*"
+      }
+     ]
+    },
+    {
+     "id": "w9",
+     "lines": [
+      {
+       "say": "There is just one {w_prob}problem. [beat 0.5] | It's {w_illegal}illegal to own them.",
+       "show": "There is just one *problem.* | It's *illegal to own them.*",
+       "beat": 1.75
+      }
+     ]
+    },
+    {
+     "id": "w10",
+     "lines": [
+      {
+       "say": "So he goes back and tries {w_again}again.",
+       "show": "So he goes back and *tries again.*"
+      }
+     ]
+    }
+   ]
+  }
  }
 }
