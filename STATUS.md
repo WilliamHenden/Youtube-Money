@@ -15,7 +15,7 @@ shared_read: 2026-12-22
 - **Claude uploads to YouTube**: `tools/yt_upload.py`. Proven end to end with Singapore, including going public on time (27 Dec).
 - **Finished videos are approved on one page** (23 Dec): https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW (how it works: `docs/review-page/README.md`).
 - **Singapore is out** (public Sun 27 Dec 15:00 UK, on time). Its three Shorts are all uploaded and scheduled on the dates the owner approved: fire and payday are out (checked on YouTube, 30 Dec), 99-year goes out Fri 1 Jan 20:00. The video passed 2,000 views in two days, the channel's best start.
-- **Shorts are being rethought** (30 Dec): 100 ideas, a best ten and two demo Shorts in different styles, the owner loves both demos (30 Dec), picks still to come: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx (list: `docs/21-shorts-ideas.md`).
+- **Shorts have one house style now** (owner, 31 Dec): the penny 3D look, the same little man, a question first, then a loop (docs/05). New page with the fixed penny Short, matching opening pictures and eleven scripts: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx (list: `docs/21-shorts-ideas.md`).
 - **Subscribe line picked** (23 Dec): one fixed line and recording for every video after Singapore (docs/05 §5).
 - **Voice credits:** 23,603 left (31 Dec, after the Pepsi narration); next reset 17 January.
 - Around 20 December: check the America thumbnail test and the click-through rates.
@@ -43,7 +43,7 @@ shared_read: 2026-12-22
 ## Next steps
 - Owner: watch the Pepsi draft on the review page, approve it or ask for changes, and pick a thumbnail: https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW
 - Then: full-quality Pepsi render, and the upload once the owner agrees a date.
-- Owner: watch the two demo Shorts, then tick the ideas to make: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx
+- Owner: watch the fixed penny Short and tick which of the eleven to make first: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx
 - First Short after Singapore: test one directed line against a natural one, owner picks by ear (docs/13, "Directed lines").
 - Owner: send YouTube Studio screenshots each week (impressions, click-through rate, average view duration, first-minute retention) for each video (docs/19).
 - Owner: add the Dubai video to the America video's end screen, or leave both on "Best for viewer".

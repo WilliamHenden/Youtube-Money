@@ -1,8 +1,8 @@
-"""The 100 Shorts ideas (30 December 2026). One list, used for the owner's page and for docs/21-shorts-ideas.md.
+"""The Shorts ideas (100 on 30 December 2026, 12 more on 31 December after the owner's feedback). One list, used for the owner's page and for docs/21-shorts-ideas.md.
 Each idea: title | style (3D or stick) | the twist. A leading * marks a top-10 pick. ok = checked in search or plain maths; everything else is from memory."""
 G = [
 ("Money you can hold", [
- "*Rip a $100 Bill in Half. What's Each Half Worth?|3D|Exactly in half, each piece is worth nothing.|ok",
+ "Rip a $100 Bill in Half. What's Each Half Worth?|3D|Exactly in half, each piece is worth nothing.|ok",
  "*Why Coins Have Ridges|3D|They stopped thieves shaving off the silver.|ok",
  "The Secret Dots That Stop You Photocopying Money|3D|Five tiny circles tell the copier to refuse.",
  "Why a Penny Cost More Than a Penny|3D|America lost money on every one, so it stopped making them.",
@@ -14,7 +14,7 @@ G = [
  "What Happens to a Banknote in the Wash|3D|It was never really paper."]),
 ("How big is that, really?", [
  "*What If Everyone on Earth Gave You One Penny?|3D|You're rich, but it weighs as much as two Eiffel Towers.|ok",
- "*You Get $1 Every Second. When Are You a Billionaire?|3D|A million takes 12 days. A billion takes 32 years.|ok",
+ "You Get $1 Every Second. When Are You a Billionaire?|3D|A million takes 12 days. A billion takes 32 years.|ok",
  "All the Gold in the World Fits in One Garden|3D|One cube, about as tall as a seven-storey building.|ok",
  "Could You Run Away With $1 Million?|3D|In $1 bills it weighs a tonne. In hundreds, about 10 kilos.|ok",
  "Fold a $1 Bill 42 Times|3D|It would reach the Moon.|ok",
@@ -24,7 +24,7 @@ G = [
  "How Much Money Is Down the Back of the World's Sofas?|3D|One coin per sofa is already a fortune.",
  "If the World's Money Were Shared Out Equally|stick|What one person would get, and who'd be furious."]),
 ("History's daftest money moments", [
- "*The Roman Empire Was Sold at an Auction|stick|The winner lasted 66 days.|ok",
+ "The Roman Empire Was Sold at an Auction|stick|The winner lasted 66 days.|ok",
  "*They Paid People to Kill Rats. It Made More Rats.|stick|They paid by the tail, so people kept the rats.|ok",
  "*The Emperor Who Taxed Wee|stick|His son was disgusted. The coin didn't smell.|ok",
  "*The Coin That Weighed 20 Kilos|stick|It was so annoying that Europe got banknotes.|ok",
@@ -32,10 +32,10 @@ G = [
  "The Tax That Bricked Up Britain's Windows|stick|People chose darkness over paying.",
  "Isaac Newton Lost a Fortune on One Share|stick|The cleverest man alive sold early, then bought back in.",
  "The Day Canada Used Playing Cards as Cash|stick|The money ship was late, so they signed the deck.",
- "The Richest Man Ever Broke a Country by Tipping|stick|He gave away so much gold that gold got cheap.",
+ "*The Richest Man Ever Broke a Country by Tipping|stick|He gave away so much gold that gold got cheap.|ok",
  "The King Who Tricked a Country Into Eating Potatoes|stick|He put guards on them, so everyone stole them."]),
 ("What would you do?", [
- "*She Said No to $1 Million for Her House|stick|They built around her. Then came the twist.|ok",
+ "She Said No to $1 Million for Her House|stick|They built around her. Then came the twist.|ok",
  "The Bank Sends You $10 Million by Mistake|stick|One couple really did run.",
  "The Cash Machine Pays Out Double|stick|A whole town queued up in the night.",
  "You Buy a $4 Picture and Find $2 Million Behind It|stick|It was hiding an original Declaration of Independence.",
@@ -74,7 +74,7 @@ G = [
  "The Skyscraper That Melted Cars|3D|Its curved glass worked like a magnifying glass.",
  "The Two-Pizza Order Now Worth a Fortune|stick|He paid in Bitcoin when it was a joke.",
  "The Museum That Threw Away the Art|stick|The cleaner thought it was rubbish.",
- "The Spelling Mistake That Stopped a Bank Robbery|stick|One wrong word saved nearly a billion dollars.",
+ "*The Spelling Mistake That Stopped a Bank Robbery|stick|One wrong word saved nearly a billion dollars.|ok",
  "The Free Flights That Cost a Fortune|stick|People bought vacuum cleaners just for the plane tickets.",
  "The Comma That Cost $5 Million|3D|Lorry drivers read the law very carefully.",
  "The Ship Loaded Until It Sank|3D|The king wanted more guns on top."]),
@@ -111,67 +111,63 @@ G = [
  "Why Diamonds Are Worth Less the Moment You Leave|3D|Try selling one back.",
  "The World's Most Expensive Sandwich Break|stick|What one minute of a billionaire's lunch earns.",
  "What a Goal Really Costs|3D|Divide one footballer's pay by his shots."]),
+("New ones I made up for you", [
+ "*Could You Hide $1 Billion in Your Bedroom?|3D|It fits. The floor is the problem.|ok",
+ "*How Much Does the Tooth Fairy Spend in a Year?|3D|About $400 million in America alone.|ok",
+ "*What If Your Money Went Off Like Milk?|3D|One town in Austria really tried it.|ok",
+ "If a T. Rex Had Put $1 in the Bank|3D|There isn't enough stuff in the universe to pay it back.",
+ "What If You Bought a House in Pennies?|3D|It would weigh more than the house.",
+ "How High Can You Stack Coins Before the Bottom One Gives Up?|3D|Higher than you'd think.",
+ "What Does a House Cost a Billionaire, in Your Money?|3D|About the same as your lunch.",
+ "What If Everybody Took Their Money Out on the Same Day?|3D|The bank doesn't have it.",
+ "Who Owns the Coin You Dropped Down the Drain?|3D|You do, until somebody else picks it up.",
+ "What Would Santa's Delivery Bill Be?|3D|One night, every house, no postage paid.",
+ "Could Film Robbers Really Carry the Gold?|3D|One bar weighs as much as a car tyre.",
+ "What Happens to the Money in a House Fire?|3D|There's an office whose whole job is burnt cash."]),
 ]
 ideas = []
 for gi, (name, rows) in enumerate(G):
-    assert len(rows) == 10, name
+    assert len(rows) in (10, 12), name
     for r in rows:
         p = r.split("|"); ideas.append({"n": len(ideas) + 1, "g": name, "pick": p[0][0] == "*", "t": p[0].lstrip("*"), "s": p[1], "w": p[2], "ok": len(p) > 3})
-assert len(ideas) == 100 and sum(i["pick"] for i in ideas) == 10 and len({i["t"] for i in ideas}) == 100
+assert len(ideas) == 112 and sum(i["pick"] for i in ideas) == 11 and len({i["t"] for i in ideas}) == 112
 
-# The best 10: id, style, title, script (say it aloud), why, proof on YouTube 30 Dec, to settle in the fact sheet
+# The first eleven, all in the house style (owner, 31 December 2026): opens on a question, one surprise, loops back. "loop" says how the end meets the start.
 PICKS = [
- {"id": "penny", "t": "What If Everyone on Earth Gave You One Penny?", "s": "3D", "demo": True,
-  "script": "What if everyone on Earth gave you one penny? You would have eighty-three million dollars. The trouble is that it would arrive as eight point three billion coins. Tip them all out in one place, and the heap would be as tall as a four-storey building. It would weigh as much as two Eiffel Towers, so you can forget about carrying it to the bank. And before you spend any of it, somebody has to count it. At one penny a second, without ever stopping to sleep, that would take two hundred and sixty-three years. So you had better start now. One.",
-  "end": "“One.” The coin drops, and you're back at the first picture.", "proof": "Untested. The closest twin has 3k in two days, but giant “how much is that” Shorts have passed 40M.",
-  "facts": "8.3 billion people (UN, 2026). A US penny weighs 2.5 g and is 19.05 mm by 1.52 mm: 20,750 tonnes, and a loose heap about 12 m high. Confirm the coin's official size and the Eiffel Tower's weight (10,100 tonnes)."},
- {"id": "rome", "t": "The Roman Empire Was Sold at an Auction", "s": "stick", "demo": True,
-  "script": "In the year one ninety-three, the Roman Empire was sold at an auction. The emperor's own bodyguards had just killed him, and they wanted to know what his job was worth. So they stood on the wall of their camp and shouted that the empire was for sale. One man offered every guard twenty thousand coins. Then a rich senator called Didius Julianus shouted twenty-five thousand, and showed them on his fingers. That was enough, so he got the purple robe, the palace, and the whole Roman Empire. What he didn't get was anyone who liked him, and soon a general with a real army was marching to Rome. Sixty-six days later, he was dead, and the top job in Rome was up for grabs again.",
-  "end": "“Up for grabs again” drops the FOR SALE sign from the first picture.", "proof": "One version hit 2.9M last month. Most others got under 2k, including a stickman one.",
-  "facts": "Bids, dates and 66 days agree across Wikipedia and World History Encyclopedia. Still to read in the Roman sources themselves: the shout from the wall and the bid shown on his fingers."},
- {"id": "rip", "t": "Rip a $100 Bill in Half. What's Each Half Worth?", "s": "3D",
-  "script": "If you rip a hundred-dollar bill exactly in half, what is each half worth? You might say fifty dollars. But America has a simple rule: if you have clearly more than half of a note, you can swap it for a whole new one. So if it tears unevenly, the person with the bigger piece gets a hundred dollars, and the person with the smaller piece gets nothing. And if you rip it perfectly down the middle, neither piece is big enough, so each one is worth nothing at all. Unless you own some sticky tape. So have a good think before you answer this one.",
-  "end": "“This one” runs straight into the question again.", "proof": "A Short about a torn $100 has 9.8M, and this exact question is rare.",
-  "facts": "US Treasury rule 31 CFR 100. The exception: half or less can be paid if you prove the rest was destroyed. Read the current wording."},
- {"id": "house", "t": "She Said No to $1 Million for Her House", "s": "stick",
-  "script": "What would you do if somebody offered you a million dollars for your little old house? In 2006, that reportedly happened to a woman in Seattle called Edith Macefield, who was in her eighties. The builders wanted to knock it down and put up shops and offices. She said no. So they built around her, on three sides, with her tiny house stuck in the middle. Now, you would expect her to hate the man running the building site. Instead, Barry Martin became her friend, and he looked after her until she died. And when she did, she left the house to him. So the man who got the house was the one who had been building around it. What would you have done?",
-  "end": "It finishes on the question it opened with.", "proof": "7.5M on one Short five months ago, and 137k on another last week.",
-  "facts": "The offer is reported as anything from $750,000 to $1.1 million, and one source doubts it, so the script says “reportedly”. Barry Martin is a living person: keep to what is published."},
- {"id": "ridges", "t": "Why Coins Have Ridges", "s": "3D",
-  "script": "Look closely at the edge of this coin, because those ridges are there to stop thieves. Coins used to be made of real silver and gold, so people would shave a little off the edge, spend the coin as normal, and keep the shavings. Do that to enough coins, and you have a pile of free silver. So the mints started cutting ridges into the edge. If anybody shaved the coin, the ridges disappeared, and everyone could see it had been robbed. One of the people who hunted the coin cheats was Isaac Newton. Yes, the one with the apple. There is no silver in your change today, but the ridges never went away, and you can see them for yourself.",
-  "end": "“See them for yourself” leads back into “Look closely”.", "proof": "The safest bet here: 28M on the biggest, and new versions still reached 1.6M and 1.3M in the last month.",
-  "facts": "Sources agree on the reason and on Newton, but not on the first year ridges were used, so no date is given."},
- {"id": "rats", "t": "They Paid People to Kill Rats. It Made More Rats.", "s": "stick",
-  "script": "In 1902, the city of Hanoi paid people to kill rats, and it ended up making more of them. The French rulers had built smart new sewers, and the rats loved them. So they offered one cent for every dead rat, and to keep things tidy, you only had to hand in the tail. The tails came pouring in. Then somebody noticed rats running around the city with no tails. People were cutting off the tail and letting the rat go, so that it could go home and make more rats. Some people were even farming them. So the reward was cancelled, and the rats won. If you ever have a rat problem, just remember what happened here.",
-  "end": "“What happened here” leads back to Hanoi, 1902.", "proof": "Open ground: the best so far is 4k, so it stands or falls on the jokes.",
-  "facts": "From the historian Michael Vann's work, through two or three secondary sources. Read his account before the script is final."},
- {"id": "second", "t": "You Get $1 Every Second. When Are You a Billionaire?", "s": "3D",
-  "script": "Imagine that somebody gives you one dollar every second, starting right now. After a minute you have sixty dollars, and by this time tomorrow you have more than eighty-six thousand. In less than twelve days, you are a millionaire. So how long until you are a billionaire? It takes almost thirty-two years. And if you wanted a trillion, you would have had to start nearly thirty-two thousand years ago, when there were still mammoths walking around. That is the real difference between a million and a billion. One takes twelve days, and the other takes most of your career. The good news is that your first dollar has just landed.",
-  "end": "The first dollar lands, which is the first picture.", "proof": "“$1 to $1 Sextillion” has 22M. Plain versions of this one get about 1k, so the pictures have to carry it.",
-  "facts": "Plain maths: 11.6 days, 31.7 years, 31,700 years. Check the mammoth date."},
- {"id": "plate", "t": "The Coin That Weighed 20 Kilos", "s": "stick",
-  "script": "This is one single coin, and it weighs nearly twenty kilos. Sweden started making them in 1644, because it had mountains of copper and not much silver. Each coin had to contain its full value in copper, so the more it was worth, the bigger it got. If you were paid with this one, you needed a friend to help you get it home. People got so fed up that a bank in Stockholm offered to look after the coins, and gave out paper notes instead. They were the first banknotes in Europe. Everybody loved them, so the bank printed far too many, and in a few years it had collapsed. Suddenly nobody wanted paper. They wanted their coins back.",
-  "end": "“They wanted their coins back”, and here's the coin again.", "proof": "Open ground: the best so far is 2k.",
-  "facts": "Weight 19.7 kg and the 1661 notes come from the Polish central bank and Sweden's Riksbank. Check how the bank's collapse is described."},
- {"id": "cheese", "t": "The Bank Vault Full of Cheese", "s": "3D",
-  "script": "This bank vault is full of cheese, and it isn't a joke. Parmesan has to sit and ripen for at least a year before it can be sold, so the farmers who make it wait a very long time to be paid. So a bank in northern Italy, called Credem, started doing something clever. It lends the farmers money, and it takes their cheese as security. It has been doing this since 1953. The bank keeps the wheels in its own warehouse and looks after them while they ripen. If the farmers pay the loan back, they get their cheese. If they don't, the bank has a lot of cheese to sell. So when that big door swings open, nobody is expecting gold.",
-  "end": "The door swings open on the first picture.", "proof": "Unproven: the best so far is 17k. It's here because it would look lovely.",
-  "facts": "1953 and the loan scheme are well reported. The number of wheels (300,000 or 500,000) isn't settled, so it's left out."},
- {"id": "wee", "t": "The Emperor Who Taxed Wee", "s": "stick",
-  "script": "Nearly two thousand years ago, a Roman emperor put a tax on wee. That's because wee was worth money. It was collected from the public toilets and sold to people who used it to clean clothes and soften leather. So when the emperor Vespasian was short of cash, he taxed it. His own son told him it was disgusting. So Vespasian held up a gold coin and asked his son if it smelled. The son said it didn't. “That's funny,” said the emperor, “because it came from wee.” People still say that money doesn't stink. And in Italy and France, they named the public toilets after him, which is probably not what he was hoping for.",
-  "end": "No loop: it lands on the joke, holds the picture for a second, and stops.", "proof": "Open ground: the best so far is 2k. It's the silliest of the ten.",
-  "facts": "The coin story is from the Roman writer Suetonius. Read the passage. The emperor's reply here is a loose version, not a quotation."},
+ {"id": "penny", "t": "What If Everyone on Earth Gave You One Penny?", "script": "What if everyone on Earth gave you one penny? You would have eighty-three million dollars. The trouble is that it would arrive as eight point three billion coins. Tip them all out in one place, and the heap would be as tall as a four-storey building. It would weigh as much as two Eiffel Towers, so you can forget about carrying it to the bank. And before you spend any of it, somebody has to count it. At one penny a second, without ever stopping to sleep, that would take two hundred and sixty-three years. So you had better start now. One.",
+  "facts": "8.3 billion people (UN, 2026) and the US penny's official weight and size. The rest is sums."},
+ {"id": "bedroom", "t": "Could You Hide $1 Billion in Your Bedroom?", "script": "Could you hide a billion dollars in your bedroom? Let's use hundred-dollar bills, because you would only need ten million of them. Stack them up neatly and they fill less than half the room, so you would still have space for the bed. That's the good news. The bad news is that they weigh ten tonnes, which is about the same as two elephants. A normal bedroom floor is built to hold roughly a fifth of that. So your billion dollars goes through the floor and lands in the kitchen. Now you have a hole in the ceiling, a billion dollars on the breakfast table, and somebody at the door asking the obvious question.",
+  "facts": "Sums from the size and weight of a US note (1 gram each). The floor figure is the usual design load for houses and needs a proper source."},
+ {"id": "rats", "t": "They Paid People to Kill Rats. It Made More Rats.", "script": "Would you pay for a rat's tail? In 1902, the city of Hanoi did. It had a rat problem, so it offered one cent for every dead rat, and all you had to bring was the tail. Thousands of tails came in every day, and everybody was very pleased. Then people noticed something odd. There were rats running around the city with no tails. The rat catchers were cutting off the tail and letting the rat go, so it could run home and have more baby rats. Some people were even breeding them. The city was now paying for more rats. So before you offer anybody a reward, ask yourself one question.",
+  "facts": "From the historian Michael Vann's work, read through other writers so far. I need to read his own account."},
+ {"id": "robber", "t": "The Spelling Mistake That Stopped a Bank Robbery", "script": "Can one spelling mistake cost you nearly a billion dollars? It can if you are robbing a bank. In 2016, hackers got into the computers of the central bank of Bangladesh, and started sending its money to themselves. They asked for almost a billion dollars, and eighty-one million of it went straight through. Then they sent twenty million to a made-up charity, and instead of foundation, they typed fandation. Somebody at another bank looked at that and thought, that isn't a word. So they asked about it, the alarm went up, and more than eight hundred million dollars never left. So the next time somebody says that spelling doesn't matter, ask them this.",
+  "facts": "Reuters reports from March 2016, carried by CNBC, NBC and Fortune. The blocked amount ($850 to $870 million) comes from one official."},
+ {"id": "wee", "t": "The Emperor Who Taxed Wee", "script": "What is your wee worth? To the Romans, it was worth quite a lot. They used it to clean their clothes and soften leather, so people collected it from the public toilets and sold it. And when the emperor Vespasian ran short of cash, he put a tax on it. His own son told him that was disgusting. So Vespasian held a gold coin under his son's nose, and asked him if it smelled. His son said no. That's strange, said the emperor, because it came from wee. Nearly two thousand years later, people still say that money doesn't stink. So the next time you flush, just stop and think.",
+  "facts": "The Roman writer Suetonius tells the coin story. I need to read the passage itself. The emperor's words here are a loose version."},
+ {"id": "king", "t": "The Richest Man Ever Broke a Country by Tipping", "script": "How do you ruin a country by being too nice? You give everybody gold. In 1324, Mansa Musa, the king of Mali, stopped in Cairo on his way to Mecca. He may have been the richest man who ever lived, and he had brought his gold with him. He gave it to the officials, he gave it to the court, and he spent it all over the city. Everybody was thrilled. But gold is only worth a lot because there isn't much of it, and now it was everywhere. So the price fell, and about twelve years later, one writer said it still hadn't recovered. He never meant any harm. He was just being generous, and that's how you do it.",
+  "facts": "From al-Umari, who wrote about twelve years after the visit. One modern historian thinks other things pushed gold down too, so “ruin” in the title needs care."},
+ {"id": "tooth", "t": "How Much Does the Tooth Fairy Spend in a Year?", "script": "How much does the tooth fairy spend in a year? In America, a dental insurance company asks parents, and the going rate is now five dollars and eighty-four cents a tooth. In 1998 it was a dollar thirty, so she has had to keep up with prices like everybody else. Every child has twenty baby teeth, so that's more than a hundred dollars a mouth. Now multiply that by every child in the country, and she is handing out about four hundred million dollars a year. She has no shop and no customers, and all she gets for it is seventy million used teeth. And her prices keep going up, so next year, you'll have to ask me again.",
+  "facts": "The Delta Dental poll of 1,000 parents, January 2026. The yearly total is my own sum: about 3.6 million births a year, 20 teeth each."},
+ {"id": "plate", "t": "The Coin That Weighed 20 Kilos", "script": "Would you want to be paid with this coin? It weighs nearly twenty kilos. Sweden started making them in 1644, because it had plenty of copper and not much silver. Each coin had to contain its full value in copper, so the more it was worth, the bigger it got. Imagine taking that to the shops. So a bank in Stockholm offered to look after people's coins, and gave them paper notes instead. They were the first banknotes in Europe, and they were so easy to carry that the bank printed far too many. The bank collapsed, nobody trusted paper any more, and everybody went back to carrying this.",
+  "facts": "Weight and dates come from the Polish and Swedish central banks. I still need to check how the bank's collapse is described."},
+ {"id": "milk", "t": "What If Your Money Went Off Like Milk?", "script": "What if your money went off, like milk? In 1932, one town in Austria tried it. The town was called Wörgl, it was broke, and anybody who had any money was sitting on it. So the mayor printed special notes that lost one per cent of their value every month. Nobody wanted to be holding one when that happened, so people spent them as fast as they could. The money flew around the town, and it paid for new roads and gave people work. Other towns wanted to try it too. Then the central bank stepped in, because only the central bank was allowed to make money. So the notes were banned, and money went back to lasting forever. But just imagine if it didn't.",
+  "facts": "The 1% a month and the 1933 ban are well reported. What the money paid for still needs a proper source."},
+ {"id": "ridges", "t": "Why Coins Have Ridges", "script": "Who are the ridges on this coin trying to catch? They are there to catch thieves. Coins used to be made of real silver, so people would shave a little off the edge, spend the coin as normal, and keep the shavings. Do that to a few hundred coins, and you have a nice lump of free silver. So the mint cut ridges into the edge. If anybody shaved the coin, the ridges disappeared, and everyone could see that it had been robbed. And the man who hunted the coin criminals in England was Isaac Newton. Yes, the one with the apple. There is no silver in your change today, but the ridges are still there, and they're still on guard.",
+  "facts": "Sources agree on the reason and on Newton at the Royal Mint, but not on the first year, so no date is given."},
+ {"id": "cheese", "t": "The Bank Vault Full of Cheese", "script": "Why would a bank fill its vault with cheese? Because in one part of Italy, cheese is as good as money. Parmesan has to ripen for at least a year before it can be sold, so the people who make it wait a very long time to be paid. So a bank called Credem lends them the money, and takes their cheese as security. It has been doing this since 1953. The bank keeps the wheels in its own warehouse, and looks after them while they ripen. If the makers pay it back, they get their cheese. If they don't, the bank has a lot of cheese to sell. So if you ever open a bank vault and it smells of feet, you'll know the answer.",
+  "facts": "1953 and the loans are well reported. The number of wheels isn't settled, so I left it out."},
 ]
+for p in PICKS: p["s"] = "3D"
 assert {p["t"] for p in PICKS} == {i["t"] for i in ideas if i["pick"]}
 if __name__ == "__main__":
     import os, sys
     if "--doc" in sys.argv:
-        name = {"3D": "polished", "stick": "daft"}
-        o = ["# 100 Shorts ideas (30 December 2026)", "", "*Built from `projects/shorts-lab/ideas.py`; edit that, then run `python3 ideas.py --doc`. The owner watches the demos and picks at PAGE_LINK. The best ten have full scripts in `ideas.py`. \"Checked\" means search level or plain maths; everything else is from memory. Every script needs a full fact sheet first.*", "",
+        name = {"3D": "", "stick": ""}
+        o = ["# Shorts ideas (30 and 31 December 2026)", "", "*Built from `projects/shorts-lab/ideas.py`; edit that, then run `python3 ideas.py --doc`. The owner watches the demos and picks at PAGE_LINK. The first eleven have full scripts in `ideas.py`. \"Checked\" means search level or plain maths; everything else is from memory. Every script needs a full fact sheet first.*", "",
              "What YouTube showed on 30 December: the biggest money Shorts are physical and easy to picture (a stack of a billion dollars 48M, coin ridges 28M). Nearly every story is already told by small AI channels getting under 2,000 views, so the pictures, first second and jokes decide it.", "",
-             "**Best ten:** " + "; ".join(f"{p['t']} ({name[p['s']]})" for p in PICKS)]
+             "**First eleven, all in the one house style (docs/05):** " + "; ".join(p["t"] for p in PICKS)]
         for g, _ in G:
-            o += ["", "## " + g] + [f"{i['n']}. {'**' + i['t'] + '**' if i['pick'] else i['t']} ({name[i['s']]}{', checked' if i['ok'] else ''}): {i['w']}" for i in ideas if i["g"] == g]
+            o += ["", "## " + g] + [f"{i['n']}. {'**' + i['t'] + '**' if i['pick'] else i['t']} {' (checked)' if i['ok'] else ''}: {i['w']}" for i in ideas if i["g"] == g]
         link = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "page", "link.txt")).read().strip()
         open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../docs/21-shorts-ideas.md"), "w").write("\n".join(o).replace("PAGE_LINK", link) + "\n")
     print(len(ideas), "ideas;", [len(p["script"].split()) for p in PICKS], "words in the ten scripts")

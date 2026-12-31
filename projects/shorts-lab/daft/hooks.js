@@ -23,5 +23,5 @@ for (const k in H) window["hook_" + k] = () => { const r = T; T = Math.floor(T *
 // hookLine is drawn inside the shifted picture, so lift it back
 
 // The hook words over the 3D stills
-const H3 = { rip: "Rip *$100* exactly in half. What is *each half* worth?", second: "You get *$1 every second.* When are you a *billionaire?*", ridges: "Why do coins have *ridges?* Blame the *thieves.*", cheese: "This bank vault is *full of cheese.*" };
+const H3 = {"penny": "What if *everyone on Earth* gave you *one penny?*", "rats": "Would you *pay* for a *rat's tail?*", "wee": "What is *your wee* worth?", "bedroom": "Could you *hide $1 billion* in your *bedroom?*", "robber": "Can one *spelling mistake* cost you *$1 billion?*", "king": "How do you *ruin a country* by being *too nice?*", "plate": "Would you want to be *paid* with *this coin?*", "cheese": "Why would a *bank* fill its vault with *cheese?*", "ridges": "Who are these *ridges* trying to *catch?*", "tooth": "How much does the *tooth fairy* spend in a *year?*", "milk": "What if your *money went off* like *milk?*", "rip": "Rip *$100* exactly in half. What is *each half* worth?"};
 for (const k in H3) window["hook_" + k] = (tm, bg) => { BOIL = 0; g.drawImage(bg, 0, 0, 1080, 1920); caption([{ chunks: [{ show: H3[k], start: 0, end: 99 }] }], { font: "900 66px Inter", y: 1500 }); };
