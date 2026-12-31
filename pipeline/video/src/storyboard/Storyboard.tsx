@@ -71,6 +71,22 @@ const HookText: React.FC<{ hook: { text: string; accent?: string; until?: number
   );
 };
 
+/** A small, silent Subscribe sign in the corner while the story carries on (31 December 2026): slides in, is pressed, slides out. */
+const SubscribeSign: React.FC<{ at: number; dur: number }> = ({ at, dur }) => {
+  const { t } = useT();
+  if (t < at || t > at + dur) return null;
+  const g = prog(t, at, 0.35) * (1 - prog(t, at + dur - 0.35, 0.35));
+  const press = at + dur * 0.45;
+  const pressed = t >= press;
+  const dip = Math.sin(Math.min(1, Math.max(0, (t - press) / 0.3)) * Math.PI) * 0.07;
+  return (
+    <div style={{ position: "absolute", right: 56, top: 48, zIndex: 45, opacity: g, transform: `translateX(${(1 - g) * 60}px) scale(${1 - dip})`, transformOrigin: "100% 50%", display: "flex", alignItems: "center", gap: 16, background: pressed ? C.navy3 : C.red, borderRadius: 60, padding: "18px 40px", boxShadow: "0 12px 30px rgba(0,0,0,0.4)" }}>
+      {pressed && <svg viewBox="0 0 24 24" width={44} height={44}><path d="M4 12.5 L9.5 18 L20 6.5" fill="none" stroke={C.green} strokeWidth={4} strokeLinecap="round" strokeLinejoin="round" /></svg>}
+      <span style={{ fontFamily: F.head, fontWeight: 900, fontSize: 48, color: C.white, letterSpacing: -0.5 }}>{pressed ? "Subscribed" : "Subscribe"}</span>
+    </div>
+  );
+};
+
 /** Plays a whole video from timings.json alone: the scenes, their templates, captions and the mixed soundtrack. */
 export const Storyboard: React.FC<{ timings: Timings }> = ({ timings }) => {
   loadFonts();
@@ -99,6 +115,7 @@ export const Storyboard: React.FC<{ timings: Timings }> = ({ timings }) => {
             <Mark size={lerp(l.tall ? 300 : 340, 40, fly)} />
           </div>
         )}
+        {scenes.map((s) => s.subscribeSign && <SubscribeSign key={`sub-${s.id}`} at={(s.subscribeSign.cue ? timings.cues[s.subscribeSign.cue] : s.start) + (s.subscribeSign.after ?? 0)} dur={s.subscribeSign.dur ?? 4} />)}
         {cur.tag && (
           <div style={{ position: "absolute", right: l.tall ? undefined : 56, left: l.tall ? 0 : undefined, width: l.tall ? l.W : undefined, textAlign: "center", top: l.tall ? 210 : 40, zIndex: 45 }}>
             <span style={{ fontFamily: F.body, fontWeight: 800, fontSize: 30, color: C.navy, background: C.cream, border: `3px solid ${C.navy}`, borderRadius: 14, padding: "8px 20px" }}>{cur.tag}</span>

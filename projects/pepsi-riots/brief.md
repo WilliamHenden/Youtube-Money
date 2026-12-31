@@ -1,6 +1,6 @@
 # Video 5 (draft 1): The Pepsi Riots: A Deadly Jackpot
 
-> **Progress (31 December 2026):** script approved. Storyboard `make_script.py` (60 scenes, 10 min 12 s), narrated by James (about 3,700 credits, well under the 9,500 expected), three more graphics in `templates-h.tsx` (`capparts`, `billscale`, `notproven`), music by Kevin MacLeod (CC BY, not AI-made), thumbnails redone (`make_thumbnails.py`, `packaging.md`), `description.txt`, `upload.json`. The draft render is half resolution: `render.mjs pepsi-riots --scale 0.5 --out ../../out/pepsi-riots-draft-raw.mp4`, then `pipeline/master.sh pepsi-riots-draft`. **Next:** the owner watches the draft on the review page (item `pepsi-main`) and picks a thumbnail; then the full-quality render (it also drops the "Three months later" label that sat over the Davao map). **The three Shorts (section 5) are on hold** while the owner settles the new Shorts style; no voice recorded for them.
+> **Progress (31 December 2026):** script approved. Storyboard `make_script.py` (59 scenes, 10 min 2 s in draft 2), narrated by James (about 3,700 credits, well under the 9,500 expected), three more graphics in `templates-h.tsx` (`capparts`, `billscale`, `notproven`), music by Kevin MacLeod (CC BY, not AI-made), thumbnails redone (`make_thumbnails.py`, `packaging.md`), `description.txt`, `upload.json`. The draft render is half resolution: `render.mjs pepsi-riots --scale 0.5 --out ../../out/pepsi-riots-draft-raw.mp4`, then `pipeline/master.sh pepsi-riots-draft`. **Draft 2 (31 December, afternoon):** the changes in section 3b, made by rendering only the changed parts and joining them to draft 1. **Next:** the owner watches the drafts on the review page (item `pepsi-main`) and picks a thumbnail; then the full-quality render (it also drops the small "About $40,000 in 1992" label under the top prize, which crowded the caption). **The three Shorts (section 5) are on hold** while the owner settles the new Shorts style; no voice recorded for them.
 >
 > Earlier pages, now replaced by the review page: https://claude.ai/artifact/84n6P3C6yrgjgD4F1SqjGv (sample opening and first thumbnails; `page/` and `build_demo.sh` belonged to it) and https://claude.ai/artifact/Mqqra8u36muZ5hV1q4Gfnz (the script as a document).
 
@@ -35,7 +35,6 @@
 | 1:30 | Number Fever works, so Pepsi extends it; how a dud became a winner | "where it started to go wrong" |
 | 3:00 | 25 May: "We are a millionaire!"; the $32 billion bill | who gets paid |
 | 4:05 | The gates, the barbed wire, the 500 pesos | those who refused |
-| 5:20 | Subscribe moment | |
 | 5:30 | Protests, trucks, the two grenades | who threw them |
 | 6:40 | The theories, including the police report against the company | the courts |
 | 7:30 | Fourteen years in court | |
@@ -64,7 +63,7 @@ So how did a competition on a bottle of Pepsi turn deadly? `[beat]`
 
 One of those bottle caps belonged to a woman called Victoria Angelo. She was a mother of five, she was out of work, and she lived in a shack with a tin roof in one of the poorest parts of Manila. Her husband, Juanito, pedalled passengers around in a three-wheeled cab, and he made about four dollars a day.
 
-An American newspaper told their story in nineteen ninety-three. Pepsi's adverts said, "Today, you could be a millionaire," and the whole family was hooked. They drank Pepsi with every meal, and every morning they prayed for the right bottle cap. Every night, they crowded around a small television with their neighbours to see if they'd won.
+Pepsi's adverts said, "Today, you could be a millionaire," and the whole family was hooked. They drank Pepsi with every meal, and every morning they prayed for the right bottle cap. Every night, they crowded around a small television with their neighbours to see if they'd won. An American newspaper told their story in nineteen ninety-three.
 
 The top prize was a million pesos, which was worth about forty thousand dollars at the time. If Juanito had pedalled every single day, it would have taken him about twenty-seven years to earn that much. Pepsi was offering it for the price of a drink.
 
@@ -99,10 +98,6 @@ That was Pepsi's position. It blamed a computer error, and it said that a cap wi
 At three o'clock in the morning on the twenty-seventh of May, Pepsi's executives held an emergency meeting, and they came up with an offer. Anyone with a three four nine cap could have five hundred pesos, as a gesture of goodwill. That was about twenty dollars. For a family like the Angelos, twenty-seven years of work had just turned into about five days.
 
 One Pepsi official later said that you should never make a decision at three in the morning, and that his bosses had expected a few thousand people at most. More than four hundred and eighty-six thousand turned up. It cost Pepsi nearly nine million dollars, which was more than four times its whole prize budget. But thousands of others refused, because as far as they were concerned, Pepsi owed them the prize on the cap.
-
-### Subscribe moment
-
-If you're enjoying this, you could always subscribe. It'll be the cheapest thing you do all day. Now, back to Manila.
 
 ### The grenades
 
@@ -147,6 +142,14 @@ As for Victoria Angelo, the last trace of her we can find is that newspaper stor
 Thanks for watching. `[beat]`
 
 Subscribe to keep up with the latest money stories.
+
+## 3b. What changed after approval (31 December 2026, from Singapore's viewer numbers, docs/22)
+
+No new recording; every line is the one already voiced. The approved version is in `archive/script-draft-1.md`.
+
+- **Moved:** "An American newspaper told their story in nineteen ninety-three." from the first minute to the end of the family's story (it has to stay, because the ending refers back to "that newspaper story").
+- **Gone:** the spoken ask ("If you're enjoying this, you could always subscribe. It'll be the cheapest thing you do all day. Now, back to Manila.") and its music. A small silent Subscribe sign shows for four seconds while the story carries on. The spoken "Subscribe to keep up with the latest money stories" at the very end stays.
+- **Shorter:** the pause before the channel sting (1.2 s to 0.7 s) and the sting's hold (3 s to 2.2 s; same sound, only its silent tail is lost).
 
 ## 4. Visual plan (short; to expand once the script is approved)
 

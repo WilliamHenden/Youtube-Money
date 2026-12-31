@@ -6,6 +6,7 @@
 
 | Date | The owner's note | Rule now | Checked |
 |---|---|---|---|
+| 31 Dec | Shared YouTube's drop-off review of Singapore: 97.5% to 45.5% in the first minute, a dip around the spoken subscribe ask | Numbers and lessons in docs/22; applied to Pepsi draft 2 (story sooner after the sting, silent subscribe sign). Whether the silent sign becomes the rule is the owner's call | compare Pepsi's numbers with docs/22 |
 | 31 Dec | Perhaps a more energetic voice for the Shorts; still not 100% sold on James, but he fits the long videos better | Six voices to compare on the Shorts page (Axell, Ad, Verity, Liam, Drew, James a little quicker). Until the owner picks, no Short is narrated | ear (owner) |
 | 31 Dec | Pepsi script approved ("i trust in you with the video"), but "i dont love the thumnbnails, make sure they are consistent with old videos" | Every thumbnail follows the America, Dubai and Singapore look: a cinematic dusk scene, one subject, two to four huge white and yellow words. Compare side by side before showing (`make_thumbnails.py` writes `compare-with-earlier.jpg`) | eye |
 | 31 Dec | Keep "clear of labeling my content as AI" | Nothing in a video may pass for real footage if it was made with AI. From Pepsi on, the draft uses music by a person (CC BY), not AI-made | Pixabay `isAiGenerated`, manual |

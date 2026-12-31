@@ -1,5 +1,5 @@
-"""Builds projects/pepsi-riots/script.json: script draft 1 (brief.md section 3, approved 31 December 2026),
-the storyboard, and the three Shorts (brief section 5).
+"""Builds projects/pepsi-riots/script.json: the script (brief.md section 3, approved 31 December 2026, with the
+changes in section 3b) and the storyboard.
 
   python3 projects/pepsi-riots/make_script.py projects/pepsi-riots/script.json
 
@@ -43,24 +43,24 @@ sc("h-riot", "photo", enter="fade", props={"caption": ILLUS, "title": "At least 
     L("Over the next year there were riots, {htruck}burning trucks and grenades, | and {hfive}at least five people were killed.",
       "Over the next year there were *riots, burning trucks and grenades,* | and *at least 5 people* were killed.")])
 sc("h-question", "photo", enter="fade", props={"photo": "wire-dusk"}, lines=[
-    L("So how did a competition on a bottle of Pepsi {hq}turn deadly?", "So how did a competition on a bottle of Pepsi *turn deadly?*", beat=1.2)])
-sc("ident", "ident", major=True, sound="sting", hold=3.0, enter="cut", props={"name": "MONEY STORIES FOREVER", "tagline": "How money really works"})
+    L("So how did a competition on a bottle of Pepsi {hq}turn deadly?", "So how did a competition on a bottle of Pepsi *turn deadly?*", beat=0.7)])
+sc("ident", "ident", major=True, sound="sting", hold=2.2, enter="cut", props={"name": "MONEY STORIES FOREVER", "tagline": "How money really works"})
 
 # ---------------- The family ----------------
-sc("f-who", "photo", props={"kicker": "Manila, the Philippines", "title": "Victoria Angelo", "titleCue": "fvic", "overlayUntil": "fmum", "kickerUntil": "fnews",
-        "shots": [C("manila-dusk"), P("manila-shacks", "fmum"), C("pasig", "fpoor"), C("wheel", "fjuan"), P("tricycles", "ffour"), C("newspaper", "fnews", old=True)]}, lines=[
+sc("f-who", "photo", props={"kicker": "Manila, the Philippines", "title": "Victoria Angelo", "titleCue": "fvic", "overlayUntil": "fmum",
+        "shots": [C("manila-dusk"), P("manila-shacks", "fmum"), C("pasig", "fpoor"), C("wheel", "fjuan"), P("tricycles", "ffour")]}, lines=[
     L("One of those bottle caps belonged to a woman called {fvic}Victoria Angelo.", "One of those bottle caps belonged to a woman called *Victoria Angelo.*"),
     L("{fmum}She was a mother of five, she was out of work, | and she lived in a shack with a tin roof in {fpoor}one of the poorest parts of Manila.",
       "She was *a mother of five,* she was out of work, | and she lived in *a shack with a tin roof* in one of the poorest parts of Manila."),
     L("Her husband, {fjuan}Juanito, pedalled passengers around in a three-wheeled cab, | and he made {ffour}about four dollars a day.",
-      "Her husband, *Juanito,* pedalled passengers around in a three-wheeled cab, | and he made about *$4 a day.*"),
-    L("{fnews}An American newspaper told their story in nineteen ninety-three.", "An American newspaper told their story in *1993.*")])
+      "Her husband, *Juanito,* pedalled passengers around in a three-wheeled cab, | and he made about *$4 a day.*")])
 sc("f-advert", "quote", props={"kicker": "Pepsi's adverts, 1992", "text": "Today, you could be a millionaire.", "accent": "millionaire", "cue": "fad"}, lines=[
     L("Pepsi's adverts said, {fad}\"Today, you could be a millionaire,\" | and the whole family was hooked.", "Pepsi's adverts said, *\"Today, you could be a millionaire,\"* | and the whole family was *hooked.*")])
-sc("f-habit", "photo", enter="fade", props={"shots": [C("cola-pour", start=4), C("praying", "fpray"), C("tv-static", "fnight")]}, lines=[
+sc("f-habit", "photo", enter="fade", props={"shots": [C("cola-pour", start=4), C("praying", "fpray"), C("tv-static", "fnight"), C("newspaper", "fnews", old=True)]}, lines=[
     L("They drank Pepsi with every meal, | and every morning {fpray}they prayed for the right bottle cap.", "They drank Pepsi with *every meal,* | and every morning they *prayed* for the right bottle cap."),
-    L("Every night, {fnight}they crowded around a small television with their neighbours | to see if they'd won.", "Every night, they crowded around *a small television* with their neighbours | to see if they'd won.")])
-sc("f-prize", "number", props={"label": "The top prize", "value": 1000000, "suffix": " pesos", "cue": "fmil", "caption": "About $40,000 in 1992"}, lines=[
+    L("Every night, {fnight}they crowded around a small television with their neighbours | to see if they'd won.", "Every night, they crowded around *a small television* with their neighbours | to see if they'd won."),
+    L("{fnews}An American newspaper told their story in nineteen ninety-three.", "An American newspaper told their story in *1993.*")])
+sc("f-prize", "number", props={"label": "The top prize", "value": 1000000, "suffix": " pesos", "cue": "fmil"}, lines=[
     L("The top prize was {fmil}a million pesos, | which was worth about forty thousand dollars at the time.", "The top prize was *1 million pesos,* | which was worth about *$40,000* at the time.")])
 sc("f-days", "workdays", enter="fade", props={"years": 27, "to": 5, "climbCue": "dclimb", "climbDur": 2.4, "perDay": "About $4 a day, pedalling a cab", "topLabel": "To earn the jackpot",
         "bottomLabel": "", "note": "One block is a year of work, every single day"}, lines=[
@@ -150,7 +150,8 @@ sc("g-3am", "photo", enter="fade", props={"kicker": "3 a.m., 27 May 1992", "titl
 sc("g-days", "workdays", major=True, sound="none", props={"years": 27, "to": 5, "from": "full", "climbCue": "gfam", "fallCue": "gfall", "perDay": "About $4 a day, pedalling a cab", "topLabel": "The jackpot",
         "bottomLabel": "What Pepsi offered instead", "note": "One block is a year of work, every single day"}, lines=[
     L("For a family like the Angelos, | {gfam}twenty-seven years of work {gfall}had just turned into about five days.", "For a family like the Angelos, | *27 years* of work had just turned into about *5 days.*")])
-sc("g-official", "photo", enter="fade", props={"kicker": "A Pepsi official, looking back", "title": "They expected a few thousand", "titleCue": "gfew", "shots": [P("manila-night"), C("cebu", "gfew", start=3)]}, lines=[
+# The subscribe ask is a small silent sign here, so the story never stops (31 December: Singapore lost viewers around its spoken ask).
+sc("g-official", "photo", enter="fade", subscribeSign={"cue": "gfew", "after": 0.6}, props={"kicker": "A Pepsi official, looking back", "title": "They expected a few thousand", "titleCue": "gfew", "shots": [P("manila-night"), C("cebu", "gfew", start=3)]}, lines=[
     L("One Pepsi official later said that you should {gnever}never make a decision at three in the morning, | and that his bosses had expected {gfew}a few thousand people at most.",
       "One Pepsi official later said that you should *never make a decision at 3 in the morning,* | and that his bosses had expected *a few thousand* people at most.")])
 sc("g-486", "bars", props={"kicker": "What the goodwill offer cost", "bars": [
@@ -160,11 +161,6 @@ sc("g-486", "bars", props={"kicker": "What the goodwill offer cost", "bars": [
     L("It cost Pepsi {g9}nearly nine million dollars, | which was more than four times its whole prize budget.", "It cost Pepsi *nearly $9 million,* | which was *more than 4 times* its whole prize budget.")])
 sc("g-refuse", "photo", enter="fade", props={"caption": ILLUS, "shots": [C("shadows"), P("caps-red", "gowed")]}, lines=[
     L("But thousands of others refused, | because as far as they were concerned, {gowed}Pepsi owed them the prize on the cap.", "But *thousands of others refused,* | because as far as they were concerned, *Pepsi owed them* the prize on the cap.")])
-
-# ---------------- Subscribe moment (music: Impact Prelude) ----------------
-sc("subscribe", "subscribe", sound="pop", props={"line": "Enjoying the story?", "sub": "It'll be the cheapest thing you do all day.", "cue": "sub"}, lines=[
-    L("If you're enjoying this, | you could always {sub}subscribe. | It'll be the cheapest thing you do all day.", "If you're enjoying this, | you could always *subscribe.* | It'll be *the cheapest thing* you do all day."),
-    L("Now, back to Manila.", "Now, back to *Manila.*")])
 
 # ---------------- The grenades (no music, few effects) ----------------
 sc("r-org", "photo", enter="fade", sound="none", props={"caption": ILLUS, "title": "Coalition 349", "titleCue": "rcoal", "overlayUntil": "rmost", "shots": [C("feet", start=6), C("crowd-above", "rboy"), P("protest-smoke", "rmost")]}, lines=[
@@ -281,17 +277,15 @@ script = {
     "id": "pepsi-riots",
     "title": "The Pepsi Riots: A Deadly Jackpot",
     "channel": "MONEY STORIES FOREVER",
-    "status": "Script draft 1 approved by the owner (31 December 2026). In production: draft render.",
+    "status": "Script draft 1 approved by the owner (31 December 2026). Draft 2 of the video: opening tightened, spoken subscribe ask replaced by a silent sign.",
     "voice": {"engine": "elevenlabs", "voice": "GrVxA7Ub86nJH91Viyiv", "model": "eleven_v4"},
-    # Music only in the cold open, the subscribe moment, one feature stretch and the ending (docs/05). None of it is AI-made
+    # Music only in the cold open, one feature stretch and the ending (docs/05). None of it is AI-made
     # (31 December: the owner wants to keep clear of AI labels). No music under the grenades.
     "music": {"underVoice": 21, "parts": [
         {"at": "h-tv", "track": "lightless-dawn"},
         {"at": "ident", "track": None},
         {"at": "t-tv", "track": "rising-tide"},
         {"at": "t-bill", "track": None},
-        {"at": "subscribe", "track": "impact-prelude", "start": 5, "level": -2},
-        {"at": "r-org", "track": None},
         {"at": "a-lesson", "track": "bittersweet"}],
       "rests": []},
     "pauses": {"line": 0.32, "scene": 0.7, "beat": 1.2},
@@ -316,7 +310,7 @@ def norm(text):
     return re.sub(r"\s+", " ", text).strip()
 
 def check_words():
-    sec3 = (HERE / "brief.md").read_text().split("## 3.")[1].split("## 4.")[0]
+    sec3 = (HERE / "brief.md").read_text().split("## 3.")[1].split("\n## ")[0]
     paras = [p for p in sec3.split("\n\n")[1:] if p.strip() and not p.startswith("#") and not p.startswith("*")]
     want, got = norm(" ".join(paras)), norm(" ".join(l["say"] for s in S for l in s.get("lines", [])))
     problems = []

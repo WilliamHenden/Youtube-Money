@@ -12,13 +12,14 @@ A faceless YouTube business channel made with a code-based video pipeline. The o
 - **The owner's decisions for the Norway video** are collected on a private page: https://claude.ai/artifact/WMPHgDruLbBt3KHd3kSWPs (script draft v3, title, sound and music choices). When the owner says they've answered, read the document `norway-script-v3` in the page's `decisions` collection with the ArtifactData tool (earlier answers, if any, are in `norway-script-v2` and `norway-video`). Page source: `docs/decision-page/` (run `build.py` after the script in `brief.md` changes, then republish to the same link).
 - `docs/11-prep-notes.md`: what was prepared after session 1 (fact checks, intro and outro options, thumbnails, the storyboard plan, video 2 groundwork) and what is still waiting on the owner.
 - `docs/13-script-playbook.md`: how scripts are written for this channel (structure, writing for the ear, phrases to avoid, writing for the ElevenLabs voice, word budget). Follow it for every script.
+- `docs/22-viewer-numbers.md`: the real viewer drop-off for each video and the lessons from it. Read it before writing any script.
 - `docs/12-voice-workflow.md`: how ElevenLabs fits in (text to speech or the owner's recording re-voiced), what it costs, the order of work, and Spotify.
 - `docs/14-footage-options.md`: free against paid footage (Pexels, Artlist, Storyblocks, AI clips), what can be automated, and the plan (free for video 1).
 - `docs/16-owner-feedback-log.md`: **every note the owner has ever given, and how each is now checked. Go through it before sending the owner anything.** Add a row for each new note.
 - `docs/15-pipeline-review.md`: the standards check (`pipeline/check.py`), the fact-checker agent, and which "agent" ideas were turned down and why.
 - `projects/dubai-tax/brief.md`: video 3, "Dubai Charges No Income Tax. So Who's Paying?": script draft 2 (9 December, treated as approved), sourced fact sheet, visual plan. Produced to draft review on 9 December: `make_script.py`, `shorts.md`, `packaging.md`, `description.txt`, `upload.md`.
 - `projects/singapore-homes/brief.md`: video 4 (draft 2, 18 December, not approved; narrator James): "Singapore Made Everyone a Homeowner. There's a Catch."
-- `projects/pepsi-riots/brief.md`: video 5 (draft 1, 27 December, not approved): "The Pepsi Riots: A Deadly Jackpot".
+- `projects/pepsi-riots/brief.md`: video 5 (script approved 31 December; draft video at review, see `STATUS.md`): "The Pepsi Riots: A Deadly Jackpot".
 - `docs/19-quality-review.md`: the 18 December review of the videos and Shorts (what to improve before 3 videos a week).
 - `projects/america-debt/brief.md`: video 2, "America's Infinite Money Glitch": script approved 5 December, production next, fact sheet, visual plan, planned Shorts.
 - `docs/18-video-ideas.md`: the bank of video ideas (the owner plans about 100 videos in a year). Add to it whenever a new idea comes up.

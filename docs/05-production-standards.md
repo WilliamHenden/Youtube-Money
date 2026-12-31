@@ -146,7 +146,7 @@ Owner feedback: the sounds worked as emphasis, but the same few were repeated un
 - **How to write the tease:** under about ten seconds. Lead with the next video's most surprising fact, ask its central question, then send the viewer to it ("Watch the next video to find out"). Punchy and curious, never a summary. Every fact in it is sourced like the rest of the script. Owner's examples of the tone: "So how come the US is so successful when it's $40 trillion in debt? Watch now to find out."
 - **Order of making a video: script first, then voice, then pictures.** The narration is recorded or generated once the script is approved, and the visuals are timed to it word by word. Changing words after the voice is made means remaking that audio.
 - **The ending sells the next video.** Narration runs to the end and teases a specific video ("Tomorrow: how … became …") over YouTube's end screen (next video + subscribe button). The end-card layout is identical in every video.
-- Check the retention graph at the ritual's timestamp after the first few videos, and shorten or move it if viewers drop there.
+- Check the retention graph at the ritual's timestamp after the first few videos, and shorten or move it if viewers drop there. **31 December 2026:** Singapore fell from 30.2% to 25.8% around its spoken ask (4:31 to 5:05; the cause is a guess). Pepsi draft 2 tries a small silent sign instead (`subscribeSign`), with the spoken ask only at the end; the owner decides whether it becomes the rule (`docs/22-viewer-numbers.md`).
 
 ## 6. Visuals
 

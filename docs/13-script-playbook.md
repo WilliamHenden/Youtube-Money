@@ -6,6 +6,7 @@
 
 I looked for research on three things: what keeps viewers watching, how to write for the ear, and what makes narration sound machine-made.
 
+- **Our own numbers come first:** `docs/22-viewer-numbers.md` has the real drop-off for each video and the lessons from it. Read it before writing an opening.
 - **Retention advice** comes mostly from creator blogs and tool vendors. They agree with each other, but none of it is measured data we can check. Treat it as a sensible starting point. The channel's own retention graphs replace it once videos are live.
 - **Writing for the ear** is the best-founded part. Broadcast journalism has taught the same rules for decades (CBC, university journalism courses, radio producers).
 - **"AI tells"** is opinion, but consistent: listeners notice sentence patterns and structure more than single words.
