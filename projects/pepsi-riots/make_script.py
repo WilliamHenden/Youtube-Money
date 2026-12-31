@@ -122,7 +122,7 @@ sc("t-bill", "billscale", major=True, sound="none", props={"kicker": "If Pepsi h
         "bill": {"value": 32, "big": "$32bn to pay", "text": "1 million pesos on every cap", "cue": "tbill"},
         "whole": {"value": 60.4, "big": "$60bn", "text": "everything the Philippine economy produced in 1992", "cue": "thalf"},
         "dot": {"value": 0.002, "big": "$2m", "text": "Pepsi's budget for the prizes", "cue": "tbudget"},
-        "source": "Drawn to scale. Economy: World Bank, 1992. Bill: Bangkok Post, 1993"}, lines=[
+        "source": "Drawn to scale. Economy: World Bank, 1992. Bill: Time, 1993"}, lines=[
     L("If Pepsi had paid a million pesos on every one of them, | the bill could have reached {tbill}thirty-two billion dollars.", "If Pepsi had paid 1 million pesos on every one of them, | the bill could have reached *$32 billion.*"),
     L("That's {thalf}more than half of everything the Philippine economy produced that year.", "That's *more than half* of everything the Philippine economy produced that year."),
     L("Pepsi's budget for the prizes {tbudget}was two million.", "Pepsi's budget for the prizes was *$2 million.*")])
