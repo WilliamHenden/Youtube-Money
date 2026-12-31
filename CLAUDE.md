@@ -80,6 +80,9 @@ The task, in order:
 
 ## Standing instructions from the owner
 
+### Shorts (owner, 31 December 2026)
+- Every new Short follows "The Shorts house style" in docs/05: the penny 3D look, the same little man, a question first, steady light, a loop at the end. How it's made: `projects/shorts-lab/README.md`.
+
 ### Saving work (owner's instruction, 13 Nov 2026)
 - The repo's **default branch** is the main line and must always hold the complete, latest work. It is currently `claude/blissful-cannon-vqzf8t`; the owner may rename it, so check which branch is the default.
 - Commit and push as you go to the session's own branch.
