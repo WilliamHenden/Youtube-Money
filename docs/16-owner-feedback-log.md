@@ -6,6 +6,7 @@
 
 | Date | The owner's note | Rule now | Checked |
 |---|---|---|---|
+| 1 Jan | Fake Rockefeller picked for video 6: "be really thoughtful for that topic" | Court facts only, his denial included, no claim about Linda, the daughter never named, no joke near the deaths, no spoken subscribe joke (`projects/fake-rockefeller/brief.md` section 1) | the brief's section 1 table, fact-checker agent |
 | 1 Jan | Stories can be about people and families too, for example the Rockefellers; look in more places for them | docs/18, "People and families" | judgement (one question, real people) |
 | 31 Dec | Shorts must stand out: "there is a decent amount of AI slop that all looks the same". Think massively outside the box; a catchy, fairly consistent theme that gets people hooked | New series, the Cash Machine: three wishes per Short, a running gag, a town that never gets repaired (`projects/shorts-lab/wish/README.md`). Draft 1 with the owner | eye and ear (owner) |
 | 31 Dec | Singapore, watched with their dad: interesting and good to look at, but a constant stream of information, without the feeling that "an important question was being answered or something was building up" | docs/13 section 0: one question that builds to an answer. Pepsi rebuilt round "who was really to blame?" (draft 3) | the outline's three notes per section, and the five "but/so" sentences |

@@ -3,7 +3,7 @@ channel: Money Stories Forever
 handle: "@MoneyStoriesForever"
 repo: https://github.com/WilliamHenden/Youtube-Money
 ideas: docs/18-video-ideas.md
-updated: 2026-12-31
+updated: 2027-01-01
 shared_read: 2026-12-22
 ---
 # Money Stories Forever: status
@@ -39,10 +39,12 @@ shared_read: 2026-12-22
 - scheduled: Short: In Singapore, Your Home Has an Expiry Date (20:00 UK; https://youtu.be/tumVowqDxwI; on 2027-01-01)
 - draft review: Short: The Cash Machine, wishes 1 to 3: a billion dollars (39 s, half-resolution draft; new series format; `projects/shorts-lab/wish/README.md`; since 2026-12-31)
 - draft review: The Pepsi Riots: A Deadly Jackpot (draft 3, 9 min 51 s, half resolution, on the review page with drafts 1 and 2 beside it: rebuilt round one question, "who was really to blame?", held to the end; three thumbnails to pick from; script approved 31 Dec, changes in the brief's 3b; its Shorts are on hold; since 2026-12-31; review: out/pepsi-riots-thumbnails/compare-with-earlier.jpg)
+- scripting: The Fake Rockefeller's Deadly Secret (video 6; script draft 1 with the owner to read: https://claude.ai/artifact/DSYkkqshNKUbDhkH5CyKrs; nothing recorded; since 2027-01-01)
 - idea: Japan's debt, the test of "owing yourself" (ranked 3rd)
 - idea: Zimbabwe's $100 trillion note (ranked 4th)
 
 ## Next steps
+- Owner: read the Fake Rockefeller script, pick a title, and approve it or ask for changes: https://claude.ai/artifact/DSYkkqshNKUbDhkH5CyKrs
 - Owner: watch Pepsi draft 3 on the review page, approve it or ask for changes, and pick a thumbnail: https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW
 - Then: full-quality Pepsi render, and the upload once the owner agrees a date.
 - Owner: watch the Cash Machine Short (draft 1, on the review page https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW) and say whether this is the Shorts series; the voice (Axell) can be swapped. Other voices to compare: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx
