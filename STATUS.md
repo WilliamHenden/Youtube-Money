@@ -41,10 +41,12 @@ shared_read: 2026-12-22
 - draft review: Short: $1 a Day for 50 Years (37 s, draft; first one in Drew's voice, the owner's own topic; `projects/shorts-lab/dollar/README.md`; since 2027-01-01)
 - draft review: Short: The Cash Machine, wishes 1 to 3: a billion dollars (39 s, half-resolution draft; new series format; `projects/shorts-lab/wish/README.md`; since 2026-12-31)
 - draft review: The Pepsi Riots: A Deadly Jackpot (draft 3, 9 min 51 s, half resolution, on the review page with drafts 1 and 2 beside it: rebuilt round one question, "who was really to blame?", held to the end; three thumbnails to pick from; script approved 31 Dec, changes in the brief's 3b; its Shorts are on hold; since 2026-12-31; review: out/pepsi-riots-thumbnails/compare-with-earlier.jpg)
+- scripting: The Fake Rockefeller's Deadly Secret (video 6; script draft 1 with the owner to read: https://claude.ai/artifact/DSYkkqshNKUbDhkH5CyKrs; nothing recorded; since 2027-01-01)
 - idea: Japan's debt, the test of "owing yourself" (ranked 3rd)
 - idea: Zimbabwe's $100 trillion note (ranked 4th)
 
 ## Next steps
+- Owner: read the Fake Rockefeller script, pick a title, and approve it or ask for changes: https://claude.ai/artifact/DSYkkqshNKUbDhkH5CyKrs
 - Owner: watch Pepsi draft 3 on the review page, approve it or ask for changes, and pick a thumbnail: https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW
 - Shorts: once the owner has reacted to the $1 a day trial, record and render Pepsi's one Short (script in `projects/pepsi-riots/brief.md` section 5; one Short per long video from now on, owner 1 Jan).
 - Owner, no rush: pick a long-video voice, James or one of three new ones, on the Shorts page (`projects/voice-compare/make.py`).
