@@ -11,7 +11,7 @@ shared_read: 2026-12-22
 *Read by the owner's YouTube HQ dashboard. Keep it short. Every session in this repo updates it when a video changes stage, the next step changes, or an idea is added. Queue lines use the form `- stage: Title (note)`, with stage one of: idea, scripting, script approved, in production, draft review, scheduled, published. In the note, separated by `;`: `since YYYY-MM-DD` when the stage changed, `due YYYY-MM-DD`, `on YYYY-MM-DD` for scheduled or published dates, `review: path, path` for files the owner should check. Each Short gets its own line, title starting `Short:`. Owner tasks under Next steps start `- Owner:` (HQ, 10 December).*
 
 ## Now (1 January)
-- **Pepsi is approved** (owner, 1 Jan), with thumbnail 1 ("$32 BILLION MISTAKE") and "pesos" said "PAY-sohs". The full-quality version is being made; it goes out **Sun 3 Jan, 15:00 UK** (owner's yes, 1 Jan).
+- **Pepsi is uploaded and scheduled** for **Sun 3 Jan, 15:00 UK** (owner approved the video and the date, 1 Jan): https://youtu.be/4WOF46vFNtQ. Thumbnail 1, "pesos" said "PAY-sohs", settings read back correct.
 - **Norway, America and Dubai are all out, with their Shorts** (checked on YouTube, 22 Dec). Dubai's thumbnails are on Test & Compare.
 - **Claude uploads to YouTube**: `tools/yt_upload.py`. Proven end to end with Singapore, including going public on time (27 Dec).
 - **Finished videos are approved on one page** (23 Dec): https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW (how it works: `docs/review-page/README.md`).
@@ -39,12 +39,13 @@ shared_read: 2026-12-22
 - published: Short: In Singapore, 20% of Your Pay Is Gone Before Payday (20:00 UK; https://youtu.be/DKKnCCImqjI; on 2026-12-29)
 - scheduled: Short: In Singapore, Your Home Has an Expiry Date (20:00 UK; https://youtu.be/tumVowqDxwI; on 2027-01-01)
 - draft review: Short: The Cash Machine, wishes 1 to 3: a billion dollars (39 s, half-resolution draft; new series format; `projects/shorts-lab/wish/README.md`; since 2026-12-31)
-- in production: The Pepsi Riots: A Deadly Jackpot (approved 1 Jan, thumbnail 1; full-quality render, then scheduled for 15:00 UK on Sunday; since 2027-01-01; due 2027-01-03)
+- scheduled: The Pepsi Riots: A Deadly Jackpot (15:00 UK; https://youtu.be/4WOF46vFNtQ; on 2027-01-03)
 - idea: Japan's debt, the test of "owing yourself" (ranked 3rd)
 - idea: Zimbabwe's $100 trillion note (ranked 4th)
 
 ## Next steps
-- Pepsi: finish the full-quality render, check it, upload it as scheduled for Sun 3 Jan 15:00 UK. Its one Short (owner, 1 Jan: one Short per long video) is being made with the other Shorts.
+- Owner, in YouTube Studio: add the end screen to the Pepsi video (Subscribe, plus a video set to "Best for viewer"); it can be done now, while it's scheduled: https://studio.youtube.com/video/4WOF46vFNtQ/edit
+- After 3 January: compare Pepsi's drop-off and audience with Singapore's (`docs/22-viewer-numbers.md`). Its one Short (owner, 1 Jan: one Short per long video) is being made with the other Shorts.
 - Owner: watch the Cash Machine Short (draft 1, on the review page https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW) and say whether this is the Shorts series; the voice (Axell) can be swapped. Other voices to compare: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx
 - First Short after Singapore: test one directed line against a natural one, owner picks by ear (docs/13, "Directed lines").
 - Owner: send YouTube Studio screenshots each week (impressions, click-through rate, average view duration, first-minute retention) for each video (docs/19).
