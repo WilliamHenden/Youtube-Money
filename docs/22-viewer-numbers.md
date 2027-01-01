@@ -38,3 +38,7 @@ Real numbers from YouTube Studio, newest first. **Read this before writing a scr
 **What we did with it:** Pepsi draft 2 (`projects/pepsi-riots/brief.md`, section 3b). Compare Pepsi's numbers at 0:56 and around 5:15 with the ones above.
 
 **A viewer's own words (31 December):** the owner and their dad found it interesting but a steady stream of facts, with no big question building up. That fits the slow loss in the first five minutes, and led to docs/13 section 0.
+
+## Who watched Singapore (the owner's reading of YouTube Studio, 1 January 2027)
+- "The vast majority" of viewers were in Singapore, and basically all were 45 or older. No exact figures given yet.
+- It's one video, so treat it as a hint: a story about a place may find that place's viewers first. For each video, name the country and city clearly in the description and tags (done for Pepsi: the Philippines, Manila). Compare with Pepsi's audience after 3 January.
