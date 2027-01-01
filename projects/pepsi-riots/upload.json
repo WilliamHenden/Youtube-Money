@@ -2,7 +2,7 @@
   "shared_folder": "pepsi-video",
   "items": {
     "main": {
-      "file": "pepsi-riots.mp4",
+      "file": "out/pepsi-riots.mp4",
       "title": "The Pepsi Riots: A Deadly Jackpot",
       "description_file": "description.txt",
       "tags": ["Pepsi", "Pepsi 349", "Number Fever", "Philippines", "Manila", "Philippines history", "Philippines 1992", "Pepsi Philippines", "business disaster", "marketing fail", "money", "history"],
