@@ -282,6 +282,102 @@
      ]
     }
    ]
+  },
+  "dollar1": {
+   "format": "tall",
+   "leadIn": 0.08,
+   "tail": 0.25,
+   "pauses": {
+    "line": 0.16,
+    "scene": 0.2,
+    "beat": 0.6
+   },
+   "voice_note": "Drew q0IMILNRPxOgtBTS4taI",
+   "scenes": [
+    {
+     "id": "d1",
+     "lines": [
+      {
+       "say": "What if you put one {d_dollar}dollar a day | into the S and P five hundred, | for {d_fifty}fifty years?",
+       "show": "What if you put *$1 a day* | into the S&P 500, | for *50 years?*"
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "lines": [
+      {
+       "say": "In total, you would have saved about {d_in}eighteen thousand dollars.",
+       "show": "In total, you would have saved about *$18,000.*"
+      }
+     ]
+    },
+    {
+     "id": "d3",
+     "lines": [
+      {
+       "say": "After ten years it's only worth {d_nine}nine thousand, | so it doesn't feel very {d_feel}exciting.",
+       "show": "After 10 years it's only worth *$9,000,* | so it doesn't feel very exciting."
+      }
+     ]
+    },
+    {
+     "id": "d4",
+     "lines": [
+      {
+       "say": "It takes almost thirty years | to reach a {d_hund}hundred thousand.",
+       "show": "It takes almost *30 years* | to reach *$100,000.*"
+      }
+     ]
+    },
+    {
+     "id": "d5",
+     "lines": [
+      {
+       "say": "Then two thousand and eight arrives, | and about {d_half}half of it disappears.",
+       "show": "Then *2008* arrives, | and about *half of it disappears.*",
+       "beat": 0.35
+      }
+     ]
+    },
+    {
+     "id": "d6",
+     "lines": [
+      {
+       "say": "You could stop {d_stop}there. | But you keep {d_keep}going, | and you put every {d_div}dividend back in.",
+       "show": "You could stop there. | But you keep going, | and you put every *dividend* back in."
+      }
+     ]
+    },
+    {
+     "id": "d7",
+     "lines": [
+      {
+       "say": "Today, you would have more than {d_eight}eight hundred thousand dollars.",
+       "show": "Today, you would have *more than $800,000.*"
+      }
+     ]
+    },
+    {
+     "id": "d8",
+     "lines": [
+      {
+       "say": "And here's the strange part. | More than {d_more}half of that money | turned up in the last {d_six}six years.",
+       "show": "And here's the strange part. | *More than half* of that money | turned up in *the last 6 years.*",
+       "beat": 0.3
+      }
+     ]
+    },
+    {
+     "id": "d9",
+     "lines": [
+      {
+       "say": "It really makes you {d_wonder}wonder.",
+       "show": "It really makes you *wonder.*"
+      }
+     ]
+    }
+   ]
   }
  }
 }

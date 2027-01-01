@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Shorts ideas</title>
-<meta name="claude:search" content="A phone-friendly page for choosing YouTube Shorts in one toy-like 3D style: a demo Short to watch, a grid of matching opening pictures laid out like a channel page, eleven full scripts with tick boxes, and a filterable list of 112 ideas. Pale mint with banknote green. Also called a Shorts style guide, shortlist or idea picker.">
+<meta name="claude:search" content="A phone-friendly page for choosing YouTube Shorts about money: one trial Short to watch, a short list of 24 curiosity ideas with tick boxes, and an older list of 112 tucked away below. Pale mint with banknote green. Also called a Shorts shortlist or idea picker.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
@@ -51,81 +51,48 @@ ol label{display:flex;gap:12px;padding:12px 0;cursor:pointer;align-items:flex-st
 ol b{display:block;font-weight:600;line-height:1.3}ol span span{color:var(--soft);font-size:16px;line-height:1.4;display:block}
 ol .m{font-size:14px;font-weight:600;color:var(--g)}ol .stick .m{color:var(--c)}
 .g h3{margin:34px 0 4px}
+summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center;color:var(--g)}main>details{margin-top:48px;border-top:1px solid var(--line);padding-top:8px}summary::before{content:'+';width:1.2em;font-size:22px}details[open]>summary::before{content:'\2013'}.scr{margin:-8px 0 8px 34px}ol .left{font-style:italic}
 [hidden]{display:none!important}
 </style>
 </head>
 <body><main>
-<h1>One look for every Short</h1>
-<p>First there are six voices to choose from. After that you'll find how your Shorts page could look and a script for each one. Whatever you tick saves by itself.</p>
+<h1>Shorts that make you curious</h1>
+<p>I cut the list down to 24 ideas that should make somebody stop and think “that's interesting”. The silly what-ifs have gone. Tick the ones you'd want to watch, and it saves by itself.</p>
 
-<h2>Pick a voice</h2>
-<p>It's the same Short six times, with a different voice each time. I made them all a little quicker than before, because pace adds a lot of the energy. Listen with the sound on, then choose one.</p>
-<fieldset id="voices"><legend class="hide">Which voice should the Shorts use?</legend></fieldset>
+<h2>The new trial Short</h2>
+<div class="demos"><div><video controls playsinline loop preload="metadata" poster="dollar.jpg" src="dollar.mp4"></video></div></div>
+<p>This is your idea of a dollar a day in the S&amp;P 500, read by Drew. The sums use real prices from January 1977 to December 2026 with every dividend put back in. Fees, tax and rising prices aren't taken off.</p>
 
-<h2>The penny Short, without the flashing</h2>
-<div class="demos"><div><video controls playsinline loop preload="metadata" poster="penny.jpg" src="penny2.mp4"></video></div></div>
-<p>The light now stays the same all the way through, and his beard shows the years going by. The words and voice haven't changed, and the picture is still the rough half-size version.</p>
+<h2>The short list</h2>
+<p>The five marked “One of my first five” are the ones I'd make first. Where something still needs checking, it says so, and every one gets a full fact check before its script is final.</p>
+<div id="short"></div>
 
-<h2>How your Shorts page could look</h2>
-<p>These are opening pictures, made in the slightly better quality and brighter colours I'd use from now on. Tap one to jump to its script.</p>
-<div id="grid"></div>
+<fieldset><legend><label for="note">Anything you'd change?</label></legend><textarea id="note" placeholder="For example: more true stories like the rats"></textarea></fieldset>
 
-<h2>What stays the same every time</h2>
-<ul>
-<li><b>The little man.</b> He plays everybody, in a different costume.</li>
-<li><b>The first second.</b> There's one huge object and one question.</li>
-<li><b>The words.</b> The same captions are on screen the whole time.</li>
-<li><b>The tone.</b> The facts are true and James stays calm. The joke is in what happens, so it still fits next to the long videos.</li>
-<li><b>The ending.</b> The last line runs back into the first. There's no subscribe screen and no fade to black.</li>
-</ul>
-
-<h2>The first eleven</h2>
-<p>Each one is about 35 to 45 seconds. I took out the Roman auction, the house and the $1 a second. Three of these are ideas I made up for you: the bedroom, the tooth fairy and the money that goes off.</p>
-<div id="ten"></div>
-
-<fieldset><legend><label for="note">Anything you'd change?</label></legend><textarea id="note" placeholder="For example: he needs a name"></textarea></fieldset>
-
-<h2>One Short for each long video</h2>
-<p>I'd make one instead of three. It gets this same look and its own question, and it links to the full video. Somebody scrolling through never hits a dull one, and anybody who wants more has somewhere to go.</p>
-<p>The Shorts already on the channel can stay. As the new ones go up, they push the old ones down the page.</p>
-
-<h2>What they cost</h2>
-<p>About 600 ElevenLabs credits each, for the voice and music, whichever voice you pick. You have 22,683 left until 17 January, and the Pepsi narration is already recorded, so there is room for plenty. The pictures cost no credits. Better quality only means a longer render, probably a few hours for each Short.</p>
-
-<h2>All 112 ideas</h2>
-<p>The last group is new. “Checked” means I found it reported or did the sums. The rest are from memory, and some may turn out to be wrong. Every one gets a full fact check before a script is final.</p>
+<details><summary>Show the older list of 112 ideas</summary>
+<p>I've kept these in case you miss one. Anything you tick here counts too.</p>
 <fieldset class="filter"><legend>Show</legend>
 <label class="box"><input type="radio" name="f" id="f-all" value="" checked>All</label>
-<label class="box"><input type="radio" name="f" id="f-new" value="new">New</label>
 <label class="box"><input type="radio" name="f" id="f-mine" value="mine">Ticked</label></fieldset>
 <div id="all"></div>
-<p id="none" hidden>Nothing ticked yet. Tick any idea and it shows up here.</p>
+<p id="none" hidden>Nothing ticked in this list yet.</p>
+</details>
 </main>
 <div id="saved" role="status"></div>
 <script>
 {
-const IDEAS = __IDEAS__, PICKS = __PICKS__;
+const IDEAS = __IDEAS__, SHORT = __SHORT__;
 const el = (t, p = {}, ...k) => { const e = Object.assign(document.createElement(t), p); e.append(...k); return e; };
 const $ = (s) => document.querySelector(s), $$ = (s) => [...document.querySelectorAll(s)];
-for (const [id, name, about] of [['axell', 'Axell', 'British, young and energetic'], ['ad', 'Ad', 'British, warm and upbeat'], ['verity', 'Verity', 'British, chatty and quick'], ['liam', 'Liam', 'American, made for Shorts'], ['drew', 'Drew', 'American, casual and curious'], ['james', 'James, quicker', 'The voice you have now, to compare']]) {
-  const v = el('video', { src: 'v-' + id + '.mp4', poster: 'penny.jpg', controls: true, playsInline: true, loop: true, preload: 'none' }); v.setAttribute('aria-label', 'The penny Short read by ' + name);
-  v.addEventListener('play', () => $$('video').forEach((o) => { if (o !== v) o.pause(); }));
-  $('#voices').append(el('div', {}, v, el('b', { textContent: name }), el('span', { textContent: about }), el('label', { className: 'box' }, el('input', { type: 'radio', name: 'voice', id: 'voice-' + id, value: id }), 'Use this')));
-}
-const idea = (t) => IDEAS.find((i) => i.t === t).n;
-PICKS.forEach((p, i) => {
-  const pic = () => el('img', { src: 'c-' + p.id + '.jpg', alt: 'Opening picture for ' + p.t, loading: 'lazy' });
-  $('#grid').append(el('a', { href: '#s-' + p.id }, pic()));
-  const box = el('input', { type: 'checkbox', id: 'ten-' + p.id, value: idea(p.t) }); box.dataset.n = idea(p.t);
-  $('#ten').append(el('article', { className: 'pick', id: 's-' + p.id }, el('div', { className: 'shot' }, pic()),
-    el('div', {}, el('h3', { textContent: (i + 1) + '. ' + p.t }), el('p', { className: 'script', textContent: p.script }),
-      el('p', { className: 'soft', textContent: 'Facts: ' + p.facts }), el('label', { className: 'box' }, box, 'Make this one'))));
-});
-$('#grid').append(el('img', { src: 'c-rip.jpg', alt: 'Opening picture for the torn $100 bill', loading: 'lazy' }));
+for (const [g, rows] of SHORT) $('#short').append(el('section', { className: 'g' }, el('h3', { textContent: g }), el('ol', {}, ...rows.map((x) => {
+  const box = el('input', { type: 'checkbox', id: 'short-' + x.n }); box.dataset.n = x.n;
+  const txt = el('span', {}, el('b', { textContent: x.t }), el('span', { textContent: x.w })); if (x.left) txt.append(el('span', { className: 'left', textContent: 'Still to check: ' + x.left })); if (x.first) txt.append(el('span', { className: 'm', textContent: 'One of my first five' }));
+  const li = el('li', {}, el('label', {}, box, txt)); if (x.script) li.append(el('details', { className: 'scr' }, el('summary', { textContent: 'Read the draft script' }), el('p', { className: 'script', textContent: x.script }))); return li;
+}))));
 for (const g of [...new Set(IDEAS.map((i) => i.g))]) {
   $('#all').append(el('section', { className: 'g' }, el('h3', { textContent: g }), el('ol', {}, ...IDEAS.filter((i) => i.g === g).map((i) => {
     const box = el('input', { type: 'checkbox', id: 'idea-' + i.n }); box.dataset.n = i.n;
-    const li = el('li', {}, el('label', {}, box, el('span', {}, el('b', { textContent: `${i.n}. ${i.t}` }), el('span', { textContent: i.w }), el('span', { className: 'm', textContent: [i.pick ? 'In the first eleven' : '', i.ok ? 'Checked' : ''].filter(Boolean).join(', ') }))));
+    const li = el('li', {}, el('label', {}, box, el('span', {}, el('b', { textContent: `${i.n}. ${i.t}` }), el('span', { textContent: i.w }), el('span', { className: 'm', textContent: i.ok ? 'Checked' : '' }))));
     li.dataset.s = i.n > 100 ? 'new' : 'old'; li.dataset.n = i.n; return li;
   }))));
 }
@@ -135,18 +102,18 @@ const show = () => {
   const f = $('input[name=f]:checked').value;
   $$('#all li').forEach((l) => { l.hidden = f && (f === 'mine' ? !picks.has(+l.dataset.n) : l.dataset.s !== f); });
   $$('#all section').forEach((s) => { s.hidden = !s.querySelector('li:not([hidden])'); });
-  $('#none').hidden = !(f === 'mine' && !picks.size);
+  $('#none').hidden = !(f === 'mine' && !$$('#all li:not([hidden])').length);
 };
 const say = (t, ms) => { $('#saved').textContent = t; clearTimeout(say.t); if (ms) say.t = setTimeout(() => { $('#saved').textContent = ''; }, ms); };
 const save = () => { dirty = true; clearTimeout(timer); timer = setTimeout(async () => {
   if (!db) return say('Not saved: this page can\u2019t reach its storage. Tell me your picks in the thread instead.');
-  try { say('Saving'); await db.doc('answers/shorts2').set({ voice: ($('input[name=voice]:checked') || {}).value || '', note: $('#note').value.trim(), picks: [...picks].sort((a, b) => a - b), at: new Date().toISOString() }); dirty = false; say('Saved. Say \u201cI\u2019ve picked\u201d in the thread when you\u2019re done.', 5000); }
+  try { say('Saving'); await db.doc('answers/shorts2').set({ voice: 'drew', note: $('#note').value.trim(), picks: [...picks].sort((a, b) => a - b), at: new Date().toISOString() }); dirty = false; say('Saved. Say \u201cI\u2019ve picked\u201d in the thread when you\u2019re done.', 5000); }
   catch (e) { say('That didn\u2019t save. Check your signal, then change it again.'); }
 }, 600); };
 document.addEventListener('change', (e) => {
   const t = e.target;
   if (t.dataset.n) { t.checked ? picks.add(+t.dataset.n) : picks.delete(+t.dataset.n); show(); save(); }
-  else if (t.name === 'f') show(); else if (t.name === 'voice') save();
+  else if (t.name === 'f') show();
 });
 $('#note').addEventListener('input', save);
 show();
@@ -156,7 +123,7 @@ show();
     if (!db) return;
     db.collection('answers').onSnapshot((s) => {
       const d = s.docs.find((x) => x.id === 'shorts2'); if (!d || dirty) return; const a = d.data();
-      picks = new Set((a.picks || []).map(Number)); $$('input[name=voice]').forEach((r) => { r.checked = r.value === a.voice; });
+      picks = new Set((a.picks || []).map(Number));
       if (document.activeElement !== $('#note')) $('#note').value = a.note || '';
       show();
     }, () => say('Couldn\u2019t load your earlier answers. Reload to try again.'));

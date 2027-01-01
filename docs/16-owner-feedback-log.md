@@ -6,6 +6,9 @@
 
 | Date | The owner's note | Rule now | Checked |
 |---|---|---|---|
+| 1 Jan | Shorts voice: the second-to-last one, the American | Drew reads every Short (docs/05). James stays for the long videos | ear (owner, on the $1 a day trial) |
+| 1 Jan | Shorts topics should "genuinely pique or catch your curiosity". Not "the really, really stupid ones" like a billion pennies in your room. Money ideally, but facts, events and relatable things are fine | List cut to 24 (`docs/21`, `SHORT` in `ideas.py`); rule in docs/05. Trial made from the owner's own example, $1 a day in the S&P 500 | would you tell a friend this? |
+| 1 Jan | The Cash Machine style is "okay" | No more of that series unless asked; the 3D look stays | n/a |
 | 31 Dec | Shorts must stand out: "there is a decent amount of AI slop that all looks the same". Think massively outside the box; a catchy, fairly consistent theme that gets people hooked | New series, the Cash Machine: three wishes per Short, a running gag, a town that never gets repaired (`projects/shorts-lab/wish/README.md`). Draft 1 with the owner | eye and ear (owner) |
 | 31 Dec | Singapore, watched with their dad: interesting and good to look at, but a constant stream of information, without the feeling that "an important question was being answered or something was building up" | docs/13 section 0: one question that builds to an answer. Pepsi rebuilt round "who was really to blame?" (draft 3) | the outline's three notes per section, and the five "but/so" sentences |
 | 31 Dec | Shared YouTube's drop-off review of Singapore: 97.5% to 45.5% in the first minute, a dip around the spoken subscribe ask | Numbers and lessons in docs/22; applied to Pepsi draft 2 (story sooner after the sting, silent subscribe sign). Whether the silent sign becomes the rule is the owner's call | compare Pepsi's numbers with docs/22 |
