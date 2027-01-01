@@ -159,13 +159,47 @@ PICKS = [
 ]
 for p in PICKS: p["s"] = "3D"
 assert {p["t"] for p in PICKS} == {i["t"] for i in ideas if i["pick"]}
+# The short list (owner, 1 January 2027: only ideas that make you think "that's interesting", no silly what-ifs). n = number in the long list, or a new number from 113.
+# first = one of the five to make first. "left" = what still needs checking; every one gets a full fact sheet before its script is final.
+SHORT = [
+("What time does to money", [
+ {"n": 113, "t": "The Unluckiest Investor Ever", "first": 1, "w": "He only ever bought shares right before a crash, four times in a row. He still finished with more than a million dollars, because he never sold.", "left": "He's a made-up example with real market figures, so the script has to say so."},
+ {"n": 38, "t": "$1 Million Now, or $5,000 a Month for Life?", "w": "The monthly money takes nearly 17 years to catch up. But if you invest the million, it may never catch up at all.", "left": ""},
+ {"n": 16, "t": "One Cent, Doubled Every Day for a Month", "w": "By day 20 you have about $5,000. By day 30 you have more than $5 million.", "left": ""},
+ {"n": 114, "t": "Was a House Really Cheaper in 1976?", "w": "A typical American home cost about three years of pay then, and it costs about five now.", "left": "One lender's figures. I want them straight from the US Census."},
+ {"n": 115, "t": "The First iPhone, or $499 of Apple Shares?", "w": "The phone ended up in a drawer. The shares were worth more than $30,000 by 2025.", "left": "Today's share price."}]),
+("True stories", [
+ {"n": 116, "t": "He Sold a Tenth of Apple for $800", "first": 1, "w": "Apple had three founders. One of them walked away after twelve days, and says he doesn't regret it.", "left": "What the share would be worth today, after new investors diluted it."},
+ {"n": 40, "t": "The Retired Couple Who Worked Out the Lottery", "first": 1, "w": "He read the leaflet, did the sums and spotted that some weeks you couldn't really lose. Their group won about $26 million, legally.", "left": "How much was profit after buying the tickets."},
+ {"n": 67, "t": "The Spelling Mistake That Stopped a Bank Robbery", "w": "Hackers were on their way to nearly a billion dollars. Then one of them spelled a word wrong.", "left": ""},
+ {"n": 34, "t": "The $4 Picture With $2 Million Behind It", "w": "He only wanted the frame. Folded up behind the painting was an original Declaration of Independence.", "left": ""},
+ {"n": 73, "t": "The World's Worst Fake Banknote", "w": "An old man printed terrible $1 bills at home. The Secret Service hunted him for ten years.", "left": ""},
+ {"n": 69, "t": "The Comma That Cost $5 Million", "w": "A law left out one comma, so the milk drivers took their company to court for overtime.", "left": ""},
+ {"n": 61, "t": "The Tiny Line That Blew Up a Rocket", "w": "Somebody missed one small line over one letter in the sums. The rocket had cost $18.5 million.", "left": ""},
+ {"n": 68, "t": "The Free Flights That Ruined Hoover", "w": "Buy a £100 vacuum cleaner and get two flights to America. People didn't even want the vacuum cleaner.", "left": "The £50 million cost needs a better source."},
+ {"n": 65, "t": "The Two Pizzas That Cost 10,000 Bitcoin", "w": "He thought it was a good deal, and back then it was.", "left": "All of it. This one is from memory."},
+ {"n": 29, "t": "The King Who Gave Away Too Much Gold", "w": "He was so generous in Cairo that gold itself lost its value.", "left": "Historians disagree on how much was his fault."},
+ {"n": 22, "t": "They Paid People to Kill Rats", "w": "The city paid for every tail. Then it noticed rats running around without tails.", "left": ""}]),
+("How money really works", [
+ {"n": 86, "t": "Who Gets the Coins in the Trevi Fountain?", "first": 1, "w": "Tourists threw in about €1.9 million in 2025. Nearly all of it feeds and helps people in Rome.", "left": ""},
+ {"n": 117, "t": "What Does a Bank Robber Actually Make?", "first": 1, "w": "The films say millions. The FBI says about $3,500.", "left": "A newer figure than 2016."},
+ {"n": 3, "t": "The Secret Dots on Your Money", "w": "Five tiny circles tell a photocopier to refuse. Nobody official will explain them.", "left": ""},
+ {"n": 42, "t": "The Bank Vault Full of Cheese", "w": "In one part of Italy, the bank lends cheesemakers money and keeps their parmesan until they pay it back.", "left": ""},
+ {"n": 81, "t": "The €121,000 Speeding Ticket", "w": "In Finland the fine depends on what you earn. He was driving at about 50 miles an hour.", "left": ""},
+ {"n": 118, "t": "Is There Money Out There With Your Name on It?", "w": "About one in seven Americans has forgotten money waiting for them. States handed back $4.5 billion in one year.", "left": ""},
+ {"n": 2, "t": "Why Coins Have Ridges", "w": "They were put there to catch thieves, and Isaac Newton helped.", "left": ""},
+ {"n": 24, "t": "The Coin That Weighed 20 Kilos", "w": "It was such a pain to carry that Europe got its first banknotes.", "left": "How the bank collapsed."}]),
+]
+_sl = [x for _, r in SHORT for x in r]; _by = {i["n"]: i["t"] for i in ideas}
+for x in _sl: x["script"] = next((p["script"] for p in PICKS if p["t"] == _by.get(x["n"])), "")
+assert len(_sl) == 24 and len({x["n"] for x in _sl}) == 24 and sum("first" in x for x in _sl) == 5
 if __name__ == "__main__":
     import os, sys
     if "--doc" in sys.argv:
         name = {"3D": "", "stick": ""}
-        o = ["# Shorts ideas (30 and 31 December 2026)", "", "*Built from `projects/shorts-lab/ideas.py`; edit that, then run `python3 ideas.py --doc`. The owner watches the demos and picks at PAGE_LINK. The first eleven have full scripts in `ideas.py`. \"Checked\" means search level or plain maths; everything else is from memory. Every script needs a full fact sheet first.*", "",
+        o = ["# Shorts ideas (updated 1 January 2027)", "", "*Built from `projects/shorts-lab/ideas.py`; edit that, then run `python3 ideas.py --doc`. The owner watches the demos and picks at PAGE_LINK. The first eleven have full scripts in `ideas.py`. \"Checked\" means search level or plain maths; everything else is from memory. Every script needs a full fact sheet first.*", "",
              "What YouTube showed on 30 December: the biggest money Shorts are physical and easy to picture (a stack of a billion dollars 48M, coin ridges 28M). Nearly every story is already told by small AI channels getting under 2,000 views, so the pictures, first second and jokes decide it.", "",
-             "**First eleven, all in the one house style (docs/05):** " + "; ".join(p["t"] for p in PICKS)]
+             "## The short list (1 January 2027): only ideas that make you think \"that's interesting\"", "", "The first trial, \"$1 a day for 50 years\", is made (`projects/shorts-lab/dollar/`). Star = make first. Everything here was found reported on 1 January unless \"to check\" says otherwise.", ""] + [f"- {'★ ' if 'first' in x else ''}**{x['t']}** ({g}, no. {x['n']}): {x['w']}{' *To check: ' + x['left'] + '*' if x['left'] else ''}" for g, r in SHORT for x in r] + ["", "## The older long list", "", "**Scripts written on 31 December, before the owner narrowed the topics:** " + "; ".join(p["t"] for p in PICKS)]
         for g, _ in G:
             o += ["", "## " + g] + [f"{i['n']}. {'**' + i['t'] + '**' if i['pick'] else i['t']} {' (checked)' if i['ok'] else ''}: {i['w']}" for i in ideas if i["g"] == g]
         link = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "page", "link.txt")).read().strip()

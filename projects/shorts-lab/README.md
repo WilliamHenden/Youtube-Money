@@ -1,6 +1,8 @@
 # Shorts lab
 
-**Newest: the Cash Machine series (31 December), in `wish/`. Read `wish/README.md` first.**
+**Newest: "$1 a day for 50 years" (1 January), in `dollar/`, read by Drew, the owner's pick for the Shorts voice. Read `dollar/README.md` first.** The Cash Machine series (31 December) is in `wish/`; the owner called it "okay", so don't make more of it unless asked.
+
+**Topics (owner, 1 January 2027):** only ideas that make you think "that's interesting", no silly what-ifs. The short list is `SHORT` in `ideas.py`.
 
 Where the Shorts house style lives (docs/05). Two demo Shorts were made on 30 December 2026; on 31 December the owner chose the penny (3D) look and dropped the Roman paper one. Nothing here is approved for upload.
 
