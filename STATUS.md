@@ -47,7 +47,7 @@ shared_read: 2026-12-22
 ## Next steps
 - Owner: watch Pepsi draft 3 on the review page, approve it or ask for changes, and pick a thumbnail: https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW
 - Shorts: once the owner has reacted to the $1 a day trial, record and render Pepsi's one Short (script in `projects/pepsi-riots/brief.md` section 5; one Short per long video from now on, owner 1 Jan).
-- Owner, no rush: pick a long-video voice, James or one of three new ones, on the Shorts page (`projects/voice-test/make.py`).
+- Owner, no rush: pick a long-video voice, James or one of three new ones, on the Shorts page (`projects/voice-compare/make.py`).
 - Then: full-quality Pepsi render, and the upload once the owner agrees a date.
 - Owner: watch the $1 a day Short on the review page and tick the ideas to make next: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx (the Cash Machine was "okay", so it's paused)
 - First Short after Singapore: test one directed line against a natural one, owner picks by ear (docs/13, "Directed lines").

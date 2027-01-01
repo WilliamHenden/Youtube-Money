@@ -106,7 +106,7 @@ def frame(t):
         for o, ph, sp, ox, oy in FLY: k = (ph + u * 1.9) % 1; o.hide_render = g >= 1 and k < .5; o.location = (lerp(-.66, -.15 + ox, k), lerp(-.95, -1.25 + oy, k), lerp(1.0, .45 * s_, k) + 1.5 * k * (1 - k)); o.rotation_euler = [a * k for a in sp]
         look((lerp(-.03, .05, u / 4), lerp(-5.9, -5.5, u / 4), 1.5), (-.08, 0, 1.0), 38, (-.3, -.8, 1), 3.2)
     elif i < 7:                                      # he walks along the graph
-        yr = year(t); yv = year(v); only(land, stack, yrs, hman, *([divs] if C["d_div"] - .7 < t < S7 + .6 else []), *([sign] if THIT + .3 < t < S7 - .2 else []))
+        yr = year(t); yv = year(v); only(land, stack, hman, *([divs] if C["d_div"] - .7 < t < S7 + .6 else []), *([sign] if THIT + .3 < t < S7 - .2 else []))
         for k in range(50): set_col(k, height(k, t, yr))
         k0 = int(yv) - 1977; fr = yv - int(yv); k1 = min(49, k0 + 1); a, b = height(k0, t, yr), height(k1, t, yr); mv = abs(year(v + .05) - year(v - .05)) > .01
         hop = ease((fr - .55) / .45) if mv else 0; z = lerp(a, b, hop) + (.16 * math.sin(hop * math.pi) if mv else 0); x = (yv - 1977) * SX; fast = i == 6
@@ -136,7 +136,7 @@ def CAMZ(t):      # the camera follows his height, a little behind him
     if not _cz:
         z = None
         for f in range(int(S3 * FPS) - 2, int(S8 * FPS) + 3):
-            tt = f / FPS; yr = year(tt); k = min(49, int(yr) - 1977); h = lerp(height(k, tt, yr), height(min(49, k + 1), tt, yr), ease((yr - int(yr) - .3) / .7)); z = h if z is None else z + (h - z) * (.22 if tt < S7 else .34); _cz[f] = z
+            tt = f / FPS; yr = year(tt); k = min(49, int(yr) - 1977); h = lerp(height(k, tt, yr), height(min(49, k + 1), tt, yr), ease((yr - int(yr) - .3) / .7)); z = h if z is None else z + (h - z) * (.22 if tt < S7 else .62); _cz[f] = z
     return _cz[max(min(_cz), min(max(_cz), round(t * FPS)))]
 json.dump({"money": [round(money(f / FPS)) for f in range(round(DUR * FPS) + 1)], "year": [round(year(f / FPS) - .0, 2) for f in range(round(DUR * FPS) + 1)], "marks": {"S3": S3, "S8": S8, "S9": S9}}, open(os.path.join(DH, "track.json"), "w"))
 exec(w_[w_.index('print("SETUP"'):])
