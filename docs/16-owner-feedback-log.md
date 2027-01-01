@@ -6,6 +6,11 @@
 
 | Date | The owner's note | Rule now | Checked |
 |---|---|---|---|
+| 1 Jan | "yes one short per long" | One Short for each long video, from Pepsi on (docs/05). Pepsi's script is in its brief, section 5 | count them before production |
+| 1 Jan | Three more voices for the long videos, "not necesarily for pepsi but we can always look for better" | Three to compare with James, same passage. James stays until the owner picks | ear (owner) |
+| 1 Jan | Shorts voice: the second-to-last one, the American | Drew reads every Short (docs/05). James stays for the long videos | ear (owner, on the $1 a day trial) |
+| 1 Jan | Shorts topics should "genuinely pique or catch your curiosity". Not "the really, really stupid ones" like a billion pennies in your room. Money ideally, but facts, events and relatable things are fine | List cut to 24 (`docs/21`, `SHORT` in `ideas.py`); rule in docs/05. Trial made from the owner's own example, $1 a day in the S&P 500 | would you tell a friend this? |
+| 1 Jan | The Cash Machine style is "okay" | No more of that series unless asked; the 3D look stays | n/a |
 | 1 Jan | Fake Rockefeller picked for video 6: "be really thoughtful for that topic" | Court facts only, his denial included, no claim about Linda, the daughter never named, no joke near the deaths, no spoken subscribe joke (`projects/fake-rockefeller/brief.md` section 1) | the brief's section 1 table, fact-checker agent |
 | 1 Jan | Stories can be about people and families too, for example the Rockefellers; look in more places for them | docs/18, "People and families" | judgement (one question, real people) |
 | 31 Dec | Shorts must stand out: "there is a decent amount of AI slop that all looks the same". Think massively outside the box; a catchy, fairly consistent theme that gets people hooked | New series, the Cash Machine: three wishes per Short, a running gag, a town that never gets repaired (`projects/shorts-lab/wish/README.md`). Draft 1 with the owner | eye and ear (owner) |

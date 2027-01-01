@@ -1,10 +1,41 @@
-# Shorts ideas (30 and 31 December 2026)
+# Shorts ideas (updated 1 January 2027)
 
 *Built from `projects/shorts-lab/ideas.py`; edit that, then run `python3 ideas.py --doc`. The owner watches the demos and picks at https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx. The first eleven have full scripts in `ideas.py`. "Checked" means search level or plain maths; everything else is from memory. Every script needs a full fact sheet first.*
 
 What YouTube showed on 30 December: the biggest money Shorts are physical and easy to picture (a stack of a billion dollars 48M, coin ridges 28M). Nearly every story is already told by small AI channels getting under 2,000 views, so the pictures, first second and jokes decide it.
 
-**First eleven, all in the one house style (docs/05):** What If Everyone on Earth Gave You One Penny?; Could You Hide $1 Billion in Your Bedroom?; They Paid People to Kill Rats. It Made More Rats.; The Spelling Mistake That Stopped a Bank Robbery; The Emperor Who Taxed Wee; The Richest Man Ever Broke a Country by Tipping; How Much Does the Tooth Fairy Spend in a Year?; The Coin That Weighed 20 Kilos; What If Your Money Went Off Like Milk?; Why Coins Have Ridges; The Bank Vault Full of Cheese
+## The short list (1 January 2027): only ideas that make you think "that's interesting"
+
+The first trial, "$1 a day for 50 years", is made (`projects/shorts-lab/dollar/`). Star = make first. Everything here was found reported on 1 January unless "to check" says otherwise.
+
+- ★ **The Unluckiest Investor Ever** (What time does to money, no. 113): He only ever bought shares right before a crash, four times in a row. He still finished with more than a million dollars, because he never sold. *To check: He's a made-up example with real market figures, so the script has to say so.*
+- **$1 Million Now, or $5,000 a Month for Life?** (What time does to money, no. 38): The monthly money takes nearly 17 years to catch up. But if you invest the million, it may never catch up at all.
+- **One Cent, Doubled Every Day for a Month** (What time does to money, no. 16): By day 20 you have about $5,000. By day 30 you have more than $5 million.
+- **Was a House Really Cheaper in 1976?** (What time does to money, no. 114): A typical American home cost about three years of pay then, and it costs about five now. *To check: One lender's figures. I want them straight from the US Census.*
+- **The First iPhone, or $499 of Apple Shares?** (What time does to money, no. 115): The phone ended up in a drawer. The shares were worth more than $30,000 by 2025. *To check: Today's share price.*
+- ★ **He Sold a Tenth of Apple for $800** (True stories, no. 116): Apple had three founders. One of them walked away after twelve days, and says he doesn't regret it. *To check: What the share would be worth today, after new investors diluted it.*
+- ★ **The Retired Couple Who Worked Out the Lottery** (True stories, no. 40): He read the leaflet, did the sums and spotted that some weeks you couldn't really lose. Their group won about $26 million, legally. *To check: How much was profit after buying the tickets.*
+- **The Spelling Mistake That Stopped a Bank Robbery** (True stories, no. 67): Hackers were on their way to nearly a billion dollars. Then one of them spelled a word wrong.
+- **The $4 Picture With $2 Million Behind It** (True stories, no. 34): He only wanted the frame. Folded up behind the painting was an original Declaration of Independence.
+- **The World's Worst Fake Banknote** (True stories, no. 73): An old man printed terrible $1 bills at home. The Secret Service hunted him for ten years.
+- **The Comma That Cost $5 Million** (True stories, no. 69): A law left out one comma, so the milk drivers took their company to court for overtime.
+- **The Tiny Line That Blew Up a Rocket** (True stories, no. 61): Somebody missed one small line over one letter in the sums. The rocket had cost $18.5 million.
+- **The Free Flights That Ruined Hoover** (True stories, no. 68): Buy a £100 vacuum cleaner and get two flights to America. People didn't even want the vacuum cleaner. *To check: The £50 million cost needs a better source.*
+- **The Two Pizzas That Cost 10,000 Bitcoin** (True stories, no. 65): He thought it was a good deal, and back then it was. *To check: All of it. This one is from memory.*
+- **The King Who Gave Away Too Much Gold** (True stories, no. 29): He was so generous in Cairo that gold itself lost its value. *To check: Historians disagree on how much was his fault.*
+- **They Paid People to Kill Rats** (True stories, no. 22): The city paid for every tail. Then it noticed rats running around without tails.
+- ★ **Who Gets the Coins in the Trevi Fountain?** (How money really works, no. 86): Tourists threw in about €1.9 million in 2025. Nearly all of it feeds and helps people in Rome.
+- ★ **What Does a Bank Robber Actually Make?** (How money really works, no. 117): The films say millions. The FBI says about $3,500. *To check: A newer figure than 2016.*
+- **The Secret Dots on Your Money** (How money really works, no. 3): Five tiny circles tell a photocopier to refuse. Nobody official will explain them.
+- **The Bank Vault Full of Cheese** (How money really works, no. 42): In one part of Italy, the bank lends cheesemakers money and keeps their parmesan until they pay it back.
+- **The €121,000 Speeding Ticket** (How money really works, no. 81): In Finland the fine depends on what you earn. He was driving at about 50 miles an hour.
+- **Is There Money Out There With Your Name on It?** (How money really works, no. 118): About one in seven Americans has forgotten money waiting for them. States handed back $4.5 billion in one year.
+- **Why Coins Have Ridges** (How money really works, no. 2): They were put there to catch thieves, and Isaac Newton helped.
+- **The Coin That Weighed 20 Kilos** (How money really works, no. 24): It was such a pain to carry that Europe got its first banknotes. *To check: How the bank collapsed.*
+
+## The older long list
+
+**Scripts written on 31 December, before the owner narrowed the topics:** What If Everyone on Earth Gave You One Penny?; Could You Hide $1 Billion in Your Bedroom?; They Paid People to Kill Rats. It Made More Rats.; The Spelling Mistake That Stopped a Bank Robbery; The Emperor Who Taxed Wee; The Richest Man Ever Broke a Country by Tipping; How Much Does the Tooth Fairy Spend in a Year?; The Coin That Weighed 20 Kilos; What If Your Money Went Off Like Milk?; Why Coins Have Ridges; The Bank Vault Full of Cheese
 
 ## Money you can hold
 1. Rip a $100 Bill in Half. What's Each Half Worth?  (checked): Exactly in half, each piece is worth nothing.

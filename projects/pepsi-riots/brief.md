@@ -1,6 +1,6 @@
 # Video 5 (draft 1): The Pepsi Riots: A Deadly Jackpot
 
-> **Progress (31 December 2026):** script approved. Storyboard `make_script.py` (57 scenes, 9 min 51 s in draft 3), narrated by James (about 3,700 credits, well under the 9,500 expected), three more graphics in `templates-h.tsx` (`capparts`, `billscale`, `notproven`), music by Kevin MacLeod (CC BY, not AI-made), thumbnails redone (`make_thumbnails.py`, `packaging.md`), `description.txt`, `upload.json`. The draft render is half resolution: `render.mjs pepsi-riots --scale 0.5 --out ../../out/pepsi-riots-draft-raw.mp4`, then `pipeline/master.sh pepsi-riots-draft`. **Drafts 2 and 3 (31 December):** see section 3b; made by rendering only the changed parts and joining them to the draft before. **Next:** the owner watches the drafts on the review page (item `pepsi-main`) and picks a thumbnail; then the full-quality render (it also drops the small "About $40,000 in 1992" label under the top prize, which crowded the caption). **The three Shorts (section 5) are on hold** while the owner settles the new Shorts style; no voice recorded for them.
+> **Progress (31 December 2026):** script approved. Storyboard `make_script.py` (57 scenes, 9 min 51 s in draft 3), narrated by James (about 3,700 credits, well under the 9,500 expected), three more graphics in `templates-h.tsx` (`capparts`, `billscale`, `notproven`), music by Kevin MacLeod (CC BY, not AI-made), thumbnails redone (`make_thumbnails.py`, `packaging.md`), `description.txt`, `upload.json`. The draft render is half resolution: `render.mjs pepsi-riots --scale 0.5 --out ../../out/pepsi-riots-draft-raw.mp4`, then `pipeline/master.sh pepsi-riots-draft`. **Drafts 2 and 3 (31 December):** see section 3b; made by rendering only the changed parts and joining them to the draft before. **Next:** the owner watches the drafts on the review page (item `pepsi-main`) and picks a thumbnail; then the full-quality render (it also drops the small "About $40,000 in 1992" label under the top prize, which crowded the caption). **One Short, not three (owner, 1 January):** script in section 5, to be recorded once the owner has seen the $1 a day trial.
 >
 > Earlier pages, now replaced by the review page: https://claude.ai/artifact/84n6P3C6yrgjgD4F1SqjGv (sample opening and first thumbnails; `page/` and `build_demo.sh` belonged to it) and https://claude.ai/artifact/Mqqra8u36muZ5hV1q4Gfnz (the script as a document).
 
@@ -178,19 +178,18 @@ Earlier versions: `archive/script-draft-1.md` (approved) and `archive/script-dra
 - Name cards, not Pepsi logos. Real 1992–93 news photos need a licence, so none is assumed.
 - **Music:** cold open (model: `el-sg-hook`), subscribe moment, one feature stretch (the night of the number), the ending. Silence under the grenades.
 
-## 5. Shorts (docs/13 §10)
+## 5. The Short (one per long video: owner, 1 January 2027)
 
-**Short 1: "Everyone won"** (about 35 s). Hook words: "800,000 WINNERS"
+**"What Happens If Everybody Wins the Jackpot?"** Script draft 1, 1 January 2027. House style (docs/05), Drew's voice, about 36 seconds. **Not recorded or rendered: waits for the owner's reaction to the $1 a day trial, so the style is right.** Uploading needs the owner's own yes. The three Shorts planned earlier are in `archive/shorts-old-three.md`.
 
-In nineteen ninety-two, Pepsi accidentally told hundreds of thousands of people that they'd won up to a million pesos. It had printed numbers inside its bottle caps in the Philippines, and every night a winning number was read out on television. One night, that number was three four nine. Only two caps were reportedly meant to win with it, but it had been printed on as many as eight hundred thousand. Paying everyone could have cost thirty-two billion dollars. So Pepsi offered them about twenty dollars each instead, and people rioted. Subscribe for more money stories.
+> What happens if everybody wins the jackpot? In nineteen ninety-two, Pepsi found out. It had printed numbers inside its bottle caps in the Philippines, and every night the winning number was read out on television. One night, that number was three four nine. The top prize was a million pesos, and only two caps with that number were reportedly meant to win. But it had been printed on as many as eight hundred thousand. Paying everybody could have cost thirty-two billion dollars, which was more than half of the country's economy. So Pepsi offered them about twenty dollars each instead. People were furious, and then it got a lot worse.
 
-**Short 2: "A millionaire for one night"** (about 35 s). Hook words: "RICH FOR ONE NIGHT"
-
-Victoria Angelo thought a Pepsi bottle cap had just made her a millionaire. She lived in a shack in Manila with her husband, who made about four dollars a day pedalling a cab. Every morning, the family prayed for a winning cap. Then the winning number was read out on the news, and she had it. A million pesos was about twenty-seven years of her husband's pay. But Pepsi said the number was a mistake, and it offered people five hundred pesos instead. That was about five days' pay. Subscribe for more money stories.
-
-**Short 3: "Who threw the grenades?"** (about 40 s). Hook words: "WHO THREW THE GRENADES?"
-
-At least five people were killed after a Pepsi competition went wrong, and we still don't know who did it. In nineteen ninety-two, Pepsi announced the wrong winning number in the Philippines, and then it refused to pay the jackpots. Its trucks were burned. Then somebody threw a grenade at one, and it killed a teacher and a five-year-old girl. Another grenade killed three Pepsi workers. Police arrested the leaders of a protest group. Then investigators accused Pepsi's Philippine company of hiring men to attack its own property, and its lawyer dismissed that. As far as we can find, nobody was ever convicted. Subscribe for more money stories.
+- **Loop:** "then it got a lot worse" runs back into the question, and the last picture is the first one.
+- **The deaths:** this toy style is playful, so the Short never shows or jokes about the grenades. "It got a lot worse" points to the full video, which treats them properly.
+- **Pictures:** the little man on a sofa with one giant bottle cap, and an old television showing 349. He jumps for joy, then looks out of the window: everybody in the town is jumping with the same cap. Caps pile up until they cover the houses. A bill unrolls down the street. He is handed one $20 note. Last picture: him and his cap, as at the start.
+- **No Pepsi logo or colours:** a plain cap.
+- **Facts:** rows 1, 2, 3, 7, 13, 15, 16 and 20 below; nothing new.
+- **Related video:** the full Pepsi video (set by hand in YouTube Studio once it's public).
 
 ## 6. Fact sheet
 
