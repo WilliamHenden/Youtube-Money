@@ -1,18 +1,94 @@
 {
-  "id": "voice-test",
-  "title": "Voice test: the same 30 seconds in each voice",
-  "about": "A passage from Act 2 of the Norway script, including a scripted [beat]. Run pipeline/voice/voice_test.sh to remake the clips in out/voice-tests/.",
-  "voice": { "engine": "kokoro", "voice": "af_heart", "speed": 0.95 },
-  "pauses": { "line": 0.38, "scene": 0.7, "beat": 1.2 },
-  "leadIn": 0.3,
-  "tail": 0.6,
-  "scenes": [
-    { "id": "passage", "lines": [
-      { "say": "Then came the two rules that matter most." },
-      { "say": "The first is that the money has to be invested outside Norway, in companies and property all over the world, so that it can't flood the economy at home." },
-      { "say": "The second arrived in two thousand and one, and it's the heart of the whole story." },
-      { "say": "So how much of its oil fortune is Norway allowed to spend each year? [beat 1.3] Around three percent." },
-      { "say": "That's roughly what the fund is expected to earn, after inflation." }
-    ] }
-  ]
+ "id": "voice-test",
+ "title": "Voice test",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice": "GrVxA7Ub86nJH91Viyiv",
+  "model": "eleven_v4"
+ },
+ "pauses": {
+  "line": 0.32,
+  "scene": 0.7,
+  "beat": 1.2
+ },
+ "leadIn": 0.1,
+ "tail": 0.4,
+ "scenes": [
+  {
+   "id": "t-dreams",
+   "template": "photo",
+   "tone": "navy",
+   "enter": "fade",
+   "props": {
+    "title": "\u201cWe are a millionaire!\u201d",
+    "titleCue": "tscream",
+    "overlayUntil": "tschool",
+    "shots": [
+     {
+      "photo": "caps-gold"
+     },
+     {
+      "photo": "caps-red",
+      "cue": "tcaps"
+     },
+     {
+      "photo": "classroom",
+      "cue": "tschool"
+     },
+     {
+      "photo": "jeepney-2",
+      "cue": "tjeep"
+     },
+     {
+      "photo": "stilt-homes",
+      "cue": "thouse"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "In that shack in Manila, Victoria Angelo spread {tcaps}her collection of caps out on the table and screamed, | {tscream}\"We are a millionaire!\"",
+     "show": "In that shack in Manila, Victoria Angelo spread her collection of caps out on the table and screamed, | *\"We are a millionaire!\"*"
+    },
+    {
+     "say": "{tschool}She told her children that they could finish school and go to college.",
+     "show": "She told her children that they could *finish school* and go to *college.*"
+    },
+    {
+     "say": "{tjeep}She told her husband that he could buy a jeep | and carry passengers in that instead.",
+     "show": "She told her husband that he could *buy a jeep* | and carry passengers in that instead."
+    },
+    {
+     "say": "{thouse}And she told herself that they could finally buy a real house.",
+     "show": "And she told herself that they could finally buy *a real house.*",
+     "beat": 0.9
+    }
+   ]
+  },
+  {
+   "id": "g-days",
+   "template": "workdays",
+   "tone": "navy",
+   "major": true,
+   "sound": "none",
+   "props": {
+    "years": 27,
+    "to": 5,
+    "from": "full",
+    "climbCue": "gfam",
+    "fallCue": "gfall",
+    "perDay": "About $4 a day, pedalling a cab",
+    "topLabel": "The jackpot",
+    "bottomLabel": "What Pepsi offered instead",
+    "note": "One block is a year of work, every single day"
+   },
+   "lines": [
+    {
+     "say": "For a family like the Angelos, | {gfam}twenty-seven years of work {gfall}had just turned into about five days.",
+     "show": "For a family like the Angelos, | *27 years* of work had just turned into about *5 days.*",
+     "beat": 0.8
+    }
+   ]
+  }
+ ]
 }

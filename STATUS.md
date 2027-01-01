@@ -19,7 +19,7 @@ shared_read: 2026-12-22
 - **Singapore's viewer numbers are in** (31 Dec): 45.5% still watching at 0:56, then a long flat middle. Lessons: `docs/22-viewer-numbers.md`.
 - **Subscribe line picked** (23 Dec): one fixed line and recording for every video after Singapore (docs/05 §5).
 - **Shorts voice and topics settled** (owner, 1 Jan): Drew reads the Shorts, James the long videos. Only ideas that spark real curiosity; the list is down to 24 to tick: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx
-- **Voice credits:** 21,305 left (1 Jan, after the $1 a day Short); next reset 17 January.
+- **Voice credits:** 20,662 left (1 Jan, after the $1 a day Short and three long-video voice samples); next reset 17 January.
 - Around 20 December: check the America thumbnail test and the click-through rates.
 
 ## Video queue
@@ -46,6 +46,8 @@ shared_read: 2026-12-22
 
 ## Next steps
 - Owner: watch Pepsi draft 3 on the review page, approve it or ask for changes, and pick a thumbnail: https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW
+- Shorts: once the owner has reacted to the $1 a day trial, record and render Pepsi's one Short (script in `projects/pepsi-riots/brief.md` section 5; one Short per long video from now on, owner 1 Jan).
+- Owner, no rush: pick a long-video voice, James or one of three new ones, on the Shorts page (`projects/voice-test/make.py`).
 - Then: full-quality Pepsi render, and the upload once the owner agrees a date.
 - Owner: watch the $1 a day Short on the review page and tick the ideas to make next: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx (the Cash Machine was "okay", so it's paused)
 - First Short after Singapore: test one directed line against a natural one, owner picks by ear (docs/13, "Directed lines").

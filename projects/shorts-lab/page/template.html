@@ -51,7 +51,7 @@ ol label{display:flex;gap:12px;padding:12px 0;cursor:pointer;align-items:flex-st
 ol b{display:block;font-weight:600;line-height:1.3}ol span span{color:var(--soft);font-size:16px;line-height:1.4;display:block}
 ol .m{font-size:14px;font-weight:600;color:var(--g)}ol .stick .m{color:var(--c)}
 .g h3{margin:34px 0 4px}
-summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center;color:var(--g)}main>details{margin-top:48px;border-top:1px solid var(--line);padding-top:8px}summary::before{content:'+';width:1.2em;font-size:22px}details[open]>summary::before{content:'\2013'}.scr{margin:-8px 0 8px 34px}ol .left{font-style:italic}
+summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center;color:var(--g)}main>details{margin-top:48px;border-top:1px solid var(--line);padding-top:8px}summary::before{content:'+';width:1.2em;font-size:22px}details[open]>summary::before{content:'\2013'}.scr{margin:-8px 0 8px 34px}#long{gap:22px}.lv b{display:block;font-size:19px}.lv>span{display:block;color:var(--soft);margin-bottom:8px}audio{width:100%;max-width:420px;display:block;margin-bottom:8px}ol .left{font-style:italic}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -69,6 +69,10 @@ summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:
 
 <fieldset><legend><label for="note">Anything you'd change?</label></legend><textarea id="note" placeholder="For example: more true stories like the rats"></textarea></fieldset>
 
+<h2>Voices for the long videos</h2>
+<p>There's no rush on this one, and Pepsi stays with James. These are the same 30 seconds of the Pepsi story, read by James and by three others. Press play on each, then choose one.</p>
+<fieldset id="long"><legend class="hide">Which voice should the long videos use?</legend></fieldset>
+
 <details><summary>Show the older list of 112 ideas</summary>
 <p>I've kept these in case you miss one. Anything you tick here counts too.</p>
 <fieldset class="filter"><legend>Show</legend>
@@ -84,6 +88,11 @@ summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:
 const IDEAS = __IDEAS__, SHORT = __SHORT__;
 const el = (t, p = {}, ...k) => { const e = Object.assign(document.createElement(t), p); e.append(...k); return e; };
 const $ = (s) => document.querySelector(s), $$ = (s) => [...document.querySelectorAll(s)];
+for (const [id, name, about] of [['james', 'James', 'British. The voice you have now.'], ['nathaniel', 'Nathaniel', 'British, more intense'], ['frederick', 'Frederick', 'British, calm, with some mystery'], ['jack', 'Jack', 'American, warm, a little gravel']]) {
+  const a = el('audio', { src: 'long-' + id + '.mp3', controls: true, preload: 'none' }); a.setAttribute('aria-label', 'The Pepsi passage read by ' + name);
+  a.addEventListener('play', () => $$('video,audio').forEach((o) => { if (o !== a) o.pause(); }));
+  $('#long').append(el('div', { className: 'lv' }, el('b', { textContent: name }), el('span', { textContent: about }), a, el('label', { className: 'box' }, el('input', { type: 'radio', name: 'long', id: 'long-' + id, value: id }), id === 'james' ? 'Keep James' : 'Use ' + name)));
+}
 for (const [g, rows] of SHORT) $('#short').append(el('section', { className: 'g' }, el('h3', { textContent: g }), el('ol', {}, ...rows.map((x) => {
   const box = el('input', { type: 'checkbox', id: 'short-' + x.n }); box.dataset.n = x.n;
   const txt = el('span', {}, el('b', { textContent: x.t }), el('span', { textContent: x.w })); if (x.left) txt.append(el('span', { className: 'left', textContent: 'Still to check: ' + x.left })); if (x.first) txt.append(el('span', { className: 'm', textContent: 'One of my first five' }));
@@ -107,13 +116,13 @@ const show = () => {
 const say = (t, ms) => { $('#saved').textContent = t; clearTimeout(say.t); if (ms) say.t = setTimeout(() => { $('#saved').textContent = ''; }, ms); };
 const save = () => { dirty = true; clearTimeout(timer); timer = setTimeout(async () => {
   if (!db) return say('Not saved: this page can\u2019t reach its storage. Tell me your picks in the thread instead.');
-  try { say('Saving'); await db.doc('answers/shorts2').set({ voice: 'drew', note: $('#note').value.trim(), picks: [...picks].sort((a, b) => a - b), at: new Date().toISOString() }); dirty = false; say('Saved. Say \u201cI\u2019ve picked\u201d in the thread when you\u2019re done.', 5000); }
+  try { say('Saving'); await db.doc('answers/shorts2').set({ voice: 'drew', longVoice: ($('input[name=long]:checked') || {}).value || '', note: $('#note').value.trim(), picks: [...picks].sort((a, b) => a - b), at: new Date().toISOString() }); dirty = false; say('Saved. Say \u201cI\u2019ve picked\u201d in the thread when you\u2019re done.', 5000); }
   catch (e) { say('That didn\u2019t save. Check your signal, then change it again.'); }
 }, 600); };
 document.addEventListener('change', (e) => {
   const t = e.target;
   if (t.dataset.n) { t.checked ? picks.add(+t.dataset.n) : picks.delete(+t.dataset.n); show(); save(); }
-  else if (t.name === 'f') show();
+  else if (t.name === 'f') show(); else if (t.name === 'long') save();
 });
 $('#note').addEventListener('input', save);
 show();
@@ -123,7 +132,7 @@ show();
     if (!db) return;
     db.collection('answers').onSnapshot((s) => {
       const d = s.docs.find((x) => x.id === 'shorts2'); if (!d || dirty) return; const a = d.data();
-      picks = new Set((a.picks || []).map(Number));
+      picks = new Set((a.picks || []).map(Number)); $$('input[name=long]').forEach((x) => { x.checked = x.value === a.longVoice; });
       if (document.activeElement !== $('#note')) $('#note').value = a.note || '';
       show();
     }, () => say('Couldn\u2019t load your earlier answers. Reload to try again.'));
