@@ -64,5 +64,20 @@ The top 10, checked from search results only (the source pages are blocked on th
 
 Reserves: Canada's 14 years of fixed bread prices; the misspelt $1 billion bank heist; Hoover's free flights; the Nazi forged pounds; Haiti's payment to France.
 
+## People and families (1 January 2027)
+
+**Owner's steer (1 January): stories can be about people and families too, "maybe one on the Rockefellers".** Each one is chosen to carry a single question to the end (docs/13 section 0). Found through web search, Wikipedia and articles that quote Reddit threads: Reddit blocks Claude, and the threads' own stories are mostly anonymous and can't be checked. First check only (Wikipedia and search results), so each needs a full fact sheet. Views are the biggest video found on YouTube on 1 January.
+
+| # | Title | The question | The true story | Views | Watch out for |
+|---|---|---|---|---|---|
+| 1 | The Fake Rockefeller | Who was he really, and what was he hiding? | A German man lived as "Clark Rockefeller", married a top consultant and lived on her income. In 2008 he snatched their daughter, and the manhunt exposed him. In 2013 he was convicted of the 1985 murder of Jonathan Sohus | 71k | Living person: court facts only. Linda Sohus is still missing (check); the child stays unnamed |
+| 2 | The Rockefeller Nobody Could Find | Where was the richest man's father, and why hide him? | John D.'s father sold fake medicine as "Dr Levingston" and had a second wife. Pulitzer's newspaper offered $8,000 to find him. He died in 1906 under the false name | 2k (but a Rockefeller film has 7.8M) | Dates of the reward and second marriage differ; an 1849 rape indictment, never tried (check) |
+| 3 | He Won $315 Million. Then His Family Started Dying. | Was it the money? | Jack Whittaker, West Virginia, Christmas 2002. Robbed of $545,000 in cash; his 17-year-old granddaughter was found dead two years later, and his daughter in 2009 | 695k | Nobody proved the win caused the deaths; the family is recent, so be kind |
+| 4 | The Billionaire Who Wouldn't Pay | Why would the richest man refuse to save his own grandson? | Getty, 1973. He paid only after the boy's ear arrived: no more than was tax deductible, and lent his son the rest at 4% | 517k | Well known from a film |
+| 5 | The Richest People on Earth Were Being Murdered | Who was killing them? | The Osage and their oil money. At least 24 died violently or suspiciously, 1918 to 1931 | 4.7M | "Richest" is how newspapers put it; the film is well known; needs care |
+| 6 | The Billionaire, the Photographer and the Butler's Tapes | Were they gifts, or was she being used? | Liliane Bettencourt of L'Oreal. Her photographer friend was convicted in 2015; on appeal the prison sentence was suspended and the damages cancelled | 53k | The size of the gifts; living people, court facts only |
+
+Reserves: the Aldi boss's kidnapping, where he tried to claim the ransom against tax (3.9M, but a big video did it a year ago); the brothers who split into Adidas and Puma (1.7M); the retired couple who beat the lottery (3.8M); the Maryland town with a secret $731 million winner (166k, but nobody knows the answer, so it fails the one-question rule).
+
 ## Later ideas
 (Add here as they come up.)
