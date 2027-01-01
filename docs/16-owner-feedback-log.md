@@ -6,6 +6,7 @@
 
 | Date | The owner's note | Rule now | Checked |
 |---|---|---|---|
+| 1 Jan | Stories can be about people and families too, for example the Rockefellers; look in more places for them | docs/18, "People and families" | judgement (one question, real people) |
 | 31 Dec | Shorts must stand out: "there is a decent amount of AI slop that all looks the same". Think massively outside the box; a catchy, fairly consistent theme that gets people hooked | New series, the Cash Machine: three wishes per Short, a running gag, a town that never gets repaired (`projects/shorts-lab/wish/README.md`). Draft 1 with the owner | eye and ear (owner) |
 | 31 Dec | Singapore, watched with their dad: interesting and good to look at, but a constant stream of information, without the feeling that "an important question was being answered or something was building up" | docs/13 section 0: one question that builds to an answer. Pepsi rebuilt round "who was really to blame?" (draft 3) | the outline's three notes per section, and the five "but/so" sentences |
 | 31 Dec | Shared YouTube's drop-off review of Singapore: 97.5% to 45.5% in the first minute, a dip around the spoken subscribe ask | Numbers and lessons in docs/22; applied to Pepsi draft 2 (story sooner after the sting, silent subscribe sign). Whether the silent sign becomes the rule is the owner's call | compare Pepsi's numbers with docs/22 |
