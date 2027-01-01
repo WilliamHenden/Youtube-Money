@@ -6,7 +6,7 @@ window["dollar1-q"] = function (tm, bg) {
   if (T < st[1]) { big("$1 a day", 235, 150, 1, GOLD); big("for 50 years = ?", 375, 88, 1); }
   else if (T < st[2]) { const v = 18262 * Math.min(1, (T - st[1]) / (C.d_in + .35 - st[1])); big("saved", 215, 74, 1); big("$" + n(v), 335, 150, 1, GOLD); }
   else if (T < st[8]) {
-    const y = Math.floor(K.year[f]), fall = T > C.d_half - .5 && T < C.d_keep + .1; if (T < st[7]) { big(fall ? "2008 to 2009" : String(T > C.d_keep ? Math.max(2009, y) : y), 215, 80, 1); big("$" + n(K.money[f]), 335, 150, 1, fall ? "#ff5a47" : GOLD); }
+    const y = Math.floor(K.year[f]), fall = T > C.d_half - .5 && T < C.d_keep + .1; if (T < st[7]) { big(fall ? "2008 to 2009" : String(T > C.d_keep ? Math.max(2009, y) : Math.min(2007, y)), 215, 80, 1); big("$" + n(K.money[f]), 335, 150, 1, fall ? "#ff5a47" : GOLD); }
     else if (T > st[7] + 1.0) { big("first 44 years", 1000, 58, p(st[7] + 1.1), GOLD, 380); big("$380,000", 1080, 70, p(st[7] + 1.1), GOLD, 380); if (T > C.d_more - .1) { big("last 6 years", 500, 58, p(C.d_more - .1), "#ff5a47", 560); big("$435,000", 580, 70, p(C.d_more - .1), "#ff5a47", 560); } }
   }
   if (T > C.d_keep && T < st[6]) { const k = pop((T - C.d_keep) / .3) * (1 - ease((T - st[6] + .2) / .2)); g.save(); g.translate(540, 1650); g.scale(k, k); g.fillStyle = "#e62117"; g.beginPath(); g.roundRect(-190, -42, 380, 84, 42); g.fill(); g.fillStyle = "#fff"; g.font = "800 42px Inter"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText("Subscribe", 0, 2); g.restore(); }
