@@ -78,9 +78,9 @@ def check_words(paras, label, long_form=True):
     # Chapter announcements (owner, 1 Dec 2026: one continuous story).
     chap = [s for s in sents if re.match(r"(part|chapter) (one|two|three|four|\d)\b", s.lower())]
     out("PASS" if not chap else "FAIL", "No chapter announcements" + "".join(f"\n          > {s}" for s in chap))
-    # The fixed mid-video subscribe line (owner, 23 Dec 2026). A warning, because videos made before it have their own.
+    # No spoken ask mid-video (owner, 1 Jan 2027): a small silent sign instead. A warning, because earlier videos have one.
     if outro_rule:
-        out("PASS" if SUBSCRIBE_LINE.lower() in low else "WARN", f'Subscribe moment uses the fixed line: "{SUBSCRIBE_LINE}"')
+        out("PASS" if SUBSCRIBE_LINE.lower() not in low else "WARN", "No spoken subscribe ask mid-video (docs/05 section 5: a silent sign instead)")
     # Separate outro (owner, 3 Dec 2026). Long videos only; a Short loops instead.
     if not outro_rule:
         return
@@ -111,6 +111,8 @@ def brief_paras(path):
 
 def check_built(pid, cut):
     script = json.load(open(os.path.join(ROOT, "projects", pid, "script.json"), encoding="utf-8"))
+    if cut == "full":
+        out("PASS" if any("subscribeSign" in s for s in script["scenes"]) else "WARN", "Silent Subscribe sign on one scene (subscribeSign)")
     tpath = os.path.join(ROOT, "projects", pid, "build", cut, "timings.json")
     if not os.path.exists(tpath):
         sys.exit(f"no timings for cut '{cut}': build it first (pipeline/build.sh {pid} --cut {cut} --no-render)")

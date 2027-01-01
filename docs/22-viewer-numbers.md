@@ -57,9 +57,13 @@ Real numbers, newest first. **Read this before writing a script or an opening.**
 2. After the hook, go straight to a person or an event, never to background. Put sources, dates and set-up after the first minute.
 3. Say the catch in the hook, not later.
 4. As little dead air as possible around the sting.
-5. Don't stop the story to ask for a subscribe. **On trial in the Pepsi draft 2:** a small silent sign for four seconds, with the spoken ask only at the very end. The fixed spoken line (docs/05 section 5) stays the rule until the owner decides.
+5. Don't stop the story to ask for a subscribe. Since Pepsi the rule is a small silent sign for four seconds, with the spoken ask only at the very end (docs/05 section 5, owner, 1 January 2027).
 6. The long flat middle shows that explanation is fine once people are in.
 
 **What we did with it:** Pepsi draft 2 (`projects/pepsi-riots/brief.md`, section 3b). Compare Pepsi's numbers at 0:56 and around 5:15 with the ones above.
 
 **A viewer's own words (31 December):** the owner and their dad found it interesting but a steady stream of facts, with no big question building up. That fits the slow loss in the first five minutes, and led to docs/13 section 0.
+
+## Who watched Singapore (the owner's reading of YouTube Studio, 1 January 2027)
+- "The vast majority" of viewers were in Singapore, and basically all were 45 or older. No exact figures given yet.
+- It's one video, so treat it as a hint: a story about a place may find that place's viewers first. For each video, name the country and city clearly in the description and tags (done for Pepsi: the Philippines, Manila). Compare with Pepsi's audience after 3 January.

@@ -220,3 +220,5 @@ pipeline/setup.sh chatterbox
 - Kokoro voice: Apache 2.0. Chatterbox voice: MIT. Whisper (listening check): MIT. PocketSphinx (word timing): BSD-style.
 - Open Peeps characters: CC0. Fluent Emoji: MIT. Montserrat and Inter: SIL Open Font Licence. Natural Earth map data: public domain.
 - Sound effects and music: see `audio/LICENCES.md`.
+
+**A full render in pieces (Pepsi, 1 January 2027).** If a long render might be cut off, render 900 frames at a time with `--range`, then strip the sound from every piece (`-map 0:v -c copy`) before joining them with ffmpeg's concat and `build/full/audio.wav`. If the pieces keep their sound, each join adds a few hundredths of a second and the picture drifts behind the voice (0.3 s over ten minutes). Check: the picture and sound streams must be the same length. The project's shared folder refuses files over 500 MB.

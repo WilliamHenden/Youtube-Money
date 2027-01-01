@@ -34,12 +34,13 @@ BEAT_RE = re.compile(r"\[beat(?:\s+([\d.]+))?\]")
 
 # Written forms the narrator reads badly, mapped to what it should say.
 # Dotted abbreviations make the voice pause as if a sentence ended ("U. ... S.").
-SAY_AS = {"U.S.A.": "U S A", "U.S.": "U S", "U.K.": "U K", "E.U.": "E U", "vs.": "versus", "e.g.": "for example", "i.e.": "that is"}
+SAY_AS = {"U.S.A.": "U S A", "U.S.": "U S", "U.K.": "U K", "E.U.": "E U", "vs.": "versus", "e.g.": "for example", "i.e.": "that is",
+          "pesos": "pay-sohs"}  # the owner's pick by ear, 1 Jan 2027; captions still read "pesos"
 
 
 def normalise_for_speech(text):
     for written, spoken in SAY_AS.items():
-        text = re.sub(re.escape(written) + r"(?=[\s,;:!?]|$)", spoken, text)
+        text = re.sub(re.escape(written) + r"(?=[\s,;:!?.]|$)", spoken, text)
     return re.sub(r"\b((?:[A-Za-z]\.){2,})", lambda m: " ".join(m.group(1).replace(".", " ").split()), text)
 
 

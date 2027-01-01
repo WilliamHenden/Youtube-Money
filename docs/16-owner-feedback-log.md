@@ -6,6 +6,8 @@
 
 | Date | The owner's note | Rule now | Checked |
 |---|---|---|---|
+| 1 Jan | "Pesos" should be said "PAY-sos", not "PES-os". Picked clip 3 of four, "by far" | The narrator is given "pay-sohs" everywhere (`SAY_AS` in `pipeline/voice/tts.py`); captions still read "pesos". For any other doubtful word, offer short numbered clips of a real line | auto (tts.py), and measure or listen to each new take |
+| 1 Jan | Pepsi draft 3 approved ("i think im happy if you are"), thumbnail left to Claude (number 1), and yes to Sunday 3 January, 3pm | The silent mid-video subscribe sign is now the rule (docs/05 section 5) | auto (`check.py`) |
 | 1 Jan | "yes one short per long" | One Short for each long video, from Pepsi on (docs/05). Pepsi's script is in its brief, section 5 | count them before production |
 | 1 Jan | Three more voices for the long videos, "not necesarily for pepsi but we can always look for better" | Three to compare with James, same passage. James stays until the owner picks | ear (owner) |
 | 1 Jan | Shorts voice: the second-to-last one, the American | Drew reads every Short (docs/05). James stays for the long videos | ear (owner, on the $1 a day trial) |
@@ -15,7 +17,7 @@
 | 1 Jan | Stories can be about people and families too, for example the Rockefellers; look in more places for them | docs/18, "People and families" | judgement (one question, real people) |
 | 31 Dec | Shorts must stand out: "there is a decent amount of AI slop that all looks the same". Think massively outside the box; a catchy, fairly consistent theme that gets people hooked | New series, the Cash Machine: three wishes per Short, a running gag, a town that never gets repaired (`projects/shorts-lab/wish/README.md`). Draft 1 with the owner | eye and ear (owner) |
 | 31 Dec | Singapore, watched with their dad: interesting and good to look at, but a constant stream of information, without the feeling that "an important question was being answered or something was building up" | docs/13 section 0: one question that builds to an answer. Pepsi rebuilt round "who was really to blame?" (draft 3) | the outline's three notes per section, and the five "but/so" sentences |
-| 31 Dec | Shared YouTube's drop-off review of Singapore: 97.5% to 45.5% in the first minute, a dip around the spoken subscribe ask | Numbers and lessons in docs/22; applied to Pepsi draft 2 (story sooner after the sting, silent subscribe sign). Whether the silent sign becomes the rule is the owner's call | compare Pepsi's numbers with docs/22 |
+| 31 Dec | Shared YouTube's drop-off review of Singapore: 97.5% to 45.5% in the first minute, a dip around the spoken subscribe ask | Numbers and lessons in docs/22; applied to Pepsi draft 2 (story sooner after the sting, silent subscribe sign). The silent sign became the rule on 1 January | compare Pepsi's numbers with docs/22 |
 | 31 Dec | Perhaps a more energetic voice for the Shorts; still not 100% sold on James, but he fits the long videos better | Six voices to compare on the Shorts page (Axell, Ad, Verity, Liam, Drew, James a little quicker). Until the owner picks, no Short is narrated | ear (owner) |
 | 31 Dec | Pepsi script approved ("i trust in you with the video"), but "i dont love the thumnbnails, make sure they are consistent with old videos" | Every thumbnail follows the America, Dubai and Singapore look: a cinematic dusk scene, one subject, two to four huge white and yellow words. Compare side by side before showing (`make_thumbnails.py` writes `compare-with-earlier.jpg`) | eye |
 | 31 Dec | Keep "clear of labeling my content as AI" | Nothing in a video may pass for real footage if it was made with AI. From Pepsi on, the draft uses music by a person (CC BY), not AI-made | Pixabay `isAiGenerated`, manual |
@@ -46,7 +48,7 @@
 | 5 Dec | Fixed sign-off: "Subscribe to keep up with the latest money stories." | docs/05, docs/13 §1.7 | auto |
 | 5 Dec | Talk to the viewer, not like a documentary: react, relate it to their life, at the start and key moments | docs/13 §4 | ear |
 | 5 Dec | Don't overuse the title's hook word ("glitch") | Say it once, in the hook (docs/13 §4) | ear (count it) |
-| 23 Dec | Mid-video subscribe line: the same one in every video, short and dry. Picked D by ear: "If you're enjoying this, you could always subscribe. It'll be the cheapest thing you do all day." (replaces the 5 December wish for new words each time) | docs/05 §5; recording in pipeline/voice/fixed-lines | auto (`check.py` warns if it's missing) |
+| 23 Dec | Mid-video subscribe line: the same one in every video, short and dry. Picked D by ear: "If you're enjoying this, you could always subscribe. It'll be the cheapest thing you do all day." (replaces the 5 December wish for new words each time) | Replaced on 1 January 2027 by the silent sign (docs/05 section 5) | auto |
 | 5 Dec | Hard parts need help on screen (didn't follow the credit-rating part) | Picture or labelled graphic for every idea a viewer could lose; name cards, not logos (docs/05) | eye |
 | 5 Dec | Explain technical words, or use plain ones | docs/13 §4; jargon list | auto (lists jargon) + eye |
 | 5 Dec | Footage is judged by watching the draft, not from a picks sheet | Skip the veto sheet; pick footage and show it in the draft (docs/05) | n/a |
