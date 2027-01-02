@@ -78,6 +78,9 @@ def check_words(paras, label, long_form=True):
     # Chapter announcements (owner, 1 Dec 2026: one continuous story).
     chap = [s for s in sents if re.match(r"(part|chapter) (one|two|three|four|\d)\b", s.lower())]
     out("PASS" if not chap else "FAIL", "No chapter announcements" + "".join(f"\n          > {s}" for s in chap))
+    # No forced lesson (owner, 2 Jan 2027).
+    les = [s for s in sents if re.search(r"\b(there's|here's) (a|the|one) lesson\b|\blesson (in (it|this|that)|for (you|us|the rest))", s.lower())]
+    out("PASS" if not les else "WARN", "No forced lesson for the viewer (docs/13 section 1)" + "".join(f"\n          > {s}" for s in les))
     # No spoken ask mid-video (owner, 1 Jan 2027): a small silent sign instead. A warning, because earlier videos have one.
     if outro_rule:
         out("PASS" if SUBSCRIBE_LINE.lower() not in low else "WARN", "No spoken subscribe ask mid-video (docs/05 section 5: a silent sign instead)")

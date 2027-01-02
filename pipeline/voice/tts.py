@@ -18,7 +18,7 @@ Word timing: each spoken piece is force-aligned to its own text with PocketSphin
 dictionary (a name like "Ekofisk"), Whisper's word timestamps are used instead, and failing that an estimate.
 Every spoken piece is cached, so rebuilding or cutting a Short re-uses the audio already made.
 """
-import sys, os, re, json, argparse, hashlib, difflib
+import sys, os, re, json, argparse, hashlib, difflib, subprocess
 import numpy as np
 import soundfile as sf
 from scipy.signal import resample_poly
@@ -301,6 +301,7 @@ def main():
             v[k] = getattr(a, k)
     if "speed" not in v and "speed" in script:
         v["speed"] = script["speed"]
+    pace = float(v.pop("pace", 1))  # quicker or slower at the same pitch, applied after recording, so it costs no credits
     pauses = dict(script.get("pauses", {}))
     pauses.update(script.get("cuts", {}).get(a.cut, {}).get("pauses", {}))  # a Short can set tighter gaps of its own
     line_gap = pauses.get("line", script.get("lineGap", 0.35))
@@ -319,6 +320,15 @@ def main():
 
     eng = None
     def speak(text):
+        x, sr = recorded(text)
+        if pace != 1:
+            r = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-", "-af",
+                                f"rubberband=tempo={pace}:formant=preserved", "-f", "f32le", "-"],
+                               input=np.asarray(x, dtype=np.float32).tobytes(), capture_output=True, check=True)
+            x = np.frombuffer(r.stdout, dtype=np.float32).copy()
+        return x, sr
+
+    def recorded(text):
         nonlocal eng
         if eng is None:
             eng = engines.make(**v)

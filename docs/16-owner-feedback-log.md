@@ -6,6 +6,10 @@
 
 | Date | The owner's note | Rule now | Checked |
 |---|---|---|---|
+| 2 Jan | The last "pesos" in the finished Pepsi video was still wrong (9:30) | New takes of a doubtful word go to the owner's ear, every line of it, before the final render. Measurements passed this one | ear (owner), all lines on one page |
+| 2 Jan | "There's a lesson in this for you" before the outro is "a bit boring" and "a bit forced" | No forced lesson (docs/05, docs/13 section 1). Cut from Pepsi | `check.py` flags it |
+| 2 Jan | James "kind of sounds too slow" | Narration can be quickened at no cost (`"pace"` in `voice`, pipeline/README.md); the owner is picking the speed by ear | ear (owner) |
+| 2 Jan | Pepsi looked poor quality on YouTube while scheduled | YouTube had the full 1080p file. New version goes up at 1440p; compare | watch it on YouTube at the top quality |
 | 1 Jan | "Pesos" should be said "PAY-sos", not "PES-os". Picked clip 3 of four, "by far" | The narrator is given "pay-sohs" everywhere (`SAY_AS` in `pipeline/voice/tts.py`); captions still read "pesos". For any other doubtful word, offer short numbered clips of a real line | auto (tts.py), and measure or listen to each new take |
 | 1 Jan | Pepsi draft 3 approved ("i think im happy if you are"), thumbnail left to Claude (number 1), and yes to Sunday 3 January, 3pm | The silent mid-video subscribe sign is now the rule (docs/05 section 5) | auto (`check.py`) |
 | 1 Jan | "yes one short per long" | One Short for each long video, from Pepsi on (docs/05). Pepsi's script is in its brief, section 5 | count them before production |

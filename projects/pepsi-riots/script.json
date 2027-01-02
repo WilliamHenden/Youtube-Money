@@ -36,7 +36,7 @@
     "track": null
    },
    {
-    "at": "a-lesson",
+    "at": "a-trace",
     "track": "bittersweet"
    }
   ],
@@ -148,9 +148,6 @@
   "bottling": {
    "pixabay": 81241
   },
-  "bottling-2": {
-   "pixabay": 31325
-  },
   "telephone": {
    "pixabay": 257351
   },
@@ -195,12 +192,6 @@
   },
   "fence-night": {
    "pixabay": 28860
-  },
-  "page": {
-   "pixabay": 84007
-  },
-  "typing": {
-   "pixabay": 24527
   },
   "contract": {
    "pixabay": 198890
@@ -1806,52 +1797,6 @@
     {
      "say": "More than thirty years later, | the worst part of this story still doesn't have an ending.",
      "show": "More than *30 years later,* | the worst part of this story *still doesn't have an ending.*"
-    }
-   ]
-  },
-  {
-   "id": "a-lesson",
-   "template": "photo",
-   "tone": "navy",
-   "enter": "fade",
-   "props": {
-    "title": "Read the small print first",
-    "titleCue": "afirst",
-    "overlayUntil": "ajack",
-    "shots": [
-     {
-      "clip": "page"
-     },
-     {
-      "clip": "typing",
-      "cue": "aoffer"
-     },
-     {
-      "clip": "contract",
-      "cue": "apart"
-     },
-     {
-      "clip": "bottling-2",
-      "cue": "ajack"
-     }
-    ]
-   },
-   "lines": [
-    {
-     "say": "There's a lesson in it for the rest of us, | and it's in that security code.",
-     "show": "There's *a lesson* in it for the rest of us, | and it's in that *security code.*"
-    },
-    {
-     "say": "{aoffer}When somebody offers you a prize, a bonus or a guaranteed return, | the big number is always in the advert.",
-     "show": "When somebody offers you *a prize, a bonus or a guaranteed return,* | the big number is always *in the advert.*"
-    },
-    {
-     "say": "{apart}The part that decides whether you'll ever see the money is in the small print, | {afirst}so read that part first.",
-     "show": "The part that decides whether you'll ever see the money is in *the small print,* | so *read that part first.*"
-    },
-    {
-     "say": "{ajack}And remember that a jackpot can only be that big | because almost everybody loses.",
-     "show": "And remember that a jackpot can only be *that big* | because *almost everybody loses.*"
     }
    ]
   },

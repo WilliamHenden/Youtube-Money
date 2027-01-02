@@ -225,7 +225,7 @@ sc("w-theories", "icons", sound="none", props={"kicker": "Two answers to the rep
 sc("w-none", "notproven", major=True, sound="none", props={"kicker": "So who threw the grenades?", "cards": [{"who": "The protesters"}, {"who": "Pepsi's own company"}, {"who": "A rival drinks company"}],
         "stampCue": "wnone", "foot": "No conviction that we can find", "footCue": "wconv"}, lines=[
     L("As far as we can find, {wnone}none of those claims was ever proven, | and we couldn't find a record of {wconv}anyone being convicted of the killings.", "As far as we can find, *none of those claims* was ever proven, | and we couldn't find a record of *anyone being convicted* of the killings.", beat=1.0)])
-# ---------------- The answer, and the takeaway (music from a-lesson: Bittersweet) ----------------
+# ---------------- The answer (music from a-trace: Bittersweet) ----------------
 sc("c-2020", "quote", props={"kicker": "PepsiCo, 2020", "text": "…any pain and suffering our mistake caused the people of the Philippines.", "accent": "our mistake", "by": "What Pepsi's parent company said it deeply regretted", "cue": "cpain"}, lines=[
     L("In twenty twenty, Pepsi's parent company in America {cpain}said it deeply regretted | \"any pain and suffering our mistake caused the people of the Philippines.\"",
       "In *2020,* Pepsi's parent company in America said it deeply regretted | *\"any pain and suffering our mistake caused the people of the Philippines.\"*")])
@@ -235,11 +235,6 @@ sc("a-answer", "split", sound="none", props={"kicker": "Where the blame lies", "
     L("But as far as we can tell, {akill}nobody has been made to answer for the killings.", "But as far as we can tell, *nobody has been made to answer* for the killings.")])
 sc("w-ending", "photo", enter="fade", sound="none", props={"shots": [C("manila-post"), ]}, lines=[
     L("More than thirty years later, | the worst part of this story still doesn't have an ending.", "More than *30 years later,* | the worst part of this story *still doesn't have an ending.*")])
-sc("a-lesson", "photo", enter="fade", props={"title": "Read the small print first", "titleCue": "afirst", "overlayUntil": "ajack", "shots": [C("page"), C("typing", "aoffer"), C("contract", "apart"), C("bottling-2", "ajack")]}, lines=[
-    L("There's a lesson in it for the rest of us, | and it's in that security code.", "There's *a lesson* in it for the rest of us, | and it's in that *security code.*"),
-    L("{aoffer}When somebody offers you a prize, a bonus or a guaranteed return, | the big number is always in the advert.", "When somebody offers you *a prize, a bonus or a guaranteed return,* | the big number is always *in the advert.*"),
-    L("{apart}The part that decides whether you'll ever see the money is in the small print, | {afirst}so read that part first.", "The part that decides whether you'll ever see the money is in *the small print,* | so *read that part first.*"),
-    L("{ajack}And remember that a jackpot can only be that big | because almost everybody loses.", "And remember that a jackpot can only be *that big* | because *almost everybody loses.*")])
 sc("a-trace", "clip", enter="cut", props={"clip": "newspaper", "old": True, "start": 7, "move": "in", "caption": ILLUS}, lines=[
     L("As for Victoria Angelo, | the last trace of her we can find is that newspaper story from nineteen ninety-three.", "As for *Victoria Angelo,* | the last trace of her we can find is that newspaper story from *1993.*")])
 sc("a-dontknow", "photo", enter="fade", props={"shots": [P("manila-sunset"), C("boats", "aif2")]}, lines=[
@@ -255,10 +250,10 @@ sc("end", "end", props={"kicker": "Money Stories Forever", "title": "Subscribe t
 # There is no free footage of the 1992-93 events. Real Philippine shots: manila-*, cebu, trikes, boats, jeepneys, tricycles.
 # Riot, crowd and gate shots are from elsewhere, so they carry "Illustrative footage".
 CLIPS = {"riot-night": 423, "manila-dusk": 116681, "manila-hall": 298215, "manila-post": 298212, "boats": 278802, "pasig": 298216, "cebu": 380571, "trikes": 218362,
-         "wheel": 9058, "cola-pour": 79908, "cola-ice": 80136, "praying": 134931, "tv-static": 88738, "tv-glitch": 29552, "bottling": 81241, "bottling-2": 31325,
+         "wheel": 9058, "cola-pour": 79908, "cola-ice": 80136, "praying": 134931, "tv-static": 88738, "tv-glitch": 29552, "bottling": 81241,
          "telephone": 257351, "window-rain": 11722, "feet": 3627, "street-feet": 21782, "gate": 62382, "razor": 238392, "clock": 224421, "boardroom": 1191,
          "shadows": 42696, "crowd-above": 6387, "candle-red": 141825, "candle-out": 12659, "typewriter": 25834, "police-light": 7315,
-         "fence-night": 28860, "page": 84007, "typing": 24527, "contract": 198890, "newspaper": 2241}
+         "fence-night": 28860, "contract": 198890, "newspaper": 2241}
 PHOTOS = {"old-tv": 1844964, "cap-pile": 3762866, "caps-gold": 4457035, "caps-red": 298232, "wire-dusk": 5007566, "manila-shacks": 321674, "tricycles": 667795,
           "tv-dark": 538041, "jeepneys": 4951855, "jeepney-2": 4951856, "classroom": 2093744, "stilt-homes": 2582432, "manila-night": 79391, "manila-bay": 2309658,
           "protest-smoke": 6129239, "flag": 1195394, "manila-sunset": 1709394}
@@ -278,7 +273,7 @@ script = {
         {"at": "t-bill", "track": None},
         {"at": "w-suspects", "track": "lightless-dawn"},  # the cold open's music comes back for "who was behind it"
         {"at": "w-none", "track": None},
-        {"at": "a-lesson", "track": "bittersweet"}],
+        {"at": "a-trace", "track": "bittersweet"}],
       "rests": []},
     "pauses": {"line": 0.32, "scene": 0.7, "beat": 1.2},
     "leadIn": 0.5,

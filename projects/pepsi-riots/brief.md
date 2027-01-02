@@ -39,7 +39,7 @@
 | 5:27 | Fourteen years in court | The law clears Pepsi over the money | Five people are dead: whose fault was that? | The money was the small part |
 | 6:21 | Trucks, bombs, two grenades | Who died | Who threw them? | It's killing people |
 | 7:42 | The suspects, then the report on Pepsi's own company | Three theories, none proven | Is anyone to blame? | The accused might be the victim, or the other way round |
-| 8:31 | The answer, the lesson, Victoria | The mistake was Pepsi's; the killings are unproven | | |
+| 8:31 | The answer, Victoria | The mistake was Pepsi's; the killings are unproven | | |
 
 ## 3. Script draft 3 (31 December 2026; draft 1 approved the same day, changes in 3b)
 
@@ -134,8 +134,6 @@ As far as we can find, none of those claims was ever proven, and we couldn't fin
 In twenty twenty, Pepsi's parent company in America said it deeply regretted "any pain and suffering our mistake caused the people of the Philippines."
 
 So the mistake was Pepsi's, in its own words, and the courts said that it didn't owe anyone a million pesos for it. But as far as we can tell, nobody has been made to answer for the killings. More than thirty years later, the worst part of this story still doesn't have an ending.
-
-There's a lesson in it for the rest of us, and it's in that security code. When somebody offers you a prize, a bonus or a guaranteed return, the big number is always in the advert. The part that decides whether you'll ever see the money is in the small print, so read that part first. And remember that a jackpot can only be that big because almost everybody loses.
 
 As for Victoria Angelo, the last trace of her we can find is that newspaper story from nineteen ninety-three. We don't know if she ever took the five hundred pesos, or if she ever got her real house. But for one night in May, she was a millionaire. The trouble was, so was everybody else.
 
