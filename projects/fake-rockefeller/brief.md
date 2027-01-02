@@ -66,7 +66,7 @@ So who was he really, and what was he hiding? `[beat]`
 
 Sandra Boss met him at a party in New York in nineteen ninety-three. The theme was the board game Clue, so she was Miss Scarlet and he was Professor Plum. He said his name was Clark Rockefeller.
 
-It's one of the most famous names in the history of money, and the real Rockefellers made one of the biggest fortunes in the world out of oil.
+The real Rockefellers had made one of the biggest fortunes in the world out of oil.
 
 Sandra was studying at Harvard Business School, and she thought he was charming and very clever. He told her that he helped poor countries to sort out their debts. In nineteen ninety-five, they got married.
 
@@ -84,7 +84,7 @@ Other things about him were odd as well. The houses and the credit cards were al
 
 He told her that he needed privacy, because of his famous family. And when it's a Rockefeller telling you that, it makes perfect sense.
 
-But there's one more thing to keep in mind. In May nineteen ninety-four, around the time that he proposed to her, some builders near Los Angeles were digging a swimming pool in somebody's back garden. It would be another fourteen years before anybody connected that pool to Clark Rockefeller.
+But in May nineteen ninety-four, around the time that he proposed to her, some builders near Los Angeles were digging a swimming pool in somebody's back garden. It would be another fourteen years before anybody connected that pool to Clark Rockefeller.
 
 ### The divorce
 
