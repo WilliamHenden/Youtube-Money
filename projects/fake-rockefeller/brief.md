@@ -1,6 +1,6 @@
 # Video 6 (draft 1): The Fake Rockefeller's Deadly Secret
 
-> **Progress (1 January 2027):** topic picked by the owner ("if you like that one do it", "be really thoughtful for that topic"). Research, fact sheet and script draft 1 done. **Next:** the owner reads the script on https://claude.ai/artifact/DSYkkqshNKUbDhkH5CyKrs and picks a title. No voice recorded, no credits spent.
+> **Progress (1 January 2027):** topic picked by the owner ("if you like that one do it", "be really thoughtful for that topic"). Research, fact sheet and script draft 1 done. **Next:** the owner reads the script on https://claude.ai/artifact/DSYkkqshNKUbDhkH5CyKrs and picks a title. **2 January:** two slow lines trimmed, then recorded with James (8% quicker, 8 min 45 s, about 3,900 credits) because the owner prefers to listen: `make_script.py` writes `script.json` from section 3, and the takes are in `voice-cache/`. Keep the line splits and production reuses them for free. Not approved yet. Listening check: nothing wrong found by the recogniser; "Sohus" is said "SO-huss", and no source for its pronunciation was found.
 
 **Status: SCRIPT DRAFT 1, WAITING FOR THE OWNER'S APPROVAL.**
 
@@ -261,7 +261,7 @@ Sources, short names:
 
 ## 7. Checks done
 - **Independent fact check, 1 January 2027.** It couldn't open the court ruling or most news pages, so those rows rest on the main session's own reading of them. Its wording points were applied: no claim that he hid from cameras for twenty years, no claim that he chose the name in order to hide, "didn't offer a motive" instead of "couldn't say why", and "a jury found that he'd murdered John Sohus" instead of a claim about what the jury thought he was hiding.
-- `pipeline/check.py fake-rockefeller`: nothing failed. The silent subscribe sign is the rule since 1 January (docs/05 section 5). **2 January:** the viewer lesson was taken out of the ending after the owner called Pepsi's "a bit forced"; 1,645 words now, about 9:48.
+- `pipeline/check.py fake-rockefeller`: nothing failed. The silent subscribe sign is the rule since 1 January (docs/05 section 5). **2 January:** the viewer lesson was taken out of the ending after the owner called Pepsi's "a bit forced"; 1,625 words now; 8:45 as recorded.
 
 ## 8. Before production
 - Owner approves the script and the title.
