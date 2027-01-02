@@ -6,6 +6,7 @@
 
 | Date | The owner's note | Rule now | Checked |
 |---|---|---|---|
+| 2 Jan | $1 a day Short, draft 1: "a tiny bit too much waffle" and "slightly too boring of an animation", maybe "a little man taking a pound a day to the bank", but "not far off at all" | Draft 2: 72 words and 28 s (was 37 s); he carries his dollar to a bank that grows a floor for every $9,000. Rule in docs/05: something new happens in the picture on every line | eye (a picture every quarter second) + word count |
 | 2 Jan | Pepsi went up "without me giving a complete final approval" | The finished file is approved on the review page before any upload; a yes to a draft or a date isn't enough (`CLAUDE.md`, Uploading) | `yt_upload.py` asks for the approval note; manual |
 | 2 Jan | The last "pesos" in the finished Pepsi video was still wrong (9:30) | New takes of a doubtful word go to the owner's ear, every line of it, before the final render. Measurements passed this one | ear (owner), all lines on one page |
 | 2 Jan | James "kind of sounds too slow" | Narration can be quickened at no cost (`"pace"` in `voice`, pipeline/README.md); the owner picked 8% quicker by ear. Every long video with James uses `"pace": 1.08` (docs/05) | ear (owner) |

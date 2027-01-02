@@ -20,7 +20,7 @@ shared_read: 2026-12-22
 - **Singapore's viewer numbers are in** (31 Dec): 45.5% still watching at 0:56, then a long flat middle. Lessons: `docs/22-viewer-numbers.md`.
 - **Mid-video subscribe is a small silent sign** from Pepsi on (1 Jan), not a spoken line (docs/05 §5).
 - **Shorts voice and topics settled** (owner, 1 Jan): Drew reads the Shorts, James the long videos. Only ideas that spark real curiosity; the list is down to 24 to tick: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx
-- **Voice credits:** 15,430 left (2 Jan, after the Fake Rockefeller listening copy, which used about 3,900); next reset 17 January.
+- **Voice credits:** about 14,400 left (2 Jan, after draft 2 of the $1 a day Short); next reset 17 January.
 - Around 20 December: check the America thumbnail test and the click-through rates.
 
 ## Video queue
@@ -39,7 +39,7 @@ shared_read: 2026-12-22
 - published: Short: One Fire Made Singapore a Nation of Homeowners (20:00 UK; https://youtu.be/f-gNirHOfNg; on 2026-12-27)
 - published: Short: In Singapore, 20% of Your Pay Is Gone Before Payday (20:00 UK; https://youtu.be/DKKnCCImqjI; on 2026-12-29)
 - published: Short: In Singapore, Your Home Has an Expiry Date (20:00 UK; https://youtu.be/tumVowqDxwI; on 2027-01-01)
-- draft review: Short: $1 a Day for 50 Years (37 s, draft; first one in Drew's voice, the owner's own topic; `projects/shorts-lab/dollar/README.md`; since 2027-01-01)
+- draft review: Short: $1 a Day for 50 Years (draft 2: 28 s, tighter script, he takes a dollar a day to a bank that grows; draft 1 was "not far off at all" but a bit too wordy and a bit boring to look at; `projects/shorts-lab/dollar/README.md`; since 2027-01-02)
 - draft review: Short: The Cash Machine, wishes 1 to 3: a billion dollars (39 s, half-resolution draft; new series format; `projects/shorts-lab/wish/README.md`; since 2026-12-31)
 - draft review: The Pepsi Riots: A Deadly Jackpot (new finished version, 8:48, waiting for the owner's final yes; not uploaded; https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW; since 2027-01-02; due 2027-01-03)
 - scripting: The Fake Rockefeller's Deadly Secret (video 6; script draft 1 with the owner to read: https://claude.ai/artifact/DSYkkqshNKUbDhkH5CyKrs; listening copy with the owner, 8 min 45 s, since reading it isn't for them; the recording is reused if approved; since 2027-01-01)
@@ -52,7 +52,7 @@ shared_read: 2026-12-22
 - After the final yes: Claude uploads and schedules the new one; the owner adds its end screen (Subscribe, plus "Best for viewer").
 - After 3 January: compare Pepsi's drop-off and audience with Singapore's (`docs/22-viewer-numbers.md`).
 - Owner: pick the narrator for the Fake Rockefeller from five 20-second clips (in its project thread). The script "sounds good" (2 Jan); no re-record or video until the voice is picked. Script: https://claude.ai/artifact/DSYkkqshNKUbDhkH5CyKrs
-- Shorts: once the owner has reacted to the $1 a day trial, record and render Pepsi's one Short (script in `projects/pepsi-riots/brief.md` section 5; one Short per long video from now on, owner 1 Jan).
+- Shorts: once the owner is happy with draft 2 of the $1 a day Short, record and render Pepsi's one Short in the same style (script in `projects/pepsi-riots/brief.md` section 5; one Short per long video from now on, owner 1 Jan).
 - Owner, no rush: pick a long-video voice, James or one of three new ones, on the Shorts page (`projects/voice-compare/make.py`).
 - Owner: watch the $1 a day Short on the review page and tick the ideas to make next: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx (the Cash Machine was "okay", so it's paused)
 - First Short after Singapore: test one directed line against a natural one, owner picks by ear (docs/13, "Directed lines").
