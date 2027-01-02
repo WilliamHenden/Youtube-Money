@@ -6,6 +6,10 @@
 
 | Date | The owner's note | Rule now | Checked |
 |---|---|---|---|
+| 2 Jan | Pepsi went up "without me giving a complete final approval" | The finished file is approved on the review page before any upload; a yes to a draft or a date isn't enough (`CLAUDE.md`, Uploading) | `yt_upload.py` asks for the approval note; manual |
+| 2 Jan | The last "pesos" in the finished Pepsi video was still wrong (9:30) | New takes of a doubtful word go to the owner's ear, every line of it, before the final render. Measurements passed this one | ear (owner), all lines on one page |
+| 2 Jan | James "kind of sounds too slow" | Narration can be quickened at no cost (`"pace"` in `voice`, pipeline/README.md); the owner picked 8% quicker by ear. Every long video with James uses `"pace": 1.08` (docs/05) | ear (owner) |
+| 2 Jan | Pepsi looked poor quality on YouTube while scheduled | YouTube had the full 1080p file. New version goes up at 1440p; compare | watch it on YouTube at the top quality |
 | 2 Jan | The "there's a lesson in this for you" bit before the outro is "a bit boring sometimes" and "a bit forced": a crazy story doesn't need life advice | A lesson is optional, only when it's useful and natural (docs/13, docs/05). Taken out of the Fake Rockefeller script | read the last 90 seconds aloud: would a viewer actually use the advice? |
 | 2 Jan | James is too "up and down": a narration should be consistent, with emphasis only when something is really interesting. Perhaps slowly move away from James. The Fake Rockefeller "script sounds good" | Older ElevenLabs model with high stability measures about a third steadier (`projects/voice-compare/even-delivery.md`). Voice pick with the owner | measure the pitch movement, then ear (owner) |
 | 2 Jan | Can't be bothered to read scripts; would rather listen on the go | New scripts go to the owner as an audio file read by the narrator (`make_script.py` in `projects/fake-rockefeller/`), with the text as a back-up. The same recording is used in the video, so it costs nothing extra unless lines change | send the audio before asking for script approval |

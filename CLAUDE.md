@@ -103,7 +103,7 @@ The task, in order:
 
 ### Uploading to YouTube (23 December 2026)
 - `tools/yt_upload.py` uploads finished videos and Shorts as private or scheduled. Read the top of the file first. What to upload is in `projects/<id>/upload.json` (write one for each new video, from `packaging.md` and `shorts.md`).
-- **Upload only when the owner has said yes, in words, to that video and its date.** Nothing goes straight to public. Commit `uploaded.json` and update `STATUS.md` right after each upload.
+- **Upload only after the owner has approved the finished file itself (owner, 2 January 2027).** An earlier yes to the script, a draft or a date doesn't count. Put the finished version on the review page, ask "is this final, and shall I schedule it for <date>?", and wait for a clear yes to both. Any change after that needs a new yes. Nothing goes straight to public. Commit `uploaded.json` and update `STATUS.md` right after each upload.
 - It needs the key `YOUTUBE_KEY_MONEYSTORIESFOREVER` in the cloud environment (the owner makes it on the HQ dashboard; a new session picks it up). Never print it or ask for it in the chat.
 - The owner still does two things in YouTube Studio, because no API exists: the end screen (can be done while the video is scheduled) and each Short's related video (only once the main video is public or unlisted). No A/B tests of thumbnails or titles unless the owner asks: show the options and let them pick (26 December).
 - Google's audit isn't needed (rule dropped 2 November 2026). The first real upload worked (Singapore, 26 December) and went public on time (27 December). The tool can't change a video after uploading, so settle the dates first. It reads the settings back after each upload and lists any that differ.

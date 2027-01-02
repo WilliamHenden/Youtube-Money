@@ -77,6 +77,7 @@ Music level is `"music": { "underVoice": 22 }` (bigger is quieter). A long video
 - `"beat": 1.3` on a line, or `[beat]` / `[beat 1.3]` inside `say`: a held silence. Music and effects drop out, and the picture holds until the next word. This is the question → beat → payoff device. Use it 3 or 4 times a video.
 - `"pause": 0.8` on a line: a plain longer gap. Music keeps playing.
 - `"hold": 3` on a scene with no lines: a silent scene (title card, subscribe moment, end card).
+- `"pace": 1.08` inside `"voice"` makes the narrator 8% quicker at the same pitch. It works on recordings already made, so it costs no credits.
 - The script's `"pauses": {"line", "scene", "beat"}` set the default gaps; a cut can set its own (`"pauses"` inside the cut), so a Short can run tighter than the long video.
 
 **Scenes**

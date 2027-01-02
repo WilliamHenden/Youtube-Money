@@ -3,19 +3,19 @@ channel: Money Stories Forever
 handle: "@MoneyStoriesForever"
 repo: https://github.com/WilliamHenden/Youtube-Money
 ideas: docs/18-video-ideas.md
-updated: 2027-01-01
+updated: 2027-01-02
 shared_read: 2026-12-22
 ---
 # Money Stories Forever: status
 
 *Read by the owner's YouTube HQ dashboard. Keep it short. Every session in this repo updates it when a video changes stage, the next step changes, or an idea is added. Queue lines use the form `- stage: Title (note)`, with stage one of: idea, scripting, script approved, in production, draft review, scheduled, published. In the note, separated by `;`: `since YYYY-MM-DD` when the stage changed, `due YYYY-MM-DD`, `on YYYY-MM-DD` for scheduled or published dates, `review: path, path` for files the owner should check. Each Short gets its own line, title starting `Short:`. Owner tasks under Next steps start `- Owner:` (HQ, 10 December).*
 
-## Now (1 January)
-- **Pepsi is uploaded and scheduled** for **Sun 3 Jan, 15:00 UK** (owner approved the video and the date, 1 Jan): https://youtu.be/4WOF46vFNtQ. Thumbnail 1, "pesos" said "PAY-sohs", settings read back correct.
+## Now (2 January)
+- **Pepsi's new finished version is with the owner for a final yes** (2 Jan): last "pesos" fixed, James 8% quicker, forced lesson cut, 1440p, 8:48. On https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW. Nothing is uploaded until the owner says it's final and agrees Sun 3 Jan, 15:00 UK. The old upload (https://youtu.be/4WOF46vFNtQ) is still scheduled for that same time (checked on YouTube, 2 Jan), so **the owner must delete it**.
 - **Norway, America and Dubai are all out, with their Shorts** (checked on YouTube, 22 Dec). Dubai's thumbnails are on Test & Compare.
 - **Claude uploads to YouTube**: `tools/yt_upload.py`. Proven end to end with Singapore, including going public on time (27 Dec).
 - **Finished videos are approved on one page** (23 Dec): https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW (how it works: `docs/review-page/README.md`).
-- **Singapore is out** (public Sun 27 Dec 15:00 UK, on time). Its three Shorts are all uploaded and scheduled on the dates the owner approved: fire and payday are out (checked on YouTube, 30 Dec), 99-year goes out Fri 1 Jan 20:00. The video passed 2,000 views in two days, the channel's best start.
+- **Singapore is out** (public Sun 27 Dec 15:00 UK, on time). Its three Shorts are all uploaded and scheduled on the dates the owner approved: fire and payday are out (checked on YouTube, 30 Dec), 99-year went out Fri 1 Jan (checked on YouTube, 2 Jan). The video passed 2,000 views in two days, the channel's best start.
 - **Shorts have one house style now** (owner, 31 Dec): the penny 3D look, the same little man, a question first, then a loop (docs/05). New page with the fixed penny Short, matching opening pictures and eleven scripts: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx (list: `docs/21-shorts-ideas.md`).
 - **Singapore's viewer numbers are in** (31 Dec): 45.5% still watching at 0:56, then a long flat middle. Lessons: `docs/22-viewer-numbers.md`.
 - **Mid-video subscribe is a small silent sign** from Pepsi on (1 Jan), not a spoken line (docs/05 §5).
@@ -38,16 +38,18 @@ shared_read: 2026-12-22
 - published: Singapore Made Everyone a Homeowner. There's a Catch. (https://youtu.be/8q-HOqIXSCY; on 2026-12-27)
 - published: Short: One Fire Made Singapore a Nation of Homeowners (20:00 UK; https://youtu.be/f-gNirHOfNg; on 2026-12-27)
 - published: Short: In Singapore, 20% of Your Pay Is Gone Before Payday (20:00 UK; https://youtu.be/DKKnCCImqjI; on 2026-12-29)
-- scheduled: Short: In Singapore, Your Home Has an Expiry Date (20:00 UK; https://youtu.be/tumVowqDxwI; on 2027-01-01)
+- published: Short: In Singapore, Your Home Has an Expiry Date (20:00 UK; https://youtu.be/tumVowqDxwI; on 2027-01-01)
 - draft review: Short: $1 a Day for 50 Years (37 s, draft; first one in Drew's voice, the owner's own topic; `projects/shorts-lab/dollar/README.md`; since 2027-01-01)
 - draft review: Short: The Cash Machine, wishes 1 to 3: a billion dollars (39 s, half-resolution draft; new series format; `projects/shorts-lab/wish/README.md`; since 2026-12-31)
-- scheduled: The Pepsi Riots: A Deadly Jackpot (15:00 UK; https://youtu.be/4WOF46vFNtQ; on 2027-01-03)
+- draft review: The Pepsi Riots: A Deadly Jackpot (new finished version, 8:48, waiting for the owner's final yes; not uploaded; https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW; since 2027-01-02; due 2027-01-03)
 - scripting: The Fake Rockefeller's Deadly Secret (video 6; script draft 1 with the owner to read: https://claude.ai/artifact/DSYkkqshNKUbDhkH5CyKrs; listening copy with the owner, 8 min 45 s, since reading it isn't for them; the recording is reused if approved; since 2027-01-01)
 - idea: Japan's debt, the test of "owing yourself" (ranked 3rd)
 - idea: Zimbabwe's $100 trillion note (ranked 4th)
 
 ## Next steps
-- Owner, in YouTube Studio: add the end screen to the Pepsi video (Subscribe, plus a video set to "Best for viewer"); it can be done now, while it's scheduled: https://studio.youtube.com/video/4WOF46vFNtQ/edit
+- Owner: watch the new Pepsi video and say whether it's final and OK for Sun 3 Jan, 15:00 UK: https://claude.ai/artifact/GGXPmRDayUNuZRAWoqyrxW
+- Owner, in YouTube Studio, before Sun 3 Jan 15:00: delete the old Pepsi upload: https://studio.youtube.com/video/4WOF46vFNtQ/edit
+- After the final yes: Claude uploads and schedules the new one; the owner adds its end screen (Subscribe, plus "Best for viewer").
 - After 3 January: compare Pepsi's drop-off and audience with Singapore's (`docs/22-viewer-numbers.md`).
 - Owner: pick the narrator for the Fake Rockefeller from five 20-second clips (in its project thread). The script "sounds good" (2 Jan); no re-record or video until the voice is picked. Script: https://claude.ai/artifact/DSYkkqshNKUbDhkH5CyKrs
 - Shorts: once the owner has reacted to the $1 a day trial, record and render Pepsi's one Short (script in `projects/pepsi-riots/brief.md` section 5; one Short per long video from now on, owner 1 Jan).
