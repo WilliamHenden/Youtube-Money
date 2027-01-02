@@ -40,7 +40,7 @@
 | 6:05 | Wall Street, the truck, the detective | The Rockefeller name was a place to hide | What did he do? | Every odd habit turns out to have a reason |
 | 7:30 | **The pool** (about 75%) | John was buried behind the lodger's guest house | Can anyone prove who did it? | His face was on television the year he married |
 | 8:05 | The trial and verdict | Guilty | Why, and where's Linda? | |
-| 9:00 | The answer, the lesson, Linda | | | |
+| 9:00 | The answer, then Linda (no lesson for the viewer: owner, 2 January) | | | |
 
 **In five "but" and "so" sentences:** Sandra married a Rockefeller, but he had no money and wouldn't say why. So she hired an investigator, but there was no record of him at all. So he took the settlement and then their daughter, but a fingerprint gave away his real name. So the police could finally connect him to a couple who'd vanished in 1985, but one of them had already been found under the lawn. So he went on trial, but he has never said what happened to the other.
 
@@ -146,11 +146,11 @@ But two plastic shopping bags had been buried with John, and they came from two 
 
 The jury took about six hours, and they found him guilty of first-degree murder. He was given twenty-seven years to life. `[beat]`
 
-### The answer, and the takeaway
+### The answer
 
 So Clark Rockefeller was really Christian Gerhartsreiter, and a jury found that he'd murdered John Sohus. An appeal court said that his lies had kept him from being arrested for twenty-six years. He's always said that he didn't do it, and he's never been charged over Linda.
 
-For nearly twenty years, he lived on other people's money, and hardly anybody checked. They weren't stupid. He'd just picked a name that made it feel rude to ask. But if somebody tells you that they're rich, and it's your name on all the bills, it isn't rude to check. And whoever looks after the money in your house, make sure that you can always get into the account yourself.
+For nearly twenty years, he lived on other people's money, and hardly anybody checked. They weren't stupid. He'd just picked a name that made it feel rude to ask.
 
 As for Linda, she's still missing. At the sentencing, John's sister stood up in court and asked him, "What happened to Linda?" More than forty years after she disappeared, we still don't know.
 
@@ -261,9 +261,9 @@ Sources, short names:
 
 ## 7. Checks done
 - **Independent fact check, 1 January 2027.** It couldn't open the court ruling or most news pages, so those rows rest on the main session's own reading of them. Its wording points were applied: no claim that he hid from cameras for twenty years, no claim that he chose the name in order to hide, "didn't offer a motive" instead of "couldn't say why", and "a jury found that he'd murdered John Sohus" instead of a claim about what the jury thought he was hiding.
-- `pipeline/check.py fake-rockefeller`: nothing failed. The missing fixed subscribe line is deliberate (section 5).
+- `pipeline/check.py fake-rockefeller`: nothing failed. The silent subscribe sign is the rule since 1 January (docs/05 section 5). **2 January:** the viewer lesson was taken out of the ending after the owner called Pepsi's "a bit forced"; 1,645 words now, about 9:48.
 
 ## 8. Before production
-- Owner approves the script, the title and the plan for the subscribe sign.
+- Owner approves the script and the title.
 - Ask about a proper licence for any real photo of him or the couple. Without one, name cards.
 - Run the search in row 47 again on the day of upload.

@@ -4,7 +4,7 @@
 
 ## 1. Channel direction (decisions so far)
 
-- **Theme:** business explainers. Self-improvement comes in as the takeaway of each video ("what this teaches you about money, work or decisions"), not as standalone motivation videos.
+- **Theme:** business explainers. Self-improvement comes in as the takeaway of each video ("what this teaches you about money, work or decisions"), not as standalone motivation videos. **Since 2 January 2027 (owner) the takeaway is optional:** leave it out when it would feel forced (docs/13).
 - **Format:** long-form videos of 8+ minutes, each also producing vertical Shorts.
 - **The Shorts house style (owner, 31 December 2026; replaces the older Shorts rules below wherever they differ).** Every new Short, including the one that goes with a long video, looks and works the same, so viewers recognise it in the feed and on the channel page:
   - The polished toy-like 3D look of the penny demo (`projects/shorts-lab/penny3d/`), with the same little man playing every part in costume. No paper stickmen.
@@ -58,7 +58,7 @@ The demo's weakness was the story, not the look. Viewers said "I already knew th
 | ~3:00 | **Re-hook** | Restate the bigger question with higher stakes. Retention commonly dips here. |
 | 3:00–5:30 | **Act 2: how it really works** | The mechanism, step by step. Second mini-payoff. Include a setback, a rival or a counter-argument. |
 | 5:30–7:15 | **Act 3: the main payoff** | The answer the viewer came for, delivered as question → beat → payoff, with the video's strongest visual. |
-| 7:15–7:50 | **The answer and takeaway** | Answer the opening hook's question plainly, summing up the whole video in a few sentences, then the one lesson for the viewer. This is where the lesson lives, never in the outro. |
+| 7:15–7:50 | **The answer and takeaway** | Answer the opening hook's question plainly, summing up the whole video in a few sentences. Add a lesson for the viewer only if it comes naturally (owner, 2 January 2027); otherwise end on the story. If there is one, it goes here, never in the outro. |
 | 7:50–8:10 | **Lead-out (outro)** | The channel's fixed ending (owner, 5 December 2026): "Thanks for watching.", a held pause, then "Subscribe to keep up with the latest money stories." over the end screen. The same words every video, so James voices it once and it costs nothing after. No lesson, no recap. End screen: a Subscribe element plus a video element set to "Best for viewer" (YouTube picks one of the channel's videos). |
 
 **Audio first (owner, 17 November 2026).** Some viewers only listen, so the narration is close to continuous and the video must make sense with the screen off. Scripted pauses are about a second; the only longer gap is the three-second intro sting, which has music. A silence of five to ten seconds is allowed only where the picture is strong enough to carry it, and the default is not to have one.
