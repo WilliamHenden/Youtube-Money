@@ -1,0 +1,589 @@
+{
+ "id": "fake-rockefeller",
+ "title": "The Fake Rockefeller's Deadly Secret",
+ "channel": "MONEY STORIES FOREVER",
+ "status": "Listening copy of script draft 1 (voice only). Not approved yet.",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice": "GrVxA7Ub86nJH91Viyiv",
+  "model": "eleven_v4",
+  "pace": 1.08
+ },
+ "pauses": {
+  "line": 0.32,
+  "scene": 0.55,
+  "beat": 1.2
+ },
+ "leadIn": 0.5,
+ "tail": 1.0,
+ "scenes": [
+  {
+   "id": "hook-1",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "In the summer of two thousand and eight, the FBI was hunting for a man called Clark Rockefeller."
+    },
+    {
+     "say": "He'd snatched his own daughter off a street in Boston, and he'd turned his divorce money into gold coins."
+    }
+   ]
+  },
+  {
+   "id": "hook-2",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "But when people looked into his past, he didn't seem to have one."
+    },
+    {
+     "say": "His ex-wife had paid for everything for twelve years, and even she didn't know his real name."
+    }
+   ]
+  },
+  {
+   "id": "hook-3",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "Part of the answer had already been dug up, on the other side of the country, in a hole that was meant to be a swimming pool."
+    }
+   ]
+  },
+  {
+   "id": "hook-4",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "So who was he really, and what was he hiding?",
+     "beat": 1.2
+    }
+   ]
+  },
+  {
+   "id": "ident",
+   "template": "placeholder",
+   "hold": 3.2
+  },
+  {
+   "id": "the-name-1",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "Sandra Boss met him at a party in New York in nineteen ninety-three."
+    },
+    {
+     "say": "The theme was the board game Clue, so she was Miss Scarlet and he was Professor Plum. He said his name was Clark Rockefeller."
+    }
+   ]
+  },
+  {
+   "id": "the-name-2",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "The real Rockefellers had made one of the biggest fortunes in the world out of oil."
+    }
+   ]
+  },
+  {
+   "id": "the-name-3",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "Sandra was studying at Harvard Business School, and she thought he was charming and very clever."
+    },
+    {
+     "say": "He told her that he helped poor countries to sort out their debts. In nineteen ninety-five, they got married."
+    }
+   ]
+  },
+  {
+   "id": "the-name-4",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "After that, the charm wore off, and the bills were all hers."
+    },
+    {
+     "say": "Sandra ended up earning more than a million dollars a year."
+    },
+    {
+     "say": "He didn't bring in anything, because he said that asking to be paid was beneath the dignity of a Rockefeller."
+    }
+   ]
+  },
+  {
+   "id": "the-name-5",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "He did have an art collection, and she believed it was worth a billion dollars."
+    },
+    {
+     "say": "When money got tight, it annoyed her that he wouldn't sell a painting or two."
+    },
+    {
+     "say": "Years later, it came out that they were fakes."
+    }
+   ]
+  },
+  {
+   "id": "the-name-6",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "And even though she earned the money, he was the one who controlled it."
+    },
+    {
+     "say": "She signed blank cheques for him to fill in, and she didn't have the passwords to their bank accounts."
+    },
+    {
+     "say": "\"The defendant spent all of the money,\" she told a court. \"There were no savings.\""
+    }
+   ]
+  },
+  {
+   "id": "the-name-7",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "She said that she was afraid to leave. He got angry and threatening whenever she brought it up, and he told her that she'd lose her daughter."
+    }
+   ]
+  },
+  {
+   "id": "the-habits-1",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "Other things about him were odd as well. The houses and the credit cards were always in her name, and never in his."
+    },
+    {
+     "say": "When airlines started asking passengers for identification, he stopped flying."
+    },
+    {
+     "say": "When a photographer spotted him at a smart party, he hissed, \"You will not take my picture,\" and disappeared into the crowd."
+    },
+    {
+     "say": "He said that he hated California, and he refused to set foot in Connecticut."
+    }
+   ]
+  },
+  {
+   "id": "the-habits-2",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "He told her that he needed privacy, because of his famous family."
+    },
+    {
+     "say": "And when it's a Rockefeller telling you that, it makes perfect sense."
+    }
+   ]
+  },
+  {
+   "id": "the-habits-3",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "But in May nineteen ninety-four, around the time that he proposed to her, some builders near Los Angeles were digging a swimming pool in somebody's back garden."
+    },
+    {
+     "say": "It would be another fourteen years before anybody connected that pool to Clark Rockefeller."
+    }
+   ]
+  },
+  {
+   "id": "the-divorce-1",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "By two thousand and seven, Sandra was getting a divorce, and she'd hired a private investigator."
+    },
+    {
+     "say": "He couldn't find a single record of her husband from before nineteen ninety-three."
+    },
+    {
+     "say": "\"I hired private investigators,\" Sandra said later, \"who told me they couldn't tell me who I was married to.\""
+    }
+   ]
+  },
+  {
+   "id": "the-divorce-2",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "Instead of proving who he was, her husband offered her a deal."
+    },
+    {
+     "say": "She could have full custody of their daughter, if she gave him a million dollars."
+    },
+    {
+     "say": "They settled on eight hundred thousand, and he turned most of it into gold."
+    }
+   ]
+  },
+  {
+   "id": "the-divorce-3",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "Then, in July two thousand and eight, he came to Boston for his first supervised visit."
+    },
+    {
+     "say": "He put his daughter into a waiting car and told the driver to go, while a social worker was still holding on to the door."
+    }
+   ]
+  },
+  {
+   "id": "the-hunt-1",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "For days, the FBI kept running into dead ends."
+    },
+    {
+     "say": "Then an estate agent in Baltimore saw his face in the news, and she realised that she'd just sold him a house."
+    },
+    {
+     "say": "He'd told her that he was a ship's captain called Chip Smith."
+    }
+   ]
+  },
+  {
+   "id": "the-hunt-2",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "To get him outside, the FBI had the local marina ring him up and tell him that his boat was sinking."
+    },
+    {
+     "say": "He came hurrying out, and his daughter was found inside, safe and well."
+    }
+   ]
+  },
+  {
+   "id": "the-hunt-3",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "Even then, he swore that he was Clark Rockefeller."
+    },
+    {
+     "say": "But he'd left a fingerprint on a wine glass, and it matched some immigration papers from the early nineteen eighties."
+    },
+    {
+     "say": "His real name was Christian Gerhartsreiter. He came from an ordinary family in a small German town, and he'd arrived in America as a student when he was seventeen."
+    }
+   ]
+  },
+  {
+   "id": "the-hunt-4",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "So now they had a name, but it didn't explain very much."
+    },
+    {
+     "say": "Plenty of people change their name. They don't spend twenty years keeping it off every piece of paper, or refuse to set foot in Connecticut.",
+     "beat": 1.2
+    }
+   ]
+  },
+  {
+   "id": "john-and-linda-1",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "Back in nineteen eighty-five, two people had known him by a different name."
+    },
+    {
+     "say": "John and Linda Sohus were a young married couple who lived near Los Angeles, in a wealthy suburb called San Marino."
+    },
+    {
+     "say": "John was good with computers, and Linda worked in a bookshop and painted unicorns."
+    }
+   ]
+  },
+  {
+   "id": "john-and-linda-2",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "They were short of money, so they were living with John's mother."
+    },
+    {
+     "say": "But that January, Linda had sold some paintings, they'd bought a new pickup truck, and they were planning to find a place of their own."
+    }
+   ]
+  },
+  {
+   "id": "john-and-linda-3",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "John's mother had a lodger, who lived in the guest house behind her home."
+    },
+    {
+     "say": "He said he was Christopher Chichester, the thirteenth Baronet, and he had a business card with a crest on it."
+    },
+    {
+     "say": "Linda thought he was creepy, so she kept away from him."
+    }
+   ]
+  },
+  {
+   "id": "john-and-linda-4",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "In February, John and Linda told their friends that they were off to New York, about a top secret job with the government."
+    },
+    {
+     "say": "They said they'd be back in two weeks. Nobody who knew them ever saw them again."
+    }
+   ]
+  },
+  {
+   "id": "john-and-linda-5",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "That spring, a few people got postcards from France with their names on."
+    },
+    {
+     "say": "But there's no record that either of them ever had a passport."
+    },
+    {
+     "say": "Linda loved her cats, and she'd never gone back to collect them from the kennels."
+    },
+    {
+     "say": "John was diabetic, and his insulin was still in the bathroom.",
+     "beat": 1.2
+    }
+   ]
+  },
+  {
+   "id": "the-hiding-place-1",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "The police came and spoke to the lodger. Within a few weeks, he was gone as well, and so was the couple's truck."
+    }
+   ]
+  },
+  {
+   "id": "the-hiding-place-2",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "He turned up in Connecticut, and he talked his way into Wall Street."
+    },
+    {
+     "say": "He was calling himself Christopher Crowe Mountbatten now, like the Queen's relatives, and one firm put him in charge of selling bonds, which are loans to big companies."
+    },
+    {
+     "say": "A man who worked under him said that he was hired simply because of his name, and that he never sold a single one."
+    }
+   ]
+  },
+  {
+   "id": "the-hiding-place-3",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "Then he gave the truck to a friend. When the friend tried to register it, it led the police to Connecticut, and in nineteen eighty-eight a detective started asking for him."
+    }
+   ]
+  },
+  {
+   "id": "the-hiding-place-4",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "The detective never got to meet him. He told his girlfriend that it wasn't a real policeman, and that his life was in danger."
+    },
+    {
+     "say": "He walked out of his job, he changed the colour of his hair, and he shredded the rubbish."
+    },
+    {
+     "say": "Every bill went in her name, and so did his credit card."
+    },
+    {
+     "say": "But the name printed on that card was a new one. It was Clark Rockefeller.",
+     "beat": 1.2
+    }
+   ]
+  },
+  {
+   "id": "the-hiding-place-5",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "So one of the most famous names in America was also a very good place to hide."
+    },
+    {
+     "say": "Nobody asks a Rockefeller to prove that he's rich."
+    },
+    {
+     "say": "And if he won't have his picture taken, people call it privacy."
+    }
+   ]
+  },
+  {
+   "id": "the-pool-1",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "And that brings us back to the swimming pool."
+    },
+    {
+     "say": "It was being dug in San Marino, at the house where John and Linda used to live."
+    },
+    {
+     "say": "On the fourth of May nineteen ninety-four, about three feet down, the builders hit a container, and there were human remains inside.",
+     "beat": 1.2
+    }
+   ]
+  },
+  {
+   "id": "the-pool-2",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "It was John Sohus. He'd been beaten to death, and he'd been buried just behind the guest house where the lodger lived."
+    }
+   ]
+  },
+  {
+   "id": "the-pool-3",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "The police wanted to talk to that lodger. In nineteen ninety-five, a television programme showed his photo to millions of people, and even gave his real name."
+    },
+    {
+     "say": "Nobody rang in with a tip. And that October, he married Sandra Boss.",
+     "beat": 1.2
+    }
+   ]
+  },
+  {
+   "id": "the-trial-1",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "In the end, it was the kidnapping that gave him away."
+    },
+    {
+     "say": "In twenty thirteen, Christian Gerhartsreiter went on trial for the murder of John Sohus."
+    }
+   ]
+  },
+  {
+   "id": "the-trial-2",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "It wasn't a simple case. There was no DNA to link him to it, nobody had seen it happen, and the prosecution didn't offer a motive."
+    },
+    {
+     "say": "His lawyers told the jury that he was a liar but not a killer, and they blamed Linda."
+    }
+   ]
+  },
+  {
+   "id": "the-trial-3",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "But two plastic shopping bags had been buried with John, and they came from two university bookshops."
+    },
+    {
+     "say": "One was in Milwaukee, and the other was in Los Angeles."
+    },
+    {
+     "say": "The lodger had studied at the first one, and he'd been going to film classes at the second."
+    }
+   ]
+  },
+  {
+   "id": "the-trial-4",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "The jury took about six hours, and they found him guilty of first-degree murder. He was given twenty-seven years to life.",
+     "beat": 1.2
+    }
+   ]
+  },
+  {
+   "id": "the-answer-1",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "So Clark Rockefeller was really Christian Gerhartsreiter, and a jury found that he'd murdered John Sohus."
+    },
+    {
+     "say": "An appeal court said that his lies had kept him from being arrested for twenty-six years."
+    },
+    {
+     "say": "He's always said that he didn't do it, and he's never been charged over Linda."
+    }
+   ]
+  },
+  {
+   "id": "the-answer-2",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "For nearly twenty years, he lived on other people's money, and hardly anybody checked."
+    },
+    {
+     "say": "They weren't stupid. He'd just picked a name that made it feel rude to ask."
+    }
+   ]
+  },
+  {
+   "id": "the-answer-3",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "As for Linda, she's still missing. At the sentencing, John's sister stood up in court and asked him, \"What happened to Linda?\""
+    },
+    {
+     "say": "More than forty years after she disappeared, we still don't know."
+    }
+   ]
+  },
+  {
+   "id": "the-answer-4",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "On the last day that her mother saw her, the two of them made plans to go and see Cats together, as soon as she got back."
+    }
+   ]
+  },
+  {
+   "id": "outro-1",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "Thanks for watching.",
+     "beat": 1.2
+    }
+   ]
+  },
+  {
+   "id": "outro-2",
+   "template": "placeholder",
+   "lines": [
+    {
+     "say": "Subscribe to keep up with the latest money stories."
+    }
+   ]
+  }
+ ]
+}
