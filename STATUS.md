@@ -49,7 +49,7 @@ shared_read: 2026-12-22
 ## Next steps
 - Owner, in YouTube Studio: add the end screen to the Pepsi video (Subscribe, plus a video set to "Best for viewer"); it can be done now, while it's scheduled: https://studio.youtube.com/video/4WOF46vFNtQ/edit
 - After 3 January: compare Pepsi's drop-off and audience with Singapore's (`docs/22-viewer-numbers.md`).
-- Owner: listen to the Fake Rockefeller script (audio file in its project thread), pick a title, and approve it or ask for changes: https://claude.ai/artifact/DSYkkqshNKUbDhkH5CyKrs
+- Owner: pick the narrator for the Fake Rockefeller from five 20-second clips (in its project thread). The script "sounds good" (2 Jan); no re-record or video until the voice is picked. Script: https://claude.ai/artifact/DSYkkqshNKUbDhkH5CyKrs
 - Shorts: once the owner has reacted to the $1 a day trial, record and render Pepsi's one Short (script in `projects/pepsi-riots/brief.md` section 5; one Short per long video from now on, owner 1 Jan).
 - Owner, no rush: pick a long-video voice, James or one of three new ones, on the Shorts page (`projects/voice-compare/make.py`).
 - Owner: watch the $1 a day Short on the review page and tick the ideas to make next: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx (the Cash Machine was "okay", so it's paused)
