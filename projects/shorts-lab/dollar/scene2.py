@@ -21,7 +21,10 @@ box(land, ROADM, (.5, -1.0, .0), (11.4, .62, .012), bevel=.01)
 for k in range(24): box(land, PAPER_, (-10.4 + k * .95, -1.0, .014), (.20, .035, .004), bevel=0)
 for i in range(13):
     x = -9.6 + i * 1.75 + (.9 if i > 5 else 0); cottage(land, x, 4.4 + 1.5 * (i % 3), 1.0 + .14 * (i % 2), [PINKW, CREAMW, MYEL][i % 3], [NAVY, MRED][i % 2])
-for i in range(11): x = -8.4 + i * 1.7; ctree(land, x, 3.0 + .5 * (i % 2), .72 + .1 * (i % 3))
+HAIR = []      # the tree right behind his head in the close shots: moved aside there, or it looks like green hair
+for i in range(11):
+    x = -8.4 + i * 1.7; n0 = set(land.objects); ctree(land, x, 3.0 + .5 * (i % 2), .72 + .1 * (i % 3))
+    if i == 4: HAIR = [(o_, o_.location.x) for o_ in land.objects if o_ not in n0 and o_.parent is None]
 SEASON = [(.06, .34, .05), (.90, .30, .03), (.90, .93, .97), (.95, .42, .55)]; LB = LEAF.node_tree.nodes["Principled BSDF"].inputs["Base Color"]
 def season(k):
     c = SEASON[k % 4]; LB.default_value = (*c, 1)
@@ -133,6 +136,8 @@ def frame(t):
     v = math.floor(t * 12 + 1e-6) / 12; i = max(k for k, s in enumerate(ST) if t >= s - 1e-6); u = t - ST[i]; uv = max(0, v - ST[i]); sunlight(-34, 44, 3.6, sky=.62); season(0); HM["e"].scale = (HH,) * 3
     if t >= TR:                                      # fifty years run backwards, and he's young again with his first dollar
         only(land, bank, hman, hc); k = (t - TR) / .46; F = 30 * (1 - min(1, k)) ** 1.3; first(.5 * max(0, 1 - (t - TR) / .5), 9 * max(0, 1 - (t - TR) / .5)); set_bank(F, .16 * pulse(t - TR - .44, .13), flagt=t - DUR); look(*CAM1, 38)
+    for o_, x_ in HAIR: o_.location.x = x_ - (.95 if t < TR and (i in (2, 5) or (i == 4 and t < C["e_08"] + .12)) else 0)
+    if t >= TR: pass
     elif i == 0:                                     # a dollar for a very small bank
         only(land, bank, hman, hc); tc = C["e_dollar"]; toss = max(0, min(1, (t - .22) / (tc - .22))); go = ease((t - C["e_in"] + .1) / 1.0); first(1.15 * 4 * toss * (1 - toss), toss * math.tau * 2); x1, y1 = BX - .78, -1.02
         if tc < t <= C["e_in"] - .1: bo = .09 * abs(math.sin((v - tc) * 11)) * min(1, (t - tc) * 6); HM["e"].location.z += bo; HC.location.z += bo; HC.rotation_euler.z += math.tau * ease((t - tc) / (C["e_in"] - .12 - tc)); HM["e"].rotation_euler.y = .07 * math.sin((v - tc) * 11)
@@ -165,7 +170,7 @@ def frame(t):
         fr = F - int(F); set_bank(F, 0, flagt=t, rrot=.05 * math.sin(u * 26) * (ug < 0)); burst(ug, (BX, BY, BH + F * FH + .7), up=3.2, out=.9) if ug > 0 else nobits(); e = ease(u / 2.3); look((.10, lerp(-5.9, -14.4, e), lerp(1.55, 3.2, e)), (.10, 0, lerp(1.02, 2.45, e)), 38)
     elif i == 4:                                     # 2008
         h = t - HIT; hv = v - HIT; F = Fl(t) if h < 0 else SER["2009-03"][1] / FLOOR; F0 = worth(HIT - .01) / FLOOR; only(land, bank, hman, board, *([storm] if t > C["e_08"] - .55 else []), *([bolt] if -.06 < h < .14 else []), *([deb, dust, brolly] if h >= 0 else [])); grow_beard(.62); ztop = BH + F0 * FH
-        sl = spring_(t - C["e_08"] + .5, 6, 7); STM.location = (lerp(-5.5, BX - 2.1, sl), .1, ztop - .15 + .05 * math.sin(t * 5)); STM.scale = (1 + .06 * pulse(h + .1, .3),) * 3; BO.location = (BX - 1.45, -.75, ztop - .30); roofz = None; rr = 0
+        sl = spring_(t - C["e_08"] - .10, 5, 8); STM.location = (lerp(-5.5, BX - 2.1, sl), .1, ztop - .15 + .05 * math.sin(t * 5)); STM.scale = (1 + .06 * pulse(h + .1, .3),) * 3; BO.location = (BX - 1.45, -.75, ztop - .30); roofz = None; rr = 0
         if h >= 0:
             z_ = ztop - 4.9 * h * h; lo = BH + F * FH; tt = math.sqrt((ztop - lo) / 4.9); roofz = z_ if h < tt else lo + .35 * abs(math.sin((h - tt) * 11)) * math.exp(-5 * (h - tt)); rr = .35 * math.sin(h * 12) * math.exp(-2.5 * h)
             for o, vx, vy, vz, sp, k in DB:
@@ -198,6 +203,6 @@ def frame(t):
         only(land, bank, hman, sky, paid); set_paid(1); F = TOP / FLOOR; zr = BH + F * FH; grow_beard(1); r_ = V2020 / FLOOR; k = (t - C["e_more"] + .05) / .9; set_bank(F, redto=None if k < 0 else lerp(F + 1, r_, ease(k)), flagt=t); e = ease(u / .95); s_ = lerp(1, 1.9, e); HM["e"].scale = (HH * s_,) * 3
         pose(HM, (BX - .36 * (1 - e), BY - .30, zr + .50 + .12 * abs(math.sin(v * 9)) + .2 * e), .2, (2.5, 2.2 + .3 * math.sin(v * 9)), (0, 0), (0, 0, 0), (0, 0), (2, 1.4)); HM["e"].scale = (HH * s_,) * 3
         for c_ in sky.objects:
-            if c_.parent is None and c_.location.x < 0: c_.location.x = -60
+            if c_.parent is None and c_.location.x < 0: c_.location.z = -900
         PLN.location = (99, 0, 0); e2 = e * e * (3 - 2 * e) * .5 + e * .5; an = .42 * max(0, u - .5) - .1 * ease(u / .9); tr_ = lambda p_: Vector((BX + (p_[0] - BX) * math.cos(an) - (p_[1] - BY) * math.sin(an), BY + (p_[0] - BX) * math.sin(an) + (p_[1] - BY) * math.cos(an), p_[2])); look(tr_(Vector((BX - .25, -7.3, zr + 1.25)).lerp(Vector((-4.8, -56.5, 18.5)), e2)), tr_(Vector((BX - .55, 0, zr + .9)).lerp(Vector((-3.7, 0, 12.5)), e2)), 38)
 exec(w_[w_.index('print("SETUP"'):])
