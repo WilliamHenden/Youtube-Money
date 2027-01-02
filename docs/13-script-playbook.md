@@ -37,7 +37,7 @@ The owner and their dad on Singapore: interesting and good to look at, but "a co
 5. **Change something every 60 to 90 seconds:** a new person, a new place, a direct question, a detour. In the Norway script these are the last well, the geologist from Iraq, the Britain detour and the 1986 crash.
 6. **Re-hook around one third and one half of the way through.** Restate what is still unexplained.
 6b. **One continuous story (owner, 1 December 2026).** No chapters, part cards or section titles, and no lines that announce a new section. The acts are a planning tool only. Each paragraph should lead into the next so the viewer never feels a stop.
-7. **Answer the opening question out loud** near the end, in a few sentences. **No forced lesson (owner, 2 January 2027):** don't turn a wild story into advice ("there's a lesson in this for the rest of us"); the owner finds it boring. Add one only when the story really does change what a viewer would do with their own money, and then in a sentence or two. Otherwise go back to the people in the story. **Don't ask the opening question a second time to set this up** (owner, 1 December 2026): restating it near the end sounds like a repeat. Go straight into the answer ("The oil was only the start.") and let the viewer recognise it as the answer. The outro must sound like a separate part (owner, 3 December 2026), and is the same in every video (owner, 5 December 2026): "Thanks for watching." on its own, a beat, then "Subscribe to keep up with the latest money stories." Without the break, the outro sounds like a random last sentence of the story.
+7. **Answer the opening question out loud** near the end, in a few sentences. **A lesson for the viewer is optional, and only if it's truly useful and comes naturally from the story** (owner, 2 January 2027: "it's a bit forced"). A crazy story can just end on its strongest moment. Never turn to the viewer with "there's a lesson in this for you" or advice they'd never use. **Don't ask the opening question a second time to set this up** (owner, 1 December 2026): restating it near the end sounds like a repeat. Go straight into the answer ("The oil was only the start.") and let the viewer recognise it as the answer. The outro must sound like a separate part (owner, 3 December 2026), and is the same in every video (owner, 5 December 2026): "Thanks for watching." on its own, a beat, then "Subscribe to keep up with the latest money stories." Without the break, the outro sounds like a random last sentence of the story.
 8. **"But" and "so", not "and then".** Each beat is caused by the one before or clashes with it.
 
 ## 2. Audio first (owner's rule, 17 November 2026)
@@ -138,7 +138,7 @@ The channel's narrator is ElevenLabs "James - English Story Teller" (`GrVxA7Ub86
 7. **Fairness with an edge:** when experts disagree, name the two camps and say what happens to the viewer if each is right.
 8. **One wry line about every 90 seconds,** drawn from the facts (an understatement, an everyday comparison, a dry reaction). Never about suffering or private people.
 9. **Rhythm:** most sentences 10–20 words, with a short one (3–6 words) to land a point about once a paragraph. Still full sentences, never strings of fragments (§5).
-10. **End on a promised payoff, then the answer and a last line with a smile or a twist,** then the fixed outro.
+10. **End on a promised payoff, then the answer, a lesson only if it isn't forced (section 1, step 7), and a last line with a smile or a twist,** then the fixed outro.
 
 ## 10. Shorts scripts (owner, 9 December 2026)
 

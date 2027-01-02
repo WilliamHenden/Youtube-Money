@@ -1,1 +1,0 @@
-Takes of the line at 9:30 for the owner to pick (2 January 2027). On the page: 2 = B, 3 = C, 4 = F ("took Pepsi's offer", needs the words changed in the brief and make_script.py). For B or C, save the take in voice-cache/ under the key of the existing line.

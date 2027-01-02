@@ -263,7 +263,7 @@ script = {
     "title": "The Pepsi Riots: A Deadly Jackpot",
     "channel": "MONEY STORIES FOREVER",
     "status": "Script draft 1 approved by the owner (31 December 2026). Draft 3 of the video: built round one question (brief 3b).",
-    "voice": {"engine": "elevenlabs", "voice": "GrVxA7Ub86nJH91Viyiv", "model": "eleven_v4"},
+    "voice": {"engine": "elevenlabs", "voice": "GrVxA7Ub86nJH91Viyiv", "model": "eleven_v4", "pace": 1.08},
     # Music only in the cold open, one feature stretch and the ending (docs/05). None of it is AI-made
     # (31 December: the owner wants to keep clear of AI labels). No music under the grenades.
     "music": {"underVoice": 21, "parts": [

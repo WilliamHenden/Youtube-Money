@@ -6,7 +6,8 @@
  "voice": {
   "engine": "elevenlabs",
   "voice": "GrVxA7Ub86nJH91Viyiv",
-  "model": "eleven_v4"
+  "model": "eleven_v4",
+  "pace": 1.08
  },
  "music": {
   "underVoice": 21,
