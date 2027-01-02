@@ -10,6 +10,7 @@
   - The polished toy-like 3D look of the penny demo (`projects/shorts-lab/penny3d/`), with the same little man playing every part in costume. No paper stickmen.
   - Opens on a quick question over one huge, clear object. One surprise, no wasted words, 25 to 45 seconds, captions on screen the whole time.
   - **Loops:** the last line leads into the first and the last picture is the first. No spoken subscribe outro, no end card, no fade. A small subscribe sign appears mid-Short instead.
+  - **No waffle, and the picture acts the story out (owner, 2 January 2027).** Cut every line that doesn't add a new fact: about 70 words, under 30 seconds where the story allows. The little man does something in every shot (carries, runs, rides, ducks, climbs) and something visibly changes on every line; a man walking past a graph is too dull. Numbers sit in one solid sign at the top, so nothing behind them gets in the way.
   - Funny through the situation, never daft: the facts are true and the narrator stays calm, so it doesn't make a mockery of the serious long videos.
   - **Steady light.** Never show time passing by dimming and brightening the picture (it flickers); use something that grows or changes, like his beard.
   - The story must make sense to someone who knows nothing: few names, no history lesson.

@@ -6,6 +6,7 @@
 
 | Date | The owner's note | Rule now | Checked |
 |---|---|---|---|
+| 2 Jan | $1 a day Short, draft 1: "a tiny bit too much waffle" and "slightly too boring of an animation", maybe "a little man taking a pound a day to the bank", but "not far off at all" | Draft 2: 72 words and 28 s (was 37 s); he carries his dollar to a bank that grows a floor for every $9,000. Rule in docs/05: something new happens in the picture on every line | eye (a picture every quarter second) + word count |
 | 2 Jan | The "there's a lesson in this for you" bit before the outro is "a bit boring sometimes" and "a bit forced": a crazy story doesn't need life advice | A lesson is optional, only when it's useful and natural (docs/13, docs/05). Taken out of the Fake Rockefeller script | read the last 90 seconds aloud: would a viewer actually use the advice? |
 | 2 Jan | Can't be bothered to read scripts; would rather listen on the go | New scripts go to the owner as an audio file read by the narrator (`make_script.py` in `projects/fake-rockefeller/`), with the text as a back-up. The same recording is used in the video, so it costs nothing extra unless lines change | send the audio before asking for script approval |
 | 1 Jan | "Pesos" should be said "PAY-sos", not "PES-os". Picked clip 3 of four, "by far" | The narrator is given "pay-sohs" everywhere (`SAY_AS` in `pipeline/voice/tts.py`); captions still read "pesos". For any other doubtful word, offer short numbered clips of a real line | auto (tts.py), and measure or listen to each new take |
