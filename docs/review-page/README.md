@@ -18,4 +18,4 @@ The page (`index.html`) reads everything from its own database, so adding a vide
 ## Read the answers
 `db_list` collection `answers`: `{verdict: "approved" | "changes", note, version, at}`. Only an answer whose `version` matches the item's counts. The page doesn't wake Claude: the owner says "I've reviewed them" in the chat.
 
-Approved means ready to go out. The upload still needs a date the owner has agreed to (`tools/yt_upload.py`). After uploading, set `state: uploaded`.
+Approved means ready to go out, but only if what the owner watched was the finished file: an approved draft still needs the finished version put here and approved (owner, 2 January 2027). The upload still needs a date the owner has agreed to (`tools/yt_upload.py`). After uploading, set `state: uploaded`.

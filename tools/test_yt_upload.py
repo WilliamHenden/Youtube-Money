@@ -1,5 +1,5 @@
 """Tests for yt_upload.py against a stand-in YouTube on this machine. Run: python3 tools/test_yt_upload.py"""
-import base64, contextlib, datetime as dt, http.server, io, json, os, re, subprocess, sys, tempfile, threading, unittest
+import base64, hashlib, contextlib, datetime as dt, http.server, io, json, os, re, subprocess, sys, tempfile, threading, unittest
 from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -67,7 +67,8 @@ class Upload(unittest.TestCase):
                         os.path.join(root, "v.mp4")], check=True)
         open(os.path.join(root, "t.jpg"), "wb").write(b"jpegbytes")
         self.plan = {"items": {"main": {"file": "v.mp4", "title": "A title", "description": "Words", "category": "Education",
-                                        "synthetic": False, "thumbnail": "t.jpg"}}}
+                                        "synthetic": False, "thumbnail": "t.jpg",
+                                        "approved": {"on": "2027-01-02", "words": "yes, final", "sha256": self.sha(root)}}}}
         self.save()
         self.srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), FakeYouTube)
         self.srv.handle_name, self.srv.data, self.srv.puts, self.srv.meta, self.srv.thumb = "@demochannel", b"", 0, None, None
@@ -82,6 +83,9 @@ class Upload(unittest.TestCase):
                   mock.patch.dict(os.environ, {"YOUTUBE_KEY_DEMOCHANNEL": key, "no_proxy": "127.0.0.1"})):
             p.start()
             self.addCleanup(p.stop)
+
+    def sha(self, root):
+        return hashlib.sha256(open(os.path.join(root, "v.mp4"), "rb").read()).hexdigest()
 
     def save(self):
         json.dump(self.plan, open(os.path.join(self.folder, "upload.json"), "w"))
@@ -130,6 +134,14 @@ class Upload(unittest.TestCase):
                             (["--publish-at", "2030-01-01T10:00"], "time zone"), (["--publish-at", "2020-01-01T10:00+00:00"], "30 minutes")):
             with self.assertRaisesRegex(up.Stop, words):
                 self.run_tool("--item", "main", "--go", *args)
+        self.assertIsNone(self.srv.meta)
+
+    def test_needs_the_owners_yes_to_this_exact_file(self):
+        for approved, words in ((None, "hasn't approved"), ({"on": "2027-01-02", "words": "yes", "sha256": "0" * 64}, "has changed")):
+            self.plan["items"]["main"]["approved"] = approved
+            self.save()
+            with self.assertRaisesRegex(up.Stop, words):
+                self.run_tool("--item", "main", "--go", "--private")
         self.assertIsNone(self.srv.meta)
 
     def test_problems_stop_the_upload(self):

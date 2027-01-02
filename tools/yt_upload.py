@@ -4,7 +4,10 @@
   python3 tools/yt_upload.py singapore-homes --item main --go --private
   python3 tools/yt_upload.py singapore-homes --item main --go --publish-at 2026-12-27T17:00+00:00
 
-Uploading (--go) needs the owner's OK for that video and that date, in words, in the chat.
+Uploading (--go) needs the owner's OK for the FINISHED file and its date, in words, after watching it on
+the review page (owner, 2 January 2027). A yes to a draft or a date alone isn't enough. Write it down first
+in the item in upload.json; the tool refuses without it, or if the file has changed since:
+  "approved": {"on": "2027-01-02", "words": "what the owner wrote", "sha256": "the file's sha256"}
 What to upload is in projects/<id>/upload.json. What went up is recorded in projects/<id>/uploaded.json
 (commit it): an item listed there is refused, so nothing goes up twice.
 
@@ -16,7 +19,7 @@ After uploading it reads the settings back from YouTube and lists any that aren'
 
 Only YouTube Studio can do these (no API for them): Test & Compare, end screens, a Short's related video.
 """
-import argparse, base64, datetime as dt, json, os, re, subprocess, sys, time
+import argparse, base64, datetime as dt, hashlib, json, os, re, subprocess, sys, time
 import urllib.error, urllib.parse, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -98,6 +101,19 @@ def prepare(project, folder, plan, name):
         elif os.path.getsize(item["thumbnail_path"]) > 2 * 1024 * 1024:
             problems.append("the thumbnail is over 2 MB")
     return item, problems
+
+
+def check_approved(item):
+    """The owner's yes must be to this exact file."""
+    ok = item.get("approved") or {}
+    if not (ok.get("words") and ok.get("on") and ok.get("sha256")):
+        raise Stop("The owner hasn't approved the finished file (no \"approved\" in upload.json; see the top of this file).")
+    digest = hashlib.sha256()
+    with open(item["path"], "rb") as f:
+        for piece in iter(lambda: f.read(CHUNK), b""):
+            digest.update(piece)
+    if digest.hexdigest() != ok["sha256"]:
+        raise Stop("The file has changed since the owner approved it. Ask again.")
 
 
 def publish_time(text, now=None):
@@ -307,6 +323,7 @@ def main(argv=None):
     item = ready[args.item]
     if not item:
         raise Stop("Fix the problems above first.")
+    check_approved(item)
     publish_at = publish_time(args.publish_at) if args.publish_at else None
 
     handle = handle_in_status()

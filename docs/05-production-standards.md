@@ -134,7 +134,7 @@ Owner feedback: the sounds worked as emphasis, but the same few were repeated un
   3. ElevenLabs (paid, about £17/month) is not in the clips; samples can be heard on their site.
   The owner chooses by ear. The pipeline times everything from the audio, so switching engines doesn't affect the visuals.
 - **Listening check.** After speaking, the pipeline listens to its own narration with a speech recogniser and lists words it didn't hear back as written, so likely mispronunciations are flagged for the owner's ear.
-- **One consistent narrator voice** per channel. A second voice is allowed only for the subscribe ritual.
+- **One consistent narrator voice** per channel. **James reads 8% quicker than he was recorded (owner, 2 January 2027):** `"pace": 1.08` in the script's `voice`. A second voice is allowed only for the subscribe ritual.
 
 ## 5. Calls to action and the outro
 
