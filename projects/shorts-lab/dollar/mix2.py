@@ -12,6 +12,7 @@ step = lambda t, r=1.0, d=-19: put(S("click-tap-firm"), t, d, r)
 put(S("tone-ding-mid"), .22, -15, 1.3); put(S("tone-ding-mid"), C["e_dollar"], -12)                       # the toss, and the catch
 for k in range(6): step(C["e_in"] + k * .165, 1.1 + .1 * (k % 2))
 put(S("pop-medium-in"), C["e_fifty"] - .08, -9); put(S("pop-medium-bubble"), C["e_fifty"] + .05, -9, .75)  # posted, gulp
+put(S("pop-medium-in"), C["e_fifty"] + .24, -10, 1.3); put(S("whoosh-medium-soft"), C["e_dollar"] + .1, -15, 1.4)      # his beard shoots out; the coin spins
 TS = [0, .62, 1.10, 1.50, 1.84, 2.17, 2.50, 2.83]
 for n in range(7):
     mid = st[1] + (TS[n] + TS[n + 1]) / 2; put(S("pop-medium-in"), mid, -13, 1 + .05 * n); pour(mid, mid + .22, -15, .3 * n)

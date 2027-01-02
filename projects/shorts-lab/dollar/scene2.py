@@ -135,12 +135,15 @@ def frame(t):
         only(land, bank, hman, hc); k = (t - TR) / .46; F = 30 * (1 - min(1, k)) ** 1.3; first(.5 * max(0, 1 - (t - TR) / .5), 9 * max(0, 1 - (t - TR) / .5)); set_bank(F, .16 * pulse(t - TR - .44, .13), flagt=t - DUR); look(*CAM1, 38)
     elif i == 0:                                     # a dollar for a very small bank
         only(land, bank, hman, hc); tc = C["e_dollar"]; toss = max(0, min(1, (t - .22) / (tc - .22))); go = ease((t - C["e_in"] + .1) / 1.0); first(1.15 * 4 * toss * (1 - toss), toss * math.tau * 2); x1, y1 = BX - .78, -1.02
+        if tc < t <= C["e_in"] - .1: bo = .09 * abs(math.sin((v - tc) * 11)) * min(1, (t - tc) * 6); HM["e"].location.z += bo; HC.location.z += bo; HC.rotation_euler.z += math.tau * ease((t - tc) / (C["e_in"] - .12 - tc)); HM["e"].rotation_euler.y = .07 * math.sin((v - tc) * 11)
         if t > C["e_in"] - .1:
             x = lerp(-.80, x1, go); y = lerp(-.62, y1, go); ph = (v - C["e_in"]) * 15; run(x, y, lerp(.5, 1.15, go), ph, .8 * (go < .97), (.5, .2), (1.6, 1), carry=True); put_ = ease((t - TIN + .55) / .5)
             sx, sy, sz = slot_xyz(); hx, hy, hz_ = x + lerp(.46, .36, go), y - lerp(.38, .30, go), lerp(1.61, 1.68, go) + .11 * abs(math.cos(ph)) * (go < .97); HC.location = (lerp(hx, sx, put_), lerp(hy, sy - .16, put_), lerp(hz_, sz, put_) + .25 * pulse(put_, 1)); HC.rotation_euler = (math.radians(86), math.tau * put_, lerp(.5, .12, put_)); inn = ease((t - TIN) / .16); HC.scale = (.36 * lerp(1, .62, put_),) * 3; HC.location.y += .55 * inn
             if put_ > 0: a_ = ease(put_); HM["arms"][1].rotation_euler = (-1.5 * a_ - .4 * (1 - a_), lerp(2.6, .5, a_) * (-1 if HM["arms"][1].rotation_euler[1] < 0 else 1), 0)
             if t > TIN + .1: hc.hide_render = True
             if t > TIN + .25: pose(HM, (x1, y1, .10 * abs(math.sin((v - TIN) * 8)) * math.exp(-1.5 * (v - TIN))), .25, (.5, .5), (-.3, -.3), (math.radians(-4), 0, .05), (.5, .1), (2.3, .7))
+            if t > C["e_fifty"] + .22:      # fifty years, in half a second
+                gb = ease((t - C["e_fifty"] - .22) / .42); grow_beard(gb); pose(HM, (x1, y1, .16 * pulse(t - C["e_fifty"] - .22, .4)), .25, (lerp(.5, 1.5, gb), lerp(.5, 1.5, gb)), (-.5 * gb, -.5 * gb), (math.radians(lerp(-4, 9, gb)), .05 * math.sin(v * 12), .05), (.1, -.9 * gb), (1.3, lerp(.7, 2.0, gb)))
         g_ = t - TIN - .1; set_bank(.03, .24 * math.exp(-5 * g_) * math.sin(g_ * 20) if g_ > 0 else 0, .06 + .10 * pulse(t - TIN + .3, .5), flagt=t); e = ease(t / 4.5); look((-.02 + .10 * e, lerp(-6.35, -5.75, e), 1.55), (-.02 + .08 * e, 0, lerp(1.06, 1.0, e)), 38)
     elif i == 1:                                     # every day, rain or shine
         only(land, bank, hman, paid, bits, hc); nobits(); TS = [0, .62, 1.10, 1.50, 1.84, 2.17, 2.50, 2.83, 9]; n = max(k for k, s in enumerate(TS) if u >= s); k = (u - TS[n]) / (TS[n + 1] - TS[n]) if n < 7 else 0; kk = math.sin(min(1, k) * math.pi) ** .8; season(n); far = -2.35; x = lerp(far, BX - .82, kk); right = k < .5
@@ -151,6 +154,8 @@ def frame(t):
     elif i == 2:                                     # ten years later he has one floor, and he isn't impressed
         only(land, bank, hman, board, *([paid] if u < .22 else [])); set_paid(max(.01, 1 - u / .22)); k = ease(u / .75); x = lerp(-2.5, -.72, k); grow_beard(.14); F = Fl(t); g_ = t - C["e_nine"] + .06; look_ = ease((v - C["e_nine"] + .25) / .2); sh = ease((v - C["e_nine"] - .28) / .18)
         BD.location = (x, -1.02, 0); BD.rotation_euler = (0, 0, .25 * (1 - k)); pose(HM, (x, -1.02, .11), lerp(1.15, .30, ease((uv - .6) / .3)), (lerp(1.2, .55, k) + .5 * sh, lerp(1.2, .55, k) + .5 * sh), (-.9 * sh, -.9 * sh), (math.radians(lerp(0, -9, look_ * (1 - sh))), .10 * sh, lerp(0, .25, look_ * (1 - sh))), (lerp(.2, .8, look_) * (1 - sh), lerp(0, .6, look_) * (1 - sh)), (1.0, .5) if sh < .5 else (1.7, .22), roll=.16 * (1 - k), legs=(-.25, .25) if k < .9 else (0, 0))
+        wt = ease((v - S3 - .6) / .15) * (1 - ease((v - C["e_nine"] + .2) / .15))      # he waits, tapping his foot
+        if wt > 0: HIP[0].rotation_euler.x = -.55 * wt * abs(math.sin(v * 15)); HM["e"].rotation_euler.y = .09 * wt * math.sin(v * 7.5); HM["e"].location.z += .05 * wt * abs(math.sin(v * 7.5))
         set_bank(F, .20 * math.exp(-5 * g_) * math.sin(g_ * 20) if g_ > 0 else 0, flagt=t); pu = ease((t - C["e_nine"] - .1) / .7); look((lerp(.10, -.20, pu), lerp(-5.9, -5.1, pu), lerp(1.55, 1.35, pu)), (lerp(.06, -.22, pu), 0, lerp(1.02, .78, pu)), 38)
     elif i == 3:                                     # thirty years: floor after floor
         only(land, bank, hman, board, bits); F = Fl(t); ug = t - C["e_hund"]; grow_beard(lerp(.16, .55, ease(u / 2.4))); w0 = 5.2; ph = u * w0 - 1.2; x = -.25 + 1.2 * math.sin(ph); d = 1 if math.cos(ph) > 0 else -1; season(int(u / .22) if ug < 0 else 0)
