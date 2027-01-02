@@ -20,7 +20,7 @@ shared_read: 2026-12-22
 - **Singapore's viewer numbers are in** (31 Dec): 45.5% still watching at 0:56, then a long flat middle. Lessons: `docs/22-viewer-numbers.md`.
 - **Mid-video subscribe is a small silent sign** from Pepsi on (1 Jan), not a spoken line (docs/05 §5).
 - **Shorts voice and topics settled** (owner, 1 Jan): Drew reads the Shorts, James the long videos. Only ideas that spark real curiosity; the list is down to 24 to tick: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx
-- **Voice credits:** 20,662 left (1 Jan, after the $1 a day Short and three long-video voice samples); next reset 17 January.
+- **Voice credits:** 15,430 left (2 Jan, after the Fake Rockefeller listening copy, which used about 3,900); next reset 17 January.
 - Around 20 December: check the America thumbnail test and the click-through rates.
 
 ## Video queue
@@ -42,14 +42,14 @@ shared_read: 2026-12-22
 - draft review: Short: $1 a Day for 50 Years (37 s, draft; first one in Drew's voice, the owner's own topic; `projects/shorts-lab/dollar/README.md`; since 2027-01-01)
 - draft review: Short: The Cash Machine, wishes 1 to 3: a billion dollars (39 s, half-resolution draft; new series format; `projects/shorts-lab/wish/README.md`; since 2026-12-31)
 - scheduled: The Pepsi Riots: A Deadly Jackpot (15:00 UK; https://youtu.be/4WOF46vFNtQ; on 2027-01-03)
-- scripting: The Fake Rockefeller's Deadly Secret (video 6; script draft 1 with the owner to read: https://claude.ai/artifact/DSYkkqshNKUbDhkH5CyKrs; nothing recorded; since 2027-01-01)
+- scripting: The Fake Rockefeller's Deadly Secret (video 6; script draft 1 with the owner to read: https://claude.ai/artifact/DSYkkqshNKUbDhkH5CyKrs; listening copy with the owner, 8 min 45 s, since reading it isn't for them; the recording is reused if approved; since 2027-01-01)
 - idea: Japan's debt, the test of "owing yourself" (ranked 3rd)
 - idea: Zimbabwe's $100 trillion note (ranked 4th)
 
 ## Next steps
 - Owner, in YouTube Studio: add the end screen to the Pepsi video (Subscribe, plus a video set to "Best for viewer"); it can be done now, while it's scheduled: https://studio.youtube.com/video/4WOF46vFNtQ/edit
 - After 3 January: compare Pepsi's drop-off and audience with Singapore's (`docs/22-viewer-numbers.md`).
-- Owner: read the Fake Rockefeller script, pick a title, and approve it or ask for changes: https://claude.ai/artifact/DSYkkqshNKUbDhkH5CyKrs
+- Owner: listen to the Fake Rockefeller script (audio file in its project thread), pick a title, and approve it or ask for changes: https://claude.ai/artifact/DSYkkqshNKUbDhkH5CyKrs
 - Shorts: once the owner has reacted to the $1 a day trial, record and render Pepsi's one Short (script in `projects/pepsi-riots/brief.md` section 5; one Short per long video from now on, owner 1 Jan).
 - Owner, no rush: pick a long-video voice, James or one of three new ones, on the Shorts page (`projects/voice-compare/make.py`).
 - Owner: watch the $1 a day Short on the review page and tick the ideas to make next: https://claude.ai/artifact/SYLniC3pPjmAdbw1pG8bqx (the Cash Machine was "okay", so it's paused)
