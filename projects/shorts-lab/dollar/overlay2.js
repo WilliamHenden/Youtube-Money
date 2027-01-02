@@ -1,0 +1,15 @@
+// Draft 2: captions, one running total in a solid sign (so nothing behind it can fight with it), and the two labels at the end. TRACK2 comes from scene2.py.
+window["dollar2-q"] = function (tm, bg) {
+  const C = tm.cues, L = tm.lines, K = window.TRACK2; BOIL = 0; g.filter = "saturate(1.22) contrast(1.04)"; g.drawImage(bg, 0, 0, 1080, 1920); g.filter = "none";
+  const S = K.S, n = v => Math.round(v).toLocaleString("en-GB"), f = Math.min(K.money.length - 1, Math.round(T * 24)), F9 = '900 SZpx "Inter Display", Inter';
+  const big = (s, x, y, size, k, col) => { if (k <= 0) return; g.save(); g.translate(x, y); g.scale(k, k); g.font = F9.replace("SZ", size); g.textAlign = "center"; g.textBaseline = "middle"; g.lineJoin = "round"; g.lineWidth = size * .2; g.strokeStyle = "rgba(12,12,16,.95)"; g.strokeText(s, 0, 0); g.fillStyle = col; g.fillText(s, 0, 0); g.restore(); };
+  const sign = (top, money, col, k) => { if (k <= 0) return; g.save(); g.translate(540, 262); g.scale(k, k); g.fillStyle = "#101a33"; g.beginPath(); g.roundRect(-345, -112, 690, 224, 46); g.fill(); g.lineWidth = 9; g.strokeStyle = col; g.stroke(); g.textAlign = "center"; g.textBaseline = "middle"; g.fillStyle = "#fff"; g.font = F9.replace("SZ", 54); g.fillText(top, 0, -62); g.fillStyle = col; g.font = F9.replace("SZ", 132); g.fillText("$" + money, 0, 34); g.restore(); };
+  const p = t0 => pop((T - t0) / .22), out = t1 => 1 - ease((T - t1 + .14) / .14), RED = "#ff5a47";
+  if (T >= S[1] && T < S[2]) sign("you paid in", n(K.paid * Math.min(1, (T - S[1]) / (C.e_save + .25 - S[1]))), GOLD, p(S[1]));
+  else if (T >= S[2] && T < S[5]) { const y = Math.floor(K.year[f]), fall = T > K.HIT - .05; sign(T < C.e_nine + .4 && T > S[2] && y >= 1986 ? "after 10 years" : fall ? "2008 to 2009" : String(Math.min(2007, y)), n(K.money[f]), fall ? RED : GOLD, out(S[5])); }
+  else if (T >= S[6] && T < S[7]) sign(String(Math.max(2011, Math.floor(K.year[f]))), n(K.money[f]), GOLD, p(S[6]) * out(S[7]));
+  else if (T >= S[7] && T < K.TR) { big("first 44 years", 350, 1085, 62, p(S[7] + .75), GOLD); big("$380,000", 350, 1165, 92, p(S[7] + .75), GOLD); big("last 6 years", 350, 600, 62, p(C.e_more + .25), RED); big("$435,000", 350, 680, 92, p(C.e_more + .25), RED); }
+  if (T > C.e_keep && T < S[6]) { const k = p(C.e_keep) * out(S[6]); g.save(); g.translate(540, 1640); g.scale(k, k); g.fillStyle = "#e62117"; g.beginPath(); g.roundRect(-190, -42, 380, 84, 42); g.fill(); g.fillStyle = "#fff"; g.font = "800 42px Inter"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText("Subscribe", 0, 2); g.restore(); }
+  if (T > S[6] && T < K.TR) { g.save(); g.font = "600 30px Inter"; g.textAlign = "center"; g.fillStyle = "#fff"; g.strokeStyle = "rgba(12,12,16,.85)"; g.lineWidth = 8; g.lineJoin = "round"; for (const [s, y] of [["Jan 1977 to Dec 2026, dividends reinvested, before fees and tax.", 1620], ["Past growth doesn't promise future growth.", 1662]]) { g.strokeText(s, 540, y); g.fillText(s, 540, y); } g.restore(); }
+  L[0].chunks[0].start = Math.min(L[0].chunks[0].start, -.3); if (T < K.TR) caption(L, { font: "900 72px Inter", y: 1450 });
+};

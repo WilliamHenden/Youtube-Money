@@ -378,6 +378,93 @@
      ]
     }
    ]
+  },
+  "dollar2": {
+   "format": "tall",
+   "leadIn": 0.08,
+   "tail": 0.62,
+   "pauses": {
+    "line": 0.14,
+    "scene": 0.18,
+    "beat": 0.6
+   },
+   "voice_note": "Drew q0IMILNRPxOgtBTS4taI",
+   "scenes": [
+    {
+     "id": "e1",
+     "lines": [
+      {
+       "say": "What if you put one {e_dollar}dollar a day | {e_in}into the S and P five hundred, | for {e_fifty}fifty years?",
+       "show": "What if you put *$1 a day* | into the S&P 500, | for *50 years?*"
+      }
+     ]
+    },
+    {
+     "id": "e2",
+     "lines": [
+      {
+       "say": "You would only save about {e_save}eighteen thousand dollars.",
+       "show": "You would only save about *$18,000.*"
+      }
+     ]
+    },
+    {
+     "id": "e3",
+     "lines": [
+      {
+       "say": "After ten years, | you would have just {e_nine}nine thousand.",
+       "show": "After *10 years,* | you would have just *$9,000.*"
+      }
+     ]
+    },
+    {
+     "id": "e4",
+     "lines": [
+      {
+       "say": "It takes almost {e_thirty}thirty years | to reach a {e_hund}hundred thousand.",
+       "show": "It takes almost *30 years* | to reach *$100,000.*"
+      }
+     ]
+    },
+    {
+     "id": "e5",
+     "lines": [
+      {
+       "say": "Then two thousand and {e_08}eight | wipes out nearly {e_half}half of it.",
+       "show": "Then *2008* | wipes out *nearly half* of it.",
+       "beat": 0.3
+      }
+     ]
+    },
+    {
+     "id": "e6",
+     "lines": [
+      {
+       "say": "But you {e_keep}keep going, | and you put every {e_div}dividend back in.",
+       "show": "But you keep going, | and you put every *dividend* back in."
+      }
+     ]
+    },
+    {
+     "id": "e7",
+     "lines": [
+      {
+       "say": "Today, you would have more than {e_eight}eight hundred thousand dollars.",
+       "show": "Today, you would have *more than $800,000.*"
+      }
+     ]
+    },
+    {
+     "id": "e8",
+     "lines": [
+      {
+       "say": "And more than {e_more}half of it | turned up in the last {e_six}six years.",
+       "show": "And *more than half* of it | turned up in *the last 6 years.*",
+       "beat": 0.25
+      }
+     ]
+    }
+   ]
   }
  }
 }
